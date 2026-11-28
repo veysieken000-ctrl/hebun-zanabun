@@ -1,93 +1,9 @@
-# Rasterast 05 — Sırat-ı Müstakim: Yol Haritası
+# Tarihsel kamu sürümü
 
-Rasterast yalnızca teşhis koymaz.
-Yol gösterir.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Bu yol metafor değil,
-ahlaki istikrar hattıdır.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/rasterast/05_sirat-i_mustakim_yol_haritasi.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
----
-
-## 1. Sabitleme İlkesi
-
-İnsan 5. boyutta (ahlak boyutu) sabitlenmedikçe
-üst katmanları sağlıklı taşıyamaz.
-
-Sabitleme şunlarla olur:
-
-- Doğru söz
-- Tutarlı eylem
-- Sorumluluk kabulü
-- Niyet temizliği
-- Şahitlik bilinci
-
-Ahlak tercihe bağlı bir süs değildir.
-Ontolojik bir zorunluluktur.
-
----
-
-## 2. Bilgi–Ahlak Dengesi
-
-Bilgi artarken ahlak sabit kalmazsa
-çöküş hızlanır.
-
-Bu nedenle:
-
-Bilgi → Sorumluluk üretmelidir.  
-Güç → Adalet üretmelidir.  
-Özgürlük → Hesap verebilirlik üretmelidir.
-
----
-
-## 3. İki Aşamalı Dönüş
-
-### Aşama 1: İç Sabitleme
-- Kişisel dürüstlük
-- Söz–eylem uyumu
-- Hakikate sadakat
-
-### Aşama 2: Toplumsal İnşa
-- Şeffaf kurumlar
-- Adalet merkezli yönetim
-- Bilgi etiği standartları
-- Güç denetimi
-
----
-
-## 4. Sırat-ı Müstakim Nedir?
-
-Denge çizgisidir.
-
-Ne aşırı romantizm,
-ne soğuk materyalizm.
-
-Ne kör inanç,
-ne kibirli inkâr.
-
-Aklın, vicdanın ve adaletin ortak hattıdır.
-
----
-
-## 5. Rasterast’ın Çağrısı
-
-İnsanlık:
-
-2. boyutta kalırsa
-çatışma kaçınılmazdır.
-
-5. boyuta sabitlenirse
-yükseliş mümkündür.
-
-Yol budur.
-Zorunlu değildir.
-Ama alternatifsizdir.
-
----
-
-## Sonuç
-
-Rasterast bir ideoloji değildir.
-Bir istikrar hattıdır.
-
-Bu metin çağrıdır:
-İnsanı yeniden ahlaka sabitle.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

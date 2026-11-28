@@ -1,5 +1,9 @@
-Kuantum Alan, Esîr Kavramı ve Higgs Bozonu Üzerine Ontolojik Bir Okuma
+# Tarihsel kamu sürümü
 
-Modern fizikte Higgs alanı, parçacıklara kütle kazandıran temel mekanizma olarak tanımlanır. Ancak bu alanın mahiyeti hâlâ tam olarak kavranabilmiş değildir. Said Nursî’nin “esîr maddesi” kavramı, bu bilinmeyen alanın erken bir metafizik tasviri olarak okunabilir.
-Higgs bozonunun kuantum dalgalanma özellikleri, bir “var–yok arası” hâli sergiler. Bu durum, irade kavramıyla analoji kurmaya imkân tanır. Rasterast yaklaşımı, bu alanı henüz varlık sahasına tam çıkmamış, fakat varlığı mümkün kılan bir zemin olarak değerlendirir.
-Bu evrede henüz atom yoktur. Alanlar, potansiyeller ve düzen ihtimali vardır. Bu nedenle bu aşama fiziksel olmaktan çok ontolojik hazırlık evresidir. Hebûn açısından bu, varlığın zemininin kurulduğu aşamadır; Zanabûn açısından ise bilginin maddeye dönüşmeye başladığı eşiktir.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
+
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../../../archive/2026-11-28/snapshot/makaleler/makaleler/makaleler/_arsiv/01_mukerrerler/02-kuantum-esir-higgs.md>)
+- [Güncel giriş](../../../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../../../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

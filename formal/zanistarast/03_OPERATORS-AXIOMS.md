@@ -1,21 +1,9 @@
-# Operators & Axioms
+# Tarihsel kamu sürümü
 
-## Operators
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-x × y : interaction under constraints  
-f ∘ g : composition  
-x ⊕ y : constructive merge  
-x ⊗ L4 : bind under law  
-a ▷ k : interpret claim  
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/formal/zanistarast/03_OPERATORS-AXIOMS.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-## Axioms
-
-AX1: Valid knowledge requires two-subject agreement.
-
-AX2: Common rational ground is non-empty.
-
-AX3: Law-binding does not alter meaning, only constraints.
-
-AX4: Accountable action produces responsibility trace.
-
-AX5: Moral-layer rejection leads to degeneration.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

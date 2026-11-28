@@ -1,83 +1,9 @@
-1. Giriş
-Bilgi nötr değildir.
-Bilgi:
-Ya varlık sahasını genişletir
-Ya daraltır.
-Zanabûn’a göre bilgi:
-Sorumluluk doğurur.
-2. Bilgi = Güç Değil
-Modern çağın hatası:
-Bilgi = Güç
-Zanabûn’un ilkesi:
-Bilgi = Sorumluluk
-Formel:
+# Tarihsel kamu sürümü
 
-Knowledge(x) ⇒ Responsibility(x)
-Bilgi arttıkça sorumluluk artar.
-3. Katmanlı Sorumluluk
-Bilgi katmanlıysa
-Sorumluluk da katmanlıdır.
-Boyut
-Sorumluluk Türü
-Fizik
-Zarar vermeme
-Biyoloji
-Yaşamı koruma
-Zihin
-Manipülasyon yapmama
-Ahlak
-Adalet
-Hüküm
-Bağlayıcılık
-4. Bilgi ve Ahlak İlişkisi
-Bilgi:
-Ahlaktan koparsa
-Tehlikeli olur.
-Örnek:
-Nükleer bilgi
-Genetik bilgi
-Yapay zekâ bilgisi
-Bilgi tek başına güvenli değildir.
-5. İki-Bilen ve Toplumsal Denetim
-Bilgi:
-Tek kişinin elindeyse
-Güç üretir.
-İki-bilen mekanizması:
-Bilgiyi denetler.
-Toplumsal akıl:
-Bilginin kötüye kullanımını sınırlar.
-6. Medeniyet ve Bilgi
-Medeniyet:
-Bilginin kurumsallaşmış halidir.
-Eğer bilgi:
-Adaletle birleşirse → Yükseliş
-Zorbalıkla birleşirse → Çöküş
-7. Epistemolojik Çürüme
-Bilgi sorumluluktan koparsa:
-Teknoloji ilerler
-İnsanlık geriler
-Bu durumda:
-Katmanlar arasındaki uyum bozulur.
-8. Zanabûn Perspektifi
-Bilgi:
-Ontolojik gerçeklikle uyumlu olmalı
-Epistemolojik olarak doğrulanmalı
-Aksiyolojik olarak meşru olmalı
-Formel:
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Civilization = f(Truth, Responsibility, Justice)
-9. Medeniyetin Dayanağı
-Bilgi + Sorumluluk + Adalet
-Bu üçü birlikte varsa
-Sistem kalıcı olur.
-Yoksa
-Geçici güç üretir.
-10. Sonuç
-Bilgi:
-Sorumluluk olmadan tehlikelidir.
-Zanabûn:
-Bilgiyi yalnız üretmez
-Bilgiyi ahlaki bağlamına yerleştirir.
-Bilim:
-Ancak sorumlulukla birleştiğinde
-Medeniyet üretir.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/zanabun/ZANABUNAME-SERİSİ/10_Bilgi, Sorumluluk_ve_Medeniyet.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

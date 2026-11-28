@@ -1,5 +1,9 @@
-Melek, İblis ve Maddeden Önceki Düzen
+# Tarihsel kamu sürümü
 
-Melekler ve iblis, Kur’an’da maddeden farklı bir ontolojik statüye sahiptir. Melekler, kanunun taşıyıcısıdır; iblis ise irade sahibi olup isyan eden ilk bilinçli varlıktır. Bu ayrım, ahlakın maddeden önce mümkün olduğunu gösterir.
-Melekler doğa kanunlarının işletici aklıdır. Kanun kendi başına iş yapmaz; işletici ister. Rasterast yaklaşımında melekler, fizik, biyoloji ve doğa kanunlarının kozmik düzenleyicileridir.
-İblisin secdeyi reddi, özgür iradenin ilk ahlaki sapmasıdır. Bu durum, ahlakın fiziksel evrenden önce başladığını gösterir. Böylece ahlak, Hebûn’ün bir üst katmanı olarak konumlanır.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
+
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../../../archive/2026-11-28/snapshot/makaleler/makaleler/makaleler/_arsiv/01_mukerrerler/03-melek-iblis-ilk-varliklar.md>)
+- [Güncel giriş](../../../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../../../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

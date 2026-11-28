@@ -1,84 +1,9 @@
-# Rasterast 06 — Tebliğ Protokolü
+# Tarihsel kamu sürümü
 
-Rasterast zorlamaz.
-Dayatmaz.
-Yargı dağıtmaz.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Hakikati açık biçimde ortaya koyar.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/rasterast/06_teblig_protokolu_kimi_kapsar_kimi_kapsamaz.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
----
-
-## 1. Kimi Kapsar?
-
-Rasterast;
-
-- Aklını kullananı kapsar.
-- Sorumluluk duyanı kapsar.
-- Hakikat arayanı kapsar.
-- İnançlı ya da inançsız fark etmeksizin
-  adalet isteyen herkesi kapsar.
-
-Bu sistem bir kimlik hareketi değildir.
-Bir ahlak sabitleme çağrısıdır.
-
----
-
-## 2. Kimi Zorlamaz?
-
-- Zorla ikna yoktur.
-- İnanç dayatması yoktur.
-- Bilim inkârı yoktur.
-- Metaforla manipülasyon yoktur.
-
-Rasterast açık konuşur.
-Karar bireye aittir.
-
----
-
-## 3. Üslup İlkesi
-
-Muhabbet fedaileriyiz.
-
-İnsana karşı yumuşak.
-Zulme karşı net.
-Yalana karşı açık.
-Adaletsizliğe karşı kararlı.
-
-Sertlik kişiye değil,
-bozulmuş düzene yöneliktir.
-
----
-
-## 4. Tartışma İlkesi
-
-- Hakaret yok.
-- Üstten bakış yok.
-- Kör savunma yok.
-- Kanıt yerine slogan yok.
-
-Eleştiri serbesttir.
-İftira serbest değildir.
-
----
-
-## 5. Sınır Bildirimi
-
-Rasterast;
-
-- Fizik yazmaz.
-- Biyoloji yeniden kurmaz.
-- Matematiği değiştirmez.
-- Bilimin alanına müdahale etmez.
-
-Ontolojik ve ahlaki konumlandırma yapar.
-
----
-
-## 6. Nihai İlke
-
-Hakikat zorla kabul ettirilmez.
-Ama açık bırakılır.
-
-Kapı açık.
-Yol açık.
-Karar insana ait.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

@@ -1,21 +1,9 @@
-# Type System & Semantics
+# Tarihsel kamu sürümü
 
-## Types
-Entity
-Proposition
-KnowledgeClaim = (proposition, method, evidence, layer)
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Layer ∈ {L1,L2,L3,L4,L5,L6}
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/formal/zanistarast/02_TYPES-AND-SEMANTICS.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-## Validity Condition
-V(k) is true iff:
-- k has a defined type
-- k uses declared operators
-- k respects layer constraints
-- k satisfies Two-Subject Condition
-
-## Two-Subject Condition
-Valid knowledge requires at least two subjects sharing a verification ground.
-
-## Degeneration Rule
-Systematic rejection of L5 leads toward L2 optimization dominance.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

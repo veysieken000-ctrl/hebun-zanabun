@@ -1,62 +1,9 @@
-# Newroza Kawa Civilizational Manifest
+# Tarihsel kamu sürümü
 
-## Declaration of Direction
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Newroza Kawa Civilization represents a fıtrat-aligned,  
-morally grounded, and structurally stable civilizational vision.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/civilizational/doctrine/civilizational-manifest.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-It is not built on domination,  
-but on alignment with natural law and moral coherence.
-
----
-
-## Foundational Axis
-
-This civilization stands on:
-
-- Hebûn (Ontological Grounding)
-- Zanabûn (Epistemological Verification)
-- Mabûn (Economic Equilibrium)
-- Hebûn Governance Model (Council Architecture)
-- Rasterast (Correct Reading Method)
-
----
-
-## Moral Core
-
-The highest authority in this model is not power,
-but moral coherence.
-
-No institution may claim absolute authority.
-
-Moral legitimacy precedes structural authority.
-
----
-
-## Civilizational Goal
-
-The aim is:
-
-- Preservation of existence
-- Expansion of just order
-- Long-term structural continuity
-- Moral elevation of human society
-
----
-
-## Civilizational Warning
-
-If moral guardianship collapses,
-structural power becomes corruption.
-
-If governance overrides morality,
-the system decays from within.
-
----
-
-## Signature
-
-Newroza Kawa Civilization  
-Fıtrat & Ahlak Age Initiative
-
-Müdebbir: Veysi yê MALA SAF
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

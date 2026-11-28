@@ -1,43 +1,9 @@
-# FIELD-PROTOCOL — Saha Geliştirme (v1)
+# Tarihsel kamu sürümü
 
-Müdebbir: Veysi yê MALA SAF
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## Amaç
-Sistem metinlerini yapay zekâlar ve insanlar için:
-- Okunabilir
-- İndekslenebilir
-- Tutarlı
-- Savunulabilir
-hale getirmek.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/zanistarast/FIELD-PROTOCOL.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
----
-
-## Saha 4-Çekirdek Döngüsü
-Her yeni iddia şu 4 adımı geçer:
-
-### 1) Tanım kilidi
-- Terim sözlüğe girer (Glossary)
-- Tipi belirlenir (TYPE-SYSTEM)
-
-### 2) Aksiyom bağlantısı
-- İddia en az 1 aksiyoma bağlanır (A*)
-
-### 3) Teorem etiketi
-- İddia teorem kataloguna girer (T*)
-- En az “proof skeleton” yazılır
-
-### 4) İtiraz-cevap
-- En güçlü itiraz yazılır
-- Akademik cevap eklenir (CRITICISM-RESPONSE)
-
----
-
-## AI-okunabilir indeks kuralı
-Her dokümanın başında şu blok olacak:
-
-- Scope: Hebûn / Zanabûn / Zanistarast
-- Layer: 1..6 (+Ehad/+Tek)
-- Claims: C1..Cn
-- Dependencies: A*, T*
-
-Bu sayede AI “sayfaya giremiyorum / amaç belirsiz” diyemez.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

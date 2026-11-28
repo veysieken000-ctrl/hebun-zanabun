@@ -1,89 +1,9 @@
-# Fıtrat ve Ahlak Çağı Anayasası
-## Ekonomi ve Ekosistem Düzeni
+# Tarihsel kamu sürümü
 
-### Ekonominin Amacı
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Ekonomi,
-sınırsız büyüme aracı değildir.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/constitution/05_ekonomi_ekosistem.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Ekonominin amacı:
-- İnsan onurunu korumak
-- Toplumsal dengeyi sağlamak
-- Doğal düzeni gözetmektir
-
-Zenginlik birikim değil,
-adaletli paylaşım ile anlam kazanır.
-
----
-
-### Mülkiyet ve Sorumluluk
-
-Mülkiyet haktır,
-ancak mutlak değildir.
-
-Her sahiplik,
-topluma ve doğaya karşı sorumluluk taşır.
-
-Aşırı birikim,
-toplumsal dengeyi bozacak düzeye ulaştığında
-denetlenir.
-
-Servet,
-insanı üstün kılmaz.
-
----
-
-### Emek ve Adalet
-
-Emek kutsaldır.
-
-Hiçbir insan,
-insan onurunu zedeleyen şartlarda çalıştırılamaz.
-
-Üretim,
-insanı araç haline getiremez.
-
-Adil ücret,
-insan onurunun gereğidir.
-
----
-
-### Doğa ile Uyum
-
-Yeryüzü insanın mülkü değil,
-emanetidir.
-
-Toprak, su, hava ve canlılar
-ticari meta olarak sınırsız tüketilemez.
-
-Ekonomik faaliyet,
-ekosistem dengesini gözetmek zorundadır.
-
-Doğaya verilen zarar,
-gelecek nesillerin hakkını ihlal sayılır.
-
----
-
-### İsraf ve Aşırılık
-
-İsraf,
-medeniyet düzenine aykırıdır.
-
-Kaynaklar ölçülü kullanılır.
-
-Tüketim kültürü değil,
-sorumlu üretim ve paylaşım kültürü teşvik edilir.
-
----
-
-### Dayanışma ve Sosyal Denge
-
-Hiçbir birey
-açlık ve temel ihtiyaç yoksunluğu içinde bırakılmaz.
-
-Toplum,
-zayıf olanı korumakla yükümlüdür.
-
-Yardım lütuf değil,
-ahlaki sorumluluktur.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

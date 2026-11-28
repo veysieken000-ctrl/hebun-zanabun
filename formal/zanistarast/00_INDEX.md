@@ -1,22 +1,9 @@
-# Zanistarast — Formal Appendix (AI-Readable)
+# Tarihsel kamu sürümü
 
-Purpose: Provide a machine-readable formal structure for Zanistarast within the Hebûn–Zanabûn framework.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Scope:
-- Ontology compatibility (Hebûn)
-- Epistemology compatibility (Zanabûn)
-- Layer integration (1–6)
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/formal/zanistarast/00_INDEX.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-## Structure
-
-1. Symbols & Glossary
-2. Types & Semantics
-3. Operators & Axioms
-4. Formal Proofs
-
-Core Condition:
-Knowledge is valid only if it satisfies:
-- Type definition
-- Operator discipline
-- Two-Subject Condition
-- Layer consistency
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

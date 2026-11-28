@@ -1,77 +1,9 @@
-# Civilizational Architecture Diagram
-## Structural Overview of Zanistarast Civilization
+# Tarihsel kamu sürümü
 
-This document provides a structural representation
-of the civilizational framework.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
----
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/civilizational/meta/ARCHITECTURE-DIAGRAM.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-## Layered Architecture Model
-
-                META LAYER
-     (Evolution / Refinement / Adaptation)
-                        │
-                        │
-          CIVILIZATIONAL PROTOCOL
-      (Application & Cultural Adaptation)
-                        │
-                        │
-          FOUNDATIONAL CORE LAYER
-  (Fitrah / Moral Core / Epistemic Framework)
-                        │
-                        │
-        COUNCIL-BASED GOVERNANCE LAYER
-    ┌───────────────────────────────────┐
-    │ Domain Councils (Independent) │
-    │ │
-    │ - Judgment │
-    │ - Moral │
-    │ - Economy │
-    │ - Education │
-    │ - Ecology │
-    │ - Culture │
-    └───────────────────────────────────┘
-                        │
-                        │
-           EXECUTIVE ADMINISTRATION
-      (Implementation / Coordination Only)
-                        │
-                        │
-              SOCIETAL OUTPUT
-  (Education, Economy, Law, Culture, Ecology)
-
----
-
-## Authority Flow
-
-Knowledge → Council Deliberation → Upper Review → Execution → Public Transparency
-
-No individual authority overrides council structure.
-
----
-
-## Stability Safeguards
-
-- Power separation
-- Transparency
-- Periodic renewal
-- Moral accountability
-- Epistemic verification
-
----
-
-## Core Invariants
-
-The following principles cannot be overridden:
-
-- Human dignity
-- Moral responsibility
-- Fitrah alignment
-- Prevention of power concentration
-- Verifiable knowledge requirement
-
----
-
-Civilization is structured coherence.
-Not centralized dominance.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

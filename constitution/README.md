@@ -1,21 +1,9 @@
-# Constitutional Layer (Locked)
+# Tarihsel kamu sürümü
 
-This layer defines binding normative principles of the civilization model.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-It does NOT define theory.
-It binds behavior.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/constitution/README.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Scope:
-- Ontological principles (normative grounding)
-- Knowledge and testimony discipline
-- Moral structure
-- Governance ethics
-- Economic ecosystem principles
-
-No experimental documents allowed in this layer.
-No draft theory allowed.
-
-Changes require structural justification.
-Defined in: REPO-ARCHITECTURE-V2.md
-Layer Type: Normative Binding
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

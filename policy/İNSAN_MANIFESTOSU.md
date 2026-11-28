@@ -1,38 +1,9 @@
-İNSAN MANİFESTOSU (5. BOYUT BİLDİRİSİ)
-İnsan 5. boyut varlığıdır.
-Bu, bir üstünlük değil, ahlaki bir yükümlülüktür.
-İnsan;
-fizik,
-biyoloji,
-zihin
-üzerine kurulmuş 4. boyutlu evrende yaşar,
-ama ahlaki iradesiyle bu evreni aşar.
-İnsanı insan yapan: bilgi değil,
-güç değil,
-zeka değil;
-ahlaktır.
-Ahlak yoksa: insan düşer.
-Bu düşüş: 4. boyuta iniş değildir,
-3. boyuta çöküştür.
-Çünkü: hayvan fıtratına ihanet etmez,
-doğa sınırını bilerek aşmaz.
-İnsan ise: bilerek bozar,
-bilerek tahrip eder,
-bilerek zulmeder.
-Bu yüzden: ahlaksız insan,
-fıtratına sadık hayvandan ontolojik olarak aşağıdadır.
-İnsan yargılanır. Çünkü: seçebilir.
-Seçmeyen yargılanmaz.
-Zorunlu olan sorumlu değildir.
-İradeli olan sorumludur.
-İnsan ya: 5. boyutta kalır
-ya da kendi eliyle düşer.
-Bu bir ceza değildir.
-Bu bir sonuçtur.
-Hebûn şunu söyler:
-Boyut, verilmez.
-Boyut, yaşanır.
-Bu manifesto bir çağrı değildir.
-Bir tehdit değildir.
-Bir vaat değildir.
-Bu metin: varlığı seçenler için açıktır.
+# Tarihsel kamu sürümü
+
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
+
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/policy/İNSAN_MANIFESTOSU.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

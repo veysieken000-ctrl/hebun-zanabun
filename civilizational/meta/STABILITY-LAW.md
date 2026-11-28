@@ -1,63 +1,9 @@
-# STABILITY LAW — Civilizational Stability Framework
+# Tarihsel kamu sürümü
 
-## Purpose
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-This document defines the structural stability conditions
-of the Hebûn–Zanabûn system at the civilizational layer.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/civilizational/meta/STABILITY-LAW.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-A system that cannot define its collapse condition
-cannot claim historical durability.
-
----
-
-## Law 1 — Dimensional Reduction Collapse
-
-If a society reduces itself to lower layers only (D ≤ 2):
-
-• Meaning loss  
-• Normative instability  
-• Internal contradiction  
-• Structural fragmentation  
-
-Result: Collapse dynamics begin.
-
----
-
-## Law 2 — Dual Lock Requirement
-
-Binding civilization requires:
-
-Ahlak ★ Hüküm
-
-If one is missing:
-
-• Ahlak without Hüküm → chaos  
-• Hüküm without Ahlak → authoritarian rigidity  
-
-Stability requires dual integration.
-
----
-
-## Law 3 — Hak-Centered Anchoring
-
-If center = power → decay  
-If center = personality → cult instability  
-If center = Hak → structural continuity  
-
----
-
-## Law 4 — Two-Knower Validation
-
-Single-source truth → dogma  
-Dual validation → epistemic resilience  
-
----
-
-## Conclusion
-
-A civilization survives if:
-
-• All 6 dimensions remain integrated  
-• Dual lock is preserved  
-• Hak remains central  
-• Collapse equation is known and prevented
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

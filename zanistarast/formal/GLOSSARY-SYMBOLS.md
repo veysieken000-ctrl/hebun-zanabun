@@ -1,32 +1,9 @@
-# SÖZLÜK-SEMBOLLER — Zanistarast Biçimsel Semboller (v1)
+# Tarihsel kamu sürümü
 
-## Kümeler
-- 𝔻₆ : {1,2,3,4,5,6} (boyut/katman kümesi)
-- 𝔹 : varlıklar/oluşumlar kümesi
-- 𝕂 : bilgi iddiaları
-- 𝔸 : eylemler (insan davranışları)
-- 𝕁 : yargılar (bağlayıcı sonuçlar)
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## Fonksiyonlar / Yüklemler
-- dim(x) : x'in katmanını döndürür
-- proj_d(x): x'in d katmanına izdüşümü (tanımlandığında)
-- Confirm_y(k) : y, k bilgi iddiasını doğrular
-- Know(k): k bir bilgi iddiasıdır (aday).
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/zanistarast/formal/GLOSSARY-SYMBOLS.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-## Operatörler (yer tutucular, OPERATORS.md dosyasında tanımlanmıştır)
-- ⊗ : bileşim (katman bağlama)
-- ★ : “çift kilit” operatörü (Etik + Yargı bağlayıcılığı)
-- ⟂ : karşıtlık/ikilik belirteci
-
-## Anahtar Terimler (doğal dil)
-- **Tek**: İnsan bireysel ajanı (6 katmanlı aktör)
-- **Ehad**: Yargının mutlak, kapsayıcı ufku
-- **Ruh / Kanun (Katman-4)**: 1–3'ü dengeleyen koordinasyon yasası
-- **Ahlak (Katman-5)**: ahlaki sorumluluk
-- **Hüküm (Katman-6)**: nihai bağlayıcı sonuç
-
-Fizik Ötesi:
-Fiziksel ölçüm katmanını aşan fakat ontolojik olarak gerçek olan 
-4–6. boyut düzlemleri.
-
-Metafizik terimi yerine kullanılır.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

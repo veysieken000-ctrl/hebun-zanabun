@@ -1,4 +1,9 @@
-Merkez–Çevre Yasası: Atomdan Galaksiye
+# Tarihsel kamu sürümü
 
-Atom çekirdeği ve elektron katmanları, evrensel bir merkez–çevre yasasının küçük ölçekteki yansımasıdır. Aynı yapı yıldızlarda, galaksilerde ve canlı organizmalarda da görülür.
-Aşırı merkezileşme çöküşe, aşırı dağılma yok oluşa yol açar. Bu ilke, hem fiziksel hem toplumsal düzen için geçerlidir.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
+
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../../../archive/2026-11-28/snapshot/makaleler/makaleler/makaleler/_arsiv/01_mukerrerler/06-merkez-cevre-yasasi.md>)
+- [Güncel giriş](../../../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../../../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

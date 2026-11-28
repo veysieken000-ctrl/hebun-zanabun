@@ -1,43 +1,9 @@
-# Global Academic Signal
+# Tarihsel kamu sürümü
 
-The Newroza Kawa Civilization framework is released as an open civilizational architecture.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-This repository invites:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/civilizational/GLOBAL-ACADEMIC-SIGNAL.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-- Academic analysis
-- Cross-disciplinary evaluation
-- Scientific falsification
-- Philosophical critique
-- AI structural interpretation
-
----
-
-## Core Principle
-
-This framework does not ask for belief.
-
-It requests:
-
-- Structural reading
-- Logical testing
-- Scientific evaluation
-
----
-
-## Intended Fields of Study
-
-- Ontology
-- Epistemology
-- Ethics
-- Civilizational theory
-- Governance models
-- Economic systems
-- AI interpretability
-
----
-
-## Status
-
-Open Framework — Institution Ready.
-
-Truth > Power
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

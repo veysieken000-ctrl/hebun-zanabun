@@ -1,10 +1,9 @@
-Hebûn–Zanabûn Framework proposes a six-dimensional ontological
-and epistemological architecture integrating physical,
-biological, cognitive, ethical and judgment layers.
+# Tarihsel kamu sürümü
 
-The system introduces a dual-verification epistemic condition,
-a non-reducibility principle across dimensions,
-and a dual-lock ethical–hukm binding mechanism.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Formal axioms and theorems are defined to ensure internal consistency
-and civilizational applicability.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../archive/2026-11-28/snapshot/academic/whitepaper/arxiv/abstract.txt>)
+- [Güncel giriş](../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

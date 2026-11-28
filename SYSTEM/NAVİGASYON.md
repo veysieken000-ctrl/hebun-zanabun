@@ -1,19 +1,9 @@
-# Navigation
+# Tarihsel kamu sürümü
 
-## Start here
-- New reader: `civilizational/INDEX.md`
-- Academic: `global/GLOBAL-POSITIONING.md` • `docs/paper/Hebun-Zanabun-Framework-v1.2.md`
-- Formal / math: `formal/` • `math/`
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## Core directories (what is where)
-- `civilizational/` → applied civilization layer (governance, economy, education, culture, meta)
-- `constitution/` → constitutional core docs
-- `global/` → academic positioning & roadmap
-- `docs/` → master docs, diagrams, citation, paper materials
-- `paper/` or `whitepaper/` (if exists) → publication drafts (may be merged later)
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/SYSTEM/NAVİGASYON.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-## One rule
-README = short entrance  
-NAVIGATION = full map  
-Indexes stay inside their own layer folders (e.g., `civilizational/INDEX.md`).
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

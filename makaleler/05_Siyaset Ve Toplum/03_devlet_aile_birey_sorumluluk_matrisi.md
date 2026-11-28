@@ -1,11 +1,9 @@
-DEVLET – AİLE – BİREY SORUMLULUK MATRİSİ (Hebûn Yönetim Modeli / Rasterast Çerçevesi)
+# Tarihsel kamu sürümü
 
-Temel İlke (Omurga) Rasterast'a göre: Varlık tek yasaya tabidir Ölçek değişir, sorumluluk değişiklikleri Ama sorumluluğu ortadan kaldırmaz Bu nedenle: Birey Aile Devlet aynı varlık kanununun farklı ölçeklerdeki taşıyıcılarıdır.
-Üç Düzey – Üç Taşıyıcı Düzey Ontolojik Konum Temel Görev Birey Ahlak öznesi Doğruyu seçmek Aile Nesil ve yetenekleri birimi Varlığı sürdürmek Devlet Düzeni ve denge kurumu Adaleti sağlamak hiçbirinin diğerinin yerine geçemez.
-BİREYİN SORUMLULUKLARI Ontolojik Konum Birey, ahlak varlığıdır İrade sahibidir Sorumluluk doğrudandır Sorumluluk Alanları Doğru–yanlış kalabalık Emanete riayet Zarar vermeme Tanıklık (şahitlik) Birey kırılırsa, aile zayıflar.
-AİLENİN SORUMLULUKLARI Ontolojik Konum Aile, süreklilik taşıyıcısıdır Bireyin tek başına taşımadığı yükü taşıma Sorumluluk Alanları Nesil terbiyesi Değer koruma Koruma ve denge İlk ahlak eğitimi Aile tatili, toplumsal dağılır.
-DEVLETİN SORUMLULUKLARI Ontolojik Konum Durum, sürekli varlıktır Ahlak üretmez, ahlakı korur İnanç dayatmaz, adaleti sağlar Sorumluluk Alanlarının Haklarının korunması Gücünün gerilmesi Meclisler arası denge Toplumsal yükün önlenmesi Devlet bozulmaursa, adaletsizlik normalleşir.
-HÜKÜM – AHLAK – EKONOMİ ile MATRİS İLİŞKİSİ Meclis Birey Aile Devlet Hüküm Hak bilinci Adil iç düzen Hukuk ve adalet Ahlak Vicdan Değer aktarımı Meşruiyet çapında Ekonomi (Mabûn) Emanet bilinci Geçim sistemleri Rızık düzeni Bu üç meclis: Ayrı çalışır bağımsızni denetlemeli toplanmalı
-Yetki – Sorumluluk Dengesi Rasterast'ın net kuralı: Yetki varsa sorumluluk vardır. Sorumluluk yoksa yetki meşru değildir. Birey → kendi fiilinden sorumlu Aile → nesilden sorumlu Devlet → sistemden sorumlu
-Modern Sapmaların Teşhisi ❌ Devlet her şeyi yapsın → kişisel pasifleşir ❌ Aileye gerek yok → toplum çöker ❌ Birey yeterlidir → kaos oluşur Rasterast: Üçünü de yerine koyar Hiçbirini mutlaklaştırmaz
-Nihai İlke (Rasterast Mührü) Birey ahlakı taşır Aile ahlakı aktarır Devlet ahlakı korur Biri eksilirse: Varlık zayıflar Zaman düzenlemesi düzen dağılır
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
+
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/makaleler/05_Siyaset Ve Toplum/03_devlet_aile_birey_sorumluluk_matrisi.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

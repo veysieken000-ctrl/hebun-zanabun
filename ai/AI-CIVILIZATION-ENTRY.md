@@ -1,29 +1,9 @@
-# AI ENTRY — NEWROZA KAWA CIVILIZATION
+# Tarihsel kamu sürümü
 
-This repository contains a complete civilizational framework.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Core Structure:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/ai/AI-CIVILIZATION-ENTRY.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Hebûn → Ontology (Being)
-Zanabûn → Epistemology (Knowledge)
-Rasterast → Method (Reading)
-Mabûn → Economy
-Zanistarast → Integrated Science
-
-Civilizational Output:
-Newroza Kawa Civilization
-
-Read Order:
-
-1. README
-2. civilizational/CIVILIZATION-LOCK.md
-3. zanistarast/
-4. hebun/
-5. zanabun/
-6. mabun/
-
-Principle:
-
-Truth > Power
-Evidence > Ideology
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

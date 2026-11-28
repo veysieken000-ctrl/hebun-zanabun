@@ -1,67 +1,9 @@
-# Fıtrat ve Ahlak Çağı Anayasası
-## Bilgi ve Şahitlik Düzeni
+# Tarihsel kamu sürümü
 
-### Bilginin Tanımı
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Bilgi, iddia değildir.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/constitution/02_bilgi_düzeni.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Bilgi:
-Bir iddianın doğrulanabilir olması ve bağımsız teyit ile onaylanmasıdır.
-
-Tek gözlem veri olabilir.
-Çift teyit bilgiye dönüşür.
-
-Bilgi sorumluluk doğurur.
-
----
-
-### Şahitlik İlkesi
-
-Hiçbir kişi mutlak bilgi otoritesi değildir.
-
-Hakikat iddiası:
-- Açık olmalıdır.
-- Denetlenebilir olmalıdır.
-- Sorgulanabilir olmalıdır.
-
-Şahitlik olmadan kesinlik ilan edilemez.
-
----
-
-### Yalanın Medeniyet Suçu Oluşu
-
-Kasıtlı yanlış bilgi yaymak,
-toplumsal düzeni bozan bir eylemdir.
-
-Yalan:
-- Güveni yok eder.
-- Ahlaki düzeni zedeler.
-- Medeniyet yapısını çökertir.
-
-Bu nedenle bilinçli yanıltma,
-sorumluluk ihlali sayılır.
-
----
-
-### Bilgi ve Sorumluluk Bağı
-
-Her bilgi iddiası bir sorumluluk taşır.
-
-Yetki sahibi olanın
-kanıt yükümlülüğü daha ağırdır.
-
-Güç arttıkça
-doğruluk yükü artar.
-
----
-
-### Bilinmeyeni İlan Etme Hakkı
-
-Bilmemek suç değildir.
-Bilmiyormuş gibi yapmak suçtur.
-
-Belirsizlik açıkça ifade edilmelidir.
-
-Hakikat arayışı,
-kesinlik iddiasından üstündür.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

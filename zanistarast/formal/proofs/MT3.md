@@ -1,56 +1,9 @@
-# Proof — MT3
-## 5→6 Judgment Completion Principle
+# Tarihsel kamu sürümü
 
-### Claim
-Layer 5 (Ethics) alone
-cannot complete normative order
-without Layer 6 (Final Judgment).
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
----
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../archive/2026-11-28/snapshot/zanistarast/formal/proofs/MT3.md>)
+- [Güncel giriş](../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../CURRENT.json)
 
-### Definitions
-
-Layer 5:
-Ethical awareness.
-Intentional moral action.
-Value-oriented decision.
-
-Layer 6:
-Final binding judgment.
-Ultimate accountability.
-Non-relative closure.
-
-Normative Completion:
-A moral system that is not left suspended,
-but reaches decisive closure.
-
----
-
-### Used Axioms
-A2 — Non-reducibility
-A7 — Consistency
-A11 — Moral filter axiom
-A12 — Dual lock principle
-
----
-
-### Proof
-
-1) Ethical awareness (Layer 5) produces moral intent.
-
-2) Intent without final adjudication
-   remains conditionally suspended.
-
-3) A norm that can remain unjudged
-   is not fully binding.
-
-4) Binding structure requires final closure. (A12)
-
-5) Closure requires judgment dimension (Layer 6).
-
-Therefore:
-
-Layer 5 cannot complete normative architecture
-without Layer 6.
-
-Q.E.D.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

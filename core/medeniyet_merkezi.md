@@ -1,13 +1,9 @@
-# Medeniyet Merkezi: Ahlak–Hüküm İkili Sistemi
+# Tarihsel kamu sürümü
 
-Hebûn–Zanabûn medeniyet tasarımında merkez,
-5. boyut (Ahlak) ile 6. boyut (Hüküm)’ün
-birlikte çalıştığı ikili yapıdır.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Ahlak: Değerin kaynağıdır.
-Hüküm: Değerin düzen kuran formudur.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/core/medeniyet_merkezi.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Ahlaksız hüküm zulüm üretir.
-Hükümsüz ahlak etkisiz kalır.
-
-Bu nedenle sistem, merkezde bu iki boyutu sabitler.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

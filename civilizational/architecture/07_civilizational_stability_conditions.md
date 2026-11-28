@@ -1,55 +1,9 @@
-# CIVILIZATIONAL STABILITY CONDITIONS
-Medeniyet Stabilite Koşulları
+# Tarihsel kamu sürümü
 
----
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## I. Gerekli Koşullar
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/civilizational/architecture/07_civilizational_stability_conditions.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-1️⃣ Katman bütünlüğü  
-2️⃣ Güç dengesi  
-3️⃣ Normatif sabit  
-4️⃣ Ekonomik etik bağ  
-5️⃣ Denetimli hüküm  
-
----
-
-## II. Stabilite Teoremi
-
-Eğer:
-
-LayerIntegrity = 1  
-PowerBalance = 1  
-MoralFilter > 0  
-
-ise sistem kararlı kalır.
-
----
-
-## III. Çöküş Eşiği
-
-Eğer moral filter → 0  
-→ Stabilite kaybı başlar.
-
-Eğer power imbalance → yüksek  
-→ Otoriterleşme.
-
----
-
-## IV. Kırılganlık Haritası
-
-En kırılgan katman:
-
-Ahlak.
-
-En tehlikeli kopuş:
-
-Hüküm – Ahlak ayrışması.
-
----
-
-## Sonuç
-
-Medeniyet silahla değil,
-katman bozulmasıyla çöker.
-
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

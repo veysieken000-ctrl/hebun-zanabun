@@ -1,70 +1,9 @@
-# System Integrity Lock — Civilizational Stability Layer
+# Tarihsel kamu sürümü
 
-## Amaç
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Bu dosya,
-Zanistarast medeniyet yapısının
-iç tutarlılığını kilitler.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/civilizational/meta/01_system-integrity-lock.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
----
-
-## 1. Katman Bağımlılığı
-
-Hiçbir katman tek başına çalışmaz.
-
-Hebûn → Ontolojik zemin
-Zanabûn → Epistemik doğrulama
-Zanistarast → Üst-katman entegrasyonu
-Mabûn → Ekonomik uygulama
-Governance → Kurumsal yapı
-Culture → Toplumsal yansıma
-
-Bir katman koparsa sistem kırılganlaşır.
-
----
-
-## 2. Redüktif Tehlike
-
-Sistem yalnız:
-
-- Ekonomiye indirgenemez
-- Hukuka indirgenemez
-- Teknolojiye indirgenemez
-- Dine indirgenemez
-
-Çünkü katmanlıdır.
-
----
-
-## 3. Normatif Kilit
-
-Bağlayıcı düzen için:
-
-Ahlak ★ Hüküm birlikte gerekir.
-
-Ahlak olmadan hüküm → zorbalık
-Hüküm olmadan ahlak → dağınıklık
-
----
-
-## 4. Sürdürülebilirlik Şartı
-
-Her karar:
-
-1. Ontolojik uyum
-2. Epistemik doğrulama
-3. Ahlaki bağlayıcılık
-4. Uygulama testi
-
-süreçlerinden geçmelidir.
-
----
-
-## Sonuç
-
-Bu yapı ideolojik değil,
-katmanlı ve sistemiktir.
-
-Bu dosya,
-medeniyet mimarisinin
-çekirdek kilididir.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

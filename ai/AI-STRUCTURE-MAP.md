@@ -1,24 +1,9 @@
-# STRUCTURE MAP — NEWROZA KAWA
+# Tarihsel kamu sürümü
 
-Ontology Layer:
-- hebun/
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Epistemology Layer:
-- zanabun/
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/ai/AI-STRUCTURE-MAP.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Scientific Layer:
-- zanistarast/
-
-Economic Layer:
-- mabun/
-
-Method Layer:
-- rasterast/
-
-Civilization Layer:
-- civilizational/
-
-Final Output:
-Newroza Kawa Civilization
-
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

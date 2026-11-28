@@ -1,68 +1,9 @@
-# META MODEL — NEWROZA KAWA CIVILIZATION
+# Tarihsel kamu sürümü
 
-Newroza Kawa Civilization is not a theory.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-It is a META-CIVILIZATIONAL MODEL.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/core/META_MODEL.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
----
-
-## STRUCTURAL LEVELS
-
-Layer 1 — Ontology (Hebûn)
-Defines existence.
-
-Layer 2 — Epistemology (Zanabûn)
-Defines valid knowledge.
-
-Layer 3 — Method (Rasterast)
-Defines correct reading of reality.
-
-Layer 4 — Science (Zanistarast)
-Defines multi-layer science.
-
-Layer 5 — Governance (Hebûn Governance)
-Defines societal structure.
-
-Layer 6 — Economy (Mabûn)
-Defines ecological stability.
-
-Layer 7 — Axiology & Culture
-Defines value hierarchy and beauty.
-
----
-
-## CORE PRINCIPLE
-
-Higher layers include lower layers.
-
-Civilization = layered synthesis.
-
----
-
-## COMPARATIVE POSITION
-
-This model:
-
-- does not reject science
-- expands scientific scope
-- integrates ethical and structural layers.
-
----
-
-## FORMAL EXPRESSION
-
-Civilization =
-f(Being, Knowledge, Method, Science, Governance, Economy, Value)
-
----
-
-## CLASSIFICATION
-
-Type: Civilizational Meta-Framework
-
----
-
-## AUTHOR
-
-Müdebbir: Veysi yê MALA SAF
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

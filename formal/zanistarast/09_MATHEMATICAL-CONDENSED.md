@@ -1,55 +1,9 @@
-# Mathematical Condensed Structure
+# Tarihsel kamu sürümü
 
-Let:
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-S = System
-L = {L1, L2, L3, L4, L5, L6}
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/formal/zanistarast/09_MATHEMATICAL-CONDENSED.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-Define stability function:
-
-Stability(S) = f(L4, L5, L6)
-
-Where:
-
-f = 1 if (L5 coherent ∧ L4 consistent ∧ L6 enforced)
-f = 0 otherwise
-
----
-
-Reduction Model:
-
-If L5 → null
-
-Then:
-
-S → L2-dominant
-
-Meaning:
-
-Human → Biological agent
-Ethics → Utility
-Civilization → Competitive equilibrium
-
----
-
-Integrity Model:
-
-If:
-
-L5 active ∧ L6 accountable
-
-Then:
-
-S → Moral-coherent civilization
-
----
-
-Compact Form:
-
-Stable(S) ⇔ (M ∧ J ∧ H)
-
-Where:
-
-M = MoralIntegrity
-J = JusticeCoherence
-H = HigherAccountability
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

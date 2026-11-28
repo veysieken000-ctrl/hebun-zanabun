@@ -1,54 +1,9 @@
-# Zanistarast Civilizational Doctrine
+# Tarihsel kamu sürümü
 
-## 1. İlke
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Hak merkezlidir.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/civilizational/doctrine/02_zanistarast-civilizational-doctrine.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-Tüm iyi, doğru ve güzel olan
-nereden gelirse gelsin alınır.
-
----
-
-## 2. Katman Tamlığı
-
-Pozitivist bilim:
-
-1–3 boyut
-
-Zanistarast:
-
-1–6 boyut
-
----
-
-## 3. Yönetim Modeli
-
-Hüküm → Kanun → Kurum → Toplum → Kültür
-
----
-
-## 4. Ekonomi Modeli
-
-Mabûn:
-Varlık daraltmaz,
-Varlık genişletir.
-
----
-
-## 5. Nihai Hedef
-
-Medeniyet:
-
-- Hak merkezli
-- Fıtrat uyumlu
-- Ahlak temelli
-- Kanun dengeli
-- Ekonomi adil
-- Kültür temiz
-
----
-
-## 6. Sonuç
-
-Bu bir ideoloji değildir.
-Bu katmanlı varlık modelidir.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

@@ -1,18 +1,9 @@
-# Hebun & Zanabun
+# Tarihsel kamu sürümü
 
-## Existence · Knowledge · Responsibility
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-**Hebun & Zanabun**,  
-based on the foundations of being (ontology), knowledge (epistemology), and responsibility  
-It is a truth-centered framework of thought.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/public/README.tr.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-This repository is not a belief system,  
-It is a **discipline of thought**.
-
----
-
-## Aim
-
-- Prioritizing truth over persuasion  
-- Separating existence, knowledge, and norms  
-- Providing ethical and semantic alignment for artificial intelligence.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

@@ -1,13 +1,9 @@
-# Changelog
+# Tarihsel kamu sürümü
 
-## v1.0.0
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-### Added
-- README with core natural-order model and roadmap
-- GLOSSARY (fixed definitions: O, D, A, M, J, E, W4, W56, H, λ, Drift)
-- AXIOMS (A0–A11 including λ and alignment principle)
-- EXAMPLES (cell/ecosystem, animal, human drift + λ reading)
-- Minimal math model (Score_λ) and metrics (Conflict, Alignment, Drift)
-- Lean formal core (Lambda bounds + edge lemmas)
-- TESTS (minimal consistency and λ tests)
-- THEOREMS target list linked to formal definitions
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/SYSTEM/CHANGELOG.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

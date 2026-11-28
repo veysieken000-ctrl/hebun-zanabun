@@ -1,39 +1,9 @@
-# Academic Roadmap — Toward v3 Maturity
+# Tarihsel kamu sürümü
 
-## Aşama 1 (Tamamlandı)
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-✔ Ontoloji
-✔ Epistemoloji
-✔ Formal sistem
-✔ Aksiyomlar
-✔ Teoremler
-✔ Medeniyet tasarımı
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/global/ACADEMIC-ROADMAP.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
----
-
-## Aşama 2
-
-- Peer review simülasyonu
-- Eleştiri-cevap dosyası genişletme
-- Comparative analysis (Rawls, Habermas, Popper vb.)
-
----
-
-## Aşama 3
-
-- Formal machine-check proof (Lean/Coq)
-- Computational simulation model
-- Applied governance modeling
-
----
-
-## Aşama 4
-
-- Uluslararası konferans bildirisi
-- Akademik dergi başvurusu
-- Cross-disciplinary entegrasyon
-
----
-
-Bu belge,
-v2'den v3'e geçiş planıdır.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

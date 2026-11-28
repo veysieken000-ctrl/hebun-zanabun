@@ -1,22 +1,9 @@
-Zanabûn 01 – Bilginin Tanımı ve İki Bilen Şartı
-1. Bilgi Nedir?
-Bilgi,
-bilen öznenin bilinen nesneye yönelimi sonucu ortaya çıkan anlamlı sonuçtur.
-Ancak bu sonuç tek başına bilgi değildir.
-Bilgi olması için:
-Sonucun ikinci bir bilen tarafından okunabilir ve doğrulanabilir olması gerekir.
-2. İki Bilen Şartı
-Zanabûn’a göre:
-Bilgi =
-(Özne + Nesne + Yönelim)
-İkinci Bilen Onayı
-Eğer ikinci bilen yoksa:
-O şey kanaattir
-Sezgidir
-İnançtır
-Ama sistematik bilgi değildir
-Bilgi toplumsal bir doğrulama alanına girmelidir.
-3. Sonuç
-Bilgi bireysel değildir.
-Bilgi doğrulanabilirlik alanında var olur.
-Zanabûn epistemolojisinin temeli budur.
+# Tarihsel kamu sürümü
+
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
+
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/zanabun/01_bilgi_tanimi_ve_iki-bilen_sarti.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

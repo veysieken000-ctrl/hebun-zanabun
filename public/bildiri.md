@@ -1,5 +1,9 @@
-# Fıtrat ve Ahlak Çağı Bildirisi
+# Tarihsel kamu sürümü
 
-Fıtrat ve Ahlak Çağı, insanın varlığını koruma ve varlık sahasını genişletme yasasına dayanır. Kâinatta fizik, biyoloji ve zihin bu yasa ile işlerken, insan ahlak boyutunu terk ettiğinde varlık yoğunluğunu kaybeder. Ahlak bu çerçevede bir tercih değil, varoluş şartıdır.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-İnsan için iki yol vardır: varlık yoğunluğunu kaybederek aşağı boyutlara düşmek ya da ahlakla yükselmek. Bu sancak, ahlakın yeniden hüküm olduğu çağın işaretidir.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/public/bildiri.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

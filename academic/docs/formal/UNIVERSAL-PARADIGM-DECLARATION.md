@@ -1,91 +1,9 @@
-# Evrensel Paradigma Bildirisi
-Hebûn-Zanabûn Çerçevesi
+# Tarihsel kamu sürümü
 
----
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## I. Paradigma İddiası
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../archive/2026-11-28/snapshot/academic/docs/formal/UNIVERSAL-PARADIGM-DECLARATION.md>)
+- [Güncel giriş](../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../CURRENT.json)
 
-Bu çerçeve kendini yalnızca şu şekilde tanımlamakla kalmaz:
-
-• Felsefi bir teori
-• Dini bir yorum
-• Sosyolojik bir model
-• Resmi bir sistem
-
-Ancak entegre çok katmanlı bir paradigma adayı olarak.
-
----
-
-II. Yapısal Kapsam
-
-Bu paradigma şunları kapsar:
-
-1. Ontoloji (Hebûn)
-2. Epistemoloji (Zanabûn)
-3. Etik-Hukm entegrasyonu
-4. Biçimsel mantık yapısı
-5. Hesaplamalı modelleme
-6. Medeniyet uygulamaları
-
-Mevcut 4 katmanlı materyalist paradigmaların hiçbiri altı katmanın tamamını kapsamamaktadır.
-
----
-
-## III. Uyumluluk Katmanı
-
-Çerçeve:
-
-• Deneysel bilimi geçersiz kılmaz.
-• Fizik-biyoloji-zihin katmanlarını geçerli kabul eder.
-• İndirgemeciliğin ötesine geçer.
-• Anlamı, etiği ve amaçsallığı bütünleştirir.
-
-Dolayısıyla bu, karşıt değil, genişletici bir nitelik taşır.
-
----
-
-IV. Çatışma Pozisyonu
-
-Bu paradigma şunlara karşı çıkar:
-
-• Ontolojik indirgemecilik
-• Etik rölativizm
-• Anlam çöküşü
-• Tamamen maddi medeniyet modelleri
-
-Muhalefet yapısal niteliktedir, kişisel değildir.
-
----
-
-## V. Medeniyetin Amacı
-
-Amaç şudur:
-
-• Etik boyutun istikrara kavuşturulması
-• Akıl ve değerin bütünleştirilmesi
-• İnsan ontolojik farkındalığının genişlemesi
-• Ahlaki gerilemenin önlenmesi
-
----
-
-## VI. Bilimsel Standartlara Bağlılık
-
-Bu çerçeve şu taahhütlerde bulunur:
-
-• İç tutarlılık
-• Biçimlendirme
-• Sahtecilik girişimleri
-• Disiplinler arası diyalog
-
-Eleştiriye açık bir durum.
-
----
-
-## VII. Bildiri
-
-Katmanlar arasında tutarlılık devam ediyorsa,
-ve etik çıktılar istikrarlı kalmaktadır.
-
-O halde bu çerçeve şu şekilde nitelendirilir:
-
-Post-maddi uygarlık paradigmasına aday bir ülke.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

@@ -1,38 +1,9 @@
-# Rasterast
+# Tarihsel kamu sürümü
 
-Rasterast, varlığın zaten işleyen düzenini doğru, doğrudan ve boyut-sadık biçimde
-okumayı esas alan bütüncül bir yaklaşımın adıdır.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Bir ideoloji, doktrin veya kurgu değildir.
-Var olan düzeni icat etmez; onu tarif eder.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/policy/RASTERAST.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Rasterast, Hebûn (varlık) ve Zanabûn (bilgi) ayrımını koruyarak,
-fizik, biyoloji, zihin ve toplum boyutlarını zorunlu evreler halinde ele alır.
-
----
-
-## Rasterast’ın Temel İlkeleri
-
-Rasterast, varlığı üç ana eksen üzerinden ele alır:
-
-- **Hebûn (Varlık):** Fiziksel, biyolojik ve zihinsel düzlemlerde var olanın kendisi  
-- **Zanabûn (Bilgi):** Bu varlığın idrak edilmesi, tanınması ve anlamlandırılması  
-- **Bütüncül Okuma:** Hiçbir boyutun diğerine indirgenmemesi
-
-Rasterast, bir şeyi açıklarken:
-- Önce **fiziksel zorunluluğu**,
-- Sonra **biyolojik düzeni**,
-- Ardından **zihinsel ve toplumsal evreyi**
-dikkate alır.
-
----
-
-## Rasterast Ne Değildir?
-
-Rasterast:
-- Bir ideoloji değildir  
-- Bir siyasi program değildir  
-- Bir inanç dayatması değildir  
-- Varlığı “olması gerektiği gibi” değil, **olduğu gibi** okur
-
----
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

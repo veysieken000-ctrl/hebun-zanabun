@@ -1,57 +1,9 @@
-# META CIVILIZATION LOCK
-Medeniyet Kilit Mekanizması
+# Tarihsel kamu sürümü
 
-Amaç:
-Sistemin kendi içinde çelişmeyecek
-ve dış müdahalede kırılmayacak
-yapıya kavuşması.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
----
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/civilizational/architecture/08_meta_civilization_lock.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-## I. Meta-Teorem
-
-Bir medeniyet sistemi ancak:
-
-Formal Ontoloji  
-+ Tutarlı Epistemoloji  
-+ Normatif Filtre  
-+ Güç Dengesi  
-
-birlikte varsa kilitlenir.
-
----
-
-## II. Kilit Formülü
-
-CivilizationLock =
-(Ontology ∧ Epistemology ∧ Axiology ∧ Governance ∧ Economy)
-
-Her bileşen zorunludur.
-
----
-
-## III. Tekil Çöküş Önleme
-
-Hiçbir alt sistem
-üst referans olmadan bağımsızlaşamaz.
-
-Bu kural kilittir.
-
----
-
-## IV. Zamansızlık
-
-Sistem zamana değil,
-katman tutarlılığına dayanır.
-
----
-
-## Sonuç
-
-Bu aşamada:
-
-Çekirdek tamamlandı.
-Mimari kuruldu.
-Kilitleme yapıldı.
-
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

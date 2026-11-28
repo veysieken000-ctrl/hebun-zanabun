@@ -1,60 +1,9 @@
-# Civilizational Layer  
-## Newroza Kawa Applied Civilizational Architecture
+# Tarihsel kamu sürümü
 
-This directory represents the applied civilizational dimension  
-of the Hebûn–Zanabûn framework.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-It translates ontological and moral principles into:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/civilizational/README.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-- Governance structures  
-- Educational systems  
-- Economic balance models  
-- Cultural continuity mechanisms  
-- Long-term stability architecture  
-
----
-
-## What This Is
-
-This is not a political party program.  
-This is not a state blueprint.
-
-It is a layered civilizational design model  
-built for structural coherence and long-term continuity.
-
----
-
-## Structural Logic
-
-The civilizational layer operates through:
-
-1. Moral foundation (Doctrine)
-2. Structural architecture (Architecture)
-3. Institutional governance (Governance)
-4. Educational formation (Education)
-5. Economic equilibrium (Economy)
-6. Cultural continuity (Culture)
-7. Meta-stability safeguards (Meta)
-
-Each layer interacts but remains modular.
-
----
-
-## Civilizational Identity
-
-Newroza Kawa Civilization is defined as:
-
-- Fıtrat-aligned  
-- Morally hierarchical  
-- Council-based in governance  
-- Stability-centered in architecture  
-- Education-driven in continuity  
-- Resistant to internal decay  
-
----
-
-## Entry Point
-
-For reading order, see:
-
-`INDEX.md`
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

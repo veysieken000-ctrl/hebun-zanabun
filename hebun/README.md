@@ -1,7 +1,9 @@
-# Hebûn
+# Tarihsel kamu sürümü
 
-Hebûn refers to Being and Existence.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-This section contains foundational texts on ontology,
-dimensions of reality, and the structure of existence
-within the 6 + TEK framework.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/hebun/README.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

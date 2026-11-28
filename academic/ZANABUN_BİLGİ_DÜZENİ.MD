@@ -1,35 +1,9 @@
-# Zanabûn – Bilgi Düzeni
+# Tarihsel kamu sürümü
 
-Zanabûn, bilginin icat edilmediğini;
-var olanın akıl, tanıklık ve sınama ile
-**ortaya çıkarıldığını** kabul eden bilgi düzenidir.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Bilgi:
-- güç aracı değildir,
-- tahakküm üretmez,
-- varlığı anlamanın yoludur.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/academic/ZANABUN_BİLGİ_DÜZENİ.MD>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Zanabûn, Rasterast yaklaşımı içinde
-Hebûn (varlık) ile uyumlu çalışır.
-## Temel İlkeler
-
-- Bilgi, akıl ile başlar
-- Tanıklık ile sınanır
-- Dil ve alfabe ile aktarılır
-- Matematik ile tutarlılığı ölçülür
-
-Bilgi, ahlaktan bağımsız değildir.
-Ahlaktan kopan bilgi, yıkım üretir.
-## Bilginin Evreleri
-
-### 1. Evre: Algı ve Tanıklık
-Duyu, gözlem ve deneyim.
-
-### 2. Evre: Akıl ve Kavramsallaştırma
-Mantık, ilişki kurma, anlamlandırma.
-
-### 3. Evre: Dil ve Sistem
-Alfabe, matematik, kayıt.
-
-### 4. Evre: Sorumluluk
-Bilginin sonuçlarından kaçılmaz.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

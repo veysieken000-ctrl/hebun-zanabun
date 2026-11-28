@@ -1,15 +1,9 @@
-Zanabûn 04 – Üst Boyut Verisi
-1. Metafizik Sorunu
-Bazı alanlar “metafizik” olarak adlandırılır.
-Zanabûn’a göre:
-Metafizik değil,
-henüz doğru yöntemle ölçülmemiş üst katman verisidir.
-2. Üst Boyut Verisi Nedir?
-Ahlaki sonuçlar
-Hüküm mekanizması
-Toplumsal çöküş örüntüleri
-Vicdan tepkisi
-Bunlar gözlemlenebilir fakat klasik fiziksel araçlarla ölçülemez.
-3. Sonuç
-Üst boyut verisi:
-Okunabilir, analiz edilebilir, hükme bağlanabilir.
+# Tarihsel kamu sürümü
+
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
+
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/zanabun/04_ust-boyut_verisi.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

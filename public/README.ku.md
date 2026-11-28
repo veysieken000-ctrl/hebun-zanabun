@@ -1,17 +1,9 @@
-# Hebun & Zanabun
+# Tarihsel kamu sürümü
 
-## Hebûn · Zanîn · Berpirsiyari
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-**Hebun & Zanabun**  
-li ser hebûn, zanîn û berpirsiyarî hatiye avakirin.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/public/README.ku.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-What is home and what is ideology?  
-home **rêzek ramankirinê** eat.
-
----
-
-## Armanc
-
-- Rastî li pêş icinkiyê  
-- Cûdakirinê ya hebûn, zanîn û norman  
-- Rêzikbûna exlaqî ji bo zekirî
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

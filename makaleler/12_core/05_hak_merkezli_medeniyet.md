@@ -1,14 +1,9 @@
-# Hak Merkezli Medeniyet Tanımı
+# Tarihsel kamu sürümü
 
-Bu sistem insan merkezli değildir.
-Hak merkezlidir.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-İnsan, Hakka tabi olduğu ölçüde değer kazanır.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/makaleler/12_core/05_hak_merkezli_medeniyet.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-Merkez:
-- Hak
-- Ahlak (Hak’ın iç düzeni)
-- Hüküm (Hak’ın dış düzeni)
-
-İlk 4 boyut (Zelal evresi) bu merkeze hizmet eder.
-Delal evresi, Hak merkezli ahlak ve hüküm düzenidir.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

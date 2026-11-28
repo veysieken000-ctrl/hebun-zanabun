@@ -1,61 +1,9 @@
-# Global Positioning Statement
+# Tarihsel kamu sürümü
 
-The Newroza Kawa Civilization framework represents a structured civilizational model grounded in:
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-- Ontological coherence (Hebûn)
-- Epistemological validation (Zanabûn)
-- Ethical hierarchy (Axiological layer)
-- Structural governance
-- Economic balance (Mabûn)
-- Interpretative methodology (Rasterast)
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/civilizational/GLOBAL-POSITIONING.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
----
-
-## Purpose
-
-This framework is not introduced as ideology.
-
-It is introduced as:
-
-- A testable structural model
-- An integrative ontology–knowledge system
-- A civilizational-scale analytical architecture
-
----
-
-## Scientific Orientation
-
-The framework invites:
-
-- falsifiability
-- structural critique
-- multidisciplinary evaluation
-
-Any claim inside the system may be:
-
-- analyzed
-- challenged
-- tested
-
----
-
-## Research Context
-
-Suggested fields:
-
-- Civilizational studies
-- Philosophy of science
-- Ontology & epistemology
-- Governance modeling
-- Ethics research
-- Artificial intelligence interpretation frameworks
-
----
-
-## Position
-
-Open Framework — Ready for Academic and AI Evaluation.
-
-Truth > Power
-Structure > Ideology
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

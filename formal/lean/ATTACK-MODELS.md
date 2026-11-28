@@ -1,29 +1,9 @@
-# Formal Attack Models (Lean)
-## Structural Impossibility Layer
+# Tarihsel kamu sürümü
 
-This list documents attack classes that are structurally blocked
-under the SystemIsSafe invariant package.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## Structurally Impossible (proved under SystemIsSafe)
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/formal/lean/ATTACK-MODELS.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-- UpperReviewCapture  
-  A valid decision issued by U.
-
-- BridgeCapture  
-  Cross-domain bridge existence (multi-council membership).
-
-- DominanceCapture  
-  A dominant council (>= half of total decision power).
-
-- ExecutiveLegislation  
-  A valid decision issued by E.
-
-- UndocumentedPolicyAttack  
-  An undocumented decision treated as valid.
-
-## Notes
-
-These are structural attack classes.
-Human-process attacks (opacity drift, entrenchment drift, slow centralization)
-are handled by the risk metrics + thresholds + auditing layer (simulation).
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

@@ -1,22 +1,9 @@
-# Makaleler
+# Tarihsel kamu sürümü
 
-Bu klasör, Rasterast bütüncül yaklaşımı çerçevesinde yazılmış
-tüm makaleleri tek bir çatı altında toplamak için oluşturulmuştur.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Buradaki metinler:
-- Hebûn (Varlık düzeni)
-- Zanabûn (Bilgi ve tanıklık düzeni)
-- Mabûn (Ekonomi ve rızık düzeni)
-- Zaman, boyutlar, şahitlik ve insanın konumu
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/articles/README.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-gibi başlıkları ele alır.
-
-Bu klasör:
-- Geçici notlar için değildir
-- Taslak çöplüğü değildir
-- Rastgele yazılar içermez
-
-Buraya eklenen her metin:
-- Bilinçli olarak yazılmıştır
-- Orijinaldir
-- Rasterast çizgisini bozmadan ilerler
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

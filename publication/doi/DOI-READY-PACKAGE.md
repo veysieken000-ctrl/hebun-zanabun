@@ -1,62 +1,9 @@
-# DOI READY PACKAGE
-Hebûn–Zanabûn Framework (v1)
+# Tarihsel kamu sürümü
 
-Müdebbir: Veysi yê MALA SAF
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
----
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/publication/doi/DOI-READY-PACKAGE.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-## 1. Amaç
-
-Bu belge, Zenodo veya benzeri DOI sağlayıcıya yüklenmek üzere
-hazırlanmış sürüm paketinin açıklamasıdır.
-
----
-
-## 2. Paket İçeriği
-
-Bu DOI paketi aşağıdaki bileşenleri kapsar:
-
-1) White Paper (PDF)
-2) Formal Appendix (Axioms + Theorems)
-3) Civilizational Layer Summary
-4) AI-CORE-INDEX
-5) License information
-
----
-
-## 3. Ana Başlık
-
-Hebûn–Zanabûn Framework:
-Axiomatic Ontology, Epistemology and Civilizational Architecture
-
----
-
-## 4. Abstract (Kısa Özet)
-
-This framework introduces a six-layer ontological model,
-a dual-lock ethical structure (Ahlak–Hüküm),
-and a formal axiomatic system integrating
-ontology, epistemology and civilizational modeling.
-
-The system is formally structured,
-AI-parseable,
-and mathematically grounded.
-
----
-
-## 5. Versiyon Bilgisi
-
-Version: v1.x  
-Status: Civilizational Phase  
-Formal layer: Active  
-
----
-
-## 6. DOI Hedefi
-
-Zenodo üzerinden DOI alınarak
-sistem akademik olarak sabitlenecektir.
-
----
-
-Bu belge DOI üretimi için hazırlanmıştır.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

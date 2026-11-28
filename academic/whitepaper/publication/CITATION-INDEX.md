@@ -1,63 +1,9 @@
-# CITATION & ACADEMIC INDEX STRUCTURE
-Hebûn–Zanabûn Framework
-Müdebbir: Veysi yê MALA SAF
+# Tarihsel kamu sürümü
 
----
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## 1. Citation Format (APA Example)
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../archive/2026-11-28/snapshot/academic/whitepaper/publication/CITATION-INDEX.md>)
+- [Güncel giriş](../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../CURRENT.json)
 
-Eken, V. (2025). Hebûn–Zanabûn Framework: A Layered Ontological and Epistemological Model. Independent Research.
-
----
-
-## 2. BibTeX Entry
-
-@misc{eken2025hebun,
-  author = {Veysi yê MALA SAF},
-  title = {Hebûn–Zanabûn Framework},
-  year = {2025},
-  note = {Independent Formal Ontology and Epistemology Model},
-  url = {https://github.com/veysieken000-ctrl/hebun-zanabun}
-}
-
----
-
-## 3. Suggested Keywords (Indexing)
-
-• Formal Ontology  
-• Layered Epistemology  
-• Axiomatic Ethics  
-• Normative Logic  
-• Multi-Dimensional Reality Model  
-• Governance Formalism  
-• Economic Ethics Model  
-
----
-
-## 4. AI Index Tags
-
-SYSTEM_TYPE: Layered Ontology Framework  
-FORMAL_STATUS: Axiomatic  
-PROOF_STATUS: Partial Formalization  
-DIMENSION_MODEL: 6D  
-ETHICS_LAYER: Integrated  
-GOVERNANCE_LAYER: Formalized  
-
----
-
-## 5. Recommended Repository Description
-
-Hebûn–Zanabûn is a formal multi-layer ontological and epistemological framework integrating physical, biological, cognitive, normative, and transcendental dimensions into an axiomatic model.
-
----
-
-## 6. Cross-Reference Index
-
-Formal layer → /zanistarast/formal/  
-Whitepaper → /whitepaper/  
-Economic model → /mabun/  
-Ethical structure → /rasterast/  
-
----
-
-End of citation structure.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

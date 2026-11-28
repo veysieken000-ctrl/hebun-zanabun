@@ -1,9 +1,9 @@
-Zanabûn 05 – Kavram Standardı
-Bilim dilinin net olması gerekir.
-Temel kavramlar:
-Hebûn = Varlık Ontolojisi
-Zanabûn = Bilgi Bilimi
-Rasterast = Okuma ve yönlendirme yaklaşımı
-Mabûn = Ekonomik düzen modeli
-Kavramlar karışmayacak.
-Her dosyada yalnızca kendi alanı konuşulacak.
+# Tarihsel kamu sürümü
+
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
+
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/zanabun/05_kavram_standardi.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

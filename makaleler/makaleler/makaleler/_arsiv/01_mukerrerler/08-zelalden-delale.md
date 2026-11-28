@@ -1,5 +1,9 @@
-Dört Boyuta İniş, Zelal’den Delal’e Geçiş
+# Tarihsel kamu sürümü
 
-Hz. Âdem ve Hz. Havva’nın cennetten yeryüzüne indirilmesi, saf (Zelal) varlık hâlinden olgun ve sınavlı (Delal) evreye geçiştir.
-Bu iniş, bir düşüş değil; sorumluluk kazanımıdır. Mana ve madde birleşmiş, zaman başlamıştır. İnsan bu evrede ya yükselir ya düşer.
-Rasterast’a göre bu geçiş, insan tarihinin ve ahlakın başlangıcıdır.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
+
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../../../archive/2026-11-28/snapshot/makaleler/makaleler/makaleler/_arsiv/01_mukerrerler/08-zelalden-delale.md>)
+- [Güncel giriş](../../../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../../../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

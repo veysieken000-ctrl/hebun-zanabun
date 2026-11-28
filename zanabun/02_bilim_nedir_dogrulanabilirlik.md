@@ -1,21 +1,9 @@
-Zanabûn 02 – Bilim Nedir?
-1. Bilim Tanımı
-Bilim:
-Doğrulanabilir bilgi üretme sürecidir.
-Bilim:
-Ölçülebilir
-Tekrarlanabilir
-Tutarlı
-Başkaları tarafından sınanabilir
-olmalıdır.
-2. Doğrulanabilirlik
-Bir bilgi:
-Deneyle
-Gözlemle
-Akılsal tutarlılıkla
-Boyutsal analizle
-sınanabiliyorsa bilim alanına girer.
-3. Sınır
-Pozitivist bilim yalnızca ölçülebilir olanı kapsar.
-Zanabûn:
-Ölçülebilir + okunabilir + hükme bağlanabilir veriyi kapsar.
+# Tarihsel kamu sürümü
+
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
+
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/zanabun/02_bilim_nedir_dogrulanabilirlik.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

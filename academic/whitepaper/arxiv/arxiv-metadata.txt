@@ -1,15 +1,9 @@
-Title: Hebûn–Zanabûn Framework: A Six-Dimensional Ontology and Ethical-Formal Model
+# Tarihsel kamu sürümü
 
-Authors:
-Veysi yê MALA SAF
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Primary Category:
-Logic (math.LO)
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../archive/2026-11-28/snapshot/academic/whitepaper/arxiv/arxiv-metadata.txt>)
+- [Güncel giriş](../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../CURRENT.json)
 
-Secondary Categories:
-Systems and Control (eess.SY)
-Artificial Intelligence (cs.AI)
-Philosophy of Science (phil-sci)
-
-Abstract:
-See abstract.txt
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

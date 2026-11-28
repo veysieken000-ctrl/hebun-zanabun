@@ -1,10 +1,9 @@
-# arXiv Submission Folder
+# Tarihsel kamu sürümü
 
-This folder contains the arXiv-ready submission structure.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Steps:
-1. Compile main.tex
-2. Upload source files to arxiv.org
-3. Select math.LO or cs.AI category
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../archive/2026-11-28/snapshot/academic/whitepaper/arxiv/README.md>)
+- [Güncel giriş](../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../CURRENT.json)
 
-This structure ensures academic indexability.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

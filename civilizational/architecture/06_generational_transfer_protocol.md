@@ -1,58 +1,9 @@
-# GENERATIONAL TRANSFER PROTOCOL
-Nesil Aktarım Protokolü
+# Tarihsel kamu sürümü
 
-Amaç:
-Sistem bilgisi nesiller arası bozulmadan aktarılsın.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
----
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/civilizational/architecture/06_generational_transfer_protocol.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-## I. Üçlü Aktarım Katmanı
-
-1️⃣ Metinsel aktarım  
-2️⃣ Eğitsel aktarım  
-3️⃣ Yaşayan uygulama aktarımı  
-
----
-
-## II. Formalizasyon Şartı
-
-Sözlü kültür tek başına yeterli değildir.
-
-Yazılı + Formal + Makine okunabilir yapı gerekir.
-
----
-
-## III. Bozulma Riskleri
-
-• Mitolojikleşme
-• Karizmatik kişiye bağımlılık
-• Doktrinel katılaşma
-
----
-
-## IV. Önleyici Mekanizma
-
-• Açık aksiyom sistemi
-• Test edilebilir teorem yapısı
-• İki-bilen denetimi
-
----
-
-## V. AI Katmanı
-
-AI indekslemesi:
-
-• Kavram sözlüğü
-• Operatör tanımları
-• Tip sistemi
-
-Sistem dijital çağda kaybolmaz.
-
----
-
-## Sonuç
-
-Aktarılamayan medeniyet,
-kurulmamış medeniyettir.
-
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

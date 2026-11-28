@@ -1,81 +1,9 @@
-# Proof Tree Structure — Zanistarast
+# Tarihsel kamu sürümü
 
-Purpose:
-Represent the layered ontology and moral decision logic
-as a formal derivation tree.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
----
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/formal/zanistarast/06_PROOF-TREE-STRUCTURE.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-## 1. Layer Hierarchy
-
-L1 → L2 → L3 → L4 → L5 → L6
-
-Where:
-
-L1: Physical  
-L2: Biological  
-L3: Cognitive  
-L4: Law  
-L5: Moral  
-L6: Hukm (Final Resolution)
-
----
-
-## 2. Fundamental Structural Rule
-
-If higher layer collapses,
-lower layers lose normative stability.
-
-Formally:
-
-Collapse(L5) → Collapse(L4)
-Collapse(L4) → Instability(L3)
-Instability(L3) → Instability(L2)
-Instability(L2) → Instability(L1)
-
----
-
-## 3. Moral Action Derivation Tree
-
-Example:
-
-Premise 1: Action A maximizes utility.
-Premise 2: Action A violates justice.
-
-Tree:
-
-            Utility(A)
-                 |
-        Violates(Justice)
-                 |
-             ¬Permissible(A)
-                 |
-             Reject(A)
-
-Conclusion:
-Justice constraint overrides utility.
-
----
-
-## 4. Stability Proof
-
-If:
-
-LawConsistency(L4)
-∧ MoralCoherence(L5)
-∧ FinalAccountability(L6)
-
-Then:
-
-SystemStable
-
-Proof Outline:
-
-1. L6 enforces accountability
-2. L5 aligns decisions to justice
-3. L4 maintains structural law
-4. L3–L1 operate under coherent constraints
-
-Therefore:
-
-SystemStable
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

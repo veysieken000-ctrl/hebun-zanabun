@@ -1,13 +1,9 @@
-# Mabûn (Ekonomi Modeli)
+# Tarihsel kamu sürümü
 
-Mabûn; Hebûn’un “varlığı koruma + varlık sahasını genişletme” ilkesini,
-Zanabûn’un “bilgi-emniyeti / niyet / tutarlılık” şartlarıyla birleştirip
-ekonomi, kurum ve geçim düzenine indirger.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Mabûn’un derdi “zenginlik” değil:
-- insanın varlığını koruması,
-- zulmün ve aşırı rekabetin (tacirleşmenin) boyutsal daralma üretmesini durdurması,
-- dezavantajlıları merkeze alarak toplumu yeniden güvene ve üretkenliğe sabitlemesidir.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/mabun/README.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-Mabûn; ideolojik bir piyasa tartışması değildir.
-Bir “düzene çağrı”dır: rızık, emek, mülkiyet, paylaşım, kurum ve denetim.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

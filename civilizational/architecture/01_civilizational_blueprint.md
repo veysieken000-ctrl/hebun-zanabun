@@ -1,74 +1,9 @@
-# CIVILIZATIONAL BLUEPRINT
-Zanistarast Uygarlık Mimarisi
+# Tarihsel kamu sürümü
 
-Amaç:
-Formal çekirdeğin toplumsal yapıya uygulanması.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
----
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/civilizational/architecture/01_civilizational_blueprint.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-## I. Katman Haritası
-
-1 — Fizik (altyapı)
-2 — Biyoloji (yaşam)
-3 — Zihin (eğitim, bilgi)
-4 — Kanun (kurumsal düzen)
-5 — Ahlak (normatif merkez)
-6 — Hüküm (üst koordinasyon)
-
----
-
-## II. Merkez Prensip
-
-Uygarlık = Katmanların senkronizasyonu
-
-Her katman:
-• Bağımsız çalışır
-• Üst katmanla uyumlu olur
-• Alt katmanı ezmez
-
----
-
-## III. Yönetim Mimarisi
-
-En üst:
-Hüküm Meclisi (meta-koordinasyon)
-
-Altında:
-Ahlak Meclisi
-
-Altında:
-Ekonomi Meclisi (Mabûn)
-Eğitim Birimi
-Adalet Birimi
-
----
-
-## IV. Stabilite Formülü
-
-Uygarlık Stabilitesi:
-
-𝕊 = f(𝕂, 𝕍, 𝕁, 𝕄)
-
-Bilgi + Ahlak + Hüküm + Ekonomi
-
----
-
-## V. Çöküş Göstergeleri
-
-• Ahlak zayıflarsa → Güç yozlaşır
-• Hüküm koparsa → Sistem dağılır
-• Ekonomi saparsa → Varlık daralır
-• Bilgi çarpıtılırsa → Hak kaybolur
-
----
-
-## VI. Nihai Amaç
-
-Medeniyet:
-
-• Güç merkezli değil
-• Hak merkezli
-• Katman dengeli
-• Uzun vadeli stabil
-
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

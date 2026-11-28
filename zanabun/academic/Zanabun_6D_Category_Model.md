@@ -1,85 +1,9 @@
-# Zanabûn 6D Model — Category-Theoretic Structure
+# Tarihsel kamu sürümü
 
-Version: v1.2  
-Layer: Structural Abstraction
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
----
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/zanabun/academic/Zanabun_6D_Category_Model.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-## 1. Objects (Dimensions as Objects)
-
-Let:
-
-D₁ = Physical  
-D₂ = Biological  
-D₃ = Cognitive  
-D₄ = Structural  
-D₅ = Moral  
-D₆ = Closure
-
-Each Dᵢ is treated as an object in category C.
-
----
-
-## 2. Morphisms (Transformations)
-
-There exist morphisms:
-
-f₁: D₁ → D₂  
-f₂: D₂ → D₃  
-f₃: D₃ → D₄  
-f₄: D₄ → D₅  
-f₅: D₅ → D₆  
-
-These represent emergence mappings.
-
----
-
-## 3. Composition Law
-
-Composition holds:
-
-f₅ ∘ f₄ ∘ f₃ ∘ f₂ ∘ f₁ : D₁ → D₆
-
-This defines ontological completion.
-
----
-
-## 4. Non-Reducibility Condition
-
-There is no inverse morphism:
-
-¬∃ g : D₅ → D₁
-
-Meaning:
-
-Higher moral structure is not reducible to physical structure.
-
----
-
-## 5. Closure Property
-
-D₆ acts as terminal object T in C.
-
-For every Dᵢ, there exists a unique morphism:
-
-∀ Dᵢ ∈ C, ∃! uᵢ : Dᵢ → T
-
-Thus, all dimensions converge structurally to D₆.
-
----
-
-## 6. Structural Interpretation
-
-The model is not metaphysical.
-
-It defines:
-
-• Ordered emergence  
-• Non-reducibility  
-• Terminal closure  
-
-Within categorical logic.
-
----
-
-End of structural abstraction.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

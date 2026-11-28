@@ -1,20 +1,9 @@
-# Formal Proof Skeletons
+# Tarihsel kamu sürümü
 
-Theorem 1:
-Valid knowledge implies Two-Subject Condition.
-Proof: Directly from AX1.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Theorem 2:
-Violation of Law layer implies invalidity.
-Proof:
-Assume V(k).
-If k violates L4, contradiction arises.
-Contradiction invalidates agreement.
-Therefore not V(k).
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/formal/zanistarast/04_PROOFS.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-Theorem 3:
-Stable civilization requires L5 ∧ L6.
-Proof:
-Without L5 → norm collapse.
-Without L6 → enforcement collapse.
-Thus stability requires both.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

@@ -1,4 +1,9 @@
-Çift Yaratılış İlkesi ve Evrensel Denge
+# Tarihsel kamu sürümü
 
-Kur’an’da “her şeyi çift yarattık” ifadesi, yalnızca biyolojik cinsiyeti değil, ontolojik dengeyi ifade eder. Proton–elektron, gece–gündüz, dişi–erkek bu ilkenin tezahürleridir.
-Çiftlik, çatışma değil tamamlanmadır. Rasterast yaklaşımında bu, varlığın sürekliliğinin şartıdır. Tek başına kalan yapı çöker; çift yapılar denge kurar.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
+
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../../../archive/2026-11-28/snapshot/makaleler/makaleler/makaleler/_arsiv/01_mukerrerler/05-cift-yaratilis.md>)
+- [Güncel giriş](../../../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../../../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

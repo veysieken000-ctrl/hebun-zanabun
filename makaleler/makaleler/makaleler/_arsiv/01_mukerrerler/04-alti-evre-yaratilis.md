@@ -1,5 +1,9 @@
-Kâinatın Altı Evrede Yaratılışı ve Kozmik Düzen
+# Tarihsel kamu sürümü
 
-Kur’an’da kâinatın “altı günde” yaratılması, zamansal bir ölçüden ziyade evresel bir düzeni ifade eder. Bu evreler, fiziksel yoğunlaşmanın aşamalarını temsil eder.
-İlk evreler enerji ve alan safhasıdır. Ardından atomların oluşumu, merkez–çevre ilişkisiyle yıldız ve gezegenlerin teşekkülü gelir. Bu süreç Hebûn açısından varlığın maddi sahaya çıkışıdır.
-Bu evrelerin tamamı, düzenin rastlantısal değil, ölçülü olduğunu gösterir. Rasterast, bu düzeni kanun–merkez–denge üçlüsüyle açıklar.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
+
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../../../archive/2026-11-28/snapshot/makaleler/makaleler/makaleler/_arsiv/01_mukerrerler/04-alti-evre-yaratilis.md>)
+- [Güncel giriş](../../../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../../../CURRENT.json)
+
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

@@ -1,30 +1,9 @@
-# PROOF-STRATEGY — Proof Discipline (v1)
+# Tarihsel kamu sürümü
 
-Müdebbir: Veysi yê MALA SAF
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## Hedef
-Teorem/Meta-teoremler "kısa ispat" değil, sistematik ispat şablonuyla yazılacak.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/zanistarast/formal/PROOF-STRATEGY.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
----
-
-## Kanıt formatı (zorunlu)
-1) İddia (Claim)
-2) Tipler / kapsam (Type scope)
-3) Kullanılan aksiyomlar
-4) Çıkarım zinciri (adım adım)
-5) Sonuç (QED)
-
----
-
-## Standart çıkarım biçimleri
-- Çelişkiyle ispat (Reductio): A7
-- Dış referans zorunluluğu: A6 + A13
-- Normatif bağlayıcılık: A12
-- Bilgi statüsü: A5
-
----
-
-## “Sistemi kilitleme” kuralı
-Bir teorem, şu iki koşuldan en az birini sağlamalı:
-- (K1) İndirgemeci modeli çelişkiye götürür
-- (K2) Üst-perspektif zorunluluğunu gösterir
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

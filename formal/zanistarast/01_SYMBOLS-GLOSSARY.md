@@ -1,34 +1,9 @@
-# Symbol Glossary
+# Tarihsel kamu sürümü
 
-## Domains
-𝕌 : Universe of discourse  
-L1 : Physical  
-L2 : Biological  
-L3 : Mental  
-L4 : Law  
-L5 : Morality  
-L6 : Hukm  
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## Entities
-x,y,z ∈ 𝕌  
-a ∈ Agent  
-s ∈ Subject  
-o ∈ Object  
-k ∈ KnowledgeClaim  
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/formal/zanistarast/01_SYMBOLS-GLOSSARY.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-## Relations
-K(s,o) : s knows o  
-V(k) : k is valid  
-A(a) : a is accountable  
-
-## Operators
-× : interaction  
-∘ : composition  
-⊕ : constructive merge  
-⊗ : law-binding  
-▷ : interpret  
-↑ : layer elevation  
-↓ : layer degeneration  
-
-Rule:
-No symbol may be used in proofs unless defined here.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

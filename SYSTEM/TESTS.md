@@ -1,12 +1,9 @@
-# TESTS – Minimal Derin Kontroller
+# Tarihsel kamu sürümü
 
-T1 – λ = 1 ise H tam hesaba katılır.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-T2 – λ = 0 ise H ihmal edilir ve yol kayması başlar.
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../archive/2026-11-28/snapshot/SYSTEM/TESTS.md>)
+- [Güncel giriş](../current/README.md)
+- [Sürüm ve statü kaydı](../CURRENT.json)
 
-T3 – λ azaldıkça Drift = 1-λ artar.
-
-T4 – Drift arttıkça kararlar E’ye aşırı yaslanma eğilimi göstermelidir.
-
-T5 – Uyum hedefi: λ yükseldikçe H etkisi artmalı ve çatışma azalmalıdır.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

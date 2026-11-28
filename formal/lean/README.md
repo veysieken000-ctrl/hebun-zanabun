@@ -1,14 +1,9 @@
-# Zanistarast Formal Verification (Lean)
+# Tarihsel kamu sürümü
 
-This folder contains Lean proofs for the governance constraints.
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-## Setup
-Install Lean via elan, then in this directory run:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../archive/2026-11-28/snapshot/formal/lean/README.md>)
+- [Güncel giriş](../../current/README.md)
+- [Sürüm ve statü kaydı](../../CURRENT.json)
 
-- `lake update`
-- `lake build`
-
-## Files
-- `Zanistarast.lean` contains definitions and theorems.
-- The goal is to prove structural impossibility of power concentration under constraints.
-
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.
