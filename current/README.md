@@ -1,5 +1,9 @@
 # Güncel yayın girişi
 
+## A13 v05 — Self, Feeling, Reason and Ethics in an Integrated Human Being
+
+**Self, Feeling, Reason and Ethics in an Integrated Human Being** · [Original DOI](https://doi.org/10.5281/zenodo.24886025) · [English](publications/A13/v05/en.html) · [Kurmancî](publications/A13/v05/ku.html) · [All files](publications/A13/v05/index.html) · [Complete machine-readable texts](publications/A13/v05/MACHINE-READABLE.json). CC BY 4.0. Author preprint submitted to Review of Philosophy and Psychology. Complete separately labelled Kurmancî **v05-ku-t01 — Xwe, Hîs, Aqil û Etîk di Mirovekî Yekgirtî de**; substantive AI assistance disclosed, final human translation acceptance not recorded, no translation DOI. Six tables, four numbered expressions and all twelve references are retained. Journal acceptance and independent external peer-review outcome are not claimed.
+
 **L2-K03 v09 — Archaeological Period Markers and Moral Agency: Dates, Practices and Responsibility** [açık preprint](https://zenodo.org/records/24759830), CC BY 4.0.
 
 - [İngilizce tam metin](../publications/L2-K03/v09/en.html) · [Kurmancî tam çeviri v09-ku-t01](../publications/L2-K03/v09/ku.html)
@@ -47,5 +51,6 @@ Erkenntnis’e gönderildi; dergi kararı bekleniyor.
 Kurmancî çeviri AI yardımıyla üretildi; son insan kabulü kaydedilmedi.
 Diğer makaleler kendi gönderim sıralarında izlenir.
 [Tarihsel arşiv](../archive/2026-11-28/README.md) · [Güncel makine kaydı](../CURRENT.json).
+
 
 
