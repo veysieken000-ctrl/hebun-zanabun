@@ -1,5 +1,9 @@
 # Güncel yayın girişi
 
+## A03 v13 — Centre–Periphery Relations and Inference across Domains
+
+[Original DOI](https://doi.org/10.5281/zenodo.24929940) · [English](../publications/A03/v13/en.html) · [Kurmancî](../publications/A03/v13/ku.html) · [All files](../publications/A03/v13/index.html) · [Complete machine-readable texts](../publications/A03/v13/MACHINE-READABLE.json). CC BY 4.0 author preprint submitted to Journal for General Philosophy of Science as JGPS-D-26-00526. Complete AI-assisted Kurmancî v13-ku-t01; final human translation acceptance not recorded; no separate DOI or Zenodo translation. Five tables, 118 mathematical expressions, the graph and bibliography are retained.
+
 ## A13 v05 — Self, Feeling, Reason and Ethics in an Integrated Human Being
 
 **Self, Feeling, Reason and Ethics in an Integrated Human Being** · [Original DOI](https://doi.org/10.5281/zenodo.24886025) · [English](publications/A13/v05/en.html) · [Kurmancî](publications/A13/v05/ku.html) · [All files](publications/A13/v05/index.html) · [Complete machine-readable texts](publications/A13/v05/MACHINE-READABLE.json). CC BY 4.0. Author preprint submitted to Review of Philosophy and Psychology. Complete separately labelled Kurmancî **v05-ku-t01 — Xwe, Hîs, Aqil û Etîk di Mirovekî Yekgirtî de**; substantive AI assistance disclosed, final human translation acceptance not recorded, no translation DOI. Six tables, four numbered expressions and all twelve references are retained. Journal acceptance and independent external peer-review outcome are not claimed.
