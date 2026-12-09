@@ -64,21 +64,23 @@ publications/A03/v13/ku.md
 publications/A03/v13/source-cj-tr.html
 publications/A03/v13/source-cj-ku.html
 
-# A25 v03 — The Mabûn Economic Model: Needs, Contribution, and Circulation
-Original source DOI: https://doi.org/10.5281/zenodo.24898844
-Complete English and AI-assisted Kurmanci v03-ku-t01; final human translation acceptance NOT_RECORDED. No translation DOI or Zenodo translation.
-publications/A25/v03/README.md
-publications/A25/v03/index.html
-publications/A25/v03/PUBLICATION.json
-publications/A25/v03/MACHINE-READABLE.json
-publications/A25/v03/en.html
-publications/A25/v03/ku.html
-publications/A25/v03/A25-v03-p01-EN.fulltext.json
-publications/A25/v03/fulltext-ku.json
-publications/A25/v03/A25-v03-p01-EN.jsonld
-publications/A25/v03/ku.jsonld
-publications/A25/v03/research-materials-en.html
-publications/A25/v03/research-materials-ku.html
+# A25 v04 — The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity
+Complete English and AI-assisted Kurmancî v04-ku-t01; final human translation acceptance NOT_RECORDED. No new v04 DOI, translation DOI or Zenodo translation.
+publications/A25/v04/README.md
+publications/A25/v04/index.html
+publications/A25/v04/PUBLICATION.json
+publications/A25/v04/MACHINE-READABLE.json
+publications/A25/v04/en.html
+publications/A25/v04/ku.html
+publications/A25/v04/en.md
+publications/A25/v04/ku.md
+publications/A25/v04/en.fulltext.json
+publications/A25/v04/ku.fulltext.json
+publications/A25/v04/en.jsonld
+publications/A25/v04/ku.jsonld
+publications/A25/v04/research-materials-en.html
+publications/A25/v04/research-materials-ku.html
+publications/A25/v04/model.py
 
 # A13 v05 — Self, Feeling, Reason and Ethics in an Integrated Human Being
 
@@ -98,7 +100,7 @@ Complete English and AI-assisted Kurmanci v05-ku-t01, final human translation ac
 
 Author: Veysi yê MALA SAF. ORCID https://orcid.org/0009-0000-8560-6826.
 Original English source DOI: https://doi.org/10.5281/zenodo.24862928
-Licence: CC BY 4.0. Author original preprint, submitted to Philosophical Psychology; no journal acceptance or independent external peer-review outcome claimed.
+Licence: CC BY 4.0. Author original preprint, Author preprint. no journal acceptance or independent external peer-review outcome claimed.
 Kurmancî v08-ku-t01 is an AI-assisted translation with final human acceptance NOT_RECORDED; no separate DOI and no Zenodo translation.
 Complete reading texts and machine-readable sources:
 - https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H05/v08/en.html
@@ -140,7 +142,8 @@ Translation v02-ku-t01 is AI-assisted; final human acceptance not recorded; no s
 
 ## A12 v04 — Emotion Formation and Measurement (9 December 2026)
 Original DOI: https://doi.org/10.5281/zenodo.24993821
-Author: Veysi yê MALA SAF; ORCID 0009-0000-8560-6826. CC BY 4.0 author preprint; submitted to Phenomenology and the Cognitive Sciences. No journal acceptance or independent external peer-review claim.
+Author: Veysi yê MALA SAF; ORCID 0009-0000-8560-6826. CC BY 4.0 author preprint; Author preprint. No journal acceptance or independent external peer-review claim.
 Complete English and Kurmancî: publications/A12/v04/index.html; publications/A12/v04/en.html; publications/A12/v04/ku.html
 Machine-readable full texts and provenance: publications/A12/v04/MACHINE-READABLE.json; publications/A12/v04/PUBLICATION.json; publications/A12/v04/TRANSLATION.json
 Seven tables, seven numbered equations, nine references, all sections and accessible supplements. AI-assisted full translation v04-ku-t01; final human translation acceptance not recorded; no translation DOI and no Kurmancî upload to Zenodo.
+
