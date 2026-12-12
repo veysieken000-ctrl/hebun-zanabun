@@ -532,5 +532,12 @@
     "reading_page": "publications/ANA-SENTEZ-01/index.html",
     "machine_readable": "publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json",
     "role": "Central synthesis for revisions of related articles and preparation of new articles; article-specific arguments and evidence remain explicit."
+  },
+  "epistemology_context": {
+    "version": "zanabun-rasterast-2026-12-12-r01",
+    "data": "ZANABUN-CONTEXT.json",
+    "guide": "docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md",
+    "second_knower_meaning": "truth_counterpart",
+    "two_human_approval_requirement": false
   }
 }
