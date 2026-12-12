@@ -1,0 +1,46 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v3",
+  "article_id": "ZS-HEB-C06",
+  "scientific_version": "v01-r02",
+  "source_version_doi": null,
+  "concept_doi": null,
+  "original_language": "tr",
+  "full_text": {
+    "tr": "original/fulltext-tr.json",
+    "en": "translation/fulltext-en.json",
+    "kmr": "translation/fulltext-ku.json"
+  },
+  "markdown": {
+    "tr": "original/ZS-HEB-C06-TR-v01-r02.md",
+    "en": "translation/ZS-HEB-C06-EN-v01-r02.md",
+    "kmr": "translation/ZS-HEB-C06-KU-v01-r02-t01.md"
+  },
+  "html": {
+    "tr": "tr.html",
+    "en": "en.html",
+    "kmr": "ku.html"
+  },
+  "scholarly_article": {
+    "tr": "scholarly-article-tr.jsonld",
+    "en": "scholarly-article-en.jsonld",
+    "kmr": "scholarly-article-kmr.jsonld"
+  },
+  "translation_alignment": "TRANSLATION-ALIGNMENT.json",
+  "verification_sources": null,
+  "formats": [
+    "complete Markdown",
+    "complete structured JSON",
+    "ScholarlyArticle JSON-LD",
+    "semantic HTML",
+    "PDF (Turkish original)",
+    "DOCX (Turkish original)"
+  ],
+  "submission_destination_included": false,
+  "zenodo_url": null,
+  "zenodo_status": "DRAFT_NOT_PUBLISHED",
+  "scientific_final_author_review_recorded": false,
+  "external_peer_review_completed": false,
+  "license": "CC-BY-4.0",
+  "verification_status": "PUBLICATION_PENDING",
+  "verification_planned_location": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-HEB-C06/v01-r02/index.html"
+}
