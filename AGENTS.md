@@ -1,3 +1,7 @@
+## Kalıcı makale yerleşimi · 12 Aralık 2026
+
+Önce [yerleşim kuralını](docs/YAYIN-YERLESIM-KURALI.md), `PUBLICATION-NAVIGATION-LOCK.json` ve `publication-catalog.json` dosyalarını oku. 35 Zanistarast ve 36 Newroza Kawa kaydı ilgili konu ve alt konu bağlantıları içinde gösterilir. Hebûn makaleleri Hebûn içinde, ilgili diğer başlıklardan da erişilebilir. Kalıcı `makaleler/KIMLIK.html` girişlerini koru; yeni açık HTML sürümlerini bu girişlere bağla. H03 bir kez sayılır. Yayımlanmamış metni yayımlanmış gösterme. Doğrulama dosyalarını yalnız AI-native model deposunda tut, vitrinden kaynakça bağlantısı ver. `python3 scripts/build-publication-navigation.py --check` ile denetle. Bu yerleşim bilimsel geliştirme veya dergi sırasını değiştirmez.
+
 ## Rasterast H03 v13-r01
 
 Ana okuma `publications/H03/v13-r01/tr.html`; EN ve Kurmancî aynı sürüm dizinindedir. Doğrulama dosyalarını bu depoya kopyalama; AI-native model deposundaki `verification/H03/v13-r01/` kaynaklarına bağlan. v12 DOI’si yalnız eski sürümü tanımlar. Kurucu yeni sürümü ve yayını onayladı; dergi gönderimi yapılmadı.
@@ -19,4 +23,5 @@ Kamu yayınlarında başvuru yapılan hedefin adı ve portal kimliği bulunmaz. 
 # Hebûn–Zanabûn kamu vitrini
 
 Bilimsel kaynak, yazar kimliği ve sürüm tarihçesini koru. Canlı HEAD’i kontrol ederek değişiklikleri uygula ve aynı committen içerik doğrulaması yap.
+
 
