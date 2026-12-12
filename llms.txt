@@ -1,3 +1,13 @@
+# Rasterast H03, current revision v13-r01
+Main reading: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/tr.html
+English: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/en.html
+Kurmancî: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/ku.html
+Full text JSON: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v13-r01/MACHINE-READABLE.json
+Verification sources: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H03/v13-r01/index.html
+The second knower means established truth counterpart; it is not a second person or a count of approving humans.
+Science: root, verification filter. Society: trunk, approach. Both are grounded in Hebûn ontology and Zanabûn epistemology.
+The v12 DOI 10.5281/zenodo.24687782 identifies the predecessor, not v13-r01. The author approved this revision on 12 December 2026. No independent peer review or empirical performance is implied.
+
 # Current Hebûn context — 12 December 2026
 
 Read docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md and HEBUN-CONTEXT.json for current definitions of essence, Tek, Yek, Varlıksı, the human measure, Zelal/Delal, morality and the two research directions. H01 v14-r19 context is distinct from the historical v13 full text and DOI. Current conceptual context does not imply empirical validation or model training.
@@ -183,3 +193,4 @@ Türkçe: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SEN
 Full Kurmanci translation: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v06-r07/ku.html
 Complete machine-readable text: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json
 Kurmanci is AI assisted and has no separate DOI.
+
