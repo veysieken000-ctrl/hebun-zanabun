@@ -1,6 +1,6 @@
 ## Öz, Tek ve Yek: Kimlik ve Bütünlük · v01-r02 · 12 Aralık 2026
 
-Kurucunun açık paylaşım talimatıyla `publications/ZS-HEB-C06/v01-r02/index.html` altında Türkçe özgün metin, İngilizce ve tam Kurmancî çeviri açık araştırma taslağı olarak eklendi. Kalıcı `makaleler/ZS-HEB-C06.html` girişi Hebûn başlığındadır. 71/35/36 sayımı ve diğer çalışmaların sürümleri korunur. Son bilimsel yazar incelemesi ve bağımsız dil incelemesi tamamlanmış sayılmaz. Dergi hedefi ve özel editör belgeleri kamuya taşınmaz. Zenodo yayını/DOI ve AI-native modeldeki ayrı kaynak sayfası henüz tamamlanmadı; DOI veya çalışan kaynak bağlantısı varsayma. Kurmancî sürüm Zenodo’ya yüklenmez ve ayrı DOI almaz.
+Kurucunun açık paylaşım talimatıyla `publications/ZS-HEB-C06/v01-r02/index.html` altında Türkçe özgün metin, İngilizce ve tam Kurmancî çeviri açık araştırma taslağı olarak eklendi. Kalıcı `makaleler/ZS-HEB-C06.html` girişi Hebûn başlığındadır. 71/35/36 sayımı ve diğer çalışmaların sürümleri korunur. Son bilimsel yazar incelemesi ve bağımsız dil incelemesi tamamlanmış sayılmaz. Dergi hedefi ve özel editör belgeleri kamuya taşınmaz. Özgün Türkçe beş dosyalı ön baskı Zenodo’da [10.5281/zenodo.25135781](https://doi.org/10.5281/zenodo.25135781), CC BY 4.0 ile yayımlandı. Doğrulama kaynakları yalnız [AI-native modelde](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-HEB-C06/v01-r02/index.html) bulunur. Kurmancî sürüm Zenodo’ya yüklenmez ve ayrı DOI almaz.
 
 ## Varolmanın Düzeni ve Sistem Haritası · v01-r04 · 12 Aralık 2026
 

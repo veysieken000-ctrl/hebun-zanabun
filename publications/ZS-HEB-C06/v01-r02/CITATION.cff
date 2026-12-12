@@ -3,6 +3,7 @@ message: "Cite this public research draft; it is not a journal acceptance."
 type: article
 title: "Öz, Tek ve Yek: Kimlik ve Bütünlük"
 version: "v01-r02"
+doi: "10.5281/zenodo.25135781"
 date-released: "2026-12-12"
 license: CC-BY-4.0
 authors:

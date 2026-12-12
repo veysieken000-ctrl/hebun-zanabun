@@ -25,6 +25,11 @@
   "translationOfWork": {
     "@type": "ScholarlyArticle",
     "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v01-r02/tr.html",
-    "inLanguage": "tr"
+    "inLanguage": "tr",
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.5281/zenodo.25135781"
+    }
   }
 }
