@@ -1,3 +1,9 @@
+## Varlıkta Gelişim ve Olgunlaşma · L2-VARLIK v08-r02 · 13 Aralık 2026
+
+Kurucunun açık Zenodo/vitrin/site talimatıyla `publications/L2-VARLIK/v08-r02/index.html` altında Türkçe özgün metin, İngilizce ve tam Kurmancî çeviri açık araştırma taslağı olarak eklendi. Kalıcı `makaleler/L2-VARLIK.html` girişi Hebûn → Varlık, düzen ve sistemler içindedir. 71/35/36 sayımı ve diğer 70 kayıt korunur. Eski v07 dosyaları ve DOI `10.5281/zenodo.24814351` farklı araştırma sorusunun tarihsel kimliğiyle kalır; yeni başlığın DOI'si değildir. Yeni özgün Türkçe ön baskının Zenodo yayını henüz tamamlanmış sayılmaz.
+
+Tam metinler esaslı AI desteğini açıklar. Son bilimsel yazar incelemesi ve bağımsız dil incelemesi tamamlandı sayılmaz. Çeviriler Zenodo'ya yüklenmez ve ayrı DOI almaz. Doğrulama dosyaları yalnız [AI-native modelde](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/L2-VARLIK/v08-r02/index.html) bulunur. Dergi hedefleri, özel editör belgeleri ve başvuru kayıtları kamuya taşınmaz. İlgisiz sistemler, Graph ve başka makalelerin dosyaları korunur.
+
 ## Öz, Tek ve Yek: Kimlik ve Bütünlük · v01-r02 · 12 Aralık 2026
 
 Kurucunun açık paylaşım talimatıyla `publications/ZS-HEB-C06/v01-r02/index.html` altında Türkçe özgün metin, İngilizce ve tam Kurmancî çeviri açık araştırma taslağı olarak eklendi. Kalıcı `makaleler/ZS-HEB-C06.html` girişi Hebûn başlığındadır. 71/35/36 sayımı ve diğer çalışmaların sürümleri korunur. Son bilimsel yazar incelemesi ve bağımsız dil incelemesi tamamlanmış sayılmaz. Dergi hedefi ve özel editör belgeleri kamuya taşınmaz. Özgün Türkçe beş dosyalı ön baskı Zenodo’da [10.5281/zenodo.25135781](https://doi.org/10.5281/zenodo.25135781), CC BY 4.0 ile yayımlandı. Doğrulama kaynakları yalnız [AI-native modelde](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-HEB-C06/v01-r02/index.html) bulunur. Kurmancî sürüm Zenodo’ya yüklenmez ve ayrı DOI almaz.
