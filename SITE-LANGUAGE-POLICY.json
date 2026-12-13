@@ -1,0 +1,41 @@
+{
+  "schema": "zanistarast.site-language-policy.v1",
+  "date": "2026-12-13",
+  "timezone": "Europe/Istanbul",
+  "authority": "DIRECT_FOUNDER_INSTRUCTION",
+  "research_site": {
+    "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+    "required_full_text_languages": [
+      "kmr",
+      "en",
+      "tr"
+    ],
+    "intended_domain": "zanistarast.org",
+    "current_base_url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/"
+  },
+  "other_showcase": {
+    "repository": "veysieken000-ctrl/hebun-zanabun",
+    "existing_publications_preserved": true,
+    "required_full_text_languages": [
+      "kmr",
+      "en"
+    ],
+    "automatically_mirror_new_turkish_fulltexts": false
+  },
+  "zenodo": {
+    "required_full_text_languages": [
+      "en"
+    ],
+    "translation_uploads": false,
+    "separate_translation_doi": false
+  },
+  "previous_verbatim_instruction": null,
+  "verbatim_instruction": "Zenodoya ingilizce hebûn zanabûn deposuna Kurmanci ve ingilizce ve siteye Kurmanci ingilizce ve türkçe bu hep böyle olsun. Dergilere ise derginin istediği dilde",
+  "canonical_policy": "PUBLICATION-LANGUAGE-POLICY.json",
+  "permanent_for_future_work": true,
+  "journals": {
+    "language": "The language required by the target journal; prepare that version for the actual submission."
+  },
+  "current_article": "EVREN-GENISLEME-01",
+  "latest_policy_version": "zanistarast.publication-language-policy.v2"
+}
