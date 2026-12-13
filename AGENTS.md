@@ -1,3 +1,7 @@
+## ZS-COS-C02 · complete English e01 · 13 December 2026
+
+The author explicitly corrected the publication language to English. The complete v01-r01 English research preprint is published at https://doi.org/10.5281/zenodo.25150446 with exactly five English files. No Turkish or Kurmanji manuscript is deposited at Zenodo. Current reading: publications/ZS-COS-C02/v01-r01/en.html; full Kurmanji companion: ku.html in the same directory. The earlier English synopsis is not the current publication manuscript. Final scientific author review, independent language review and peer review remain open. Supporting verification files exist only in zanistarast-ai-native-model/verification/ZS-COS-C02/v01-r01/. Preserve all other 70 catalogue rows and 71/35/36 counts. Historical Turkish working drafts and previous releases of other articles retain their own identities.
+
 ## Varlıkta Gelişim ve Olgunlaşma · L2-VARLIK v08-r02 · 13 Aralık 2026
 
 Kurucunun açık Zenodo/vitrin/site talimatıyla `publications/L2-VARLIK/v08-r02/index.html` altında Türkçe özgün metin, İngilizce ve tam Kurmancî çeviri açık araştırma taslağı olarak eklendi. Kalıcı `makaleler/L2-VARLIK.html` girişi Hebûn → Varlık, düzen ve sistemler içindedir. 71/35/36 sayımı ve diğer 70 kayıt korunur. Eski v07 dosyaları ve DOI `10.5281/zenodo.24814351` farklı araştırma sorusunun tarihsel kimliğiyle kalır; yeni başlığın DOI'si değildir. Yeni özgün Türkçe ön baskının Zenodo yayını henüz tamamlanmış sayılmaz.
@@ -37,5 +41,6 @@ Kamu yayınlarında başvuru yapılan hedefin adı ve portal kimliği bulunmaz. 
 # Hebûn–Zanabûn kamu vitrini
 
 Bilimsel kaynak, yazar kimliği ve sürüm tarihçesini koru. Canlı HEAD’i kontrol ederek değişiklikleri uygula ve aynı committen içerik doğrulaması yap.
+
 
 
