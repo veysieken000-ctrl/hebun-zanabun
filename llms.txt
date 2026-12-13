@@ -195,3 +195,13 @@ Full Kurmanci translation: https://veysieken000-ctrl.github.io/hebun-zanabun/pub
 Complete machine-readable text: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v06-r07/MACHINE-READABLE.json
 Kurmanci is AI assisted and has no separate DOI.
 
+
+
+## ZS-PHY-C01 · v01-r03 · 2026-12-13
+
+- Article: https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/ZS-PHY-C01.html
+- Files and languages: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v01-r03/index.html
+- Complete text JSON: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v01-r03/MACHINE-READABLE.json
+- Original Turkish preprint: https://doi.org/10.5281/zenodo.25142839
+- Sources and conditional calculations: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-PHY-C01/v01-r03/index.html
+- Turkish original, English and complete Kurmanji translation. Research draft; final scientific author review and independent language review remain open. 22 open questions; 36 conditional calculation checks. Papers 13–15 remain shared outlines.
