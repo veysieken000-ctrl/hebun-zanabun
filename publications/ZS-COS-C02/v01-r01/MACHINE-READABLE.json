@@ -38,5 +38,9 @@
   "open_questions": 16,
   "conditional_calculation_checks": 11,
   "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZS-COS-C02/v01-r01/index.html",
-  "ai_assistance": "Substantial source/corpus comparison, calculations, conceptual development, drafting and language preparation; not merely language correction."
+  "ai_assistance": "Substantial source/corpus comparison, calculations, conceptual development, drafting and language preparation; not merely language correction.",
+  "purpose": "RESEARCH_RESOURCE_FOR_FUTURE_STUDIES",
+  "journal_submission_allowed": false,
+  "journal_selection_required": false,
+  "current_resource_policy": "../../../RESEARCH-RESOURCES-12-15-AND-ORDER16.json"
 }

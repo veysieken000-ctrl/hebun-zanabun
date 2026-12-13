@@ -1,3 +1,7 @@
+## Current intention — 13 December 2026
+
+Retained as an open research resource for future investigations. The author excludes this article from journal submission. Existing scientific bodies and DOI versions remain unchanged. [Research collection](../../../research/physics-chemistry-biology/index.html).
+
 # Cosmology: The Origin and Physical Evolution of the Universe
 
 Veysi yê MALA SAF · v01-r01 · Complete English research preprint
