@@ -1,0 +1,28 @@
+{
+  "schema": "zanistarast.rasterast.article-policy-entry.v1",
+  "policy_id": "RASTERAST-MAKALE-DOGRULAMA-FILTRESI",
+  "policy_version": "1.0.0",
+  "status": "MANDATORY_AUTHOR_ADOPTED",
+  "role": "showcase",
+  "author": "Veysi yê MALA SAF",
+  "read_before_article_work": true,
+  "full_policy": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/docs/RASTERAST-MAKALE-DOGRULAMA-FILTRESI.md",
+  "machine_policy": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/main/RASTERAST-ARTICLE-POLICY.json",
+  "workflow": [
+    "Xwendin",
+    "Şopandin",
+    "Rexne",
+    "Nirxandin",
+    "Sererastkirin"
+  ],
+  "local_filter_function": "Nirxandin",
+  "summary": [
+    "Tek yazar Veysi yê MALA SAF; doğrudan, iddialı ve dayanağına uygun bilimsel anlatım.",
+    "Bilimsel içerik ve kurucu kavramlar korunur; sav, yöntem, mantık, kaynak, hesap, dil, çeviri ve dosya uyumu incelenir.",
+    "Sohbet/talimat/işlem günlükleri bilimsel gövdeden ayrı tutulur; gerekli tarihler ve gerçek katkı beyanları korunur.",
+    "Her inceleme tam sürüm, içerik kimliği, pasaj, dayanak ve gerekçeli durumla kaydedilir.",
+    "Sınırlı düzenleme veya biçim kontrolü bütün makalenin bilimsel incelemesi olarak sunulmaz."
+  ],
+  "private_records_publicly_copied": false,
+  "article_reviews_automatically_completed": false
+}
