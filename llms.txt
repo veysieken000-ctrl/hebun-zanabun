@@ -1,3 +1,12 @@
+# Zeman, order17, v17-r02-p01, 2026-12-14
+Current full author preprint: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/index.html
+en: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/en.html
+Full-text JSON: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/fulltext-en.json
+ku: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/ku.html
+Full-text JSON: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/fulltext-ku.json
+Four conditional mathematical proofs;18 equations. Sources/code: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/ZAMAN-01/v17-r02/index.html
+Zenodo: not yet published; no DOI assigned or registered. CC BY 4.0. Independent review remains open. Earlier article-state notes are historical.
+
 # Current research-resource instruction — 2026-12-13
 72 works: Zanistarast 36; Newroza Kawa 36. Articles 12–15 are complete open research resources excluded from journal submission. New order 16 is Universe Expansion, an outline with 18 open questions, not a completed paper.
 Collection: https://veysieken000-ctrl.github.io/hebun-zanabun/research/physics-chemistry-biology/index.html
