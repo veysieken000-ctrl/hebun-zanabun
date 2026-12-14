@@ -62,6 +62,86 @@
         "Matching complete Kurmanji text for H02 v13-r01."
       ],
       "claim": null
+    },
+    {
+      "queue_key": "H03@v14-r01",
+      "article_id": "H03",
+      "execution_order": 4,
+      "title": "Rasterast in Science and Society: Verification, Truth and Responsible Correction",
+      "current_showcase_version": "v13-r01",
+      "target_version": "v14-r01",
+      "checked": false,
+      "status": "PENDING_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25215323",
+      "zenodo_url": "https://zenodo.org/records/25215323",
+      "existing_article_route": "makaleler/H03.html",
+      "current_reading_route": "publications/H03/v13-r01/index.html",
+      "english_publication_files": [
+        {
+          "file": "H03-EN-v14-r01.docx",
+          "bytes": 51690,
+          "sha256": "cd5146d1344a5f80332ae3d0d8b17b1e67ccd0adbef9615f1f92e30569ffd557",
+          "md5": "03454c76aef89d9b9bc3a6e1d7ae10b4",
+          "url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.docx?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        },
+        {
+          "file": "H03-EN-v14-r01.fulltext.json",
+          "bytes": 93724,
+          "sha256": "c14654fcadb0236520ec51d9aa58acf74a331144538a62e0052ffb5e5ce68156",
+          "md5": "2716f16fbb078f48c7e253148e8b8f5c",
+          "url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        },
+        {
+          "file": "H03-EN-v14-r01.html",
+          "bytes": 116440,
+          "sha256": "ef1114d3d8c2a383b0cce64fe381e520a7ddecfbdcdca696f02e06c93fe60bce",
+          "md5": "704299f4ac3ad617842b4edf536345fe",
+          "url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.html?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        },
+        {
+          "file": "H03-EN-v14-r01.pdf",
+          "bytes": 406407,
+          "sha256": "a2a16624962310c53f5ffd6d70d0b0b04cce0f69e13b7ac6b5bb2de85f5ca054",
+          "md5": "c8111cebef5c2c2b2ba5f562f8edc121",
+          "url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.pdf?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        }
+      ],
+      "reproducibility_supplements": [
+        {
+          "file": "h03_models.py",
+          "bytes": 6781,
+          "sha256": "6b480d550039aa557bd996aa9696d6a493065c9b6d4aba8207778b46307adc81",
+          "md5": "b118b23e863f90d514d7ded550c9fc37",
+          "url": "https://zenodo.org/records/25215323/files/h03_models.py?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        },
+        {
+          "file": "model-results.json",
+          "bytes": 2008,
+          "sha256": "c845fc3ae38dfad78c99821cc5333d5a2917b67a2440245ac7570b6d3f10f582",
+          "md5": "3680cb285325c162563bb02ce05e44a0",
+          "url": "https://zenodo.org/records/25215323/files/model-results.json?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        }
+      ],
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "matching_kurmanji_full_text_ready": true,
+      "handoff_note": "Matching complete English/Kurmanji source files are recorded in the separate Corpus handoff. Refresh that handoff and file checksums before updating this existing article.",
+      "independent_language_review_complete": false,
+      "claim": null
     }
   ],
   "completed_items": [
@@ -85,7 +165,7 @@
   "completion_rule": "Tick only after the matching English/Kurmanji version, reading/download/catalogue links, machine-readable copies and live publication have been verified. Preserve the existing article identity and historical versions.",
   "scope": "Publication-update task list only; this queue-maintenance change does not replace article content, create a DOI, or update the research site or Medium.",
   "counts": {
-    "pending": 1,
+    "pending": 2,
     "completed": 2
   }
 }
