@@ -14,10 +14,10 @@
     "en",
     "kmr"
   ],
-  "doi": null,
-  "doi_state": "NOT_ASSIGNED",
-  "zenodo_record_id": null,
-  "zenodo_state": "not_published",
+  "doi": "10.5281/zenodo.25177269",
+  "doi_state": "REGISTERED",
+  "zenodo_record_id": "25177269",
+  "zenodo_state": "published",
   "zenodo_english_only": true,
   "prepared_english_files": [
     {
@@ -40,12 +40,12 @@
     },
     {
       "name": "L2-K04-EN-v15-r01.fulltext.json",
-      "bytes": 73200,
-      "md5": "d8c206f212d9fc0f1a2a69d2b9159642",
-      "sha256": "ca9bf37fcceee65533bc4174c21ca1dcf0568f163e3ad1690ff2299e1089abe2"
+      "bytes": 73313,
+      "md5": "d42058a9ed084503a1d142ead57ed91f",
+      "sha256": "389bfcf48fb5ba6c9ef05483204429c4e0ebd99f5c4b0d222f4a167d1b780bb7"
     }
   ],
-  "zenodo_files_uploaded": 0,
+  "zenodo_files_uploaded": 4,
   "source_commit": "d63558dbbb9511bde24d031a0dda17e182f40ea8",
   "source_revision": "v15-r01",
   "full_translations_prepared": true,
@@ -69,5 +69,36 @@
   "source_presentation_changes": "Public reading navigation and source links plus complete Kurmanji translation; scientific derivations and original Word/PDF/HTML bytes preserved.",
   "english_download_base": "files/",
   "docx_mirrored_in_this_repository": true,
-  "pdf_mirrored_in_this_repository": true
+  "pdf_mirrored_in_this_repository": true,
+  "zenodo_record_url": "https://zenodo.org/records/25177269",
+  "zenodo_published": true,
+  "zenodo_file_count": 4,
+  "published_english_files": [
+    {
+      "name": "L2-K04-EN-v15-r01.pdf",
+      "bytes": 363343,
+      "md5": "6c35f0b303a4801b63fdc765b3080cd6",
+      "sha256": "1f50f37341868be247e6f209f46a0b437ca6bf9a3961f29caacfdc026771cce6"
+    },
+    {
+      "name": "L2-K04-EN-v15-r01.docx",
+      "bytes": 103010,
+      "md5": "4118c69a27b5685f537365f6a74ee7b1",
+      "sha256": "d488c1bcafb80574030bc25f3d7c67c876f16095acb036a36f2cd7bde6b73dfd"
+    },
+    {
+      "name": "L2-K04-EN-v15-r01.html",
+      "bytes": 174138,
+      "md5": "9852baafd3fd7d971dab28722551fcac",
+      "sha256": "0402810033793f074ade42f487cb98816c53864969332820d1b34d7ff0f50c07"
+    },
+    {
+      "name": "L2-K04-EN-v15-r01.fulltext.json",
+      "bytes": 73313,
+      "md5": "d42058a9ed084503a1d142ead57ed91f",
+      "sha256": "389bfcf48fb5ba6c9ef05483204429c4e0ebd99f5c4b0d222f4a167d1b780bb7"
+    }
+  ],
+  "all_four_public_record_md5_match": true,
+  "doi_resolver_verified": true
 }
