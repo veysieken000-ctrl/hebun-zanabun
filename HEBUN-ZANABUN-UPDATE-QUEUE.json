@@ -642,13 +642,12 @@
         "kmr"
       ],
       "upstream_checked": true,
-      "missing_inputs": [
-        "CURRENT_VERSION_DIFFERS_FROM_HANDOFF"
-      ],
+      "missing_inputs": [],
       "handoff_reference": {
         "collection": "pending_items",
         "queue_key": "H03@v14-r01"
-      }
+      },
+      "current_release_state": "PREVIOUS_VERSION_STILL_LIVE"
     },
     {
       "queue_position": 5,
@@ -3507,7 +3506,7 @@
     "scientific_version"
   ],
   "next_queue_key": "H02@v13-r01",
-  "next_ready_queue_key": null,
+  "next_ready_queue_key": "H03@v14-r01",
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
