@@ -1,3 +1,15 @@
+# Current H01 · v15-r01
+
+Hebûn Ontology: Constitutive Source, Singularity and Layered Wholeness
+Author: Veysi yê MALA SAF. CC BY 4.0. English preprint DOI: https://doi.org/10.5281/zenodo.25207847.
+Complete article, read and download: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/index.html
+Machine-readable full texts: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/MACHINE-READABLE.json
+- en: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/en.html
+- ku: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/ku.html
+Formal models: https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H01/v15-r01/index.html
+
+---
+
 # Zeman, order17, v17-r02-p01, 2026-12-14
 Current full author preprint: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/index.html
 en: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/en.html
