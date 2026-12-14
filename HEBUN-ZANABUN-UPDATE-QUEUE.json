@@ -1,0 +1,91 @@
+{
+  "schema": "zanistarast.showcase-update-queue.v1",
+  "updated_on": "2026-12-15",
+  "repository": "veysieken000-ctrl/hebun-zanabun",
+  "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+  "default_start_command": "sıradaki işe başla",
+  "publication_languages": [
+    "en",
+    "kmr"
+  ],
+  "next_item": "H02@v13-r01",
+  "pending_items": [
+    {
+      "queue_key": "H02@v13-r01",
+      "article_id": "H02",
+      "execution_order": 3,
+      "title": "Zanabûn Epistemology: Being, Knowing, Truth Counterparts and Responsible Knowledge",
+      "current_showcase_version": "v12",
+      "target_version": "v13-r01",
+      "checked": false,
+      "status": "PENDING_MATCHING_KURMANJI_HANDOFF",
+      "zenodo_doi": "10.5281/zenodo.25213436",
+      "zenodo_url": "https://zenodo.org/records/25213436",
+      "existing_article_route": "makaleler/H02.html",
+      "current_reading_route": "publications/H02/v12/index.html",
+      "english_publication_files": [
+        {
+          "file": "H02-EN-v13-r01.docx",
+          "bytes": 47529,
+          "sha256": "e6224ef03f0f1f8084a61596e5f3146ace45cc6bc0c467f0f6d40062b9aa8b92",
+          "md5": "1b557322c15cbc213d3a3175b9ea2add",
+          "url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.docx?download=1"
+        },
+        {
+          "file": "H02-EN-v13-r01.fulltext.json",
+          "bytes": 209597,
+          "sha256": "7ebdbd55e663f1aa34f1e677ec0b3c9fbdcab7ebd13c90e355369bee4585feb4",
+          "md5": "197379ef117199eb0f3a22abaf29ca87",
+          "url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.fulltext.json?download=1"
+        },
+        {
+          "file": "H02-EN-v13-r01.html",
+          "bytes": 107774,
+          "sha256": "ce61074a3c429a23ab472d999f6a5d500f69394916cf7e9a653f4187bd16ee0b",
+          "md5": "507c584597767270fe078b338e7512c4",
+          "url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.html?download=1"
+        },
+        {
+          "file": "H02-EN-v13-r01.pdf",
+          "bytes": 382552,
+          "sha256": "bdc77bdf8cb31bcaa8c39ea8f310e29c1f81b7376a057d4833d40434f006acc7",
+          "md5": "b5160ce8d30549a03617794ea99c8ba3",
+          "url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.pdf?download=1"
+        }
+      ],
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "matching_kurmanji_full_text_ready": false,
+      "missing": [
+        "Matching complete Kurmanji text for H02 v13-r01."
+      ],
+      "claim": null
+    }
+  ],
+  "completed_items": [
+    {
+      "article_id": "ANA-SENTEZ-01",
+      "version": "v07-r01",
+      "doi": "10.5281/zenodo.25201252",
+      "checked": true,
+      "status": "PUBLISHED_IN_EXISTING_CATALOG",
+      "article_route": "makaleler/ANA-SENTEZ-01.html"
+    },
+    {
+      "article_id": "H01",
+      "version": "v15-r01",
+      "doi": "10.5281/zenodo.25207847",
+      "checked": true,
+      "status": "PUBLISHED_IN_EXISTING_CATALOG",
+      "article_route": "makaleler/H01.html"
+    }
+  ],
+  "completion_rule": "Tick only after the matching English/Kurmanji version, reading/download/catalogue links, machine-readable copies and live publication have been verified. Preserve the existing article identity and historical versions.",
+  "scope": "Publication-update task list only; this queue-maintenance change does not replace article content, create a DOI, or update the research site or Medium.",
+  "counts": {
+    "pending": 1,
+    "completed": 2
+  }
+}
