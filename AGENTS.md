@@ -1,3 +1,9 @@
+## 72 makalelik rol listesi ve devir zinciri · 15 Aralık 2026
+
+Bu deponun rolü **Hebûn–Zanabûn**. Önce [kendi 72 satırlık listesini](HEBUN-ZANABUN-UPDATE-QUEUE.md), [JSON kaydını](HEBUN-ZANABUN-UPDATE-QUEUE.json) ve [devir düzenini](PUBLICATION-PIPELINE.json) oku. Kullanıcı “sıradaki işe başla”, “geç” veya “sıradaki makaleye geç” derse bu rolün ilk tamamlanmamış satırını ele al; makale adı verilirse onu aynı sürüm kontrolleriyle seç. Tamamlanan aynı sürümü tekrarlama. Eksik dosya veya claim durumunu kaydet; sessizce atlama.
+
+Gerçek canlı yayın ve dosya/dil/DOI/katalog kontrolünden sonra yalnız kendi satırını işaretle. Hebûn–Zanabûn işi bitirince aynı makale/sürümün devir bilgilerini AI-native .org deposundaki RESEARCH-SITE-UPDATE-QUEUE listesine ekler ve geri okur; o listenin işaretini site sohbeti koyar. Corpus→Zenodo→Hebûn–Zanabûn→.org zincirinde her rol kendi içeriğini günceller ve yalnız sonraki hedefin kuyruk kaydını devreder. 72 numara ve kimlik sabittir; eski alındılar/sürümler korunur. Sonraki hedefe devir kaydı yazma yetkisi bu son kullanıcı talimatının parçasıdır. Bu başlık kuyruk davranışında önceki tek-komut/eksik-listeli notları günceller.
+
 ## Güncel yayın güncelleme listesi · 15 Aralık 2026
 
 [Hebûn–Zanabûn güncelleme listesi](HEBUN-ZANABUN-UPDATE-QUEUE.md) ve [makine kaydı](HEBUN-ZANABUN-UPDATE-QUEUE.json) önce okunur. Bu deponun çalışma sohbetinde kullanıcı makale adı vermeden “sıradaki işe başla” dediğinde listedeki ilk tamamlanmamış işi ele al. Şimdiki kayıt H02 v13-r01 / DOI 10.5281/zenodo.25213436; eşleşen tam Kurmancî dosya devri bekleniyor. Güncelleme yalnız aynı makale kimliğiyle, tam EN/Kurmancî dosyalar ve doğrulanmış yayın bağlantılarıyla tamamlanır; gerçek sonuçtan sonra ilgili satır işaretlenir.

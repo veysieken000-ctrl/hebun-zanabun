@@ -1,20 +1,86 @@
-# Hebûn–Zanabûn güncelleme listesi
+# Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Makine kaydı: [HEBUN-ZANABUN-UPDATE-QUEUE.json](HEBUN-ZANABUN-UPDATE-QUEUE.json).
+Güncelleme: 2026-12-15 · Europe/Istanbul. Tamamlanan: **15/72**.
 
-Bu liste Hebûn–Zanabûn çalışma sohbetine aittir. O sohbette **“sıradaki işe başla”** dendiğinde ilk tamamlanmamış kayıt ele alınır. Şimdiki sıradaki kayıt **H02 · v13-r01**.
+İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
-## Bekleyen işler
+**Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-- [ ] **H02 · Zanabûn · v13-r01** — [Zenodo sürüm DOI’si](https://doi.org/10.5281/zenodo.25213436). Vitrindeki mevcut sürüm v12’dir. Aynı sürüme ait tam İngilizce ve Kurmancî dosyalarla mevcut [H02 girişinin](makaleler/H02.html) güncellenmesi bekleniyor. **Eşleşen v13-r01 Kurmancî tam metin devri bekleniyor.**
+**Sıradaki açık kayıt:** H02@v13-r01.
 
-- [ ] **H03 · Rasterast · v14-r01** — [Zenodo sürüm DOI’si](https://doi.org/10.5281/zenodo.25215323). Vitrindeki mevcut sürüm v13-r01’dir. Aynı sürüme ait tam İngilizce ve Kurmancî devir dosyaları hazırdır; mevcut [H03 girişinin](makaleler/H03.html) güncellenmesi bekleniyor. Altı İngilizce Zenodo dosyası geri indirilerek doğrulandı. Bu kayıt makale güncellemesini başlatmaz.
+İşi bitiren sohbet kendi satırını işaretler, aynı sürümün dosya/DOI/alındı bilgilerini sonraki listenin aynı numaralı satırına aktarır ve hedef kaydı geri okur. Sonraki aşamanın tamamlanma işaretini o aşama koyar.
 
-İngilizce PDF, Word, HTML ve tam metin JSON dosyalarının açık bağlantıları ve SHA-256 değerleri makine kaydındadır. Tam metinler ve yeni bağlantılar doğrulanıp canlı yayın denetlendiğinde bu satır işaretlenir.
+Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyasındadır. Başlangıç ve devir düzeni: [PUBLICATION-PIPELINE.json](PUBLICATION-PIPELINE.json).
 
-## Mevcut katalogda tamamlanmış önceki işler
-
-- [x] **1 · Zanistarast Sentezi · v07-r01** — [makale](makaleler/ANA-SENTEZ-01.html), [DOI](https://doi.org/10.5281/zenodo.25201252).
-- [x] **2 · H01 · Hebûn Ontolojisi · v15-r01** — [makale](makaleler/H01.html), [DOI](https://doi.org/10.5281/zenodo.25207847).
-
-Bu işlem güncelleme listesini ekler. Makalenin güncellenmesi Hebûn–Zanabûn sohbetinin sonraki görevidir.
+1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
+2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
+3. [ ] **H02 — Zanabûn Epistemolojisi: varlık, bilme, gerekçeli kabul ve sorumlu bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `PENDING_MATCHING_KURMANJI_HANDOFF`
+4. [ ] **H03 — Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25215323) · `PENDING_SHOWCASE_UPDATE`
+5. [x] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v01-r04 · [DOI](https://doi.org/10.5281/zenodo.25134445) · `LIVE_PUBLICATION_VERIFIED`
+6. [ ] **H04 — 6+Tek: imkândan sorumluluğa** · v14 · `AWAITING_ZENODO_HANDOFF`
+7. [ ] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v13 · `AWAITING_ZENODO_HANDOFF`
+8. [ ] **Y03-GECIS-01 — Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları** · v02 · `AWAITING_ZENODO_HANDOFF`
+9. [ ] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v08 · `AWAITING_ZENODO_HANDOFF`
+10. [x] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v08-r02 · [DOI](https://doi.org/10.5281/zenodo.25136380) · `LIVE_PUBLICATION_VERIFIED`
+11. [x] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25135781) · `LIVE_PUBLICATION_VERIFIED`
+12. [x] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v01-r03 · [DOI](https://doi.org/10.5281/zenodo.25142839) · `LIVE_PUBLICATION_VERIFIED`
+13. [x] **ZS-COS-C02 — Cosmology: The Origin and Physical Evolution of the Universe** · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25150446) · `LIVE_PUBLICATION_VERIFIED`
+14. [x] **ZS-CHEM-C03 — Chemistry and Molecular Systems of Being** · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25158544) · `LIVE_PUBLICATION_VERIFIED`
+15. [x] **ZS-BIO-C04 — Biyoloji: Canlılığın Kuruluşu ve Gelişimi** · v01-r04 · [DOI](https://doi.org/10.5281/zenodo.25174857) · `LIVE_PUBLICATION_VERIFIED`
+16. [x] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v01-r03 · [DOI](https://doi.org/10.5281/zenodo.25165310) · `LIVE_PUBLICATION_VERIFIED`
+17. [x] **ZAMAN-01 — Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** · v17-r02 · [DOI](https://doi.org/10.5281/zenodo.25176905) · `LIVE_PUBLICATION_VERIFIED`
+18. [x] **L2-K04 — Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25177269) · `LIVE_PUBLICATION_VERIFIED`
+19. [x] **L2-RUH-ZAMAN-01 — Ruh, karanlık madde, karanlık enerji ve kuantum fiziğinde zaman** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25178829) · `LIVE_PUBLICATION_VERIFIED`
+20. [x] **ZAMAN-SAPMASI-NUH-01 — Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25182045) · `LIVE_PUBLICATION_VERIFIED`
+21. [ ] **A13 — Bütünleşik insanda öz, duygu, akıl ve etik** · v05 · `AWAITING_ZENODO_HANDOFF`
+22. [x] **A12 — Duygunun Oluşumu ve Ölçümü** · v05-r01 · [DOI](https://doi.org/10.5281/zenodo.25184519) · `LIVE_PUBLICATION_VERIFIED`
+23. [ ] **H05 — Mevcut bilgiden yeni bilgiye: yenilik ve akıl** · v08 · `AWAITING_ZENODO_HANDOFF`
+24. [ ] **A05 — Görev başarısından kapasiteye: bilgi üretimini yorumlamanın gerekçeleri** · v04 · `AWAITING_ZENODO_HANDOFF`
+25. [ ] **A06 — İkinci bilen ve belirli bir hata** · v10 · `AWAITING_ZENODO_HANDOFF`
+26. [ ] **Y03-SEVGI-01 — Sevgi, bilmeye yöneliş ve epistemik gerekçe** · v02 · `AWAITING_ZENODO_HANDOFF`
+27. [ ] **ZS-MIND-C05 — Zihin, Zekâ ve Akıl** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
+28. [ ] **VARLIK-TARIHI-01 — Varlık tarihinde bağımlılık, kronoloji ve sorumluluk** · v08 · `AWAITING_ZENODO_HANDOFF`
+29. [ ] **JEOLOJI-01 — Jeolojik hazırlık, biyolojik işlev ve sıfırlama açıklamalarının sınırları** · v09 · `AWAITING_ZENODO_HANDOFF`
+30. [ ] **INSAN-TARIHI-01 — İnsan tarihi: kanıt, iradî faillik ve kurumsal sorumluluk** · v08 · `AWAITING_ZENODO_HANDOFF`
+31. [ ] **L2-K02 — Jeolojik daralma, rakip öngörüler ve örnekleme** · v08 · `AWAITING_ZENODO_HANDOFF`
+32. [ ] **L2-K03 — Arkeolojik dönem göstergeleri ve ahlaki faillik** · v09 · `AWAITING_ZENODO_HANDOFF`
+33. [ ] **Y03-FORMAL-01 — Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma** · v03 · `AWAITING_ZENODO_HANDOFF`
+34. [ ] **Y03-BILIM-DIN-01 — Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama** · v02 · `AWAITING_ZENODO_HANDOFF`
+35. [ ] **L2-ENF — Savın ve aktarım yolunun kabulü: kaynak, kayıt ve kod hataları** · v07 · `AWAITING_ZENODO_HANDOFF`
+36. [ ] **Y03-KANIT-KABUL-01 — Bilimsel kanıttan sorumlu kabule** · v03-r01 · `AWAITING_ZENODO_HANDOFF`
+37. [ ] **NEWROZA-KAWA-01 — Newroza Kawa Uygarlığı** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
+38. [ ] **A11 — Rabûn’da temsil ve itiraza açık karara giden yol** · v08 · `AWAITING_ZENODO_HANDOFF`
+39. [ ] **A22 — Toplumsal roller ve belirli bir işlem için sorumluluk** · v09 · `AWAITING_ZENODO_HANDOFF`
+40. [ ] **Y03-RABUN-HOLDING-01 — Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları** · v02 · `AWAITING_ZENODO_HANDOFF`
+41. [ ] **A10 — Rabûn Yönetim Modeli** · v10 · `AWAITING_ZENODO_HANDOFF`
+42. [ ] **Y03-MABUN-FIN-01 — Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık** · v02 · `AWAITING_ZENODO_HANDOFF`
+43. [ ] **A25 — Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması** · v04 · `AWAITING_ZENODO_HANDOFF`
+44. [ ] **A26 — Tahsisattan zamanında kullanılabilir desteğe** · v03 · `AWAITING_ZENODO_HANDOFF`
+45. [ ] **A21 — İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi** · v08 · `AWAITING_ZENODO_HANDOFF`
+46. [ ] **Y03-OPTIMALLIK-01 — Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih** · v02 · `AWAITING_ZENODO_HANDOFF`
+47. [ ] **A27 — Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk** · v03 · `AWAITING_ZENODO_HANDOFF`
+48. [ ] **Y03-EMEK-EMANET-01 — Mabûn’da emek, emanet ve temel ihtiyaç hakkı** · v02 · `AWAITING_ZENODO_HANDOFF`
+49. [ ] **Y03-KOTULUK-01 — Kötülük, faillik ve varlığın daralması** · v02 · `AWAITING_ZENODO_HANDOFF`
+50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler arası değer değerlendirmesi** · v03 · `AWAITING_ZENODO_HANDOFF`
+51. [ ] **A07 — Fıtrî düzen ve iradî etik** · v09 · `AWAITING_ZENODO_HANDOFF`
+52. [ ] **A08 — Niyet, eylem, sonuç ve sorumluluk** · v09 · `AWAITING_ZENODO_HANDOFF`
+53. [ ] **A09 — Zanistarast’ta hüküm, etik ve nihai hesap verme** · v09 · `AWAITING_ZENODO_HANDOFF`
+54. [ ] **Y03-AHLAKI-DIKKAT-01 — Ahlaki körlük ve normalleştirme** · v02 · `AWAITING_ZENODO_HANDOFF`
+55. [ ] **Y03-TASIYICI-OZERKLIK-01 — Destekleyici düzenlemeler, bağımlılık ve özerklik** · v02 · `AWAITING_ZENODO_HANDOFF`
+56. [ ] **Y03-ORNEKLIK-01 — Kurucu örneklikten kurumsal ölçütlere** · v02 · `AWAITING_ZENODO_HANDOFF`
+57. [ ] **NK-AXIO-C08 — Newroza Kawa Aksiyolojisi** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
+58. [ ] **L2-K01 — Kayıtlı uyarıdan uygulanmış düzeltmeye** · v08 · `AWAITING_ZENODO_HANDOFF`
+59. [ ] **L3-01 — Düzeltilmiş kanıttan kurumsal telafiye** · v08 · `AWAITING_ZENODO_HANDOFF`
+60. [ ] **NK-RAS-C09 — Rasterast Toplumsal Yaklaşımı** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
+61. [ ] **A20 — Zanistarast’ta ahlaki ve hukuki talepler çatıştığında** · v07 · `AWAITING_ZENODO_HANDOFF`
+62. [ ] **A18 — Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet** · v07 · `AWAITING_ZENODO_HANDOFF`
+63. [ ] **A19 — Zanistarast’ta sorumluluk sonrasında orantılılık** · v08 · `AWAITING_ZENODO_HANDOFF`
+64. [ ] **A24 — Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı** · v08-r01 · `AWAITING_ZENODO_HANDOFF`
+65. [ ] **A23 — Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı** · v07 · `AWAITING_ZENODO_HANDOFF`
+66. [ ] **A17 — İkinci estetik değerlendirme ne ekler?** · v08 · `AWAITING_ZENODO_HANDOFF`
+67. [ ] **A16 — Estetik deneyim, sanatsal üretim ve güzellik** · v07 · `AWAITING_ZENODO_HANDOFF`
+68. [ ] **ANADOLU-MILLET-01 — Anadolu Milleti: tarihsel çoğulluk, dil hakları ve kurumsal meşruiyet** · v03 · `AWAITING_ZENODO_HANDOFF`
+69. [ ] **NK-SOC-C10 — Aile ve Toplumsal Gelişim** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
+70. [ ] **NK-ECO-C11 — Ekoloji ve Uygarlık** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
+71. [ ] **NK-HEALTH-C12 — Sağlık ve İnsan Bütünlüğü** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
+72. [ ] **NK-HIST-C13 — Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
