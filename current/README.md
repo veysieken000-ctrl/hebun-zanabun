@@ -54,7 +54,9 @@ DOI: https://doi.org/10.5281/zenodo.24759830 · Veysi yê MALA SAF. Yazar ön ba
 - [Tam metin JSON](../publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json) · [JSON-LD](../publications/Y03-KOTULUK-01/v02/scholarly-article.jsonld) · [Özgün PDF](../publications/Y03-KOTULUK-01/v02/Y03-KOTULUK-01-v02-EN.pdf)
 - DOI: https://doi.org/10.5281/zenodo.24725810 · CC BY 4.0 · Veysi yê MALA SAF. Yazar ön baskısı. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
 
-**H02 v12 — Zanabûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24668652).
+**H02 v13-r01 — Zanabûn: güncel açık sürüm.** [Yayımlanmış DOI](https://doi.org/10.5281/zenodo.25213436). [English](../publications/H02/v13-r01/en.html), [Kurmancî tam çeviri t01](../publications/H02/v13-r01/ku.html), [okuma ve indirmeler](../publications/H02/v13-r01/index.html), [makinece okunabilir kayıt](../publications/H02/v13-r01/MACHINE-READABLE.json). İngilizce yayın ve Kurmancî çeviri aynı sürüme bağlıdır; çevirinin ayrı DOI’si yoktur.
+
+**H02 v12 — Zanabûn, korunan önceki sürüm** [açık preprint olarak yayımlandı](https://zenodo.org/records/24668652).
 Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24668652](https://doi.org/10.5281/zenodo.24668652) · **CC BY 4.0**.
 Yazar ön baskısı. dergi kararı bekleniyor.
 

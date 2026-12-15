@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Zanabûn Epistemology: Being, Knowing, Truth Counterparts and Responsible Knowledge",
+  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/en.html",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Veysi yê MALA SAF",
+    "identifier": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "version": "v13-r01",
+  "identifier": "10.5281/zenodo.25213436",
+  "sameAs": "https://doi.org/10.5281/zenodo.25213436"
+}

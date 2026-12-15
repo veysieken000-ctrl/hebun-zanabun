@@ -165,7 +165,9 @@ AI araçlarının gerçek kullanımı makale bazındaki açıklamalarda korunur.
 
 ## Güncel yayınlar
 
-**H02 v12 — Zanabûn** [açık preprint olarak yayımlandı](https://zenodo.org/records/24668652).
+**H02 v13-r01 — Zanabûn: güncel açık sürüm.** [Yayımlanmış DOI](https://doi.org/10.5281/zenodo.25213436). [English](publications/H02/v13-r01/en.html), [Kurmancî tam çeviri t01](publications/H02/v13-r01/ku.html), [okuma ve indirmeler](publications/H02/v13-r01/index.html), [makinece okunabilir kayıt](publications/H02/v13-r01/MACHINE-READABLE.json). İngilizce yayın ve Kurmancî çeviri aynı sürüme bağlıdır; çevirinin ayrı DOI’si yoktur.
+
+**H02 v12 — Zanabûn, korunan önceki sürüm** [açık preprint olarak yayımlandı](https://zenodo.org/records/24668652).
 Tek yazar **Veysi yê MALA SAF** · [DOI 10.5281/zenodo.24668652](https://doi.org/10.5281/zenodo.24668652) · **CC BY 4.0**.
 Yazar ön baskısı.
 

@@ -1,0 +1,7 @@
+H02 v13-r01, Zanabûn Epistemology: Being, Knowing, Truth Counterparts and Responsible Knowledge
+Author: Veysi yê MALA SAF. CC BY 4.0.
+English source-publication DOI: https://doi.org/10.5281/zenodo.25213436
+English: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/en.html
+Kurmanji translation v13-r01-ku-t01: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/ku.html
+Full-text JSON and formats: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/MACHINE-READABLE.json
+No separate translation DOI.
