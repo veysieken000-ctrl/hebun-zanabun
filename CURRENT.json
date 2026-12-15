@@ -201,12 +201,11 @@
     "docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md",
     "HEBUN-CONTEXT.json",
     "AGENTS.md",
-    "publications/H03/v13-r01/index.html",
-    "publications/H03/v13-r01/tr.html",
-    "publications/H03/v13-r01/en.html",
-    "publications/H03/v13-r01/ku.html",
-    "publications/H03/v13-r01/MACHINE-READABLE.json",
-    "publications/H03/v13-r01/PUBLICATION.json",
+    "publications/H03/v14-r01/index.html",
+    "publications/H03/v14-r01/en.html",
+    "publications/H03/v14-r01/ku.html",
+    "publications/H03/v14-r01/MACHINE-READABLE.json",
+    "publications/H03/v14-r01/PUBLICATION.json",
     "makaleler.html",
     "publication-catalog.json",
     "PUBLICATION-NAVIGATION-LOCK.json",
@@ -563,7 +562,7 @@
     },
     {
       "article_id": "H03",
-      "version": "v13-r01",
+      "version": "v14-r01",
       "title": "Rasterast in Science and Society: Verification, Truth and Responsible Correction",
       "title_tr": "Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme",
       "title_ku": "Rasterast di Zanist û Civakê de: Piştrastkirin, Rastî û Sererastkirina Berpirsiyar",
@@ -571,38 +570,113 @@
         "name": "Veysi yê MALA SAF",
         "orcid": "https://orcid.org/0009-0000-8560-6826"
       },
-      "status": "AUTHOR_APPROVED_REVISION",
-      "date": "2026-12-12",
+      "status": "AUTHOR_PREPRINT",
+      "date": "2026-12-15",
       "languages": [
         "en",
-        "tr",
         "kmr"
       ],
-      "doi": null,
-      "previous_version": {
-        "version": "v12",
-        "doi": "10.5281/zenodo.24687782",
-        "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/index.html"
-      },
-      "reading_page": "publications/H03/v13-r01/index.html",
-      "original": "publications/H03/v13-r01/en.html",
-      "turkish": "publications/H03/v13-r01/tr.html",
-      "kurmanci": "publications/H03/v13-r01/ku.html",
-      "machine_readable": "publications/H03/v13-r01/MACHINE-READABLE.json",
-      "record": "publications/H03/v13-r01/PUBLICATION.json",
-      "verification_repository": "veysieken000-ctrl/zanistarast-ai-native-model",
-      "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H03/v13-r01/index.html",
+      "doi": "10.5281/zenodo.25215323",
+      "reading_page": "publications/H03/v14-r01/index.html",
+      "original": "publications/H03/v14-r01/en.html",
+      "kurmanci": "publications/H03/v14-r01/ku.html",
+      "machine_readable": "publications/H03/v14-r01/MACHINE-READABLE.json",
+      "record": "publications/H03/v14-r01/PUBLICATION.json",
       "licence": "CC-BY-4.0",
-      "ai_assistance": "Substantive conceptual drafting and revision, source retrieval and comparison, translation, illustrative examples, executable checks and publication formatting.",
-      "founder_final_manuscript_approved": true,
-      "journal_submission_made_for_this_version": false,
       "translation": {
-        "version": "v13-r01-ku-t01",
+        "language": "kmr",
+        "scientific_version": "v14-r01",
+        "source_file_version": "v14-r01",
+        "translated_from_language": "en",
+        "source_doi": "10.5281/zenodo.25215323",
+        "separate_doi": null,
         "ai_assisted": true,
-        "author_release_approval_recorded": true,
-        "independent_linguistic_review_claimed": false,
-        "separate_doi": null
+        "independent_language_review_complete": false
       },
+      "previous_publication": {
+        "article_id": "H03",
+        "version": "v13-r01",
+        "title": "Rasterast in Science and Society: Verification, Truth and Responsible Correction",
+        "title_tr": "Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme",
+        "title_ku": "Rasterast di Zanist û Civakê de: Piştrastkirin, Rastî û Sererastkirina Berpirsiyar",
+        "author": {
+          "name": "Veysi yê MALA SAF",
+          "orcid": "https://orcid.org/0009-0000-8560-6826"
+        },
+        "status": "AUTHOR_APPROVED_REVISION",
+        "date": "2026-12-12",
+        "languages": [
+          "en",
+          "tr",
+          "kmr"
+        ],
+        "doi": null,
+        "previous_version": {
+          "version": "v12",
+          "doi": "10.5281/zenodo.24687782",
+          "url": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/H03/v12/index.html"
+        },
+        "reading_page": "publications/H03/v13-r01/index.html",
+        "original": "publications/H03/v13-r01/en.html",
+        "turkish": "publications/H03/v13-r01/tr.html",
+        "kurmanci": "publications/H03/v13-r01/ku.html",
+        "machine_readable": "publications/H03/v13-r01/MACHINE-READABLE.json",
+        "record": "publications/H03/v13-r01/PUBLICATION.json",
+        "verification_repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H03/v13-r01/index.html",
+        "licence": "CC-BY-4.0",
+        "ai_assistance": "Substantive conceptual drafting and revision, source retrieval and comparison, translation, illustrative examples, executable checks and publication formatting.",
+        "founder_final_manuscript_approved": true,
+        "journal_submission_made_for_this_version": false,
+        "translation": {
+          "version": "v13-r01-ku-t01",
+          "ai_assisted": true,
+          "author_release_approval_recorded": true,
+          "independent_linguistic_review_claimed": false,
+          "separate_doi": null
+        },
+        "concepts": {
+          "second_knower": "established truth counterpart, not a second human",
+          "science": "root; verification filter",
+          "society": "trunk; approach",
+          "foundation": [
+            "Hebûn ontology",
+            "Zanabûn epistemology"
+          ]
+        }
+      },
+      "doi_history": [
+        {
+          "version": "v12",
+          "doi": "10.5281/zenodo.24687782",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v12/index.html",
+          "preserved": true
+        },
+        {
+          "version": "v13-r01",
+          "doi": null,
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v13-r01/index.html",
+          "preserved": true
+        }
+      ],
+      "author_publication_permission_recorded": true,
+      "scientific_final_author_review_complete": false,
+      "independent_peer_review_complete": false,
+      "reproducibility_supplements": [
+        {
+          "file": "h03_models.py",
+          "bytes": 6781,
+          "sha256": "6b480d550039aa557bd996aa9696d6a493065c9b6d4aba8207778b46307adc81",
+          "url": "https://zenodo.org/records/25215323/files/h03_models.py?download=1"
+        },
+        {
+          "file": "model-results.json",
+          "bytes": 2008,
+          "sha256": "c845fc3ae38dfad78c99821cc5333d5a2917b67a2440245ac7570b6d3f10f582",
+          "url": "https://zenodo.org/records/25215323/files/model-results.json?download=1"
+        }
+      ],
+      "historical_verification_sources": "https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H03/v13-r01/index.html",
       "concepts": {
         "second_knower": "established truth counterpart, not a second human",
         "science": "root; verification filter",
@@ -856,6 +930,12 @@
   },
   "historical_publication_entrypoints": [
     "publications/H02/v12/README.md",
-    "publications/H02/v12/PUBLICATION.json"
+    "publications/H02/v12/PUBLICATION.json",
+    "publications/H03/v13-r01/index.html",
+    "publications/H03/v13-r01/tr.html",
+    "publications/H03/v13-r01/en.html",
+    "publications/H03/v13-r01/ku.html",
+    "publications/H03/v13-r01/MACHINE-READABLE.json",
+    "publications/H03/v13-r01/PUBLICATION.json"
   ]
 }

@@ -6,9 +6,16 @@ Yerleşim [kalıcı kurala](docs/YAYIN-YERLESIM-KURALI.md) ve [tek kataloğa](pu
 
 ## Rasterast, bilim ve toplum
 
+H03 v14-r01: [English](publications/H03/v14-r01/en.html), [Kurmancî tam çeviri](publications/H03/v14-r01/ku.html), [okuma ve indirmeler](publications/H03/v14-r01/index.html), [makine okuması](publications/H03/v14-r01/MACHINE-READABLE.json). [Yayımlanmış sürüm DOI’si](https://doi.org/10.5281/zenodo.25215323).
+Bilimde doğrulama filtresi, toplumda yaklaşım; temel Hebûn ontolojisi ile Zanabûn epistemolojisidir. Kurmancî çeviri aynı kaynak DOI’sini kullanır.
+
+<details><summary>Korunan önceki H03 v13-r01 kaydı</summary>
+
 H03 v13-r01: [Türkçe tam metin](publications/H03/v13-r01/tr.html), [English](publications/H03/v13-r01/en.html), [Kurmancî](publications/H03/v13-r01/ku.html).
 Bilimde kök/doğrulama filtresi, toplumda gövde/yaklaşım; temel Hebûn ontolojisi ile Zanabûn epistemolojisidir. İkinci bilen kesinleşmiş doğruluk karşılığıdır.
 [Doğrulama kaynakları](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/verification/H03/v13-r01/index.html) yalnız AI-native model deposundadır. Yeni sürüm yazar tarafından onaylandı; v12 DOI’si önceki metni tanımlar.
+
+</details>
 
 > Güncel kavram kaynağı: [Zanabûn’da ikinci bilen ve Rasterast’ın bilim–toplum ilişkisi](docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md) · [Makine kaydı](ZANABUN-CONTEXT.json).
 
@@ -145,7 +152,7 @@ Author preprint; kabul veya bağımsız dış hakemlik sonucu değildir. AI dest
 Öz merkezli Hebûn, Zanabûn ve insan dünyası haritaları. [English](publications/ANA-SENTEZ-01/v07-r01/en.html), [Türkçe](publications/ANA-SENTEZ-01/v07-r01/tr.html), [tam Kurmancî çeviri](publications/ANA-SENTEZ-01/v07-r01/ku.html), [PDF](publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.pdf). Özgün DOI: [10.5281/zenodo.25201252](https://doi.org/10.5281/zenodo.25201252). [Tam metin ve makine okuması](publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json). CC BY 4.0.
 
 
-**H03 v12 — Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24687782).
+**H03 v12 — korunan önceki yayın · Rasterast: Source, Evidence, Criticism and Versioned Revision in the Zanistarast Synthesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24687782).
 
 - [Özgün İngilizce tam metin](publications/H03/v12/en.html) · [Markdown](publications/H03/v12/H03-Rasterast-v12.md)
 - [Kurmancî tam çeviri v12-ku-t01](publications/H03/v12/ku.html) · [Markdown](publications/H03/v12/H03-Rasterast-v12-ku.md)

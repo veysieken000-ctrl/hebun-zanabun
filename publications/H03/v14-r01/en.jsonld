@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Rasterast in Science and Society: Verification, Truth and Responsible Correction",
+  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/en.html",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Veysi yê MALA SAF",
+    "identifier": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "version": "v14-r01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "identifier": "10.5281/zenodo.25215323",
+  "sameAs": "https://doi.org/10.5281/zenodo.25215323",
+  "datePublished": "2026-12-15"
+}

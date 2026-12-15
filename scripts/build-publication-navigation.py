@@ -114,7 +114,10 @@ def render(root):
         if r['key']=='H02':
             body+=f'<p class="catalog-note">İkinci bilenin güncel tanımı ve bilim–toplum ilişkisi: {anchor(p+"docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md","Zanabûn kavram açıklaması")}.</p>'
         if r['key']=='H03':
-            body+=f'<p>Doğrulama kaynakları: {anchor(AI+"verification/H03/v13-r01/index.html","Kaynaklar, örnekler ve doğrulama dosyaları")}. Bu dosyalar AI-native model deposunda tutulur.</p>'
+            if r.get('reproducibility_url'):
+                body+=f'<p>İngilizce ön baskı DOI’si: {anchor("https://doi.org/"+r["doi"],r["doi"])}.</p><p>{anchor(r["reproducibility_url"],"Bu sürümün yayımlanmış model kodu ve hesap sonuçları")}. {anchor(AI+"verification/H03/v13-r01/index.html","Önceki v13-r01 doğrulama kaynakları")}.</p>'
+            else:
+                body+=f'<p>Doğrulama kaynakları: {anchor(AI+"verification/H03/v13-r01/index.html","Kaynaklar, örnekler ve doğrulama dosyaları")}. Bu dosyalar AI-native model deposunda tutulur.</p>'
         body+='</article><section class="catalog-section"><h2>İlgili konular</h2>'+topic_links([r['primary_topic']]+r['related_topics'],p)
         linked=[byid[k] for k in r['related_articles'] if k in byid and k!=r['key']]
         if linked:body+='<h3 class="catalog-related">Bağlantılı çalışmalar</h3><ul class="catalog-reading-links">'+''.join('<li>'+anchor(p+x['route'],x['title'])+'</li>' for x in linked)+'</ul>'
@@ -132,7 +135,8 @@ def render(root):
         if key=='hebun':body+=f'<section class="catalog-section"><h2>Hebûn ana makalesi</h2><div class="catalog-actions">{reading_links(byid["H01"],p)}</div><p>{anchor(p+"docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md","Önceki kavram açıklaması · 12 Aralık 2026")}</p></section>'
         if key=='zanabun':body+=f'<section class="catalog-section"><h2>Zanabûn ana makalesi</h2><div class="catalog-actions">{reading_links(byid["H02"],p)}</div><p>{anchor(p+"docs/ZANABUN_IKINCI_BILEN_VE_RASTERAST_2026-12-12.md","İkinci bilen ve bilim–toplum ilişkisi · güncel açıklama")}</p></section>'
         if key in ('rasterast','rasterast-bilim'):
-            body+=f'<section class="catalog-section"><h2>Rasterast ana makalesi · H03</h2><div class="catalog-actions">{reading_links(byid["H03"],p)}</div><p>{anchor(AI+"verification/H03/v13-r01/index.html","Tıklanabilir doğrulama kaynakları")}</p></section>'
+            source_url=byid['H03'].get('reproducibility_url',AI+'verification/H03/v13-r01/index.html')
+            body+=f'<section class="catalog-section"><h2>Rasterast ana makalesi · H03</h2><div class="catalog-actions">{reading_links(byid["H03"],p)}</div><p>{anchor(source_url,"Model kodu ve hesap sonuçları")}</p></section>'
         for phase in ('ZS','NK'):
             subset=[r for r in main if r['phase']==phase]
             if subset:body+=f'<section class="catalog-section"><h2>{phase_label[phase]} · {len(subset)}</h2>'+cards(subset,p)+'</section>'

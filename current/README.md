@@ -1,3 +1,9 @@
+## Güncel H03 · v14-r01
+
+[English](../publications/H03/v14-r01/en.html) · [Kurmancî](../publications/H03/v14-r01/ku.html) · [Okuma ve indirme](../publications/H03/v14-r01/index.html) · [Makine okuması](../publications/H03/v14-r01/MACHINE-READABLE.json) · [Sürüm DOI’si](https://doi.org/10.5281/zenodo.25215323).
+
+[Önceki v13-r01](../publications/H03/v13-r01/index.html) ve [v12 yayını](../publications/H03/v12/index.html) korunur.
+
 ## Güncel Hebûn ontolojisi · 12 Aralık 2026
 
 [Güncel kavramlar ve iki yönlü araştırma yöntemi](../docs/HEBUN_ONTOLOJI_GUNCEL_2026-12-12.md) · [Makine kaydı](../HEBUN-CONTEXT.json). Öz’ün zamansızlığı ve değişmezliği; Öz–Tek–Yek–Varlıksı ayrımı; insanın ölçü oluşu; Zelal–Delal; fıtrî ve iradî ahlak bu ortak kayıttan okunur. İlgili eski özetler bu kapsamda güncel tanım sayılmaz. Yayımlanmış metinler kendi sürümleriyle korunur.
