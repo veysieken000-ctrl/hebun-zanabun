@@ -190,7 +190,18 @@
         "collection": "ordered_items",
         "queue_position": 4
       },
-      "handoff_state": "HANDOFF_PENDING"
+      "handoff_state": "ENQUEUED",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "bd3da8bee6977daa85e1f0ac9f6490ce84022f7d",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/bd3da8bee6977daa85e1f0ac9f6490ce84022f7d",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_position": 4,
+        "queue_key": "H03@v14-r01",
+        "target_readback_exact": true,
+        "target_checked": false
+      }
     },
     {
       "queue_position": 5,
@@ -927,7 +938,7 @@
           }
         }
       ],
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v14-r01",
       "article_route": "makaleler/H03.html",
       "current_reading_route": "publications/H03/v14-r01/index.html",
@@ -944,7 +955,18 @@
       },
       "current_release_state": "CURRENT_VERSION_LIVE",
       "completed_claim_id": "HB-H03-v14-r01-2026-12-15",
-      "matching_kurmanji_full_text_ready": true
+      "matching_kurmanji_full_text_ready": true,
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "bd3da8bee6977daa85e1f0ac9f6490ce84022f7d",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/bd3da8bee6977daa85e1f0ac9f6490ce84022f7d",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_position": 4,
+        "queue_key": "H03@v14-r01",
+        "target_readback_exact": true,
+        "target_checked": false
+      }
     },
     {
       "queue_position": 5,
@@ -3823,11 +3845,11 @@
     "latest_handoff": {
       "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
       "branch": "main",
-      "commit": "a0cbefa250023681bbfeb8a26eee8113a8c32b16",
-      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/a0cbefa250023681bbfeb8a26eee8113a8c32b16",
+      "commit": "bd3da8bee6977daa85e1f0ac9f6490ce84022f7d",
+      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/bd3da8bee6977daa85e1f0ac9f6490ce84022f7d",
       "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
-      "queue_position": 3,
-      "queue_key": "H02@v13-r01",
+      "queue_position": 4,
+      "queue_key": "H03@v14-r01",
       "target_readback_exact": true,
       "target_checked": false
     }
