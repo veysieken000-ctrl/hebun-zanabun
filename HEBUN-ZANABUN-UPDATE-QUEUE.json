@@ -18,7 +18,7 @@
       "current_showcase_version": "v12",
       "target_version": "v13-r01",
       "checked": false,
-      "status": "PENDING_MATCHING_KURMANJI_HANDOFF",
+      "status": "TRANSLATION_IN_PROGRESS",
       "zenodo_doi": "10.5281/zenodo.25213436",
       "zenodo_url": "https://zenodo.org/records/25213436",
       "existing_article_route": "makaleler/H02.html",
@@ -61,7 +61,14 @@
       "missing": [
         "Matching complete Kurmanji text for H02 v13-r01."
       ],
-      "claim": null
+      "claim": {
+        "id": "HB-H02-v13-r01-ku-t01-2026-12-15",
+        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+        "article_id": "H02",
+        "scientific_version": "v13-r01",
+        "state": "IN_PROGRESS",
+        "work": "Authorized matching Kurmanji translation and showcase publication"
+      }
     },
     {
       "queue_key": "H03@v14-r01",
@@ -595,8 +602,15 @@
       "scientific_version": "v13-r01",
       "queue_key": "H02@v13-r01",
       "checked": false,
-      "status": "PENDING_MATCHING_KURMANJI_HANDOFF",
-      "claim": null,
+      "status": "TRANSLATION_IN_PROGRESS",
+      "claim": {
+        "id": "HB-H02-v13-r01-ku-t01-2026-12-15",
+        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+        "article_id": "H02",
+        "scientific_version": "v13-r01",
+        "state": "IN_PROGRESS",
+        "work": "Authorized matching Kurmanji translation and showcase publication"
+      },
       "completion_evidence": null,
       "history": [],
       "handoff_state": "AWAITING_COMPLETION",
