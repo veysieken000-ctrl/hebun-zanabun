@@ -71,7 +71,11 @@ Niyet, Kirin, Encam û Berpirsiyarî
 
 [Original DOI](https://doi.org/10.5281/zenodo.24938921) · [English](publications/A07/v09/en.html) · [Kurmancî](publications/A07/v09/ku.html) · [All files](publications/A07/v09/index.html) · [Complete machine-readable texts](publications/A07/v09/MACHINE-READABLE.json). CC BY 4.0 Author preprint. Complete AI-assisted Kurmancî v09-ku-t01 and Source Cj translation; final human translation acceptance not recorded; no translation DOI or Zenodo translation. Three tables, five equations and references retained. Medium distribution excluded by the author.
 
-## A03 v13 — Centre–Periphery Relations and Inference across Domains
+## A03 v14-r01 — Centre–Periphery Relations and Inference across Domains · [Yayımlanmış sürüm DOI’si](https://doi.org/10.5281/zenodo.25233519).
+
+[English](publications/A03/v14-r01/en.html) · [Kurmancî tam çeviri](publications/A03/v14-r01/ku.html) · [Okuma ve indirme](publications/A03/v14-r01/index.html) · [Makine okuması](publications/A03/v14-r01/MACHINE-READABLE.json). İngilizce yayın ve Kurmancî çeviri aynı sürüme bağlıdır; çeviri aynı kaynak DOI’sini kullanır.
+
+## A03 v13 — korunan önceki yayın · Centre–Periphery Relations and Inference across Domains
 
 [Original DOI](https://doi.org/10.5281/zenodo.24929940) · [English](publications/A03/v13/en.html) · [Kurmancî](publications/A03/v13/ku.html) · [All files](publications/A03/v13/index.html) · [Complete machine-readable texts](publications/A03/v13/MACHINE-READABLE.json). CC BY 4.0 Author preprint. Complete AI-assisted Kurmancî v13-ku-t01; final human translation acceptance not recorded; no separate DOI or Zenodo translation. Five tables, 118 mathematical expressions, the graph and bibliography are retained.
 

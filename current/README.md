@@ -1,3 +1,9 @@
+## Güncel A03 · v14-r01
+
+[English](../publications/A03/v14-r01/en.html) · [Kurmancî](../publications/A03/v14-r01/ku.html) · [Okuma ve indirme](../publications/A03/v14-r01/index.html) · [Makine okuması](../publications/A03/v14-r01/MACHINE-READABLE.json) · [Sürüm DOI’si](https://doi.org/10.5281/zenodo.25233519).
+
+[Önceki v13 yayını ve DOI geçmişi](../publications/A03/v13/index.html) korunur.
+
 ## Güncel H04 · v15-r01
 
 [English](../publications/H04/v15-r01/en.html) · [Kurmancî](../publications/H04/v15-r01/ku.html) · [Okuma ve indirme](../publications/H04/v15-r01/index.html) · [Makine okuması](../publications/H04/v15-r01/MACHINE-READABLE.json) · [Sürüm DOI’si](https://doi.org/10.5281/zenodo.25229369).

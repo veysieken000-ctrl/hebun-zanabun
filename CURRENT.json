@@ -140,11 +140,11 @@
     "publications/Y03-SEVGI-01/v02/fulltext-ku.json",
     "publications/Y03-SEVGI-01/v02/ku.jsonld",
     "publications/Y03-SEVGI-01/v02/TRANSLATION.json",
-    "publications/A03/v13/README.md",
-    "publications/A03/v13/PUBLICATION.json",
-    "publications/A03/v13/MACHINE-READABLE.json",
-    "publications/A03/v13/en.html",
-    "publications/A03/v13/ku.html",
+    "publications/A03/v14-r01/README.md",
+    "publications/A03/v14-r01/PUBLICATION.json",
+    "publications/A03/v14-r01/MACHINE-READABLE.json",
+    "publications/A03/v14-r01/en.html",
+    "publications/A03/v14-r01/ku.html",
     "publications/A07/v09/README.md",
     "publications/A07/v09/index.html",
     "publications/A07/v09/PUBLICATION.json",
@@ -222,7 +222,8 @@
     "publications/H04/v15-r01/en.html",
     "publications/H04/v15-r01/ku.html",
     "publications/H04/v15-r01/MACHINE-READABLE.json",
-    "publications/H04/v15-r01/PUBLICATION.json"
+    "publications/H04/v15-r01/PUBLICATION.json",
+    "publications/A03/v14-r01/index.html"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -504,18 +505,83 @@
     },
     {
       "article_id": "A03",
-      "version": "v13",
+      "version": "v14-r01",
       "title": "Centre–Periphery Relations and Inference across Domains",
-      "doi": "10.5281/zenodo.24929940",
+      "title_tr": "Merkez–Çevre İlişkileri ve Alanlar Arası Çıkarım",
+      "title_ku": "Têkiliyên Navend–Derûdorê û Encamderxistin di Navbera Qadan de",
+      "author": {
+        "name": "Veysi yê MALA SAF",
+        "orcid": "https://orcid.org/0009-0000-8560-6826"
+      },
       "status": "AUTHOR_PREPRINT",
-      "record": "publications/A03/v13/PUBLICATION.json",
-      "reading_page": "publications/A03/v13/index.html",
+      "date": "2026-12-15",
       "languages": [
         "en",
         "kmr"
       ],
-      "kurmanci_translation": "v13-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
-      "machine_readable": "publications/A03/v13/MACHINE-READABLE.json"
+      "doi": "10.5281/zenodo.25233519",
+      "reading_page": "publications/A03/v14-r01/index.html",
+      "original": "publications/A03/v14-r01/en.html",
+      "kurmanci": "publications/A03/v14-r01/ku.html",
+      "machine_readable": "publications/A03/v14-r01/MACHINE-READABLE.json",
+      "record": "publications/A03/v14-r01/PUBLICATION.json",
+      "licence": "CC-BY-4.0",
+      "translation": {
+        "language": "kmr",
+        "scientific_version": "v14-r01",
+        "source_file_version": "v14-r01",
+        "translated_from_language": "en",
+        "source_doi": "10.5281/zenodo.25233519",
+        "separate_doi": null,
+        "ai_assisted": true,
+        "independent_language_review_complete": false
+      },
+      "previous_publication": {
+        "article_id": "A03",
+        "version": "v13",
+        "title": "Centre–Periphery Relations and Inference across Domains",
+        "doi": "10.5281/zenodo.24929940",
+        "status": "AUTHOR_PREPRINT",
+        "record": "publications/A03/v13/PUBLICATION.json",
+        "reading_page": "publications/A03/v13/index.html",
+        "languages": [
+          "en",
+          "kmr"
+        ],
+        "kurmanci_translation": "v13-ku-t01; AI-assisted; final human translation acceptance not recorded; no separate DOI",
+        "machine_readable": "publications/A03/v13/MACHINE-READABLE.json"
+      },
+      "doi_history": [
+        {
+          "version": "v13",
+          "doi": "10.5281/zenodo.24929940",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v13/index.html",
+          "preserved": true
+        }
+      ],
+      "author_publication_permission_recorded": true,
+      "scientific_final_author_review_complete": false,
+      "independent_peer_review_complete": false,
+      "reproducibility_supplements": [
+        {
+          "file": "Figure_1.png",
+          "bytes": 54965,
+          "sha256": "34f540c67f2d69b0e6f166c573e765009c5c785bd8115ce34386a4dc99fe1856",
+          "url": "https://zenodo.org/records/25233519/files/Figure_1.png?download=1"
+        },
+        {
+          "file": "a03_models.py",
+          "bytes": 14373,
+          "sha256": "bafbea33f22f6e50371234d6900bfa1a93b5200c10c8f77b05dadf37324a1ddb",
+          "url": "https://zenodo.org/records/25233519/files/a03_models.py?download=1"
+        },
+        {
+          "file": "model-results.json",
+          "bytes": 7012,
+          "sha256": "c2c2fe5eca53ac78c8d8622f6bd58fb6e2989ecbec3b642b5a367956fa02e3d9",
+          "url": "https://zenodo.org/records/25233519/files/model-results.json?download=1"
+        }
+      ]
     },
     {
       "article_id": "A07",
@@ -1000,6 +1066,11 @@
     "publications/H03/v13-r01/en.html",
     "publications/H03/v13-r01/ku.html",
     "publications/H03/v13-r01/MACHINE-READABLE.json",
-    "publications/H03/v13-r01/PUBLICATION.json"
+    "publications/H03/v13-r01/PUBLICATION.json",
+    "publications/A03/v13/README.md",
+    "publications/A03/v13/PUBLICATION.json",
+    "publications/A03/v13/MACHINE-READABLE.json",
+    "publications/A03/v13/en.html",
+    "publications/A03/v13/ku.html"
   ]
 }
