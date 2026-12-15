@@ -114,7 +114,11 @@ Niyet, Kirin, Encam û Berpirsiyarî
 
 DOI: https://doi.org/10.5281/zenodo.24759830 · Veysi yê MALA SAF. Yazar ön baskısı. AI desteği açıklanmıştır. Kurmancî çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
 
-**H04 v14 — Six-plus-Tek: From Possibility to Responsibility** [açık preprint](https://zenodo.org/records/24740320), CC BY 4.0.
+**H04 v15-r01 — Six-plus-Tek: From Possibility to Responsibility** · [Yayımlanmış sürüm DOI’si](https://doi.org/10.5281/zenodo.25229369).
+
+[English](publications/H04/v15-r01/en.html) · [Kurmancî tam çeviri](publications/H04/v15-r01/ku.html) · [Okuma ve indirme](publications/H04/v15-r01/index.html) · [Makine okuması](publications/H04/v15-r01/MACHINE-READABLE.json). İngilizce yayın ve Kurmancî çeviri aynı sürüme bağlıdır; çeviri aynı kaynak DOI’sini kullanır.
+
+**H04 v14 — korunan önceki yayın · Six-plus-Tek: From Possibility to Responsibility** [açık preprint](https://zenodo.org/records/24740320), CC BY 4.0.
 
 - [İngilizce tam metin](publications/H04/v14/en.html) · [Kurmancî tam çeviri v14-ku-t01](publications/H04/v14/ku.html)
 - [Özgün Türkçe Cj](publications/H04/v14/source-cj-tr.html) · [Cj Kurmancî çevirisi](publications/H04/v14/source-cj-ku.html)

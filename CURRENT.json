@@ -217,7 +217,12 @@
     "publications/ZS-CHEM-C03/v01-r02/MACHINE-READABLE.json",
     "RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
     "research/physics-chemistry-biology/index.html",
-    "research/EVREN-GENISLEME-01/v01-outline-r01/index.html"
+    "research/EVREN-GENISLEME-01/v01-outline-r01/index.html",
+    "publications/H04/v15-r01/index.html",
+    "publications/H04/v15-r01/en.html",
+    "publications/H04/v15-r01/ku.html",
+    "publications/H04/v15-r01/MACHINE-READABLE.json",
+    "publications/H04/v15-r01/PUBLICATION.json"
   ],
   "legacy_snapshot": "archive/2026-11-28/snapshot",
   "legacy_index": "archive/2026-11-28/INDEX.json",
@@ -298,19 +303,78 @@
     },
     {
       "article_id": "H04",
-      "version": "v14",
+      "version": "v15-r01",
       "title": "Six-plus-Tek: From Possibility to Responsibility",
-      "doi": "10.5281/zenodo.24740320",
+      "title_tr": "6+Tek: İmkândan Sorumluluğa",
+      "title_ku": "Şeş-plus-Tek: Ji Îmkanê ber bi Berpirsiyariyê",
+      "author": {
+        "name": "Veysi yê MALA SAF",
+        "orcid": "https://orcid.org/0009-0000-8560-6826"
+      },
       "status": "AUTHOR_PREPRINT",
-      "record": "publications/H04/v14/PUBLICATION.json",
-      "reading_page": "publications/H04/v14/index.html",
+      "date": "2026-12-15",
       "languages": [
         "en",
         "kmr"
       ],
-      "original_supplement_language": "tr",
-      "kurmanci_translation": "v14-ku-t01; AI-assisted; human final acceptance not recorded",
-      "machine_readable": "publications/H04/v14/MACHINE-READABLE.json"
+      "doi": "10.5281/zenodo.25229369",
+      "reading_page": "publications/H04/v15-r01/index.html",
+      "original": "publications/H04/v15-r01/en.html",
+      "kurmanci": "publications/H04/v15-r01/ku.html",
+      "machine_readable": "publications/H04/v15-r01/MACHINE-READABLE.json",
+      "record": "publications/H04/v15-r01/PUBLICATION.json",
+      "licence": "CC-BY-4.0",
+      "translation": {
+        "language": "kmr",
+        "scientific_version": "v15-r01",
+        "source_file_version": "v15-r01",
+        "translated_from_language": "en",
+        "source_doi": "10.5281/zenodo.25229369",
+        "separate_doi": null,
+        "ai_assisted": true,
+        "independent_language_review_complete": false
+      },
+      "previous_publication": {
+        "article_id": "H04",
+        "version": "v14",
+        "title": "Six-plus-Tek: From Possibility to Responsibility",
+        "doi": "10.5281/zenodo.24740320",
+        "status": "AUTHOR_PREPRINT",
+        "record": "publications/H04/v14/PUBLICATION.json",
+        "reading_page": "publications/H04/v14/index.html",
+        "languages": [
+          "en",
+          "kmr"
+        ],
+        "original_supplement_language": "tr",
+        "kurmanci_translation": "v14-ku-t01; AI-assisted; human final acceptance not recorded",
+        "machine_readable": "publications/H04/v14/MACHINE-READABLE.json"
+      },
+      "doi_history": [
+        {
+          "version": "v14",
+          "doi": "10.5281/zenodo.24740320",
+          "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H04/v14/index.html",
+          "preserved": true
+        }
+      ],
+      "author_publication_permission_recorded": true,
+      "scientific_final_author_review_complete": false,
+      "independent_peer_review_complete": false,
+      "reproducibility_supplements": [
+        {
+          "file": "h04_models.py",
+          "bytes": 5628,
+          "sha256": "d284e92088267113465f359033c125e67dca04af57cbbf6e99a71704c0c42171",
+          "url": "https://zenodo.org/records/25229369/files/h04_models.py?download=1"
+        },
+        {
+          "file": "model-results.json",
+          "bytes": 2743,
+          "sha256": "2b70e11027dd50faf01001bc5ccb948a704b7967b7b386dee19bbae09c0eb0c4",
+          "url": "https://zenodo.org/records/25229369/files/model-results.json?download=1"
+        }
+      ]
     },
     {
       "article_id": "L2-K03",

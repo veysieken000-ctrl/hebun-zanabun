@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Six-plus-Tek: From Possibility to Responsibility",
+  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H04/v15-r01/en.html",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Veysi yê MALA SAF",
+    "identifier": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "version": "v15-r01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "identifier": "10.5281/zenodo.25229369",
+  "sameAs": "https://doi.org/10.5281/zenodo.25229369",
+  "datePublished": "2026-12-15"
+}
