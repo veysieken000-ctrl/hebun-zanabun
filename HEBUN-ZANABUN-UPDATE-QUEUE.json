@@ -18,7 +18,7 @@
       "current_showcase_version": "v13-r01",
       "target_version": "v14-r01",
       "checked": false,
-      "status": "PENDING_SHOWCASE_UPDATE",
+      "status": "SHOWCASE_UPDATE_IN_PROGRESS",
       "zenodo_doi": "10.5281/zenodo.25215323",
       "zenodo_url": "https://zenodo.org/records/25215323",
       "existing_article_route": "makaleler/H03.html",
@@ -88,7 +88,15 @@
       "matching_kurmanji_full_text_ready": true,
       "handoff_note": "Matching complete English/Kurmanji source files are recorded in the separate Corpus handoff. Refresh that handoff and file checksums before updating this existing article.",
       "independent_language_review_complete": false,
-      "claim": null
+      "claim": {
+        "id": "HB-H03-v14-r01-2026-12-15",
+        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+        "article_id": "H03",
+        "scientific_version": "v14-r01",
+        "state": "IN_PROGRESS",
+        "source_commit": "7001a9a2e096fdf8481542c39869f55b7b0e6cbd",
+        "work": "Publish verified pinned English and Kurmanji files and hand off to the research-site queue"
+      }
     }
   ],
   "completed_items": [
@@ -787,8 +795,16 @@
       "scientific_version": "v14-r01",
       "queue_key": "H03@v14-r01",
       "checked": false,
-      "status": "PENDING_SHOWCASE_UPDATE",
-      "claim": null,
+      "status": "SHOWCASE_UPDATE_IN_PROGRESS",
+      "claim": {
+        "id": "HB-H03-v14-r01-2026-12-15",
+        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+        "article_id": "H03",
+        "scientific_version": "v14-r01",
+        "state": "IN_PROGRESS",
+        "source_commit": "7001a9a2e096fdf8481542c39869f55b7b0e6cbd",
+        "work": "Publish verified pinned English and Kurmanji files and hand off to the research-site queue"
+      },
       "completion_evidence": null,
       "history": [],
       "handoff_state": "AWAITING_COMPLETION",
