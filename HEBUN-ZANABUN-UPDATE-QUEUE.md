@@ -1,12 +1,12 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-15 · Europe/Istanbul. Tamamlanan: **17/72**.
+Güncelleme: 2026-12-15 · Europe/Istanbul. Tamamlanan: **18/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** H04@v15-r01.
+**Sıradaki açık kayıt:** A03@v13.
 
 H04’ün yeni İngilizce sürümü Zenodo’da yayımlandı; aynı v15-r01’in tam EN/Kurmancî devri hazırdır. Bu görev kaydı mevcut vitrin metnini güncellemez; ilgili sohbet başlama komutuyla 6. sırayı ele alır.
 
@@ -19,7 +19,7 @@ Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyası
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
 4. [x] **H03 — Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25215323) · `LIVE_PUBLICATION_VERIFIED`
 5. [x] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v01-r04 · [DOI](https://doi.org/10.5281/zenodo.25134445) · `LIVE_PUBLICATION_VERIFIED`
-6. [ ] **H04 — 6+Tek: imkândan sorumluluğa** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25229369) · `SHOWCASE_UPDATE_IN_PROGRESS`
+6. [x] **H04 — 6+Tek: İmkândan Sorumluluğa** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25229369) · `LIVE_PUBLICATION_VERIFIED`
 7. [ ] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v13 · `AWAITING_ZENODO_HANDOFF`
 8. [ ] **Y03-GECIS-01 — Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları** · v02 · `AWAITING_ZENODO_HANDOFF`
 9. [ ] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v08 · `AWAITING_ZENODO_HANDOFF`
