@@ -8,8 +8,90 @@
     "en",
     "kmr"
   ],
-  "next_item": "H04@v14",
-  "pending_items": [],
+  "next_item": "H04@v15-r01",
+  "pending_items": [
+    {
+      "queue_key": "H04@v15-r01",
+      "queue_position": 6,
+      "execution_order": 6,
+      "article_id": "H04",
+      "target_version": "v15-r01",
+      "scientific_version": "v15-r01",
+      "title": "Six-plus-Tek: From Possibility to Responsibility",
+      "current_showcase_version": "v14",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25229369",
+      "zenodo_url": "https://zenodo.org/records/25229369",
+      "existing_article_route": "makaleler/H04.html",
+      "current_reading_route": "publications/H04/v14/index.html",
+      "english_publication_files": [
+        {
+          "file": "H04-EN-v15-r01.docx",
+          "bytes": 52847,
+          "sha256": "6a421796f83b36c7cbdd8f24e1a04eebba9ecac2c3c34b43c88089359f101e18",
+          "md5": "f9a2b53bfb02a0d77b656403d3af3ee6",
+          "url": "https://zenodo.org/records/25229369/files/H04-EN-v15-r01.docx?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        },
+        {
+          "file": "H04-EN-v15-r01.fulltext.json",
+          "bytes": 67631,
+          "sha256": "f777bf000929d2bcc1021a0c6f3bdb59552e7e509dc8bade362c5b7abdaac285",
+          "md5": "430b5bbd07c7f23e2f6e8f76aeb16347",
+          "url": "https://zenodo.org/records/25229369/files/H04-EN-v15-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        },
+        {
+          "file": "H04-EN-v15-r01.html",
+          "bytes": 94816,
+          "sha256": "53f20fd216707054579444ff60d721033481a4f8d579e2ca7210460771ec6391",
+          "md5": "11a68f8fd280dd5fa359defc6cd23b20",
+          "url": "https://zenodo.org/records/25229369/files/H04-EN-v15-r01.html?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        },
+        {
+          "file": "H04-EN-v15-r01.pdf",
+          "bytes": 302825,
+          "sha256": "b4dc36ec733c8184d7d90cf69114cc639c9054440f72552c40ddd9329464c44b",
+          "md5": "0e89e7f60feae3dae7f51f46dfbbb30d",
+          "url": "https://zenodo.org/records/25229369/files/H04-EN-v15-r01.pdf?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        }
+      ],
+      "reproducibility_supplements": [
+        {
+          "file": "h04_models.py",
+          "bytes": 5628,
+          "sha256": "d284e92088267113465f359033c125e67dca04af57cbbf6e99a71704c0c42171",
+          "md5": "d72fc28c5ed3a75e03ac188443291006",
+          "url": "https://zenodo.org/records/25229369/files/h04_models.py?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        },
+        {
+          "file": "model-results.json",
+          "bytes": 2743,
+          "sha256": "2b70e11027dd50faf01001bc5ccb948a704b7967b7b386dee19bbae09c0eb0c4",
+          "md5": "04920a57966291f7ed37e015dd2c24c7",
+          "url": "https://zenodo.org/records/25229369/files/model-results.json?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        }
+      ],
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "matching_kurmanji_full_text_ready": true,
+      "handoff_note": "Matching complete English/Kurmanji v15-r01 handoff and source checksums are recorded under H04@v15-r01 in Corpus. Use the same English presentation and exact matching Kurmanji scientific body. Update the existing H04 entry only when this role is started; preserve earlier versions.",
+      "claim": null
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 1,
@@ -376,7 +458,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 0,
+    "pending": 1,
     "completed": 17,
     "total": 72,
     "ZS": 36,
@@ -1100,23 +1182,44 @@
       "legacy_number": 9,
       "phase": "ZS",
       "title": "6+Tek: imkândan sorumluluğa",
-      "scientific_version": "v14",
-      "queue_key": "H04@v14",
+      "scientific_version": "v15-r01",
+      "queue_key": "H04@v15-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "scientific_version": "v14",
+          "queue_key": "H04@v14",
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "checked": false,
+          "completion_evidence": null,
+          "current_public_version": "v14",
+          "published_version_doi": null
+        }
+      ],
+      "handoff_state": "READY",
       "current_public_version": "v14",
       "article_route": "makaleler/H04.html",
       "current_reading_route": "publications/H04/v14/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25229369",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "upstream_completion_evidence": {
+        "stage": "zenodo",
+        "record_url": "https://zenodo.org/records/25229369",
+        "version_doi": "10.5281/zenodo.25229369",
+        "all_six_downloaded_files_verified": true
+      },
+      "handoff_detail": {
+        "collection": "pending_items",
+        "queue_key": "H04@v15-r01"
+      },
+      "missing_inputs": []
     },
     {
       "queue_position": 7,
@@ -3824,8 +3927,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "H04@v14",
-  "next_ready_queue_key": null,
+  "next_queue_key": "H04@v15-r01",
+  "next_ready_queue_key": "H04@v15-r01",
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
