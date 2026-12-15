@@ -20,7 +20,7 @@
       "title": "Six-plus-Tek: From Possibility to Responsibility",
       "current_showcase_version": "v14",
       "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "status": "SHOWCASE_UPDATE_IN_PROGRESS",
       "zenodo_doi": "10.5281/zenodo.25229369",
       "zenodo_url": "https://zenodo.org/records/25229369",
       "existing_article_route": "makaleler/H04.html",
@@ -89,7 +89,15 @@
       ],
       "matching_kurmanji_full_text_ready": true,
       "handoff_note": "Matching complete English/Kurmanji v15-r01 handoff and source checksums are recorded under H04@v15-r01 in Corpus. Use the same English presentation and exact matching Kurmanji scientific body. Update the existing H04 entry only when this role is started; preserve earlier versions.",
-      "claim": null
+      "claim": {
+        "id": "HB-H04-v15-r01-2026-12-15",
+        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+        "article_id": "H04",
+        "scientific_version": "v15-r01",
+        "state": "IN_PROGRESS",
+        "source_commit": "94f2bb5af6a5312765a3759b51939c85a15da9b1",
+        "work": "Publish the verified pinned English and Kurmanji files and hand off to the research-site queue"
+      }
     }
   ],
   "completed_items": [
@@ -1185,8 +1193,16 @@
       "scientific_version": "v15-r01",
       "queue_key": "H04@v15-r01",
       "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
-      "claim": null,
+      "status": "SHOWCASE_UPDATE_IN_PROGRESS",
+      "claim": {
+        "id": "HB-H04-v15-r01-2026-12-15",
+        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+        "article_id": "H04",
+        "scientific_version": "v15-r01",
+        "state": "IN_PROGRESS",
+        "source_commit": "94f2bb5af6a5312765a3759b51939c85a15da9b1",
+        "work": "Publish the verified pinned English and Kurmanji files and hand off to the research-site queue"
+      },
       "completion_evidence": null,
       "history": [
         {
