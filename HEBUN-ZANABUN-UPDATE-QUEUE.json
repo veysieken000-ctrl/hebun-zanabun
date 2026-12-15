@@ -21,7 +21,7 @@
       "title": "Centre–Periphery Relations and Inference across Domains",
       "current_showcase_version": "v13",
       "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "status": "SHOWCASE_UPDATE_IN_PROGRESS",
       "zenodo_doi": "10.5281/zenodo.25233519",
       "zenodo_url": "https://zenodo.org/records/25233519",
       "concept_doi": "10.5281/zenodo.24929939",
@@ -148,7 +148,13 @@
         }
       ],
       "handoff_note": "Matching complete English/Kurmanji v14-r01 handoff and source checksums are recorded under A03@v14-r01 in Corpus. Use the verified English Zenodo presentation and the same-source Kurmanji scientific body. Update the existing A03 entry only when this role is started; preserve earlier versions.",
-      "claim": null,
+      "claim": {
+        "id": "HB-A03-v14-r01-2026-12-15",
+        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+        "claimed_on": "2026-12-15",
+        "timezone": "Europe/Istanbul",
+        "purpose": "Verify and publish exact English/Kurmanji v14-r01; complete only after live Pages verification."
+      },
       "completion_evidence": null,
       "handoff_state": "READY",
       "upstream_checked": true,
@@ -1537,8 +1543,14 @@
       "scientific_version": "v14-r01",
       "queue_key": "A03@v14-r01",
       "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
-      "claim": null,
+      "status": "SHOWCASE_UPDATE_IN_PROGRESS",
+      "claim": {
+        "id": "HB-A03-v14-r01-2026-12-15",
+        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+        "claimed_on": "2026-12-15",
+        "timezone": "Europe/Istanbul",
+        "purpose": "Verify and publish exact English/Kurmanji v14-r01; complete only after live Pages verification."
+      },
       "completion_evidence": null,
       "history": [
         {
