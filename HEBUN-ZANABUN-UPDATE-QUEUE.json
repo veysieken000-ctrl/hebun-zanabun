@@ -8,97 +8,8 @@
     "en",
     "kmr"
   ],
-  "next_item": "H03@v14-r01",
-  "pending_items": [
-    {
-      "queue_key": "H03@v14-r01",
-      "article_id": "H03",
-      "execution_order": 4,
-      "title": "Rasterast in Science and Society: Verification, Truth and Responsible Correction",
-      "current_showcase_version": "v13-r01",
-      "target_version": "v14-r01",
-      "checked": false,
-      "status": "SHOWCASE_UPDATE_IN_PROGRESS",
-      "zenodo_doi": "10.5281/zenodo.25215323",
-      "zenodo_url": "https://zenodo.org/records/25215323",
-      "existing_article_route": "makaleler/H03.html",
-      "current_reading_route": "publications/H03/v13-r01/index.html",
-      "english_publication_files": [
-        {
-          "file": "H03-EN-v14-r01.docx",
-          "bytes": 51690,
-          "sha256": "cd5146d1344a5f80332ae3d0d8b17b1e67ccd0adbef9615f1f92e30569ffd557",
-          "md5": "03454c76aef89d9b9bc3a6e1d7ae10b4",
-          "url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.docx?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        },
-        {
-          "file": "H03-EN-v14-r01.fulltext.json",
-          "bytes": 93724,
-          "sha256": "c14654fcadb0236520ec51d9aa58acf74a331144538a62e0052ffb5e5ce68156",
-          "md5": "2716f16fbb078f48c7e253148e8b8f5c",
-          "url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.fulltext.json?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        },
-        {
-          "file": "H03-EN-v14-r01.html",
-          "bytes": 116440,
-          "sha256": "ef1114d3d8c2a383b0cce64fe381e520a7ddecfbdcdca696f02e06c93fe60bce",
-          "md5": "704299f4ac3ad617842b4edf536345fe",
-          "url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.html?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        },
-        {
-          "file": "H03-EN-v14-r01.pdf",
-          "bytes": 406407,
-          "sha256": "a2a16624962310c53f5ffd6d70d0b0b04cce0f69e13b7ac6b5bb2de85f5ca054",
-          "md5": "c8111cebef5c2c2b2ba5f562f8edc121",
-          "url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.pdf?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        }
-      ],
-      "reproducibility_supplements": [
-        {
-          "file": "h03_models.py",
-          "bytes": 6781,
-          "sha256": "6b480d550039aa557bd996aa9696d6a493065c9b6d4aba8207778b46307adc81",
-          "md5": "b118b23e863f90d514d7ded550c9fc37",
-          "url": "https://zenodo.org/records/25215323/files/h03_models.py?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        },
-        {
-          "file": "model-results.json",
-          "bytes": 2008,
-          "sha256": "c845fc3ae38dfad78c99821cc5333d5a2917b67a2440245ac7570b6d3f10f582",
-          "md5": "3680cb285325c162563bb02ce05e44a0",
-          "url": "https://zenodo.org/records/25215323/files/model-results.json?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        }
-      ],
-      "required_languages": [
-        "en",
-        "kmr"
-      ],
-      "matching_kurmanji_full_text_ready": true,
-      "handoff_note": "Matching complete English/Kurmanji source files are recorded in the separate Corpus handoff. Refresh that handoff and file checksums before updating this existing article.",
-      "independent_language_review_complete": false,
-      "claim": {
-        "id": "HB-H03-v14-r01-2026-12-15",
-        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
-        "article_id": "H03",
-        "scientific_version": "v14-r01",
-        "state": "IN_PROGRESS",
-        "source_commit": "7001a9a2e096fdf8481542c39869f55b7b0e6cbd",
-        "work": "Publish verified pinned English and Kurmanji files and hand off to the research-site queue"
-      }
-    }
-  ],
+  "next_item": "H04@v14",
+  "pending_items": [],
   "completed_items": [
     {
       "queue_position": 1,
@@ -193,6 +104,93 @@
         "target_readback_exact": true,
         "target_checked": false
       }
+    },
+    {
+      "queue_key": "H03@v14-r01",
+      "article_id": "H03",
+      "execution_order": 4,
+      "title": "Rasterast in Science and Society: Verification, Truth and Responsible Correction",
+      "current_showcase_version": "v14-r01",
+      "target_version": "v14-r01",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "zenodo_doi": "10.5281/zenodo.25215323",
+      "zenodo_url": "https://zenodo.org/records/25215323",
+      "existing_article_route": "makaleler/H03.html",
+      "current_reading_route": "publications/H03/v14-r01/index.html",
+      "english_publication_files": [
+        {
+          "file": "H03-EN-v14-r01.docx",
+          "bytes": 51690,
+          "sha256": "cd5146d1344a5f80332ae3d0d8b17b1e67ccd0adbef9615f1f92e30569ffd557",
+          "md5": "03454c76aef89d9b9bc3a6e1d7ae10b4",
+          "url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.docx?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        },
+        {
+          "file": "H03-EN-v14-r01.fulltext.json",
+          "bytes": 93724,
+          "sha256": "c14654fcadb0236520ec51d9aa58acf74a331144538a62e0052ffb5e5ce68156",
+          "md5": "2716f16fbb078f48c7e253148e8b8f5c",
+          "url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        },
+        {
+          "file": "H03-EN-v14-r01.html",
+          "bytes": 116440,
+          "sha256": "ef1114d3d8c2a383b0cce64fe381e520a7ddecfbdcdca696f02e06c93fe60bce",
+          "md5": "704299f4ac3ad617842b4edf536345fe",
+          "url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.html?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        },
+        {
+          "file": "H03-EN-v14-r01.pdf",
+          "bytes": 406407,
+          "sha256": "a2a16624962310c53f5ffd6d70d0b0b04cce0f69e13b7ac6b5bb2de85f5ca054",
+          "md5": "c8111cebef5c2c2b2ba5f562f8edc121",
+          "url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.pdf?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        }
+      ],
+      "reproducibility_supplements": [
+        {
+          "file": "h03_models.py",
+          "bytes": 6781,
+          "sha256": "6b480d550039aa557bd996aa9696d6a493065c9b6d4aba8207778b46307adc81",
+          "md5": "b118b23e863f90d514d7ded550c9fc37",
+          "url": "https://zenodo.org/records/25215323/files/h03_models.py?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        },
+        {
+          "file": "model-results.json",
+          "bytes": 2008,
+          "sha256": "c845fc3ae38dfad78c99821cc5333d5a2917b67a2440245ac7570b6d3f10f582",
+          "md5": "3680cb285325c162563bb02ce05e44a0",
+          "url": "https://zenodo.org/records/25215323/files/model-results.json?download=1",
+          "downloaded_byte_verified": true,
+          "zenodo_md5_verified": true
+        }
+      ],
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "matching_kurmanji_full_text_ready": true,
+      "handoff_note": "Matching complete English/Kurmanji source files are recorded in the separate Corpus handoff. Refresh that handoff and file checksums before updating this existing article.",
+      "independent_language_review_complete": false,
+      "claim": null,
+      "queue_position": 4,
+      "scientific_version": "v14-r01",
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 4
+      },
+      "handoff_state": "HANDOFF_PENDING"
     },
     {
       "queue_position": 5,
@@ -367,12 +365,12 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 1,
-    "completed": 16,
+    "pending": 0,
+    "completed": 17,
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "unchecked": 56
+    "unchecked": 55
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -794,23 +792,145 @@
       "title": "Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme",
       "scientific_version": "v14-r01",
       "queue_key": "H03@v14-r01",
-      "checked": false,
-      "status": "SHOWCASE_UPDATE_IN_PROGRESS",
-      "claim": {
-        "id": "HB-H03-v14-r01-2026-12-15",
-        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
-        "article_id": "H03",
-        "scientific_version": "v14-r01",
-        "state": "IN_PROGRESS",
-        "source_commit": "7001a9a2e096fdf8481542c39869f55b7b0e6cbd",
-        "work": "Publish verified pinned English and Kurmanji files and hand off to the research-site queue"
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verified_on": "2026-12-15",
+        "timezone": "Europe/Istanbul",
+        "commit": "889369f9ff91026ba926138d76814133419c4311",
+        "commit_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/commit/889369f9ff91026ba926138d76814133419c4311",
+        "source_corpus_commit": "7001a9a2e096fdf8481542c39869f55b7b0e6cbd",
+        "live_article": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/H03.html",
+        "live_publication": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/index.html",
+        "english": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/en.html",
+        "kurmanci": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/ku.html",
+        "doi": "https://doi.org/10.5281/zenodo.25215323",
+        "doi_resolved_to": "https://zenodo.org/records/25215323",
+        "doi_version_verified": "v14-r01",
+        "doi_bearing_publication_language": "en",
+        "scientific_original_language": "en",
+        "separate_translation_doi": null,
+        "file_manifest": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/FILE-MANIFEST.json",
+        "live_http_byte_comparison": {
+          "matched": 33,
+          "total": 33,
+          "all_match": true
+        },
+        "browser_verified": [
+          "English_full_text",
+          "Kurmanji_full_text",
+          "language_switches",
+          "same_source_DOI_translation_notice",
+          "existing_H03_catalogue_entry",
+          "existing_H03_homepage_card",
+          "version_DOI_resolution"
+        ],
+        "files": [
+          {
+            "file": "H03-EN-v14-r01.pdf",
+            "language": "en",
+            "format": "PDF",
+            "bytes": 406407,
+            "sha256": "a2a16624962310c53f5ffd6d70d0b0b04cce0f69e13b7ac6b5bb2de85f5ca054",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/H03-EN-v14-r01.pdf",
+            "zenodo_url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.pdf?download=1"
+          },
+          {
+            "file": "H03-EN-v14-r01.docx",
+            "language": "en",
+            "format": "DOCX",
+            "bytes": 51690,
+            "sha256": "cd5146d1344a5f80332ae3d0d8b17b1e67ccd0adbef9615f1f92e30569ffd557",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/H03-EN-v14-r01.docx",
+            "zenodo_url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.docx?download=1"
+          },
+          {
+            "file": "H03-EN-v14-r01.html",
+            "language": "en",
+            "format": "HTML",
+            "bytes": 116440,
+            "sha256": "ef1114d3d8c2a383b0cce64fe381e520a7ddecfbdcdca696f02e06c93fe60bce",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/H03-EN-v14-r01.html",
+            "zenodo_url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.html?download=1"
+          },
+          {
+            "file": "H03-EN-v14-r01.md",
+            "language": "en",
+            "format": "MD",
+            "bytes": 83809,
+            "sha256": "7b8a1d24de0bfdf2e98038d5b1891d49030f9e51e5328a249766021478ceb113",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/H03-EN-v14-r01.md"
+          },
+          {
+            "file": "H03-EN-v14-r01.fulltext.json",
+            "language": "en",
+            "format": "JSON_FULLTEXT",
+            "bytes": 93724,
+            "sha256": "c14654fcadb0236520ec51d9aa58acf74a331144538a62e0052ffb5e5ce68156",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/H03-EN-v14-r01.fulltext.json",
+            "zenodo_url": "https://zenodo.org/records/25215323/files/H03-EN-v14-r01.fulltext.json?download=1"
+          },
+          {
+            "file": "H03-KU-v14-r01.pdf",
+            "language": "kmr",
+            "format": "PDF",
+            "bytes": 417088,
+            "sha256": "f2bf5ff3ffd57140ce3be25e5d392752aab8c01f036f8874dc59d33021ec5a4c",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/H03-KU-v14-r01.pdf"
+          },
+          {
+            "file": "H03-KU-v14-r01.docx",
+            "language": "kmr",
+            "format": "DOCX",
+            "bytes": 52277,
+            "sha256": "744e24600297cfa31aa5b4687c16be44740e8518124977119241c3fa8d98af28",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/H03-KU-v14-r01.docx"
+          },
+          {
+            "file": "H03-KU-v14-r01.html",
+            "language": "kmr",
+            "format": "HTML",
+            "bytes": 121295,
+            "sha256": "bae91608a442dc7b38d889e1b34d71974efdadd06ed8618d4697cbd452d11815",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/H03-KU-v14-r01.html"
+          },
+          {
+            "file": "H03-KU-v14-r01.md",
+            "language": "kmr",
+            "format": "MD",
+            "bytes": 89087,
+            "sha256": "76b315c9fc7ff6c25b7f5657efc549aea98e59484bea32f55d385607a4f2060b",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/H03-KU-v14-r01.md"
+          },
+          {
+            "file": "H03-KU-v14-r01.fulltext.json",
+            "language": "kmr",
+            "format": "JSON_FULLTEXT",
+            "bytes": 98902,
+            "sha256": "9519e32a5976a450ad455450bb24c6b841318f5f8bd8fb5260c7357fe1fabc8b",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H03/v14-r01/H03-KU-v14-r01.fulltext.json"
+          }
+        ],
+        "old_versions_and_dois_preserved": true
       },
-      "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
-      "current_public_version": "v13-r01",
+      "history": [
+        {
+          "event": "SUPERSEDED_SHOWCASE_REVISION",
+          "version": "v13-r01",
+          "doi": null,
+          "reading_route": "publications/H03/v13-r01/index.html",
+          "preserved": true,
+          "previous_published_version": {
+            "version": "v12",
+            "doi": "10.5281/zenodo.24687782"
+          }
+        }
+      ],
+      "handoff_state": "HANDOFF_PENDING",
+      "current_public_version": "v14-r01",
       "article_route": "makaleler/H03.html",
-      "current_reading_route": "publications/H03/v13-r01/index.html",
+      "current_reading_route": "publications/H03/v14-r01/index.html",
       "published_version_doi": "10.5281/zenodo.25215323",
       "required_languages": [
         "en",
@@ -819,10 +939,12 @@
       "upstream_checked": true,
       "missing_inputs": [],
       "handoff_reference": {
-        "collection": "pending_items",
+        "collection": "completed_items",
         "queue_key": "H03@v14-r01"
       },
-      "current_release_state": "PREVIOUS_VERSION_STILL_LIVE"
+      "current_release_state": "CURRENT_VERSION_LIVE",
+      "completed_claim_id": "HB-H03-v14-r01-2026-12-15",
+      "matching_kurmanji_full_text_ready": true
     },
     {
       "queue_position": 5,
@@ -3680,8 +3802,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "H03@v14-r01",
-  "next_ready_queue_key": "H03@v14-r01",
+  "next_queue_key": "H04@v14",
+  "next_ready_queue_key": null,
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
