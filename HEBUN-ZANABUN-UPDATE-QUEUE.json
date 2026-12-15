@@ -8,68 +8,8 @@
     "en",
     "kmr"
   ],
-  "next_item": "H02@v13-r01",
+  "next_item": "H03@v14-r01",
   "pending_items": [
-    {
-      "queue_key": "H02@v13-r01",
-      "article_id": "H02",
-      "execution_order": 3,
-      "title": "Zanabûn Epistemology: Being, Knowing, Truth Counterparts and Responsible Knowledge",
-      "current_showcase_version": "v12",
-      "target_version": "v13-r01",
-      "checked": false,
-      "status": "TRANSLATION_IN_PROGRESS",
-      "zenodo_doi": "10.5281/zenodo.25213436",
-      "zenodo_url": "https://zenodo.org/records/25213436",
-      "existing_article_route": "makaleler/H02.html",
-      "current_reading_route": "publications/H02/v12/index.html",
-      "english_publication_files": [
-        {
-          "file": "H02-EN-v13-r01.docx",
-          "bytes": 47529,
-          "sha256": "e6224ef03f0f1f8084a61596e5f3146ace45cc6bc0c467f0f6d40062b9aa8b92",
-          "md5": "1b557322c15cbc213d3a3175b9ea2add",
-          "url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.docx?download=1"
-        },
-        {
-          "file": "H02-EN-v13-r01.fulltext.json",
-          "bytes": 209597,
-          "sha256": "7ebdbd55e663f1aa34f1e677ec0b3c9fbdcab7ebd13c90e355369bee4585feb4",
-          "md5": "197379ef117199eb0f3a22abaf29ca87",
-          "url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.fulltext.json?download=1"
-        },
-        {
-          "file": "H02-EN-v13-r01.html",
-          "bytes": 107774,
-          "sha256": "ce61074a3c429a23ab472d999f6a5d500f69394916cf7e9a653f4187bd16ee0b",
-          "md5": "507c584597767270fe078b338e7512c4",
-          "url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.html?download=1"
-        },
-        {
-          "file": "H02-EN-v13-r01.pdf",
-          "bytes": 382552,
-          "sha256": "bdc77bdf8cb31bcaa8c39ea8f310e29c1f81b7376a057d4833d40434f006acc7",
-          "md5": "b5160ce8d30549a03617794ea99c8ba3",
-          "url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.pdf?download=1"
-        }
-      ],
-      "required_languages": [
-        "en",
-        "kmr"
-      ],
-      "matching_kurmanji_full_text_ready": false,
-      "missing": [
-        "Matching complete Kurmanji text for H02 v13-r01."
-      ],
-      "claim": {
-        "id": "HB-H02-v13-r01-ku-t01-2026-12-15",
-        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
-        "article_id": "H02",
-        "scientific_version": "v13-r01",
-        "state": "IN_PROGRESS",
-        "work": "Authorized matching Kurmanji translation and showcase publication"
-      }
-    },
     {
       "queue_key": "H03@v14-r01",
       "article_id": "H03",
@@ -177,6 +117,63 @@
         "collection": "ordered_items",
         "queue_position": 2
       }
+    },
+    {
+      "queue_key": "H02@v13-r01",
+      "article_id": "H02",
+      "execution_order": 3,
+      "title": "Zanabûn Epistemology: Being, Knowing, Truth Counterparts and Responsible Knowledge",
+      "current_showcase_version": "v13-r01",
+      "target_version": "v13-r01",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "zenodo_doi": "10.5281/zenodo.25213436",
+      "zenodo_url": "https://zenodo.org/records/25213436",
+      "existing_article_route": "makaleler/H02.html",
+      "current_reading_route": "publications/H02/v13-r01/index.html",
+      "english_publication_files": [
+        {
+          "file": "H02-EN-v13-r01.docx",
+          "bytes": 47529,
+          "sha256": "e6224ef03f0f1f8084a61596e5f3146ace45cc6bc0c467f0f6d40062b9aa8b92",
+          "md5": "1b557322c15cbc213d3a3175b9ea2add",
+          "url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.docx?download=1"
+        },
+        {
+          "file": "H02-EN-v13-r01.fulltext.json",
+          "bytes": 209597,
+          "sha256": "7ebdbd55e663f1aa34f1e677ec0b3c9fbdcab7ebd13c90e355369bee4585feb4",
+          "md5": "197379ef117199eb0f3a22abaf29ca87",
+          "url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.fulltext.json?download=1"
+        },
+        {
+          "file": "H02-EN-v13-r01.html",
+          "bytes": 107774,
+          "sha256": "ce61074a3c429a23ab472d999f6a5d500f69394916cf7e9a653f4187bd16ee0b",
+          "md5": "507c584597767270fe078b338e7512c4",
+          "url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.html?download=1"
+        },
+        {
+          "file": "H02-EN-v13-r01.pdf",
+          "bytes": 382552,
+          "sha256": "bdc77bdf8cb31bcaa8c39ea8f310e29c1f81b7376a057d4833d40434f006acc7",
+          "md5": "b5160ce8d30549a03617794ea99c8ba3",
+          "url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.pdf?download=1"
+        }
+      ],
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "matching_kurmanji_full_text_ready": true,
+      "missing": [],
+      "claim": null,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 3
+      },
+      "handoff_state": "HANDOFF_PENDING",
+      "translation_version": "v13-r01-ku-t01"
     },
     {
       "queue_position": 5,
@@ -351,12 +348,12 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 2,
-    "completed": 15,
+    "pending": 1,
+    "completed": 16,
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "unchecked": 57
+    "unchecked": 56
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -598,38 +595,164 @@
       "code": "ZS-ZAN-02",
       "legacy_number": 2,
       "phase": "ZS",
-      "title": "Zanabûn Epistemolojisi: varlık, bilme, gerekçeli kabul ve sorumlu bilgi",
+      "title": "Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi",
       "scientific_version": "v13-r01",
       "queue_key": "H02@v13-r01",
-      "checked": false,
-      "status": "TRANSLATION_IN_PROGRESS",
-      "claim": {
-        "id": "HB-H02-v13-r01-ku-t01-2026-12-15",
-        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
-        "article_id": "H02",
-        "scientific_version": "v13-r01",
-        "state": "IN_PROGRESS",
-        "work": "Authorized matching Kurmanji translation and showcase publication"
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verified_on": "2026-12-15",
+        "timezone": "Europe/Istanbul",
+        "commit": "31941700d7de1ae41715d5dbf64c95be92c9df86",
+        "commit_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/commit/31941700d7de1ae41715d5dbf64c95be92c9df86",
+        "live_article": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/H02.html",
+        "live_publication": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/index.html",
+        "english": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/en.html",
+        "kurmanci": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/ku.html",
+        "doi": "https://doi.org/10.5281/zenodo.25213436",
+        "doi_resolved_to": "https://zenodo.org/records/25213436",
+        "doi_version_verified": "v13-r01",
+        "doi_bearing_publication_language": "en",
+        "translation_version": "v13-r01-ku-t01",
+        "separate_translation_doi": null,
+        "file_manifest": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/FILE-MANIFEST.json",
+        "live_http_byte_comparison": {
+          "matched": 40,
+          "total": 40,
+          "all_match": true
+        },
+        "browser_verified": [
+          "existing_H02_catalogue_entry",
+          "English_full_text",
+          "Kurmanji_full_text",
+          "language_switches",
+          "version_DOI_resolution"
+        ],
+        "files": [
+          {
+            "file": "H02-EN-v13-r01.pdf",
+            "language": "en",
+            "format": "PDF",
+            "bytes": 382552,
+            "sha256": "bdc77bdf8cb31bcaa8c39ea8f310e29c1f81b7376a057d4833d40434f006acc7",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/H02-EN-v13-r01.pdf",
+            "zenodo_url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.pdf?download=1"
+          },
+          {
+            "file": "H02-EN-v13-r01.docx",
+            "language": "en",
+            "format": "DOCX",
+            "bytes": 47529,
+            "sha256": "e6224ef03f0f1f8084a61596e5f3146ace45cc6bc0c467f0f6d40062b9aa8b92",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/H02-EN-v13-r01.docx",
+            "zenodo_url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.docx?download=1"
+          },
+          {
+            "file": "H02-EN-v13-r01.html",
+            "language": "en",
+            "format": "HTML",
+            "bytes": 107774,
+            "sha256": "ce61074a3c429a23ab472d999f6a5d500f69394916cf7e9a653f4187bd16ee0b",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/H02-EN-v13-r01.html",
+            "zenodo_url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.html?download=1"
+          },
+          {
+            "file": "H02-EN-v13-r01.md",
+            "language": "en",
+            "format": "MD",
+            "bytes": 77398,
+            "sha256": "c08afd9474af5021f2a02b4c71dd02b940591c76c95c82b44fc1b0c0eaec2ce7",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/H02-EN-v13-r01.md"
+          },
+          {
+            "file": "H02-EN-v13-r01.fulltext.json",
+            "language": "en",
+            "format": "JSON_FULLTEXT",
+            "bytes": 209597,
+            "sha256": "7ebdbd55e663f1aa34f1e677ec0b3c9fbdcab7ebd13c90e355369bee4585feb4",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/H02-EN-v13-r01.fulltext.json",
+            "zenodo_url": "https://zenodo.org/records/25213436/files/H02-EN-v13-r01.fulltext.json?download=1"
+          },
+          {
+            "file": "H02-KU-v13-r01-t01.pdf",
+            "language": "kmr",
+            "format": "PDF",
+            "bytes": 378825,
+            "sha256": "be389f403cc35261c96aff27c402cf83536a7b70ea1c46ca405845ac9a1003f2",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/H02-KU-v13-r01-t01.pdf"
+          },
+          {
+            "file": "H02-KU-v13-r01-t01.docx",
+            "language": "kmr",
+            "format": "DOCX",
+            "bytes": 47134,
+            "sha256": "c1d58e1081aa8ba26b28697e19b7e9b6a70cfcac8cabb6f7ca6f612631d9688c",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/H02-KU-v13-r01-t01.docx"
+          },
+          {
+            "file": "H02-KU-v13-r01-t01.html",
+            "language": "kmr",
+            "format": "HTML",
+            "bytes": 114502,
+            "sha256": "64ce3177f8ec97051972c7b56cd8ab619f549de43a607a91dea91ec6018698ee",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/H02-KU-v13-r01-t01.html"
+          },
+          {
+            "file": "H02-KU-v13-r01-t01.md",
+            "language": "kmr",
+            "format": "MD",
+            "bytes": 83079,
+            "sha256": "c4f6b2e68dcde87d5666480bfbc4646e4ea16b3f7081eb4c079092f286dd0ecd",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/H02-KU-v13-r01-t01.md"
+          },
+          {
+            "file": "H02-KU-v13-r01-t01.fulltext.json",
+            "language": "kmr",
+            "format": "JSON_FULLTEXT",
+            "bytes": 175916,
+            "sha256": "0f80a23d27b8e64514b4827e2a2f08e1ff127b3cc9967e1ae483fae2723d4480",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H02/v13-r01/H02-KU-v13-r01-t01.fulltext.json"
+          }
+        ],
+        "old_versions_and_dois_preserved": true
       },
-      "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
-      "current_public_version": "v12",
+      "history": [
+        {
+          "event": "SUPERSEDED_SHOWCASE_VERSION",
+          "version": "v12",
+          "doi": "10.5281/zenodo.24668652",
+          "reading_route": "publications/H02/v12/index.html",
+          "preserved": true
+        },
+        {
+          "event": "MATCHING_TRANSLATION_CREATED_WITH_USER_APPROVAL",
+          "scientific_version": "v13-r01",
+          "translation_version": "v13-r01-ku-t01",
+          "resolved_missing_inputs": [
+            "H02 v13-r01 eşleşen tam Kurmancî dosya devri."
+          ],
+          "ai_assisted": true
+        }
+      ],
+      "handoff_state": "HANDOFF_PENDING",
+      "current_public_version": "v13-r01",
       "article_route": "makaleler/H02.html",
-      "current_reading_route": "publications/H02/v12/index.html",
+      "current_reading_route": "publications/H02/v13-r01/index.html",
       "published_version_doi": "10.5281/zenodo.25213436",
       "required_languages": [
         "en",
         "kmr"
       ],
       "upstream_checked": true,
-      "missing_inputs": [
-        "H02 v13-r01 eşleşen tam Kurmancî dosya devri."
-      ],
+      "missing_inputs": [],
       "handoff_reference": {
         "collection": "pending_items",
         "queue_key": "H02@v13-r01"
-      }
+      },
+      "completed_claim_id": "HB-H02-v13-r01-ku-t01-2026-12-15",
+      "translation_version": "v13-r01-ku-t01",
+      "matching_kurmanji_full_text_ready": true
     },
     {
       "queue_position": 4,
@@ -3519,7 +3642,7 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "H02@v13-r01",
+  "next_queue_key": "H03@v14-r01",
   "next_ready_queue_key": "H03@v14-r01",
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "downstream_queue": {
