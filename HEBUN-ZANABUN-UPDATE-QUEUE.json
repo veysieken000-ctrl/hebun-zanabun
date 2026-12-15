@@ -8,161 +8,8 @@
     "en",
     "kmr"
   ],
-  "next_item": "A03@v14-r01",
-  "pending_items": [
-    {
-      "queue_key": "A03@v14-r01",
-      "queue_position": 7,
-      "execution_order": 7,
-      "article_id": "A03",
-      "code": "ZS-SYS-20",
-      "target_version": "v14-r01",
-      "scientific_version": "v14-r01",
-      "title": "Centre–Periphery Relations and Inference across Domains",
-      "current_showcase_version": "v13",
-      "checked": false,
-      "status": "SHOWCASE_UPDATE_IN_PROGRESS",
-      "zenodo_doi": "10.5281/zenodo.25233519",
-      "zenodo_url": "https://zenodo.org/records/25233519",
-      "concept_doi": "10.5281/zenodo.24929939",
-      "previous_version_doi": "10.5281/zenodo.24929940",
-      "source_commit": "087b5729b7a8eaf3e9b1afb61c8fc84e0c7b1e61",
-      "source_manifest": "03-dis-cekirdek-makaleler/A03-v14/r01/PUBLICATION-FILES.json",
-      "upstream_completion_evidence": {
-        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
-        "commit": "4d1ca4a2d3814eaa3cfcd8e5b3d64c6cfc3f6c57",
-        "path": "03-dis-cekirdek-makaleler/A03-v14/r01/ZENODO-UPDATE-2026-12-15/ZENODO-PUBLICATION-RECEIPT.json",
-        "git_blob": "8366792339e8f2ceda3d920cec8611bc557c34c9",
-        "readback_exact": true
-      },
-      "existing_article_route": "makaleler/A03.html",
-      "current_reading_route": "publications/A03/v13/index.html",
-      "target_reading_route": "publications/A03/v14-r01/index.html",
-      "english_publication_files": [
-        {
-          "file": "A03-EN-v14-r01.docx",
-          "bytes": 98594,
-          "sha256": "9b42cfaa4f1e9cdab1699ec007ac0d493bf55922bee26b33f849de3930608f5b",
-          "md5": "9a1d532610bead761362440864fdd458",
-          "url": "https://zenodo.org/records/25233519/files/A03-EN-v14-r01.docx?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        },
-        {
-          "file": "A03-EN-v14-r01.fulltext.json",
-          "bytes": 138701,
-          "sha256": "82f606dc8c566853253702a80635ee2413f5499ee6fbaf23a802c0199b822565",
-          "md5": "3d61bfa55d5ac45e59d726f3dbbf8a64",
-          "url": "https://zenodo.org/records/25233519/files/A03-EN-v14-r01.fulltext.json?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        },
-        {
-          "file": "A03-EN-v14-r01.html",
-          "bytes": 182399,
-          "sha256": "5f814a2944db05b6cc93c2b7c6a77e5a885e4574e6ee231be11711c0c15081ff",
-          "md5": "14267bcac14c74f9de5b42155fab334e",
-          "url": "https://zenodo.org/records/25233519/files/A03-EN-v14-r01.html?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        },
-        {
-          "file": "A03-EN-v14-r01.pdf",
-          "bytes": 376379,
-          "sha256": "0da31d934921c51db5380c35a8346056e5b9a404bf2e03cac51a5c39ecb2fbcb",
-          "md5": "0d04901c455a921bfdab31825e6ef2d5",
-          "url": "https://zenodo.org/records/25233519/files/A03-EN-v14-r01.pdf?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        }
-      ],
-      "reproducibility_supplements": [
-        {
-          "file": "Figure_1.png",
-          "bytes": 54965,
-          "sha256": "34f540c67f2d69b0e6f166c573e765009c5c785bd8115ce34386a4dc99fe1856",
-          "md5": "4f501d41171c07b8477975e99400a2ca",
-          "url": "https://zenodo.org/records/25233519/files/Figure_1.png?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        },
-        {
-          "file": "a03_models.py",
-          "bytes": 14373,
-          "sha256": "bafbea33f22f6e50371234d6900bfa1a93b5200c10c8f77b05dadf37324a1ddb",
-          "md5": "6ea20a9a3f50a1aa022a4b712717fef4",
-          "url": "https://zenodo.org/records/25233519/files/a03_models.py?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        },
-        {
-          "file": "model-results.json",
-          "bytes": 7012,
-          "sha256": "c2c2fe5eca53ac78c8d8622f6bd58fb6e2989ecbec3b642b5a367956fa02e3d9",
-          "md5": "4b648dd610556029200cbbcee0603e4a",
-          "url": "https://zenodo.org/records/25233519/files/model-results.json?download=1",
-          "downloaded_byte_verified": true,
-          "zenodo_md5_verified": true
-        }
-      ],
-      "required_languages": [
-        "en",
-        "kmr"
-      ],
-      "matching_kurmanji_full_text_ready": true,
-      "matching_kurmanji_source_files": [
-        {
-          "filename": "A03-KU-v14-r01.docx",
-          "bytes": 99307,
-          "sha256": "34bad6f739a5b9004f7210fc36a7fe9e328076c5958086b7858331127ea32855",
-          "git_blob": "e23508d4e300e942cee26e41006de3af473b8c6c",
-          "language": "kmr"
-        },
-        {
-          "filename": "A03-KU-v14-r01.fulltext.json",
-          "bytes": 142238,
-          "sha256": "7a2aa1181035245db8c2a2a932f6453bc07f43cb85cad376bd0d025ff90dc27f",
-          "git_blob": "9c8ddc5fcdcd1ea8bad171ff9eecff05284059db",
-          "language": "kmr"
-        },
-        {
-          "filename": "A03-KU-v14-r01.html",
-          "bytes": 185820,
-          "sha256": "56be2db62ec7942b6b1cb267e59edfa5e9e4eaef6bbaf746c4d80f6b617dc41b",
-          "git_blob": "1399882e67f608c2bf0c70f842e4a894b7c1f935",
-          "language": "kmr"
-        },
-        {
-          "filename": "A03-KU-v14-r01.md",
-          "bytes": 63698,
-          "sha256": "9a6dd417f53c24e9da8a26be00c22785b25786e9a4a3d9ff4a50f60340e4bb61",
-          "git_blob": "4df715addb73d9292ca5f77f3fec5b265308d911",
-          "language": "kmr"
-        },
-        {
-          "filename": "A03-KU-v14-r01.pdf",
-          "bytes": 379715,
-          "sha256": "7e624f6ebf20a5d9f0cef97ac403c34b506f564bb4d9ee58a058268d46e282c8",
-          "git_blob": "f0561beb15f2d9c84e8acf5300166e93ba3c3e95",
-          "language": "kmr"
-        }
-      ],
-      "handoff_note": "Matching complete English/Kurmanji v14-r01 handoff and source checksums are recorded under A03@v14-r01 in Corpus. Use the verified English Zenodo presentation and the same-source Kurmanji scientific body. Update the existing A03 entry only when this role is started; preserve earlier versions.",
-      "claim": {
-        "id": "HB-A03-v14-r01-2026-12-15",
-        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
-        "claimed_on": "2026-12-15",
-        "timezone": "Europe/Istanbul",
-        "purpose": "Verify and publish exact English/Kurmanji v14-r01; complete only after live Pages verification."
-      },
-      "completion_evidence": null,
-      "handoff_state": "READY",
-      "upstream_checked": true,
-      "scientific_final_author_acceptance": false,
-      "independent_language_review_complete": false,
-      "independent_peer_review_complete": false
-    }
-  ],
+  "next_item": "Y03-GECIS-01@v02",
+  "pending_items": [],
   "completed_items": [
     {
       "queue_position": 1,
@@ -467,6 +314,44 @@
       }
     },
     {
+      "queue_key": "A03@v14-r01",
+      "queue_position": 7,
+      "execution_order": 7,
+      "article_id": "A03",
+      "code": "ZS-SYS-20",
+      "target_version": "v14-r01",
+      "scientific_version": "v14-r01",
+      "title": "Centre–Periphery Relations and Inference across Domains",
+      "current_showcase_version": "v14-r01",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "zenodo_doi": "10.5281/zenodo.25233519",
+      "zenodo_url": "https://zenodo.org/records/25233519",
+      "concept_doi": "10.5281/zenodo.24929939",
+      "previous_version_doi": "10.5281/zenodo.24929940",
+      "existing_article_route": "makaleler/A03.html",
+      "current_reading_route": "publications/A03/v14-r01/index.html",
+      "target_reading_route": "publications/A03/v14-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "claim": null,
+      "handoff_state": "HANDOFF_PENDING",
+      "scientific_final_author_acceptance": false,
+      "independent_language_review_complete": false,
+      "independent_peer_review_complete": false,
+      "completion_evidence_reference": {
+        "collection": "ordered_items",
+        "queue_position": 7
+      },
+      "publication_source": {
+        "repository": "veysieken000-ctrl/hebun-zanabun",
+        "commit": "a0accf830249ba5e5e2640951b51100d04dd8562",
+        "file_manifest": "publications/A03/v14-r01/FILE-MANIFEST.json"
+      }
+    },
+    {
       "queue_position": 10,
       "article_id": "L2-VARLIK",
       "version": "v08-r02",
@@ -626,12 +511,12 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 1,
-    "completed": 18,
+    "pending": 0,
+    "completed": 19,
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "unchecked": 54
+    "unchecked": 53
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -1542,16 +1427,129 @@
       "title": "Merkez–çevre ilişkileri ve alanlar arası çıkarım",
       "scientific_version": "v14-r01",
       "queue_key": "A03@v14-r01",
-      "checked": false,
-      "status": "SHOWCASE_UPDATE_IN_PROGRESS",
-      "claim": {
-        "id": "HB-A03-v14-r01-2026-12-15",
-        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
-        "claimed_on": "2026-12-15",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "claim": null,
+      "completion_evidence": {
+        "verified_on": "2026-12-15",
         "timezone": "Europe/Istanbul",
-        "purpose": "Verify and publish exact English/Kurmanji v14-r01; complete only after live Pages verification."
+        "commit": "a0accf830249ba5e5e2640951b51100d04dd8562",
+        "commit_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/commit/a0accf830249ba5e5e2640951b51100d04dd8562",
+        "live_article": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/A03.html",
+        "live_publication": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/index.html",
+        "english": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/en.html",
+        "kurmanci": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/ku.html",
+        "doi": "https://doi.org/10.5281/zenodo.25233519",
+        "doi_resolved_to": "https://zenodo.org/records/25233519",
+        "doi_version_verified": "v14-r01",
+        "doi_bearing_publication_language": "en",
+        "scientific_original_language": "en",
+        "separate_translation_doi": null,
+        "file_manifest": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/FILE-MANIFEST.json",
+        "live_http_byte_comparison": {
+          "matched": 30,
+          "total": 30,
+          "all_match": true
+        },
+        "verification_method": "LIVE_HTTP_BYTES_AND_HTML_DOM",
+        "browser_verification_completed": false,
+        "live_html_verified": [
+          "English_full_text",
+          "Kurmanji_full_text",
+          "language_switch_links",
+          "same_source_DOI_translation_notice",
+          "existing_A03_catalogue_entry",
+          "existing_A03_homepage_card",
+          "version_DOI_resolution"
+        ],
+        "files": [
+          {
+            "file": "A03-EN-v14-r01.pdf",
+            "language": "en",
+            "format": "PDF",
+            "bytes": 376379,
+            "sha256": "0da31d934921c51db5380c35a8346056e5b9a404bf2e03cac51a5c39ecb2fbcb",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/A03-EN-v14-r01.pdf",
+            "zenodo_url": "https://zenodo.org/records/25233519/files/A03-EN-v14-r01.pdf?download=1"
+          },
+          {
+            "file": "A03-EN-v14-r01.docx",
+            "language": "en",
+            "format": "DOCX",
+            "bytes": 98594,
+            "sha256": "9b42cfaa4f1e9cdab1699ec007ac0d493bf55922bee26b33f849de3930608f5b",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/A03-EN-v14-r01.docx",
+            "zenodo_url": "https://zenodo.org/records/25233519/files/A03-EN-v14-r01.docx?download=1"
+          },
+          {
+            "file": "A03-EN-v14-r01.html",
+            "language": "en",
+            "format": "HTML",
+            "bytes": 182399,
+            "sha256": "5f814a2944db05b6cc93c2b7c6a77e5a885e4574e6ee231be11711c0c15081ff",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/A03-EN-v14-r01.html",
+            "zenodo_url": "https://zenodo.org/records/25233519/files/A03-EN-v14-r01.html?download=1"
+          },
+          {
+            "file": "A03-EN-v14-r01.md",
+            "language": "en",
+            "format": "MD",
+            "bytes": 59973,
+            "sha256": "84d98ca04b265c219959f97485d3f5eff0ca659d004799c0a17c59b322adef23",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/A03-EN-v14-r01.md"
+          },
+          {
+            "file": "A03-EN-v14-r01.fulltext.json",
+            "language": "en",
+            "format": "JSON_FULLTEXT",
+            "bytes": 138701,
+            "sha256": "82f606dc8c566853253702a80635ee2413f5499ee6fbaf23a802c0199b822565",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/A03-EN-v14-r01.fulltext.json",
+            "zenodo_url": "https://zenodo.org/records/25233519/files/A03-EN-v14-r01.fulltext.json?download=1"
+          },
+          {
+            "file": "A03-KU-v14-r01.pdf",
+            "language": "kmr",
+            "format": "PDF",
+            "bytes": 379715,
+            "sha256": "7e624f6ebf20a5d9f0cef97ac403c34b506f564bb4d9ee58a058268d46e282c8",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/A03-KU-v14-r01.pdf"
+          },
+          {
+            "file": "A03-KU-v14-r01.docx",
+            "language": "kmr",
+            "format": "DOCX",
+            "bytes": 99307,
+            "sha256": "34bad6f739a5b9004f7210fc36a7fe9e328076c5958086b7858331127ea32855",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/A03-KU-v14-r01.docx"
+          },
+          {
+            "file": "A03-KU-v14-r01.html",
+            "language": "kmr",
+            "format": "HTML",
+            "bytes": 185820,
+            "sha256": "56be2db62ec7942b6b1cb267e59edfa5e9e4eaef6bbaf746c4d80f6b617dc41b",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/A03-KU-v14-r01.html"
+          },
+          {
+            "file": "A03-KU-v14-r01.md",
+            "language": "kmr",
+            "format": "MD",
+            "bytes": 63698,
+            "sha256": "9a6dd417f53c24e9da8a26be00c22785b25786e9a4a3d9ff4a50f60340e4bb61",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/A03-KU-v14-r01.md"
+          },
+          {
+            "file": "A03-KU-v14-r01.fulltext.json",
+            "language": "kmr",
+            "format": "JSON_FULLTEXT",
+            "bytes": 142238,
+            "sha256": "7a2aa1181035245db8c2a2a932f6453bc07f43cb85cad376bd0d025ff90dc27f",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A03/v14-r01/A03-KU-v14-r01.fulltext.json"
+          }
+        ],
+        "old_versions_and_dois_preserved": true
       },
-      "completion_evidence": null,
       "history": [
         {
           "scientific_version": "v13",
@@ -1561,26 +1559,33 @@
           "current_reading_route": "publications/A03/v13/index.html",
           "published_version_doi": null,
           "completion_evidence": null
+        },
+        {
+          "event": "SUPERSEDED_SHOWCASE_PUBLICATION",
+          "version": "v13",
+          "doi": "10.5281/zenodo.24929940",
+          "reading_route": "publications/A03/v13/index.html",
+          "preserved": true
         }
       ],
-      "handoff_state": "READY",
-      "current_public_version": "v13",
+      "handoff_state": "HANDOFF_PENDING",
+      "current_public_version": "v14-r01",
       "article_route": "makaleler/A03.html",
-      "current_reading_route": "publications/A03/v13/index.html",
+      "current_reading_route": "publications/A03/v14-r01/index.html",
       "published_version_doi": "10.5281/zenodo.25233519",
       "required_languages": [
         "en",
         "kmr"
       ],
       "upstream_checked": true,
-      "source_commit": "087b5729b7a8eaf3e9b1afb61c8fc84e0c7b1e61",
-      "source_manifest": "03-dis-cekirdek-makaleler/A03-v14/r01/PUBLICATION-FILES.json",
+      "source_commit": "a0accf830249ba5e5e2640951b51100d04dd8562",
+      "source_manifest": "publications/A03/v14-r01/FILE-MANIFEST.json",
       "upstream_completion_evidence": {
-        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
-        "commit": "4d1ca4a2d3814eaa3cfcd8e5b3d64c6cfc3f6c57",
-        "path": "03-dis-cekirdek-makaleler/A03-v14/r01/ZENODO-UPDATE-2026-12-15/ZENODO-PUBLICATION-RECEIPT.json",
-        "git_blob": "8366792339e8f2ceda3d920cec8611bc557c34c9",
-        "readback_exact": true
+        "provider": "Zenodo",
+        "record_url": "https://zenodo.org/records/25233519",
+        "version_doi": "10.5281/zenodo.25233519",
+        "published_version": "v14-r01",
+        "seven_public_downloads_sha256_md5_verified": true
       },
       "english_publication_files": [
         {
@@ -1687,7 +1692,19 @@
           "language": "kmr"
         }
       ],
-      "target_reading_route": "publications/A03/v14-r01/index.html"
+      "target_reading_route": "publications/A03/v14-r01/index.html",
+      "completed_claim_id": "HB-A03-v14-r01-2026-12-15",
+      "current_release_state": "CURRENT_VERSION_LIVE",
+      "missing_inputs": [],
+      "handoff_reference": {
+        "collection": "completed_items",
+        "queue_key": "A03@v14-r01"
+      },
+      "handoff_detail": {
+        "collection": "completed_items",
+        "queue_key": "A03@v14-r01"
+      },
+      "source_repository": "veysieken000-ctrl/hebun-zanabun"
     },
     {
       "queue_position": 8,
@@ -4369,8 +4386,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "A03@v14-r01",
-  "next_ready_queue_key": "A03@v14-r01",
+  "next_queue_key": "Y03-GECIS-01@v02",
+  "next_ready_queue_key": null,
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
