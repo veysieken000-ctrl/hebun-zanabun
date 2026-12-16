@@ -433,6 +433,231 @@
         }
       ],
       "showcase_start_requires_its_own_user_command": true
+    },
+    {
+      "queue_key": "A15@v10-r02",
+      "queue_position": 9,
+      "execution_order": 9,
+      "article_id": "A15",
+      "code": "ZS-SYS-34",
+      "target_version": "v10-r02",
+      "scientific_version": "v10-r02",
+      "title": "Being, New Production, and Inquiry about the Creator",
+      "current_showcase_version": "v09-r01",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25270061",
+      "zenodo_url": "https://zenodo.org/records/25270061",
+      "concept_doi": "10.5281/zenodo.25136059",
+      "previous_version_doi": "10.5281/zenodo.25136060",
+      "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3",
+      "source_manifest": "03-dis-cekirdek-makaleler/A15-v10/r02/PUBLICATION-FILES.json",
+      "source_manifest_git_blob": "75a22716c8ed94f24fb90755dc5e14fc6ffc57d5",
+      "upstream_completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+        "commit": "30fa9b6ad3215c6f8faf7371fd2862f8c6d22c29",
+        "path": "03-dis-cekirdek-makaleler/A15-v10/r02/ZENODO-UPDATE-2026-12-16/ZENODO-PUBLICATION-RECEIPT.json",
+        "git_blob": "cae0b24a8bff075b9975d706036f3a7742691d86",
+        "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3",
+        "version_doi": "10.5281/zenodo.25270061",
+        "record_url": "https://zenodo.org/records/25270061",
+        "all_nine_public_downloads_byte_sha256_md5_verified": true
+      },
+      "existing_article_route": "makaleler/A15.html",
+      "current_reading_route": "publications/A15/v09-r01/index.html",
+      "target_reading_route": "publications/A15/v10-r02/index.html",
+      "english_publication_files": [
+        {
+          "filename": "A15-EN-v10-r02.md",
+          "language": "en",
+          "format": "MD",
+          "bytes": 43081,
+          "sha256": "2bf0490e58225cb36e52ca60d84efa89ea17f3bb661518462d8628747eb9c00c",
+          "md5": "b012b64f211c1313e3a98d9ec1247036",
+          "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A15-EN-v10-r02.html",
+          "language": "en",
+          "format": "HTML",
+          "bytes": 63264,
+          "sha256": "ed7c7d7cef326c5a4e366675e95d6c47c7ddca522894836eebeacfbdf649689f",
+          "md5": "2bfec8be7af8b35abaf3f28a83e60e51",
+          "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A15-EN-v10-r02.docx",
+          "language": "en",
+          "format": "DOCX",
+          "bytes": 42123,
+          "sha256": "a806c0394749d13038586d5955a7347ac1bd9d3af6f028e8bb44d614a9902205",
+          "md5": "11509bc1e42a32273a0173c9731a78ae",
+          "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A15-EN-v10-r02.pdf",
+          "language": "en",
+          "format": "PDF",
+          "bytes": 250760,
+          "sha256": "38dbb1d67e534cff69050d208a9f71ec79b55b60d1b388dc8d29238fde9f1609",
+          "md5": "0e2f07eeb178dde85af39152103ba7df",
+          "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A15-EN-v10-r02.fulltext.json",
+          "language": "en",
+          "format": "FULLTEXT_JSON",
+          "bytes": 91950,
+          "sha256": "34f718f3e05bc84bd079370663a753ac81a9e2ee2eaea3b0351474f944423aa4",
+          "md5": "e399178b6382ee609a933dab8fcbbe50",
+          "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "reproducibility_supplements": [
+        {
+          "filename": "A15-models-v10-r02.py",
+          "language": "language_neutral",
+          "format": "PY",
+          "bytes": 8659,
+          "sha256": "2d507d606c0296fd736c8a569a2fff6873e268009c0e4bc017cea43ae936bbe6",
+          "md5": "894768e1354591ba731b9623dae15315",
+          "url": "https://zenodo.org/records/25270061/files/A15-models-v10-r02.py?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A15-model-results-v10-r02.json",
+          "language": "language_neutral",
+          "format": "JSON",
+          "bytes": 5263,
+          "sha256": "eacd76992f6f4f89176e9810614f2a6d5a72ada4c914eb98d6815ed00a0b7614",
+          "md5": "147087db1e36d37ddfdfda56cbcec445",
+          "url": "https://zenodo.org/records/25270061/files/A15-model-results-v10-r02.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "requirements.txt",
+          "language": "language_neutral",
+          "format": "TXT",
+          "bytes": 14,
+          "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+          "md5": "85809e2e13c79065d9ac458090612e27",
+          "url": "https://zenodo.org/records/25270061/files/requirements.txt?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "CITATION.bib",
+          "language": "language_neutral",
+          "format": "BIB",
+          "bytes": 308,
+          "sha256": "f8bf2e899bf3dbdfe9bed5e7be9ac3eb592632779d64d6b1f4255bdd3429fda7",
+          "md5": "a23d1d60095c004b335fa1d2f125e8df",
+          "url": "https://zenodo.org/records/25270061/files/CITATION.bib?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "matching_kurmanji_full_text_ready": true,
+      "matching_kurmanji_source_files": [
+        {
+          "filename": "A15-KU-v10-r02.md",
+          "language": "kmr",
+          "path": "03-dis-cekirdek-makaleler/A15-v10/r02/publication/A15-KU-v10-r02.md",
+          "bytes": 45170,
+          "sha256": "9e1ad28593f2d4de2df2b52328c51b8f76b46b3f0937ff17b5369743b8014831",
+          "git_blob": "955992a0e5ac943aaf8a232c585f58c1fee0cb04",
+          "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3"
+        },
+        {
+          "filename": "A15-KU-v10-r02.html",
+          "language": "kmr",
+          "path": "03-dis-cekirdek-makaleler/A15-v10/r02/publication/A15-KU-v10-r02.html",
+          "bytes": 64904,
+          "sha256": "a9ed6f5ba0493bbe64ff75d3986065bc3f42b8a484bebde7df1395fb41fa645b",
+          "git_blob": "8f6cfd51022abeaceffb0b9add3870f7813580a7",
+          "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3"
+        },
+        {
+          "filename": "A15-KU-v10-r02.docx",
+          "language": "kmr",
+          "path": "03-dis-cekirdek-makaleler/A15-v10/r02/publication/A15-KU-v10-r02.docx",
+          "bytes": 42534,
+          "sha256": "904425a7543cbb05e049f2f79b155290b175f36dbed8169aa62751a9def0112d",
+          "git_blob": "07c891e138ac8684fdff31da745545cfc3f8dff7",
+          "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3"
+        },
+        {
+          "filename": "A15-KU-v10-r02.pdf",
+          "language": "kmr",
+          "path": "03-dis-cekirdek-makaleler/A15-v10/r02/publication/A15-KU-v10-r02.pdf",
+          "bytes": 250959,
+          "sha256": "2edac2fc39152510d292051b44c4f3757d54051b3d2af901f9a43d89a09466a5",
+          "git_blob": "19f934a034d2e9664a6edbe782beb531733ef48d",
+          "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3"
+        },
+        {
+          "filename": "A15-KU-v10-r02.fulltext.json",
+          "language": "kmr",
+          "path": "03-dis-cekirdek-makaleler/A15-v10/r02/publication/A15-KU-v10-r02.fulltext.json",
+          "bytes": 95548,
+          "sha256": "8ab5d7144c2b542d5d5ac10b3725d0d8a846e2e03278c004a0947e7038d4b1f0",
+          "git_blob": "365748192f6b97121c57c86cf629a369ebdc9e42",
+          "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3"
+        }
+      ],
+      "handoff_note": "Use the existing article entry and the complete approved same-version English and Kurmanji files. Zenodo HTML/JSON/BibTeX differ from the Corpus source only in citation/publication metadata; scientific content is unchanged. Preserve the preceding v09-r01 and its DOI history. This unchecked task awaits the showcase role's start command.",
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "READY",
+      "upstream_checked": true,
+      "scientific_final_author_acceptance": false,
+      "independent_language_review_complete": false,
+      "independent_peer_review_complete": false,
+      "zenodo_publication_receipt": {
+        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+        "commit": "30fa9b6ad3215c6f8faf7371fd2862f8c6d22c29",
+        "path": "03-dis-cekirdek-makaleler/A15-v10/r02/ZENODO-UPDATE-2026-12-16/ZENODO-PUBLICATION-RECEIPT.json",
+        "git_blob": "cae0b24a8bff075b9975d706036f3a7742691d86",
+        "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3",
+        "version_doi": "10.5281/zenodo.25270061",
+        "record_url": "https://zenodo.org/records/25270061",
+        "all_nine_public_downloads_byte_sha256_md5_verified": true
+      },
+      "publication_presentation": "zenodo-p01",
+      "presentation_checksum_differences": [
+        {
+          "file": "A15-EN-v10-r02.html",
+          "source_sha256": "61f33adfcbdb3532020742159bd47f821b52eae6cda65d88b2338cbdcb15d494",
+          "published_sha256": "ed7c7d7cef326c5a4e366675e95d6c47c7ddca522894836eebeacfbdf649689f",
+          "source_bytes": 63008,
+          "published_bytes": 63264,
+          "scope": "Head citation DOI/date/presentation metadata only; HTML body byte-identical."
+        },
+        {
+          "file": "A15-EN-v10-r02.fulltext.json",
+          "source_sha256": "84ea73ecefcb28398bc3510585a33ba99eb8506861b4689a1f1df02bfe89ee10",
+          "published_sha256": "34f718f3e05bc84bd079370663a753ac81a9e2ee2eaea3b0351474f944423aa4",
+          "source_bytes": 91632,
+          "published_bytes": 91950,
+          "scope": "DOI, record ID/URL, publication date/state, presentation version and schema.org identifier/datePublished only; scientific Markdown, plain text and sections unchanged."
+        },
+        {
+          "file": "CITATION.bib",
+          "source_sha256": "0722fec08539a2ccc81ffa4202448de50fa6090fb581d43875f21942707d490e",
+          "published_sha256": "f8bf2e899bf3dbdfe9bed5e7be9ac3eb592632779d64d6b1f4255bdd3429fda7",
+          "source_bytes": 222,
+          "published_bytes": 308,
+          "scope": "DOI and URL added to citation metadata only; prior citation fields unchanged."
+        }
+      ],
+      "showcase_start_requires_its_own_user_command": true
     }
   ],
   "completed_items": [
@@ -947,7 +1172,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 2,
+    "pending": 3,
     "completed": 18,
     "total": 72,
     "ZS": 36,
@@ -2611,23 +2836,257 @@
       "legacy_number": 34,
       "phase": "ZS",
       "title": "Varlık, yeni üretim ve yaratıcı hakkında araştırma",
-      "scientific_version": "v08",
-      "queue_key": "A15@v08",
+      "scientific_version": "v10-r02",
+      "queue_key": "A15@v10-r02",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "kind": "PREVIOUS_QUEUE_STATE",
+          "row": {
+            "queue_position": 9,
+            "execution_order": 9,
+            "article_id": "A15",
+            "code": "ZS-SYS-34",
+            "legacy_number": 34,
+            "phase": "ZS",
+            "title": "Varlık, yeni üretim ve yaratıcı hakkında araştırma",
+            "scientific_version": "v08",
+            "queue_key": "A15@v08",
+            "checked": false,
+            "status": "AWAITING_ZENODO_HANDOFF",
+            "claim": null,
+            "completion_evidence": null,
+            "handoff_state": "AWAITING_COMPLETION",
+            "current_public_version": "v09-r01",
+            "article_route": "makaleler/A15.html",
+            "current_reading_route": "publications/A15/v09-r01/index.html",
+            "published_version_doi": null,
+            "required_languages": [
+              "en",
+              "kmr"
+            ],
+            "upstream_checked": false
+          }
+        }
+      ],
+      "handoff_state": "READY",
       "current_public_version": "v09-r01",
       "article_route": "makaleler/A15.html",
       "current_reading_route": "publications/A15/v09-r01/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25270061",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_version": "v10-r02",
+      "current_showcase_version": "v09-r01",
+      "zenodo_doi": "10.5281/zenodo.25270061",
+      "zenodo_url": "https://zenodo.org/records/25270061",
+      "concept_doi": "10.5281/zenodo.25136059",
+      "previous_version_doi": "10.5281/zenodo.25136060",
+      "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3",
+      "source_manifest": "03-dis-cekirdek-makaleler/A15-v10/r02/PUBLICATION-FILES.json",
+      "source_manifest_git_blob": "75a22716c8ed94f24fb90755dc5e14fc6ffc57d5",
+      "upstream_completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+        "commit": "30fa9b6ad3215c6f8faf7371fd2862f8c6d22c29",
+        "path": "03-dis-cekirdek-makaleler/A15-v10/r02/ZENODO-UPDATE-2026-12-16/ZENODO-PUBLICATION-RECEIPT.json",
+        "git_blob": "cae0b24a8bff075b9975d706036f3a7742691d86",
+        "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3",
+        "version_doi": "10.5281/zenodo.25270061",
+        "record_url": "https://zenodo.org/records/25270061",
+        "all_nine_public_downloads_byte_sha256_md5_verified": true
+      },
+      "existing_article_route": "makaleler/A15.html",
+      "target_reading_route": "publications/A15/v10-r02/index.html",
+      "english_publication_files": [
+        {
+          "filename": "A15-EN-v10-r02.md",
+          "language": "en",
+          "format": "MD",
+          "bytes": 43081,
+          "sha256": "2bf0490e58225cb36e52ca60d84efa89ea17f3bb661518462d8628747eb9c00c",
+          "md5": "b012b64f211c1313e3a98d9ec1247036",
+          "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A15-EN-v10-r02.html",
+          "language": "en",
+          "format": "HTML",
+          "bytes": 63264,
+          "sha256": "ed7c7d7cef326c5a4e366675e95d6c47c7ddca522894836eebeacfbdf649689f",
+          "md5": "2bfec8be7af8b35abaf3f28a83e60e51",
+          "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A15-EN-v10-r02.docx",
+          "language": "en",
+          "format": "DOCX",
+          "bytes": 42123,
+          "sha256": "a806c0394749d13038586d5955a7347ac1bd9d3af6f028e8bb44d614a9902205",
+          "md5": "11509bc1e42a32273a0173c9731a78ae",
+          "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A15-EN-v10-r02.pdf",
+          "language": "en",
+          "format": "PDF",
+          "bytes": 250760,
+          "sha256": "38dbb1d67e534cff69050d208a9f71ec79b55b60d1b388dc8d29238fde9f1609",
+          "md5": "0e2f07eeb178dde85af39152103ba7df",
+          "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A15-EN-v10-r02.fulltext.json",
+          "language": "en",
+          "format": "FULLTEXT_JSON",
+          "bytes": 91950,
+          "sha256": "34f718f3e05bc84bd079370663a753ac81a9e2ee2eaea3b0351474f944423aa4",
+          "md5": "e399178b6382ee609a933dab8fcbbe50",
+          "url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "reproducibility_supplements": [
+        {
+          "filename": "A15-models-v10-r02.py",
+          "language": "language_neutral",
+          "format": "PY",
+          "bytes": 8659,
+          "sha256": "2d507d606c0296fd736c8a569a2fff6873e268009c0e4bc017cea43ae936bbe6",
+          "md5": "894768e1354591ba731b9623dae15315",
+          "url": "https://zenodo.org/records/25270061/files/A15-models-v10-r02.py?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A15-model-results-v10-r02.json",
+          "language": "language_neutral",
+          "format": "JSON",
+          "bytes": 5263,
+          "sha256": "eacd76992f6f4f89176e9810614f2a6d5a72ada4c914eb98d6815ed00a0b7614",
+          "md5": "147087db1e36d37ddfdfda56cbcec445",
+          "url": "https://zenodo.org/records/25270061/files/A15-model-results-v10-r02.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "requirements.txt",
+          "language": "language_neutral",
+          "format": "TXT",
+          "bytes": 14,
+          "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+          "md5": "85809e2e13c79065d9ac458090612e27",
+          "url": "https://zenodo.org/records/25270061/files/requirements.txt?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "CITATION.bib",
+          "language": "language_neutral",
+          "format": "BIB",
+          "bytes": 308,
+          "sha256": "f8bf2e899bf3dbdfe9bed5e7be9ac3eb592632779d64d6b1f4255bdd3429fda7",
+          "md5": "a23d1d60095c004b335fa1d2f125e8df",
+          "url": "https://zenodo.org/records/25270061/files/CITATION.bib?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "matching_kurmanji_full_text_ready": true,
+      "matching_kurmanji_source_files": [
+        {
+          "filename": "A15-KU-v10-r02.md",
+          "language": "kmr",
+          "path": "03-dis-cekirdek-makaleler/A15-v10/r02/publication/A15-KU-v10-r02.md",
+          "bytes": 45170,
+          "sha256": "9e1ad28593f2d4de2df2b52328c51b8f76b46b3f0937ff17b5369743b8014831",
+          "git_blob": "955992a0e5ac943aaf8a232c585f58c1fee0cb04",
+          "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3"
+        },
+        {
+          "filename": "A15-KU-v10-r02.html",
+          "language": "kmr",
+          "path": "03-dis-cekirdek-makaleler/A15-v10/r02/publication/A15-KU-v10-r02.html",
+          "bytes": 64904,
+          "sha256": "a9ed6f5ba0493bbe64ff75d3986065bc3f42b8a484bebde7df1395fb41fa645b",
+          "git_blob": "8f6cfd51022abeaceffb0b9add3870f7813580a7",
+          "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3"
+        },
+        {
+          "filename": "A15-KU-v10-r02.docx",
+          "language": "kmr",
+          "path": "03-dis-cekirdek-makaleler/A15-v10/r02/publication/A15-KU-v10-r02.docx",
+          "bytes": 42534,
+          "sha256": "904425a7543cbb05e049f2f79b155290b175f36dbed8169aa62751a9def0112d",
+          "git_blob": "07c891e138ac8684fdff31da745545cfc3f8dff7",
+          "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3"
+        },
+        {
+          "filename": "A15-KU-v10-r02.pdf",
+          "language": "kmr",
+          "path": "03-dis-cekirdek-makaleler/A15-v10/r02/publication/A15-KU-v10-r02.pdf",
+          "bytes": 250959,
+          "sha256": "2edac2fc39152510d292051b44c4f3757d54051b3d2af901f9a43d89a09466a5",
+          "git_blob": "19f934a034d2e9664a6edbe782beb531733ef48d",
+          "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3"
+        },
+        {
+          "filename": "A15-KU-v10-r02.fulltext.json",
+          "language": "kmr",
+          "path": "03-dis-cekirdek-makaleler/A15-v10/r02/publication/A15-KU-v10-r02.fulltext.json",
+          "bytes": 95548,
+          "sha256": "8ab5d7144c2b542d5d5ac10b3725d0d8a846e2e03278c004a0947e7038d4b1f0",
+          "git_blob": "365748192f6b97121c57c86cf629a369ebdc9e42",
+          "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3"
+        }
+      ],
+      "handoff_note": "Use the existing article entry and the complete approved same-version English and Kurmanji files. Zenodo HTML/JSON/BibTeX differ from the Corpus source only in citation/publication metadata; scientific content is unchanged. Preserve the preceding v09-r01 and its DOI history. This unchecked task awaits the showcase role's start command.",
+      "scientific_final_author_acceptance": false,
+      "independent_language_review_complete": false,
+      "independent_peer_review_complete": false,
+      "zenodo_publication_receipt": {
+        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+        "commit": "30fa9b6ad3215c6f8faf7371fd2862f8c6d22c29",
+        "path": "03-dis-cekirdek-makaleler/A15-v10/r02/ZENODO-UPDATE-2026-12-16/ZENODO-PUBLICATION-RECEIPT.json",
+        "git_blob": "cae0b24a8bff075b9975d706036f3a7742691d86",
+        "source_commit": "dcbd6a8a2195ca89e39b90a5777f41e27ead8ed3",
+        "version_doi": "10.5281/zenodo.25270061",
+        "record_url": "https://zenodo.org/records/25270061",
+        "all_nine_public_downloads_byte_sha256_md5_verified": true
+      },
+      "publication_presentation": "zenodo-p01",
+      "presentation_checksum_differences": [
+        {
+          "file": "A15-EN-v10-r02.html",
+          "source_sha256": "61f33adfcbdb3532020742159bd47f821b52eae6cda65d88b2338cbdcb15d494",
+          "published_sha256": "ed7c7d7cef326c5a4e366675e95d6c47c7ddca522894836eebeacfbdf649689f",
+          "source_bytes": 63008,
+          "published_bytes": 63264,
+          "scope": "Head citation DOI/date/presentation metadata only; HTML body byte-identical."
+        },
+        {
+          "file": "A15-EN-v10-r02.fulltext.json",
+          "source_sha256": "84ea73ecefcb28398bc3510585a33ba99eb8506861b4689a1f1df02bfe89ee10",
+          "published_sha256": "34f718f3e05bc84bd079370663a753ac81a9e2ee2eaea3b0351474f944423aa4",
+          "source_bytes": 91632,
+          "published_bytes": 91950,
+          "scope": "DOI, record ID/URL, publication date/state, presentation version and schema.org identifier/datePublished only; scientific Markdown, plain text and sections unchanged."
+        },
+        {
+          "file": "CITATION.bib",
+          "source_sha256": "0722fec08539a2ccc81ffa4202448de50fa6090fb581d43875f21942707d490e",
+          "published_sha256": "f8bf2e899bf3dbdfe9bed5e7be9ac3eb592632779d64d6b1f4255bdd3429fda7",
+          "source_bytes": 222,
+          "published_bytes": 308,
+          "scope": "DOI and URL added to citation metadata only; prior citation fields unchanged."
+        }
+      ],
+      "showcase_start_requires_its_own_user_command": true
     },
     {
       "queue_position": 10,
