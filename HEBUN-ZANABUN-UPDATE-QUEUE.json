@@ -3338,7 +3338,7 @@
         "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
         "queue_key": "VAROLMA-DUZEN-SISTEM-01@v02-r01"
       },
-      "handoff_state": "HANDOFF_PENDING"
+      "handoff_state": "BLOCKED_AUTO_REVIEW"
     }
   ],
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
@@ -4376,7 +4376,7 @@
           }
         }
       ],
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "BLOCKED_AUTO_REVIEW",
       "current_public_version": "v02-r01",
       "article_route": "makaleler/VAROLMA-DUZEN-SISTEM-01.html",
       "current_reading_route": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
@@ -4607,7 +4607,21 @@
         }
       ],
       "showcase_start_requires_its_own_user_command": true,
-      "showcase_publication_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf"
+      "showcase_publication_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
+      "handoff_block": {
+        "code": "AUTO_REVIEW_REJECTED_EXISTING_PUBLIC_QUEUE_METADATA",
+        "target_repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "target_paths": [
+          "RESEARCH-SITE-UPDATE-QUEUE.json",
+          "RESEARCH-SITE-UPDATE-QUEUE.md"
+        ],
+        "reason": "Automatic approval review rejected rewriting the full site queue because it preserves existing other-article private Corpus paths, commits, hashes and file metadata. The proposed new VAROLMA handoff now includes only public showcase files.",
+        "public_only_new_handoff_prepared": true,
+        "existing_public_queue_readback_verified": true,
+        "other_71_site_rows_unchanged": true,
+        "target_write_performed": false,
+        "requires_explicit_confirmation": true
+      }
     },
     {
       "queue_position": 6,
@@ -9003,6 +9017,16 @@
       "queue_key": "A03@v14-r01",
       "target_readback_exact": true,
       "target_checked": false
+    },
+    "pending_handoff": {
+      "queue_position": 5,
+      "queue_key": "VAROLMA-DUZEN-SISTEM-01@v02-r01",
+      "status": "BLOCKED_AUTO_REVIEW",
+      "target_repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+      "target_paths": [
+        "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "RESEARCH-SITE-UPDATE-QUEUE.md"
+      ]
     }
   },
   "last_completed_task": {
@@ -9012,6 +9036,6 @@
     "queue_key": "VAROLMA-DUZEN-SISTEM-01@v02-r01",
     "showcase_publication_commit": "0f7c5a2f10da8cad42c6da2017d35c0297de26cf",
     "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
-    "handoff_state": "HANDOFF_PENDING"
+    "handoff_state": "BLOCKED_AUTO_REVIEW"
   }
 }

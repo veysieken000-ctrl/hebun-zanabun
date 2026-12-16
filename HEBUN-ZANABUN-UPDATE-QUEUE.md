@@ -8,7 +8,7 @@ Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **14/72**.
 
 **Sıradaki açık kayıt:** Y03-GECIS-01@v03-r01.
 
-5. VAROLMA-DUZEN-SISTEM-01 v02-r01: İngilizce/Kurmancî tam metinler, okuma ve indirme dosyaları, dört şekil, DOI ve katalog bağlantıları vitrinde güncellendi. 32 dosya hem sabit depo kaydından hem canlı yayından birebir doğrulandı. Önceki v01-r04 alındısı tarihçede korundu. Aynı sürümün site listesine devri bekliyor.
+5. VAROLMA-DUZEN-SISTEM-01 v02-r01: İngilizce/Kurmancî tam metinler, okuma ve indirme dosyaları, dört şekil, DOI ve katalog bağlantıları vitrinde güncellendi. 32 dosya hem sabit depo kaydından hem canlı yayından birebir doğrulandı. Önceki v01-r04 alındısı tarihçede korundu. Aynı sürümün site listesine devri otomatik onay denetiminde engellendi: mevcut hedef liste diğer makalelere ait Corpus yolları, commit/hash ve dosya bilgilerini de aynen koruyor. Yeni devir yalnız açık vitrin dosyalarıyla hazırlanmıştır. Vitrin işareti geçerlidir; hedef listeye bu görev tarafından yazılmadı. Bu devir çözülmeden yeni vitrin işine geçilmez.
 
 A15 v10-r02, [DOI25270061](https://doi.org/10.5281/zenodo.25270061) ile yayımlandı; dokuz dosya geri indirilerek doğrulandı. Tam EN/Kurmancî kaynakları aynı sabit Corpus sürümüne bağlıdır. 9. sıra vitrin sohbeti için işaretsizdir; 5. ve 8. sıradaki bekleyen işler korunur.
 
