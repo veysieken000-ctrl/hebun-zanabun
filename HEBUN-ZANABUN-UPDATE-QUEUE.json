@@ -2669,6 +2669,302 @@
           "source_commit": "1df8092e475304e5e5f0bf8e7e6bf7541c487247"
         }
       ]
+    },
+    {
+      "queue_key": "ZS-BIO-C04@v02-r02",
+      "queue_position": 15,
+      "execution_order": 15,
+      "article_id": "ZS-BIO-C04",
+      "code": "ZS-BIO-C04",
+      "scientific_version": "v02-r02",
+      "target_version": "v02-r02",
+      "title": "Biology: The Emergence and Development of Life",
+      "title_tr": "Biyoloji: Canlılığın Kuruluşu ve Gelişimi",
+      "current_showcase_version": "v01-r04",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25304806",
+      "zenodo_url": "https://zenodo.org/records/25304806",
+      "concept_doi": "10.5281/zenodo.25174856",
+      "previous_version_doi": "10.5281/zenodo.25174857",
+      "source_repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+      "source_branch": "research/chatgpt-academic-2026-10-20",
+      "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+      "source_manifest": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/PUBLICATION-FILES.json",
+      "source_manifest_git_blob": "dbc6327204df06a7e2d3da19f35b089f4074d2f4",
+      "upstream_completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+        "commit": "80f4e76b6bf7688fb9b84d5196a7f1be26b2d256",
+        "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/ZENODO-UPDATE-2026-12-16/ZENODO-PUBLICATION-RECEIPT.json",
+        "git_blob": "c8d1c807b21b150ad836f0392b5b2c5de0105b98",
+        "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+        "version_doi": "10.5281/zenodo.25304806",
+        "record_url": "https://zenodo.org/records/25304806",
+        "all_six_live_md5_match": true,
+        "readback_exact": true
+      },
+      "zenodo_publication_receipt": {
+        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+        "commit": "80f4e76b6bf7688fb9b84d5196a7f1be26b2d256",
+        "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/ZENODO-UPDATE-2026-12-16/ZENODO-PUBLICATION-RECEIPT.json",
+        "git_blob": "c8d1c807b21b150ad836f0392b5b2c5de0105b98",
+        "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+        "version_doi": "10.5281/zenodo.25304806",
+        "record_url": "https://zenodo.org/records/25304806",
+        "all_six_live_md5_match": true,
+        "readback_exact": true
+      },
+      "existing_article_route": "makaleler/ZS-BIO-C04.html",
+      "current_reading_route": "publications/ZS-BIO-C04/v01-r04/index.html",
+      "target_reading_route": "publications/ZS-BIO-C04/v02-r02/index.html",
+      "english_publication_files": [
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.docx",
+          "bytes": 160356,
+          "sha256": "0ea33204cdff13f5808c97cec5958d6deaa01bf32a21bd135430fff1fece76d0",
+          "git_blob": "4083d5c5521d79578e944d9da19d0da0974ebee6",
+          "filename": "ZS-BIO-C04-EN-v02-r02.docx",
+          "language": "en",
+          "format": "docx",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://zenodo.org/records/25304806/files/ZS-BIO-C04-EN-v02-r02.docx?download=1",
+          "md5": "89f999d84ef3a70c66458f6aa1083ae5",
+          "zenodo_ui_md5_matches": true
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.fulltext.json",
+          "bytes": 1003500,
+          "sha256": "683eba527e953459a0f8eecb50e7c428f804c694b9fe18e77d5fb97bcfc9cbd4",
+          "git_blob": "03f625a0ee80f45aba10ad17e04264180b3bd4d6",
+          "filename": "ZS-BIO-C04-EN-v02-r02.fulltext.json",
+          "language": "en",
+          "format": "fulltext_json",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://zenodo.org/records/25304806/files/ZS-BIO-C04-EN-v02-r02.fulltext.json?download=1",
+          "md5": "22a2e3fef2622cbdfc5ee150ffaec502",
+          "zenodo_ui_md5_matches": true
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.html",
+          "bytes": 239920,
+          "sha256": "3e171d3da04818c444054d3b3009998e835db45848d738d5bbf2cedac19a2eb5",
+          "git_blob": "6ee7c3a24c55674978cbb4948c7e72f5ba766ad1",
+          "filename": "ZS-BIO-C04-EN-v02-r02.html",
+          "language": "en",
+          "format": "html",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://zenodo.org/records/25304806/files/ZS-BIO-C04-EN-v02-r02.html?download=1",
+          "md5": "4cf4a2672f1e808b52f0b86f2e21b505",
+          "zenodo_ui_md5_matches": true
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.md",
+          "bytes": 46494,
+          "sha256": "77366ae56d54e14289db280959b47877085bcfeeb45a9a37733cefaa107a5599",
+          "git_blob": "01580305e90b13ba3bac271b4bb94a1e9067cef7",
+          "filename": "ZS-BIO-C04-EN-v02-r02.md",
+          "language": "en",
+          "format": "md",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://zenodo.org/records/25304806/files/ZS-BIO-C04-EN-v02-r02.md?download=1",
+          "md5": "d8987729b804606d99b30deea827346b",
+          "zenodo_ui_md5_matches": true
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.pdf",
+          "bytes": 428110,
+          "sha256": "d70523e9f62e6b76874918a40f26a006417204102ee3c2b4e08c6d3eb0cc5dc8",
+          "git_blob": "a3751768bd7d61bafcc4d6bae6a9b9b765a294a0",
+          "filename": "ZS-BIO-C04-EN-v02-r02.pdf",
+          "language": "en",
+          "format": "pdf",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://zenodo.org/records/25304806/files/ZS-BIO-C04-EN-v02-r02.pdf?download=1",
+          "md5": "3c873946ced25170dc94edfdccc4dfbc",
+          "zenodo_ui_md5_matches": true
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/ZS-BIO-C04-EN-v02-r02-sources.zip",
+          "bytes": 788721,
+          "sha256": "b175ea76f69949ebf9a89304073adbd4d8c96bd8fdddf807e54d7f541c05cab8",
+          "git_blob": "4456838b5e3968714ae5452911548f7255b9479d",
+          "filename": "ZS-BIO-C04-EN-v02-r02-sources.zip",
+          "language": "en",
+          "format": "zip",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://zenodo.org/records/25304806/files/ZS-BIO-C04-EN-v02-r02-sources.zip?download=1",
+          "md5": "aa20b7ef2d38ec5fca7eca53ace3bbf0",
+          "zenodo_ui_md5_matches": true
+        }
+      ],
+      "english_source_files": [
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.docx",
+          "bytes": 160356,
+          "sha256": "0ea33204cdff13f5808c97cec5958d6deaa01bf32a21bd135430fff1fece76d0",
+          "git_blob": "4083d5c5521d79578e944d9da19d0da0974ebee6",
+          "filename": "ZS-BIO-C04-EN-v02-r02.docx",
+          "language": "en",
+          "format": "docx",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.docx"
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.fulltext.json",
+          "bytes": 1003500,
+          "sha256": "683eba527e953459a0f8eecb50e7c428f804c694b9fe18e77d5fb97bcfc9cbd4",
+          "git_blob": "03f625a0ee80f45aba10ad17e04264180b3bd4d6",
+          "filename": "ZS-BIO-C04-EN-v02-r02.fulltext.json",
+          "language": "en",
+          "format": "fulltext_json",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.fulltext.json"
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.html",
+          "bytes": 239920,
+          "sha256": "3e171d3da04818c444054d3b3009998e835db45848d738d5bbf2cedac19a2eb5",
+          "git_blob": "6ee7c3a24c55674978cbb4948c7e72f5ba766ad1",
+          "filename": "ZS-BIO-C04-EN-v02-r02.html",
+          "language": "en",
+          "format": "html",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.html"
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.md",
+          "bytes": 46494,
+          "sha256": "77366ae56d54e14289db280959b47877085bcfeeb45a9a37733cefaa107a5599",
+          "git_blob": "01580305e90b13ba3bac271b4bb94a1e9067cef7",
+          "filename": "ZS-BIO-C04-EN-v02-r02.md",
+          "language": "en",
+          "format": "md",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.md"
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.pdf",
+          "bytes": 428110,
+          "sha256": "d70523e9f62e6b76874918a40f26a006417204102ee3c2b4e08c6d3eb0cc5dc8",
+          "git_blob": "a3751768bd7d61bafcc4d6bae6a9b9b765a294a0",
+          "filename": "ZS-BIO-C04-EN-v02-r02.pdf",
+          "language": "en",
+          "format": "pdf",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-EN-v02-r02.pdf"
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/figures/life-cycle-EN.png",
+          "bytes": 127635,
+          "sha256": "0ef67729452edbec1ddf2154dc00fe11f6ca03ab69e767e3ea4d423da56a1e62",
+          "git_blob": "1d4e00169e9329c23b568b7da7a054022ee85ba7",
+          "filename": "life-cycle-EN.png",
+          "language": "en",
+          "format": "png",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/figures/life-cycle-EN.png"
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/figures/life-cycle-EN.svg",
+          "bytes": 34308,
+          "sha256": "c4c26bc2f940d5f7e9927a5a16e793446e08ef97da781c790cecc332d27be9b6",
+          "git_blob": "521479a3ba3da7017f747f109b2c18402a7c77db",
+          "filename": "life-cycle-EN.svg",
+          "language": "en",
+          "format": "svg",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/figures/life-cycle-EN.svg"
+        }
+      ],
+      "matching_kurmanji_source_files": [
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-KU-v02-r02.docx",
+          "bytes": 158575,
+          "sha256": "14b1184e083b92bc8d607af8fc41b14ae6dccf862f57f8df50220f2e9684afd6",
+          "git_blob": "845fc78b61d9c2763fc727ef2dfa84f8027f11bb",
+          "filename": "ZS-BIO-C04-KU-v02-r02.docx",
+          "language": "kmr",
+          "format": "docx",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-KU-v02-r02.docx"
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-KU-v02-r02.fulltext.json",
+          "bytes": 1066709,
+          "sha256": "c5d86fcb2254c676fcbc488781a6bc61c72261ae8b80b733278d10fcbe795066",
+          "git_blob": "3447063a5792abe461977d5c4404c44f2d2d1764",
+          "filename": "ZS-BIO-C04-KU-v02-r02.fulltext.json",
+          "language": "kmr",
+          "format": "fulltext_json",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-KU-v02-r02.fulltext.json"
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-KU-v02-r02.html",
+          "bytes": 238447,
+          "sha256": "4c001d7e3328ab21c7bd6635faf84f0556be6d9a8bdc3c05bd0f7cb1500a6003",
+          "git_blob": "f200077c210f20a9c50be25725478709e1c9910f",
+          "filename": "ZS-BIO-C04-KU-v02-r02.html",
+          "language": "kmr",
+          "format": "html",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-KU-v02-r02.html"
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-KU-v02-r02.md",
+          "bytes": 48148,
+          "sha256": "442ea078cac30ea0d86d47f3e9f39ffe4f35e04135c702fecd4c95bf9ffe67df",
+          "git_blob": "95bd28790e5b71582a187002e7fa12e9499e2d8f",
+          "filename": "ZS-BIO-C04-KU-v02-r02.md",
+          "language": "kmr",
+          "format": "md",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-KU-v02-r02.md"
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-KU-v02-r02.pdf",
+          "bytes": 424679,
+          "sha256": "ea0142b26947f6fcb88a1456ec3fa6708b0a344e026914a613a5e3bff9e4d822",
+          "git_blob": "d220c38f51ea32245e14b25d4fdf5ef20e69b000",
+          "filename": "ZS-BIO-C04-KU-v02-r02.pdf",
+          "language": "kmr",
+          "format": "pdf",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/article/ZS-BIO-C04-KU-v02-r02.pdf"
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/figures/life-cycle-KU.png",
+          "bytes": 125487,
+          "sha256": "844822e89a897bb6a920d83483d89a150789e3070bd13dd24df4c747f50652dd",
+          "git_blob": "0d9d3d784a6d2da1715a53e53d9053feecec8a9b",
+          "filename": "life-cycle-KU.png",
+          "language": "kmr",
+          "format": "png",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/figures/life-cycle-KU.png"
+        },
+        {
+          "path": "06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/figures/life-cycle-KU.svg",
+          "bytes": 35014,
+          "sha256": "1bad59159e0a79736bfd40e7a67383ae7004d4c99db34d3f1f744b6a5fbadafb",
+          "git_blob": "19d50559203ebafa2a73622178e034e26217e195",
+          "filename": "life-cycle-KU.svg",
+          "language": "kmr",
+          "format": "svg",
+          "source_commit": "23c08b48107a11d1b786d0a7d0fb6245e57875dd",
+          "url": "https://github.com/veysieken000-ctrl/zanistarast-academic-corpus/blob/23c08b48107a11d1b786d0a7d0fb6245e57875dd/06-disiplinlerarasi/ZS-BIO-C04-v02/r02/package/figures/life-cycle-KU.svg"
+        }
+      ],
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "matching_kurmanji_full_text_ready": true,
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -3211,12 +3507,12 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 6,
-    "completed": 15,
+    "pending": 7,
+    "completed": 14,
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "unchecked": 57
+    "unchecked": 58
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -7040,96 +7336,122 @@
       "legacy_number": null,
       "phase": "ZS",
       "title": "Biyoloji: Canlılığın Kuruluşu ve Gelişimi",
-      "scientific_version": "v01-r04",
-      "queue_key": "ZS-BIO-C04@v01-r04",
-      "checked": true,
-      "status": "LIVE_PUBLICATION_VERIFIED",
+      "scientific_version": "v02-r02",
+      "queue_key": "ZS-BIO-C04@v02-r02",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
-      "completion_evidence": {
-        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
-        "repository": "veysieken000-ctrl/hebun-zanabun",
-        "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
-        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/index.html",
-        "files": [
-          {
-            "path": "makaleler/ZS-BIO-C04.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/ZS-BIO-C04.html",
-            "status": 200,
-            "sha256": "c4722e242a3d53529c19d2640100f1aade7315fee49c2af0c5fb700409ad611b",
-            "repository_bytes_equal": true
+      "completion_evidence": null,
+      "history": [
+        {
+          "queue_position": 15,
+          "execution_order": 15,
+          "article_id": "ZS-BIO-C04",
+          "code": "ZS-BIO-C04",
+          "legacy_number": null,
+          "phase": "ZS",
+          "title": "Biyoloji: Canlılığın Kuruluşu ve Gelişimi",
+          "scientific_version": "v01-r04",
+          "queue_key": "ZS-BIO-C04@v01-r04",
+          "checked": true,
+          "status": "LIVE_PUBLICATION_VERIFIED",
+          "claim": null,
+          "completion_evidence": {
+            "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+            "repository": "veysieken000-ctrl/hebun-zanabun",
+            "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
+            "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/index.html",
+            "files": [
+              {
+                "path": "makaleler/ZS-BIO-C04.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/ZS-BIO-C04.html",
+                "status": 200,
+                "sha256": "c4722e242a3d53529c19d2640100f1aade7315fee49c2af0c5fb700409ad611b",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/ZS-BIO-C04/v01-r04/index.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/index.html",
+                "status": 200,
+                "sha256": "f1495b8a20a3d290f6c8b60c6a2a6a3abd31582dd5212b9b61ae66f40540ad39",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/ZS-BIO-C04/v01-r04/MACHINE-READABLE.json",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/MACHINE-READABLE.json",
+                "status": 200,
+                "sha256": "cde727738e9e8c5db0cc597c4f5d1d5c7d364d783072a771bb88817f79eba598",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/ZS-BIO-C04/v01-r04/en.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/en.html",
+                "status": 200,
+                "sha256": "b817876202520390eb5b3d75e5d2043189f14f9406460e69ec548e37392c5e33",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/ZS-BIO-C04/v01-r04/ku.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/ku.html",
+                "status": 200,
+                "sha256": "a63ca693a7400d90bc609c3be22f500c887f279cef7f58ce96a160225b53a56f",
+                "repository_bytes_equal": true
+              }
+            ],
+            "downloads": [
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/MACHINE-READABLE.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/PUBLICATION.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/TRANSLATION-ALIGNMENT.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/files/ZS-BIO-C04-EN-v01-r04-p01.docx",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/files/ZS-BIO-C04-EN-v01-r04-p01.fulltext.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/files/ZS-BIO-C04-EN-v01-r04-p01.pdf",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/fulltext-en.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/fulltext-ku.json",
+                "status": 200
+              }
+            ],
+            "published_version_doi": "10.5281/zenodo.25174857",
+            "checked_at": "2026-12-14T23:17:18.771822+00:00"
           },
-          {
-            "path": "publications/ZS-BIO-C04/v01-r04/index.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/index.html",
-            "status": 200,
-            "sha256": "f1495b8a20a3d290f6c8b60c6a2a6a3abd31582dd5212b9b61ae66f40540ad39",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/ZS-BIO-C04/v01-r04/MACHINE-READABLE.json",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/MACHINE-READABLE.json",
-            "status": 200,
-            "sha256": "cde727738e9e8c5db0cc597c4f5d1d5c7d364d783072a771bb88817f79eba598",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/ZS-BIO-C04/v01-r04/en.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/en.html",
-            "status": 200,
-            "sha256": "b817876202520390eb5b3d75e5d2043189f14f9406460e69ec548e37392c5e33",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/ZS-BIO-C04/v01-r04/ku.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/ku.html",
-            "status": 200,
-            "sha256": "a63ca693a7400d90bc609c3be22f500c887f279cef7f58ce96a160225b53a56f",
-            "repository_bytes_equal": true
-          }
-        ],
-        "downloads": [
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/MACHINE-READABLE.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/PUBLICATION.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/TRANSLATION-ALIGNMENT.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/files/ZS-BIO-C04-EN-v01-r04-p01.docx",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/files/ZS-BIO-C04-EN-v01-r04-p01.fulltext.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/files/ZS-BIO-C04-EN-v01-r04-p01.pdf",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/fulltext-en.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v01-r04/fulltext-ku.json",
-            "status": 200
-          }
-        ],
-        "published_version_doi": "10.5281/zenodo.25174857",
-        "checked_at": "2026-12-14T23:17:18.771822+00:00"
-      },
-      "history": [],
+          "handoff_state": "ENQUEUED",
+          "current_public_version": "v01-r04",
+          "article_route": "makaleler/ZS-BIO-C04.html",
+          "current_reading_route": "publications/ZS-BIO-C04/v01-r04/index.html",
+          "published_version_doi": "10.5281/zenodo.25174857",
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": true
+        }
+      ],
       "handoff_state": "ENQUEUED",
       "current_public_version": "v01-r04",
       "article_route": "makaleler/ZS-BIO-C04.html",
       "current_reading_route": "publications/ZS-BIO-C04/v01-r04/index.html",
-      "published_version_doi": "10.5281/zenodo.25174857",
+      "published_version_doi": "10.5281/zenodo.25304806",
       "required_languages": [
         "en",
         "kmr"
