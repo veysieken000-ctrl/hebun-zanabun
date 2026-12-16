@@ -1,0 +1,8 @@
+The Order of Existence and the System Map
+Author: Veysi yê MALA SAF
+Version: v02-r01
+English source DOI: https://doi.org/10.5281/zenodo.25268674
+English: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/en.html
+Kurmanji: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/ku.html
+Full-text JSON and formats: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/MACHINE-READABLE.json
+License: CC BY 4.0

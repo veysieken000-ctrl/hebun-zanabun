@@ -1,0 +1,180 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "VAROLMA-DUZEN-SISTEM-01",
+  "scientific_version": "v02-r01",
+  "doi": "10.5281/zenodo.25268674",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.bib",
+      "bytes": 341,
+      "sha256": "70b6aace346d3bbec95d544bb5ab369750f230cf4ab28dab793ec2e33ba720eb",
+      "git_blob": "fd7a491b2a1b2ccb6e8c3986cf968d94c4a02f02"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/CITATION.cff",
+      "bytes": 426,
+      "sha256": "926922d0c430f43d22b265906e904116986e9544859a43b27077db5d2307e95a",
+      "git_blob": "04f6176c5565210ed95aa7fbcd613f2f80d78c5b"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/LICENSE.txt",
+      "bytes": 139,
+      "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+      "git_blob": "3c2e6aa8da51d49802c9b9d142f28e641986e915"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/MACHINE-READABLE.json",
+      "bytes": 13767,
+      "sha256": "3e13ecb50c31808eae2258df5886f1222dc6bef46c4f13be5086cf76ea96f8fd",
+      "git_blob": "61c644e9209558c223eed4aecbdba2e391daaa04"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/PUBLICATION.json",
+      "bytes": 15897,
+      "sha256": "ed5dcf20aab95776f39f78d04f6c46d0b7cab16fd0dc89e1a5ab7b09d391d32c",
+      "git_blob": "0420ab0fd1677115c309033185aab814612a4ac8"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01-sources.zip",
+      "bytes": 38758,
+      "sha256": "7bdff915f0a86ceb33ac1c0d1dcf09e42b643570be4989477f5f36c9ef5036d3",
+      "git_blob": "b0697dd22245c719b246cb97fd0d9ce76678d5ba"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.docx",
+      "bytes": 261132,
+      "sha256": "cea377b972d66ee7237fb64c141001df03953b75fbc9d06b0c738296d9858ad5",
+      "git_blob": "ac3620311ab75de8ced3f2d115cd35943a4cd638"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.fulltext.json",
+      "bytes": 185310,
+      "sha256": "bcead2bb68eabbd423b43db623b85aca85cb11ae39d46ca2b8169b5ec262aacb",
+      "git_blob": "ef7d5066ba8bcf27ddc25d8ee8202364fcb16db7"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.html",
+      "bytes": 135152,
+      "sha256": "d299845cbe415f40d2bef112e25a5c086e15d81cbf43a00d556cc94fe2944764",
+      "git_blob": "d10a292673642930d9d7645b6e4345d74ba506dd"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.md",
+      "bytes": 71094,
+      "sha256": "acd833a34a2a3d71e1da216de2857f22b969d323fded4a415e50f386707279a8",
+      "git_blob": "5452f41074db87eb12cbfb29785c6e5767079d57"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-EN-v02-r01.pdf",
+      "bytes": 511327,
+      "sha256": "62be336f79c844aa226a7d51cd7220c6f85720b906897b4305750de781af7cab",
+      "git_blob": "0b1ed72cee4f9142c5fc0515ae253b8f4fff717f"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.docx",
+      "bytes": 268201,
+      "sha256": "bf582032cde90f0d05310ec8d911fb48fcf39780aff65ea78a8550418e6f2cc9",
+      "git_blob": "9685343afe33c7dfd68b805e8a381f36aac713c3"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.fulltext.json",
+      "bytes": 188616,
+      "sha256": "e74e6933cb6f621e04018e4ea5afc2f937be24b1b8b8077b61573e2b77e597f1",
+      "git_blob": "48b82a6e176aaac62b5be3d394cfba7c3da835a6"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.html",
+      "bytes": 136666,
+      "sha256": "d5a55775b0bf864724fd0912585d7193054cda8a16cf68cc182ad62171a3dff5",
+      "git_blob": "5d66a3808397302670c9dafe434c99a36bcd6958"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.md",
+      "bytes": 72870,
+      "sha256": "461301df16262b7399735cb53c2825065dee06ba7a99bdc49e3a12f50e9f4300",
+      "git_blob": "8e00a781a2d05292ca91f7d220e1f68377f35c28"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/VAROLMA-KU-v02-r01.pdf",
+      "bytes": 529700,
+      "sha256": "d6b6d8ded05d2cfe85f8ff6235c0c7ac3610fead5c962d446a512339d182a4fd",
+      "git_blob": "ca21d71387603283bb7b4c411d9bb84abfa4a143"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/en.html",
+      "bytes": 136186,
+      "sha256": "32a8969a86008c7fe85a5f7175cbfbd38dd94393d3d88a0f11d7c278fedf6a80",
+      "git_blob": "e2aebc835d7373470f81395ff7219c04b50318d3"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-en.svg",
+      "bytes": 3905,
+      "sha256": "07180f95857c26e9c5aead572631f9469887b06360c84602e3ee0ad0668cb565",
+      "git_blob": "6e682c44659f34ad3d2cafd914dbe551b21208ce"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/animal-map-ku.svg",
+      "bytes": 3904,
+      "sha256": "39fe4ecfd935cd87dfe850e37a917af028c77a6765ccd6ad199d8d4912a4c5f4",
+      "git_blob": "1517011f043876724f045c0161a74e822f74fc86"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-en.svg",
+      "bytes": 15330,
+      "sha256": "4a50497ff5833666cce6d7c2c5373d03d1f6f3aa6a9a86410560517ee7e06f6e",
+      "git_blob": "094b8e433ac568211c4d3ae2e1270961c59bda74"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/division-map-ku.svg",
+      "bytes": 15436,
+      "sha256": "768e06795383f8eba1008a3b0d2f474c821d4d4088921dbe52ff755eefcafa2b",
+      "git_blob": "ae5ef7ced3458f75ee08f94e50641f1dd4137f4b"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-en.svg",
+      "bytes": 5010,
+      "sha256": "ec0c540284bc4f3ab76d08f03c8e0c25ce9f1b49d071e240ee8721ffb6432f7d",
+      "git_blob": "676a306323550f6f8d4ab4b4a25827c4f157eca0"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/phase-domain-map-ku.svg",
+      "bytes": 5015,
+      "sha256": "38ab32d0a33020ff2c1f18b0f3071836731daabbd9f3e0a258f9de43d788ddd4",
+      "git_blob": "14809052ba28f012f1778243647f953674e11aa9"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-en.svg",
+      "bytes": 8668,
+      "sha256": "90b8bf96fe14df6133ac5136386c6cd27d80b4af445e864db6a3e351e6d3f2e4",
+      "git_blob": "c04557febedae71c5a5a77c86969df77dcbb030d"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/figures/system-map-ku.svg",
+      "bytes": 8676,
+      "sha256": "5d763c060475649528b953a4760ecf8b011c7a035754886ee7dc02abe3893815",
+      "git_blob": "c4aab73254b4633ad956224adbc7d1cbff9f87c7"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/index.html",
+      "bytes": 4620,
+      "sha256": "9e13c04a405e9bf0197a9c630b6b65e7b13df6207cb989254cd44f30247dc1be",
+      "git_blob": "37c5d42c67ca6aabc32f75253fe4827e41400375"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/ku.html",
+      "bytes": 137700,
+      "sha256": "8e0a41248f2a8a62073762b23c658e815f3344128adfa74e9c2a5e3887e851c1",
+      "git_blob": "368d93f338172748877e9e25b4fa182a441241fb"
+    },
+    {
+      "path": "publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/llms.txt",
+      "bytes": 535,
+      "sha256": "efbf596f4de32a6468eb56f8e2c9184fecf47e2b957b06e27ea3d7af9fecae7c",
+      "git_blob": "bd22a78390efd30d1f116d5356f8bb257f83e61e"
+    }
+  ]
+}

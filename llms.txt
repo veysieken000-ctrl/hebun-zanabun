@@ -1,3 +1,13 @@
+VAROLMA-DUZEN-SISTEM-01 v02-r01: The Order of Existence and the System Map
+Author: Veysi yê MALA SAF. CC BY 4.0.
+English source-publication DOI: https://doi.org/10.5281/zenodo.25268674
+English: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/en.html
+Kurmanji translation: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/ku.html
+Full texts and formats: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VAROLMA-DUZEN-SISTEM-01/v02-r01/MACHINE-READABLE.json
+No separate translation DOI.
+
+---
+
 A03 v14-r01: Centre–Periphery Relations and Inference across Domains
 Author: Veysi yê MALA SAF. CC BY 4.0.
 English source-publication DOI: https://doi.org/10.5281/zenodo.25233519
