@@ -21,7 +21,7 @@
       "title": "Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions",
       "current_showcase_version": "v02",
       "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "status": "IN_PROGRESS",
       "zenodo_doi": "10.5281/zenodo.25267499",
       "zenodo_url": "https://zenodo.org/records/25267499",
       "concept_doi": "10.5281/zenodo.24787000",
@@ -159,7 +159,13 @@
         }
       ],
       "handoff_note": "Update the existing article entry using the approved same-version English and Kurmanji source files. The English Zenodo HTML/JSON differ from the Corpus source only in DOI and publication metadata; scientific content is unchanged. Kurmanji remains outside Zenodo. This entry is an unchecked task for the showcase role.",
-      "claim": null,
+      "claim": {
+        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+        "task": "Y03-GECIS-01@v03-r01",
+        "purpose": "Verify the live showcase and hand off to the research site",
+        "claimed_at": "2026-12-16T19:28:49.672Z",
+        "base_commit": "f5980d9113d6186725bc5870c2c23606bfe5727a"
+      },
       "completion_evidence": null,
       "handoff_state": "READY",
       "upstream_checked": true,
@@ -5162,8 +5168,14 @@
       "scientific_version": "v03-r01",
       "queue_key": "Y03-GECIS-01@v03-r01",
       "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
-      "claim": null,
+      "status": "IN_PROGRESS",
+      "claim": {
+        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+        "task": "Y03-GECIS-01@v03-r01",
+        "purpose": "Verify the live showcase and hand off to the research site",
+        "claimed_at": "2026-12-16T19:28:49.672Z",
+        "base_commit": "f5980d9113d6186725bc5870c2c23606bfe5727a"
+      },
       "completion_evidence": null,
       "history": [
         {

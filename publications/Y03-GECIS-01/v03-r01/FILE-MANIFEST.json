@@ -1,0 +1,114 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "Y03-GECIS-01",
+  "scientific_version": "v03-r01",
+  "doi": "10.5281/zenodo.25267499",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/CITATION.cff",
+      "bytes": 415,
+      "sha256": "d23a72442a741041332103e0c1393196587689e71ed965dbc437d95e7368c18f",
+      "git_blob": "1162f0d4bb304153685442e29782e5a09857a2ad"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/MACHINE-READABLE.json",
+      "bytes": 6302,
+      "sha256": "77615473865bd39bbc2b887f7a8eb856839245432b45c3e5ac0467020ded1e2a",
+      "git_blob": "a0e10e5b7a1f8a6fc0f062340a82cd57d7dd4682"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/PUBLICATION.json",
+      "bytes": 7442,
+      "sha256": "2de92e86f85bab9b86b709762495d078d19c6b3ed3869216d952548e45ed6716",
+      "git_blob": "ebf24e74b2cc72a142718bf0f129d82b57d6e251"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-EN-v03-r01.docx",
+      "bytes": 49649,
+      "sha256": "95373418abce4aab73527929dfa10bcec9335afb4ff92bdfc8b24fd6cf99d352",
+      "git_blob": "59c9aa4e64c3114221e73a06fe14f1f20913887c"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-EN-v03-r01.fulltext.json",
+      "bytes": 56767,
+      "sha256": "b7a3081b74f7601630376f8e64effc07f40ce8b0fa4ad4e7d30ce6e159441a2b",
+      "git_blob": "fcc787c84f0a2056ccbcfe1a7e25897ec7aabebd"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-EN-v03-r01.html",
+      "bytes": 83491,
+      "sha256": "a453c91727bba3277be29853a04d13af112ccb10249ec1e3feff38209072fa98",
+      "git_blob": "3f5c880514940bd06e397a60951781ac395000dd"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-EN-v03-r01.md",
+      "bytes": 49891,
+      "sha256": "b9733fc33da784dd549d335f087687af931abb31920092117d47d610136bf347",
+      "git_blob": "65f7f05721af483a8fee70e41682b68d9e88d1a5"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-EN-v03-r01.pdf",
+      "bytes": 309323,
+      "sha256": "2880c404b88b32cfa83332004d4b5e8f650438b8e238842c6dc75f88c65e7f37",
+      "git_blob": "aa0f541f655683107582a10a6c4e44c512727af9"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-KU-v03-r01.docx",
+      "bytes": 49768,
+      "sha256": "961130af8f152011953e7bb3c77c123f93378522a567e3555d3ce1a4a5de8996",
+      "git_blob": "796ef8db9ef3311ea3ee421ed26b3b756f6e6d63"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-KU-v03-r01.fulltext.json",
+      "bytes": 58931,
+      "sha256": "0d4abe2e388de2c119eef1e66acbaf0a195a959a5ec1f15a2aacb09db7d00968",
+      "git_blob": "58651060c28a1357e21e133c8a3873fe926362b0"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-KU-v03-r01.html",
+      "bytes": 86392,
+      "sha256": "a4c9671112d236afc6a960defa750a57a9dfd99db4409217d7c18d891fe3a72a",
+      "git_blob": "e9e0ec030314f6279ea43fc766d9327c617d6ec5"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-KU-v03-r01.md",
+      "bytes": 52304,
+      "sha256": "5e1ff0c3f335ac55dd5636bdd3ef0af03cf8c422de83390e0b218970bd2f7a36",
+      "git_blob": "9e5029e3a99a24d109a3e667b6706405eeba42af"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/Y03-GECIS-01-KU-v03-r01.pdf",
+      "bytes": 310868,
+      "sha256": "1f9eed78cbc34e4d608f63adabfa754bf0456ebe886344f50e4336fd913cf19e",
+      "git_blob": "fdf3fe1754aeffd1aa110db3e320d76d649edc34"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/en.html",
+      "bytes": 84472,
+      "sha256": "ae1d745f28b32176a423b92467667ce6bdd011e3b3785ef126767394b911b605",
+      "git_blob": "1184cc82cc05cdba8b50d50d54ccd83d5a5bb363"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/index.html",
+      "bytes": 4332,
+      "sha256": "2e6886fe1b7d6f58802d92547ce284ef3e8c45d3013fe9936ac94adbd463a04d",
+      "git_blob": "1b71715dbe3f16b10bdaeaa8857fcb53e8f73f3a"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/ku.html",
+      "bytes": 87373,
+      "sha256": "959f288780d248d4520de3f30e4029e8a59143a123ee890262209982f4f61a8e",
+      "git_blob": "9617c758f431d8ba8fc56f9523f471bbc0bc2d33"
+    },
+    {
+      "path": "publications/Y03-GECIS-01/v03-r01/llms.txt",
+      "bytes": 584,
+      "sha256": "494871d1ca1e49700ad56bf4ba99cef563ddfc350da55a25a52f20128233232b",
+      "git_blob": "d355f9b22860aa1a6c2f785863cbbc7e6e780f00"
+    }
+  ]
+}
