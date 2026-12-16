@@ -1,14 +1,14 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-15 · Europe/Istanbul. Tamamlanan: **19/72**.
+Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **19/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** Y03-GECIS-01@v02.
+**Sıradaki açık kayıt:** Y03-GECIS-01@v03-r01.
 
-A03 v14-r01 Zenodo’da yayımlandı; yedi İngilizce/dil bağımsız dosya geri indirilerek doğrulandı. Aynı kaynak sürümün tam EN/Kurmancî devri hazırdır. Bu görev kaydı mevcut vitrin metnini güncellemez; ilgili sohbet başlama komutuyla 7. sırayı ele alır.
+Y03-GECIS-01 v03-r01 Zenodo’da yayımlandı; altı İngilizce/dil bağımsız dosya geri indirilerek bayt ve SHA-256/MD5 değerleriyle doğrulandı. Aynı Corpus sürümünün EN/Kurmancî tam metin devri hazırdır. Hebûn–Zanabûn sohbeti başlama komutuyla 8. sırayı ele alır.
 
 İşi bitiren sohbet kendi satırını işaretler, aynı sürümün dosya/DOI/alındı bilgilerini sonraki listenin aynı numaralı satırına aktarır ve hedef kaydı geri okur. Sonraki aşamanın tamamlanma işaretini o aşama koyar.
 
@@ -21,7 +21,7 @@ Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyası
 5. [x] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v01-r04 · [DOI](https://doi.org/10.5281/zenodo.25134445) · `LIVE_PUBLICATION_VERIFIED`
 6. [x] **H04 — 6+Tek: İmkândan Sorumluluğa** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25229369) · `LIVE_PUBLICATION_VERIFIED`
 7. [x] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25233519) · `LIVE_PUBLICATION_VERIFIED`
-8. [ ] **Y03-GECIS-01 — Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları** · v02 · `AWAITING_ZENODO_HANDOFF`
+8. [ ] **Y03-GECIS-01 — Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25267499) · `READY_FOR_SHOWCASE_UPDATE`
 9. [ ] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v08 · `AWAITING_ZENODO_HANDOFF`
 10. [x] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v08-r02 · [DOI](https://doi.org/10.5281/zenodo.25136380) · `LIVE_PUBLICATION_VERIFIED`
 11. [x] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25135781) · `LIVE_PUBLICATION_VERIFIED`
