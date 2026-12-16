@@ -1,14 +1,14 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **19/72**.
+Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **18/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** Y03-GECIS-01@v03-r01.
+**Sıradaki açık kayıt:** VAROLMA-DUZEN-SISTEM-01@v02-r01.
 
-Y03-GECIS-01 v03-r01 Zenodo’da yayımlandı; altı İngilizce/dil bağımsız dosya geri indirilerek bayt ve SHA-256/MD5 değerleriyle doğrulandı. Aynı Corpus sürümünün EN/Kurmancî tam metin devri hazırdır. Hebûn–Zanabûn sohbeti başlama komutuyla 8. sırayı ele alır.
+VAROLMA-DUZEN-SISTEM-01 v02-r01 Zenodo’da yayımlandı; yedi dosya geri indirilerek bayt ve SHA-256/MD5 değerleriyle doğrulandı. Aynı Corpus sürümünün EN/Kurmancî tam metinleri ve dört şekli hazırdır. 5. sıra yeni sürüm için yeniden açıldı; eski v01-r04 alındısı tarihçede korunur. 8. Y03-GECIS-01 v03-r01 devri de işaretsiz olarak sıradadır.
 
 İşi bitiren sohbet kendi satırını işaretler, aynı sürümün dosya/DOI/alındı bilgilerini sonraki listenin aynı numaralı satırına aktarır ve hedef kaydı geri okur. Sonraki aşamanın tamamlanma işaretini o aşama koyar.
 
@@ -18,7 +18,7 @@ Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyası
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
 4. [x] **H03 — Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25215323) · `LIVE_PUBLICATION_VERIFIED`
-5. [x] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v01-r04 · [DOI](https://doi.org/10.5281/zenodo.25134445) · `LIVE_PUBLICATION_VERIFIED`
+5. [ ] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25268674) · `READY_FOR_SHOWCASE_UPDATE`
 6. [x] **H04 — 6+Tek: İmkândan Sorumluluğa** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25229369) · `LIVE_PUBLICATION_VERIFIED`
 7. [x] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25233519) · `LIVE_PUBLICATION_VERIFIED`
 8. [ ] **Y03-GECIS-01 — Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25267499) · `READY_FOR_SHOWCASE_UPDATE`
