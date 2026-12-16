@@ -1,6 +1,6 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **18/72**.
+Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **17/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -11,6 +11,8 @@ Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **18/72**.
 VAROLMA-DUZEN-SISTEM-01 v02-r01 Zenodo’da yayımlandı; yedi dosya geri indirilerek bayt ve SHA-256/MD5 değerleriyle doğrulandı. Aynı Corpus sürümünün EN/Kurmancî tam metinleri ve dört şekli hazırdır. 5. sıra yeni sürüm için yeniden açıldı; eski v01-r04 alındısı tarihçede korunur. 8. Y03-GECIS-01 v03-r01 devri de işaretsiz olarak sıradadır.
 
 A15 v10-r02, [DOI25270061](https://doi.org/10.5281/zenodo.25270061) ile yayımlandı; dokuz dosya geri indirilerek doğrulandı. Tam EN/Kurmancî kaynakları aynı sabit Corpus sürümüne bağlıdır. 9. sıra vitrin sohbeti için işaretsizdir; 5. ve 8. sıradaki bekleyen işler korunur.
+
+L2-VARLIK v09-r01, [DOI25281449](https://doi.org/10.5281/zenodo.25281449) ile yayımlandı; dokuz dosya geri indirilerek doğrulandı. İngilizce/Kurmancî tam kaynaklar aynı sabit Corpus sürümüne bağlıdır. 10. sıra yeni sürüm için işaretsiz olarak açıldı; eski v08-r02 alındısı tarihçede korunur. Diğer bekleyen işler ve 72/36/36 sayımı korunur.
 
 İşi bitiren sohbet kendi satırını işaretler, aynı sürümün dosya/DOI/alındı bilgilerini sonraki listenin aynı numaralı satırına aktarır ve hedef kaydı geri okur. Sonraki aşamanın tamamlanma işaretini o aşama koyar.
 
@@ -25,7 +27,7 @@ Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyası
 7. [x] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25233519) · `LIVE_PUBLICATION_VERIFIED`
 8. [ ] **Y03-GECIS-01 — Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25267499) · `READY_FOR_SHOWCASE_UPDATE`
 9. [ ] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v10-r02 · [DOI](https://doi.org/10.5281/zenodo.25270061) · `READY_FOR_SHOWCASE_UPDATE`
-10. [x] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v08-r02 · [DOI](https://doi.org/10.5281/zenodo.25136380) · `LIVE_PUBLICATION_VERIFIED`
+10. [ ] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25281449) · `READY_FOR_SHOWCASE_UPDATE`
 11. [x] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25135781) · `LIVE_PUBLICATION_VERIFIED`
 12. [x] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v01-r03 · [DOI](https://doi.org/10.5281/zenodo.25142839) · `LIVE_PUBLICATION_VERIFIED`
 13. [x] **ZS-COS-C02 — Cosmology: The Origin and Physical Evolution of the Universe** · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25150446) · `LIVE_PUBLICATION_VERIFIED`
