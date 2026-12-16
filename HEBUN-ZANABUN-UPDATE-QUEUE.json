@@ -1852,6 +1852,559 @@
           "source_commit": "66a80b3e54f9bab137b1398f16f5141f99570187"
         }
       ]
+    },
+    {
+      "queue_key": "ZS-COS-C02@v02-r01",
+      "queue_position": 13,
+      "execution_order": 13,
+      "article_id": "ZS-COS-C02",
+      "code": "ZS-COS-C02",
+      "target_version": "v02-r01",
+      "scientific_version": "v02-r01",
+      "title": "Cosmology: The Origin and Physical Evolution of the Universe",
+      "title_tr": "Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi",
+      "current_showcase_version": "v01-r01",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25293286",
+      "zenodo_url": "https://zenodo.org/records/25293286",
+      "concept_doi": "10.5281/zenodo.25150445",
+      "previous_version_doi": "10.5281/zenodo.25150446",
+      "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d",
+      "source_manifest": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/PUBLICATION-FILES.json",
+      "source_manifest_git_blob": "3d411672e0d2e662a578736be3f6211f5ef027e8",
+      "source_paths": [
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01-sources.zip",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01.docx",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01.fulltext.json",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01.html",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01.md",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01.pdf",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/figures/expansion-growth-en.svg",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/figures/response-family-en.svg",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.docx",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.fulltext.json",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.html",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.md",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.pdf",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/figures/expansion-growth-ku.svg",
+        "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/figures/response-family-ku.svg"
+      ],
+      "upstream_completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+        "commit": "328dedeed61338aeab489e53b0270ab1f424b130",
+        "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/ZENODO-UPDATE-2026-12-16/ZENODO-PUBLICATION-RECEIPT.json",
+        "git_blob": "f428e55674f811d1faee4cf0b1e161d5d7ea86ed",
+        "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d",
+        "version_doi": "10.5281/zenodo.25293286",
+        "record_url": "https://zenodo.org/records/25293286",
+        "all_seven_public_downloads_byte_sha256_md5_verified": true
+      },
+      "existing_article_route": "makaleler/ZS-COS-C02.html",
+      "current_reading_route": "publications/ZS-COS-C02/v01-r01/index.html",
+      "target_reading_route": "publications/ZS-COS-C02/v02-r01/index.html",
+      "english_publication_files": [
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01-sources.zip",
+          "language": "en",
+          "format": "ZIP",
+          "bytes": 41148,
+          "sha256": "9c160cc9e7784b7ef25345572d1df205a249430b090466d8282d9b1c7746d31e",
+          "md5": "0eae83b3c3907282f2ee724d504b9432",
+          "url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01-sources.zip?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.docx",
+          "language": "en",
+          "format": "DOCX",
+          "bytes": 238867,
+          "sha256": "185d8b904c5cc2e75310f1c4ea28395120841fec88659f9d3f22e62f79406749",
+          "md5": "f962ecaed1d2234baa062b09bddb1e64",
+          "url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.fulltext.json",
+          "language": "en",
+          "format": "FULLTEXT_JSON",
+          "bytes": 180282,
+          "sha256": "f96c9fcda005e9eab8a089dcdbed2e0ffeb5dc898ec1e708bf32610e21b31bea",
+          "md5": "1834139ae6953ad49b87057a1553ff9e",
+          "url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.html",
+          "language": "en",
+          "format": "HTML",
+          "bytes": 161400,
+          "sha256": "92e0fea17fbd5436a49770b1a79b131a39ab8ec5f08a43f36470ed1f91cf2d32",
+          "md5": "1ea4a9bb3d009c1a0386dcfa1033b13d",
+          "url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.pdf",
+          "language": "en",
+          "format": "PDF",
+          "bytes": 536211,
+          "sha256": "678480223e3b5c8377624a03d2cb30a8da2bfd5cd0d5c211c614c248a092e8b3",
+          "md5": "45b05132f0d1271fd82384350e276532",
+          "url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "english_source_files": [
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01-sources.zip",
+          "language": "en",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01-sources.zip",
+          "format": "ZIP",
+          "bytes": 41148,
+          "sha256": "9c160cc9e7784b7ef25345572d1df205a249430b090466d8282d9b1c7746d31e",
+          "git_blob": "ee0886b7e28bb3a133a38bc2eb59612ced9271ff",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.docx",
+          "language": "en",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01.docx",
+          "format": "DOCX",
+          "bytes": 238867,
+          "sha256": "185d8b904c5cc2e75310f1c4ea28395120841fec88659f9d3f22e62f79406749",
+          "git_blob": "c85f6b1ebc622dcded07c3e669f43df34c6ca9c3",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.fulltext.json",
+          "language": "en",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01.fulltext.json",
+          "format": "FULLTEXT_JSON",
+          "bytes": 179901,
+          "sha256": "dbca7769bce5edf2912af4ab06716a280170b8de32857b72811305991877aea6",
+          "git_blob": "3d610f5b4ccfc6982f22499fe807fa8d4102d769",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.html",
+          "language": "en",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01.html",
+          "format": "HTML",
+          "bytes": 161140,
+          "sha256": "be55f61f4d186b71ba0aac119cf31f96f672a8dd0e89fc734d037bed5b844027",
+          "git_blob": "3627b8800351298b0c7a45fd4f512ea3d2057378",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.md",
+          "language": "en",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01.md",
+          "format": "MD",
+          "bytes": 50441,
+          "sha256": "6fe8443ab041b12b06bc813a8d14cb9ea75ab29b2a09739003ed28d81c92b594",
+          "git_blob": "7ba333797159a20b371a2a8b5fae6ea70d9d1b83",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.pdf",
+          "language": "en",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01.pdf",
+          "format": "PDF",
+          "bytes": 536211,
+          "sha256": "678480223e3b5c8377624a03d2cb30a8da2bfd5cd0d5c211c614c248a092e8b3",
+          "git_blob": "50e59d802b9db560075be67c6ff9745e6827be43",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "expansion-growth-en.svg",
+          "language": "en",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/figures/expansion-growth-en.svg",
+          "format": "SVG",
+          "bytes": 36909,
+          "sha256": "1fb9b6d4b5e433bca7bfa937270a9d890613e335d72aa2cc1c06736bb4e24a54",
+          "git_blob": "35d8c4d98b488bd05e22fa7433e6c4d89cdb141f",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "response-family-en.svg",
+          "language": "en",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/figures/response-family-en.svg",
+          "format": "SVG",
+          "bytes": 28067,
+          "sha256": "52fb1a2f0d3f7979b3d2318c128dd363c2b5e9867ea7cf1abd14ed680df349d4",
+          "git_blob": "0d8e815e6fd00dc78b861b09cf7f8d496a67bf96",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        }
+      ],
+      "reproducibility_supplements": [
+        {
+          "filename": "CITATION.bib",
+          "language": "zxx",
+          "format": "BIB",
+          "bytes": 347,
+          "sha256": "3a5d4c3063d622dd00ce80f27e82c75119aff1b4e6eb162fdf0bf8faf6774350",
+          "md5": "1a6c513034199b669270b979541921bb",
+          "url": "https://zenodo.org/records/25293286/files/CITATION.bib?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "LICENSE.txt",
+          "language": "zxx",
+          "format": "TXT",
+          "bytes": 139,
+          "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+          "md5": "7483bb5ea4aedd505ee09fccabd98216",
+          "url": "https://zenodo.org/records/25293286/files/LICENSE.txt?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "english_source_archive_members": [
+        {
+          "path": "ZS-COS-C02-EN-v02-r01.md",
+          "bytes": 50441,
+          "sha256": "6fe8443ab041b12b06bc813a8d14cb9ea75ab29b2a09739003ed28d81c92b594"
+        },
+        {
+          "path": "CITATION.bib",
+          "bytes": 265,
+          "sha256": "4ea84ab6ed377730a0b131c2bca8ed2222e8934171f12abbe2ec8a6a5413ff5b"
+        },
+        {
+          "path": "LICENSE.txt",
+          "bytes": 139,
+          "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068"
+        },
+        {
+          "path": "figures/expansion-growth-en.svg",
+          "bytes": 36909,
+          "sha256": "1fb9b6d4b5e433bca7bfa937270a9d890613e335d72aa2cc1c06736bb4e24a54"
+        },
+        {
+          "path": "figures/response-family-en.svg",
+          "bytes": 28067,
+          "sha256": "52fb1a2f0d3f7979b3d2318c128dd363c2b5e9867ea7cf1abd14ed680df349d4"
+        },
+        {
+          "path": "reproducibility/CALCULATION-CHECK.json",
+          "bytes": 7831,
+          "sha256": "99233cae54c4f0f7d101ff6a0d1cc9cb5fd361ff8a22f4bc59440e4932abc53a"
+        },
+        {
+          "path": "reproducibility/CALCULATIONS.py",
+          "bytes": 6764,
+          "sha256": "6071e6d49bff0ffb37c9917640961cb8ad6845b7259c2e7d33d64546e4fc981e"
+        },
+        {
+          "path": "reproducibility/GROWTH-INVERSE-CHECK.json",
+          "bytes": 7964,
+          "sha256": "7e1d3d81430f94dfd1e78029b7462bea4136f77aa4863fecb75fbf6b5c7a954a"
+        },
+        {
+          "path": "reproducibility/README.md",
+          "bytes": 1519,
+          "sha256": "0b1f3ccf5644baf6298296b6a759cbe4c62795b31dcab865b133d39eae46b454"
+        },
+        {
+          "path": "reproducibility/check_growth.py",
+          "bytes": 6903,
+          "sha256": "a157a79956ffd1d0231c8759a083ac0f80c9b04d54f9a6f5a6e80e25a71ea829"
+        }
+      ],
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "matching_kurmanji_full_text_ready": true,
+      "matching_kurmanji_source_files": [
+        {
+          "filename": "ZS-COS-C02-KU-v02-r01.docx",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.docx",
+          "format": "DOCX",
+          "bytes": 233770,
+          "sha256": "8b97d8a8aaa6c63dd1b3512b2464e58f1d985697b6b379cf21572b83cfd9fda1",
+          "git_blob": "50531bcacb5a49aad0078fe91c54888c520743df",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-KU-v02-r01.fulltext.json",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.fulltext.json",
+          "format": "FULLTEXT_JSON",
+          "bytes": 178024,
+          "sha256": "21bbe9b418963aba1103d063dd444648e0e92d30e92d86f8474ad6d09db301b4",
+          "git_blob": "61b3f3352d66fd609a755b872946b924b15706e2",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-KU-v02-r01.html",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.html",
+          "format": "HTML",
+          "bytes": 160533,
+          "sha256": "1cfb26bb239e18d934a38657499f4e202db980a6bf7a531ac173272ae7f08619",
+          "git_blob": "8ec910e70e6a08fa3baedc8ed0dc68e84f1293bc",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-KU-v02-r01.md",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.md",
+          "format": "MD",
+          "bytes": 50012,
+          "sha256": "552dbe68725e3fe5524751070667daf7ce5672c742ea827e66b078b88de951e0",
+          "git_blob": "a8771911fe526fe92e109068249303925b12b638",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-KU-v02-r01.pdf",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.pdf",
+          "format": "PDF",
+          "bytes": 532231,
+          "sha256": "393ff2e664c0456775bd60868d2ee1acea22f28e8bc9d7618a16b2d6201dacdb",
+          "git_blob": "e2da34155862c0d5a417f551dc067144d4e9096b",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "expansion-growth-ku.svg",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/figures/expansion-growth-ku.svg",
+          "format": "SVG",
+          "bytes": 36916,
+          "sha256": "f0bad288cc1e5944a48adacb5d2d812d48c0d699bf54ba7f5b3d49de384840ee",
+          "git_blob": "2fee10a4a612e3c486135bb6ff0e0ff92319a12c",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "response-family-ku.svg",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/figures/response-family-ku.svg",
+          "format": "SVG",
+          "bytes": 28081,
+          "sha256": "010b9c6198f6bdc543b650c25f492aaed11249dfe83c5646b8915742d7e98f33",
+          "git_blob": "956a4f0b9944ebecd773cc1daf8b9218df264b9a",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        }
+      ],
+      "handoff_note": "Update the existing ZS-COS-C02 entry from the pinned matching English/Kurmanji v02-r01 package after the showcase conversation's own start command. Preserve v01-r01 history and the stable route. The DOI-bearing original remains English. The English source ZIP preserves the matching Markdown, two SVG figures, reproducibility code/results, source citation and license. No Turkish/Kurmanji files were deposited or translation DOI created.",
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "READY",
+      "upstream_checked": true,
+      "scientific_final_author_acceptance": false,
+      "independent_language_review_complete": false,
+      "independent_peer_review_complete": false,
+      "zenodo_publication_receipt": {
+        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+        "commit": "328dedeed61338aeab489e53b0270ab1f424b130",
+        "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/ZENODO-UPDATE-2026-12-16/ZENODO-PUBLICATION-RECEIPT.json",
+        "git_blob": "f428e55674f811d1faee4cf0b1e161d5d7ea86ed",
+        "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d",
+        "version_doi": "10.5281/zenodo.25293286",
+        "record_url": "https://zenodo.org/records/25293286",
+        "all_seven_public_downloads_byte_sha256_md5_verified": true
+      },
+      "publication_presentation": "zenodo-p01",
+      "presentation_checksum_differences": [
+        {
+          "filename": "CITATION.bib",
+          "source_sha256": "4ea84ab6ed377730a0b131c2bca8ed2222e8934171f12abbe2ec8a6a5413ff5b",
+          "published_sha256": "3a5d4c3063d622dd00ce80f27e82c75119aff1b4e6eb162fdf0bf8faf6774350",
+          "scope": "Citation/publication metadata only; scientific full text unchanged."
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.fulltext.json",
+          "source_sha256": "dbca7769bce5edf2912af4ab06716a280170b8de32857b72811305991877aea6",
+          "published_sha256": "f96c9fcda005e9eab8a089dcdbed2e0ffeb5dc898ec1e708bf32610e21b31bea",
+          "scope": "Citation/publication metadata only; scientific full text unchanged."
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.html",
+          "source_sha256": "be55f61f4d186b71ba0aac119cf31f96f672a8dd0e89fc734d037bed5b844027",
+          "published_sha256": "92e0fea17fbd5436a49770b1a79b131a39ab8ec5f08a43f36470ed1f91cf2d32",
+          "scope": "Citation/publication metadata only; scientific full text unchanged."
+        }
+      ],
+      "showcase_start_requires_its_own_user_command": true,
+      "original_language": "en",
+      "previous_publication_original_language": "en",
+      "research_resource": true,
+      "excluded_from_journal_queue": true,
+      "missing_inputs": [],
+      "files_with_language_format_bytes_sha256": [
+        {
+          "filename": "CITATION.bib",
+          "language": "zxx",
+          "format": "BIB",
+          "bytes": 347,
+          "sha256": "3a5d4c3063d622dd00ce80f27e82c75119aff1b4e6eb162fdf0bf8faf6774350",
+          "md5": "1a6c513034199b669270b979541921bb",
+          "url": "https://zenodo.org/records/25293286/files/CITATION.bib?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "LICENSE.txt",
+          "language": "zxx",
+          "format": "TXT",
+          "bytes": 139,
+          "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+          "md5": "7483bb5ea4aedd505ee09fccabd98216",
+          "url": "https://zenodo.org/records/25293286/files/LICENSE.txt?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01-sources.zip",
+          "language": "en",
+          "format": "ZIP",
+          "bytes": 41148,
+          "sha256": "9c160cc9e7784b7ef25345572d1df205a249430b090466d8282d9b1c7746d31e",
+          "md5": "0eae83b3c3907282f2ee724d504b9432",
+          "url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01-sources.zip?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.docx",
+          "language": "en",
+          "format": "DOCX",
+          "bytes": 238867,
+          "sha256": "185d8b904c5cc2e75310f1c4ea28395120841fec88659f9d3f22e62f79406749",
+          "md5": "f962ecaed1d2234baa062b09bddb1e64",
+          "url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.fulltext.json",
+          "language": "en",
+          "format": "FULLTEXT_JSON",
+          "bytes": 180282,
+          "sha256": "f96c9fcda005e9eab8a089dcdbed2e0ffeb5dc898ec1e708bf32610e21b31bea",
+          "md5": "1834139ae6953ad49b87057a1553ff9e",
+          "url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.html",
+          "language": "en",
+          "format": "HTML",
+          "bytes": 161400,
+          "sha256": "92e0fea17fbd5436a49770b1a79b131a39ab8ec5f08a43f36470ed1f91cf2d32",
+          "md5": "1ea4a9bb3d009c1a0386dcfa1033b13d",
+          "url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.pdf",
+          "language": "en",
+          "format": "PDF",
+          "bytes": 536211,
+          "sha256": "678480223e3b5c8377624a03d2cb30a8da2bfd5cd0d5c211c614c248a092e8b3",
+          "md5": "45b05132f0d1271fd82384350e276532",
+          "url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-COS-C02-EN-v02-r01.md",
+          "language": "en",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-EN-v02-r01.md",
+          "format": "MD",
+          "bytes": 50441,
+          "sha256": "6fe8443ab041b12b06bc813a8d14cb9ea75ab29b2a09739003ed28d81c92b594",
+          "git_blob": "7ba333797159a20b371a2a8b5fae6ea70d9d1b83",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "expansion-growth-en.svg",
+          "language": "en",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/figures/expansion-growth-en.svg",
+          "format": "SVG",
+          "bytes": 36909,
+          "sha256": "1fb9b6d4b5e433bca7bfa937270a9d890613e335d72aa2cc1c06736bb4e24a54",
+          "git_blob": "35d8c4d98b488bd05e22fa7433e6c4d89cdb141f",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "response-family-en.svg",
+          "language": "en",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/figures/response-family-en.svg",
+          "format": "SVG",
+          "bytes": 28067,
+          "sha256": "52fb1a2f0d3f7979b3d2318c128dd363c2b5e9867ea7cf1abd14ed680df349d4",
+          "git_blob": "0d8e815e6fd00dc78b861b09cf7f8d496a67bf96",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-KU-v02-r01.docx",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.docx",
+          "format": "DOCX",
+          "bytes": 233770,
+          "sha256": "8b97d8a8aaa6c63dd1b3512b2464e58f1d985697b6b379cf21572b83cfd9fda1",
+          "git_blob": "50531bcacb5a49aad0078fe91c54888c520743df",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-KU-v02-r01.fulltext.json",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.fulltext.json",
+          "format": "FULLTEXT_JSON",
+          "bytes": 178024,
+          "sha256": "21bbe9b418963aba1103d063dd444648e0e92d30e92d86f8474ad6d09db301b4",
+          "git_blob": "61b3f3352d66fd609a755b872946b924b15706e2",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-KU-v02-r01.html",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.html",
+          "format": "HTML",
+          "bytes": 160533,
+          "sha256": "1cfb26bb239e18d934a38657499f4e202db980a6bf7a531ac173272ae7f08619",
+          "git_blob": "8ec910e70e6a08fa3baedc8ed0dc68e84f1293bc",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-KU-v02-r01.md",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.md",
+          "format": "MD",
+          "bytes": 50012,
+          "sha256": "552dbe68725e3fe5524751070667daf7ce5672c742ea827e66b078b88de951e0",
+          "git_blob": "a8771911fe526fe92e109068249303925b12b638",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "ZS-COS-C02-KU-v02-r01.pdf",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/ZS-COS-C02-KU-v02-r01.pdf",
+          "format": "PDF",
+          "bytes": 532231,
+          "sha256": "393ff2e664c0456775bd60868d2ee1acea22f28e8bc9d7618a16b2d6201dacdb",
+          "git_blob": "e2da34155862c0d5a417f551dc067144d4e9096b",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "expansion-growth-ku.svg",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/figures/expansion-growth-ku.svg",
+          "format": "SVG",
+          "bytes": 36916,
+          "sha256": "f0bad288cc1e5944a48adacb5d2d812d48c0d699bf54ba7f5b3d49de384840ee",
+          "git_blob": "2fee10a4a612e3c486135bb6ff0e0ff92319a12c",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        },
+        {
+          "filename": "response-family-ku.svg",
+          "language": "kmr",
+          "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/publication/figures/response-family-ku.svg",
+          "format": "SVG",
+          "bytes": 28081,
+          "sha256": "010b9c6198f6bdc543b650c25f492aaed11249dfe83c5646b8915742d7e98f33",
+          "git_blob": "956a4f0b9944ebecd773cc1daf8b9218df264b9a",
+          "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d"
+        }
+      ]
     }
   ],
   "completed_items": [
@@ -2233,19 +2786,6 @@
       }
     },
     {
-      "queue_position": 13,
-      "article_id": "ZS-COS-C02",
-      "version": "v01-r01",
-      "doi": "10.5281/zenodo.25150446",
-      "checked": true,
-      "status": "LIVE_PUBLICATION_VERIFIED",
-      "article_route": "makaleler/ZS-COS-C02.html",
-      "completion_evidence_reference": {
-        "collection": "ordered_items",
-        "queue_position": 13
-      }
-    },
-    {
       "queue_position": 14,
       "article_id": "ZS-CHEM-C03",
       "version": "v01-r02",
@@ -2353,12 +2893,12 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 6,
-    "completed": 15,
+    "pending": 7,
+    "completed": 14,
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "unchecked": 57
+    "unchecked": 58
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -5294,94 +5834,159 @@
       "code": "ZS-COS-C02",
       "legacy_number": null,
       "phase": "ZS",
-      "title": "Cosmology: The Origin and Physical Evolution of the Universe",
-      "scientific_version": "v01-r01",
-      "queue_key": "ZS-COS-C02@v01-r01",
-      "checked": true,
-      "status": "LIVE_PUBLICATION_VERIFIED",
+      "title": "Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi",
+      "scientific_version": "v02-r01",
+      "queue_key": "ZS-COS-C02@v02-r01",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
-      "completion_evidence": {
-        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
-        "repository": "veysieken000-ctrl/hebun-zanabun",
-        "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
-        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/index.html",
-        "files": [
-          {
-            "path": "makaleler/ZS-COS-C02.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/ZS-COS-C02.html",
-            "status": 200,
-            "sha256": "4044e74025e757e6458d3dbe352edba73ff2819baa92476bd33a48a359b40ca9",
-            "repository_bytes_equal": true
+      "completion_evidence": null,
+      "history": [
+        {
+          "kind": "PREVIOUS_COMPLETED_VERSION",
+          "row": {
+            "queue_position": 13,
+            "execution_order": 13,
+            "article_id": "ZS-COS-C02",
+            "code": "ZS-COS-C02",
+            "legacy_number": null,
+            "phase": "ZS",
+            "title": "Cosmology: The Origin and Physical Evolution of the Universe",
+            "scientific_version": "v01-r01",
+            "queue_key": "ZS-COS-C02@v01-r01",
+            "checked": true,
+            "status": "LIVE_PUBLICATION_VERIFIED",
+            "claim": null,
+            "completion_evidence": {
+              "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+              "repository": "veysieken000-ctrl/hebun-zanabun",
+              "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
+              "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/index.html",
+              "files": [
+                {
+                  "path": "makaleler/ZS-COS-C02.html",
+                  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/ZS-COS-C02.html",
+                  "status": 200,
+                  "sha256": "4044e74025e757e6458d3dbe352edba73ff2819baa92476bd33a48a359b40ca9",
+                  "repository_bytes_equal": true
+                },
+                {
+                  "path": "publications/ZS-COS-C02/v01-r01/index.html",
+                  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/index.html",
+                  "status": 200,
+                  "sha256": "9fb8002c38d5fc29e63cbd6d14b84a38b788f2d8ce0b98631f423853422fad3d",
+                  "repository_bytes_equal": true
+                },
+                {
+                  "path": "publications/ZS-COS-C02/v01-r01/MACHINE-READABLE.json",
+                  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/MACHINE-READABLE.json",
+                  "status": 200,
+                  "sha256": "56b3bfcea751aa293b91332b26c0364d6375a2f24d2973bd51118f60018fcf9d",
+                  "repository_bytes_equal": true
+                },
+                {
+                  "path": "publications/ZS-COS-C02/v01-r01/en.html",
+                  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/en.html",
+                  "status": 200,
+                  "sha256": "d5ed13d368f1d5fe5ebc98bd4edd277ed9e25b364ecc900185dec2fed2b7a063",
+                  "repository_bytes_equal": true
+                },
+                {
+                  "path": "publications/ZS-COS-C02/v01-r01/ku.html",
+                  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/ku.html",
+                  "status": 200,
+                  "sha256": "2a18cadcee97222df06b5f567ed549ae131828145c877bf5dc06668e52c9b9d9",
+                  "repository_bytes_equal": true
+                }
+              ],
+              "downloads": [
+                {
+                  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/MACHINE-READABLE.json",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/PUBLICATION-LANGUAGE-ALIGNMENT.json",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/original/ZS-COS-C02-EN-v01-r01.docx",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/original/ZS-COS-C02-EN-v01-r01.json",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/original/ZS-COS-C02-EN-v01-r01.md",
+                  "status": 200
+                },
+                {
+                  "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/original/ZS-COS-C02-EN-v01-r01.pdf",
+                  "status": 200
+                }
+              ],
+              "published_version_doi": "10.5281/zenodo.25150446",
+              "checked_at": "2026-12-14T23:17:18.769080+00:00"
+            },
+            "history": [],
+            "handoff_state": "ENQUEUED",
+            "current_public_version": "v01-r01",
+            "article_route": "makaleler/ZS-COS-C02.html",
+            "current_reading_route": "publications/ZS-COS-C02/v01-r01/index.html",
+            "published_version_doi": "10.5281/zenodo.25150446",
+            "required_languages": [
+              "en",
+              "kmr"
+            ],
+            "upstream_checked": true
           },
-          {
-            "path": "publications/ZS-COS-C02/v01-r01/index.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/index.html",
-            "status": 200,
-            "sha256": "9fb8002c38d5fc29e63cbd6d14b84a38b788f2d8ce0b98631f423853422fad3d",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/ZS-COS-C02/v01-r01/MACHINE-READABLE.json",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/MACHINE-READABLE.json",
-            "status": 200,
-            "sha256": "56b3bfcea751aa293b91332b26c0364d6375a2f24d2973bd51118f60018fcf9d",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/ZS-COS-C02/v01-r01/en.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/en.html",
-            "status": 200,
-            "sha256": "d5ed13d368f1d5fe5ebc98bd4edd277ed9e25b364ecc900185dec2fed2b7a063",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/ZS-COS-C02/v01-r01/ku.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/ku.html",
-            "status": 200,
-            "sha256": "2a18cadcee97222df06b5f567ed549ae131828145c877bf5dc06668e52c9b9d9",
-            "repository_bytes_equal": true
-          }
-        ],
-        "downloads": [
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/MACHINE-READABLE.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/PUBLICATION-LANGUAGE-ALIGNMENT.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/original/ZS-COS-C02-EN-v01-r01.docx",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/original/ZS-COS-C02-EN-v01-r01.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/original/ZS-COS-C02-EN-v01-r01.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v01-r01/original/ZS-COS-C02-EN-v01-r01.pdf",
-            "status": 200
-          }
-        ],
-        "published_version_doi": "10.5281/zenodo.25150446",
-        "checked_at": "2026-12-14T23:17:18.769080+00:00"
-      },
-      "history": [],
-      "handoff_state": "ENQUEUED",
+          "completed_items": [
+            {
+              "queue_position": 13,
+              "article_id": "ZS-COS-C02",
+              "version": "v01-r01",
+              "doi": "10.5281/zenodo.25150446",
+              "checked": true,
+              "status": "LIVE_PUBLICATION_VERIFIED",
+              "article_route": "makaleler/ZS-COS-C02.html",
+              "completion_evidence_reference": {
+                "collection": "ordered_items",
+                "queue_position": 13
+              }
+            }
+          ]
+        }
+      ],
+      "handoff_state": "READY",
       "current_public_version": "v01-r01",
       "article_route": "makaleler/ZS-COS-C02.html",
       "current_reading_route": "publications/ZS-COS-C02/v01-r01/index.html",
-      "published_version_doi": "10.5281/zenodo.25150446",
+      "published_version_doi": "10.5281/zenodo.25293286",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": true
+      "upstream_checked": true,
+      "zenodo_url": "https://zenodo.org/records/25293286",
+      "upstream_completion_evidence": {
+        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
+        "commit": "328dedeed61338aeab489e53b0270ab1f424b130",
+        "path": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/ZENODO-UPDATE-2026-12-16/ZENODO-PUBLICATION-RECEIPT.json",
+        "git_blob": "f428e55674f811d1faee4cf0b1e161d5d7ea86ed",
+        "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d",
+        "version_doi": "10.5281/zenodo.25293286",
+        "record_url": "https://zenodo.org/records/25293286",
+        "all_seven_public_downloads_byte_sha256_md5_verified": true
+      },
+      "source_commit": "091f789aeffcfa762ef9bf37465b91048ab05a2d",
+      "source_manifest": "06-disiplinlerarasi/ZS-COS-C02-v02/r01/PUBLICATION-FILES.json",
+      "source_detail": {
+        "collection": "pending_items",
+        "article_id": "ZS-COS-C02",
+        "scientific_version": "v02-r01"
+      },
+      "target_reading_route": "publications/ZS-COS-C02/v02-r01/index.html",
+      "scientific_final_author_acceptance": false
     },
     {
       "queue_position": 14,
