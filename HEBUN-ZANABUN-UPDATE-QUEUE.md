@@ -1,6 +1,6 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **16/72**.
+Güncelleme: 2026-12-16 · Europe/Istanbul. Tamamlanan: **15/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -20,6 +20,8 @@ ZS-HEB-C06 v02-r01, [DOI25283230](https://doi.org/10.5281/zenodo.25283230) ile y
 
 Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyasındadır. Başlangıç ve devir düzeni: [PUBLICATION-PIPELINE.json](PUBLICATION-PIPELINE.json).
 
+ZS-PHY-C01 v02-r01, [DOI25286076](https://doi.org/10.5281/zenodo.25286076) ile mevcut Zenodo ailesinde yayımlandı; yedi dosya geri indirilerek doğrulandı. Aynı sabit Corpus sürümüne bağlı EN/Kurmancî tam metinler ve üçer şekil hazırdır. 12. sıra yeni sürüm için işaretsizdir; önceki v01-r03 alındısı tarihçede, diğer bekleyen işler kendi sırasında korunur. Yayın alındısı Corpus `a94472b6a3a957fc645b4bd56edd67e2187d3053` commitine bağlıdır. Vitrin güncellemesi bu sohbetin kendi başlatma komutunu bekler.
+
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
@@ -31,7 +33,7 @@ Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyası
 9. [ ] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v10-r02 · [DOI](https://doi.org/10.5281/zenodo.25270061) · `READY_FOR_SHOWCASE_UPDATE`
 10. [ ] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25281449) · `READY_FOR_SHOWCASE_UPDATE`
 11. [ ] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25283230) · `READY_FOR_SHOWCASE_UPDATE`
-12. [x] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v01-r03 · [DOI](https://doi.org/10.5281/zenodo.25142839) · `LIVE_PUBLICATION_VERIFIED`
+12. [ ] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25286076) · `READY_FOR_SHOWCASE_UPDATE`
 13. [x] **ZS-COS-C02 — Cosmology: The Origin and Physical Evolution of the Universe** · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25150446) · `LIVE_PUBLICATION_VERIFIED`
 14. [x] **ZS-CHEM-C03 — Chemistry and Molecular Systems of Being** · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25158544) · `LIVE_PUBLICATION_VERIFIED`
 15. [x] **ZS-BIO-C04 — Biyoloji: Canlılığın Kuruluşu ve Gelişimi** · v01-r04 · [DOI](https://doi.org/10.5281/zenodo.25174857) · `LIVE_PUBLICATION_VERIFIED`
