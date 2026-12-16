@@ -1,0 +1,192 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "A15",
+  "queue_position": 9,
+  "version": "v10-r02",
+  "scientific_version": "v10-r02",
+  "title": "Being, New Production, and Inquiry about the Creator",
+  "titles": {
+    "en": "Being, New Production, and Inquiry about the Creator",
+    "tr": "Varlık, Yeni Üretim ve Yaratıcı Hakkında Araştırma",
+    "kmr": "Hebûn, Hilberîna Nû û Lêkolîn li ser Afirîner"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-16",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25270061",
+  "doi_url": "https://doi.org/10.5281/zenodo.25270061",
+  "concept_doi": "10.5281/zenodo.25136059",
+  "zenodo_record_url": "https://zenodo.org/records/25270061",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/A15/v10-r02/index.html",
+  "english": "publications/A15/v10-r02/en.html",
+  "kurmanci": "publications/A15/v10-r02/ku.html",
+  "machine_readable": "publications/A15/v10-r02/MACHINE-READABLE.json",
+  "files": [
+    {
+      "file": "A15-EN-v10-r02.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 43081,
+      "sha256": "2bf0490e58225cb36e52ca60d84efa89ea17f3bb661518462d8628747eb9c00c",
+      "git_blob": "5d70ced32caa4c7a12585f8af990b63963df5f46",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A15/v10-r02/A15-EN-v10-r02.md",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.md?download=1"
+    },
+    {
+      "file": "A15-EN-v10-r02.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 63264,
+      "sha256": "ed7c7d7cef326c5a4e366675e95d6c47c7ddca522894836eebeacfbdf649689f",
+      "git_blob": "611c246a8b539b5040500545d9f41df3b4f60dad",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A15/v10-r02/A15-EN-v10-r02.html",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.html?download=1"
+    },
+    {
+      "file": "A15-EN-v10-r02.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 42123,
+      "sha256": "a806c0394749d13038586d5955a7347ac1bd9d3af6f028e8bb44d614a9902205",
+      "git_blob": "2b14691143d30ddd7cf71063692fdd0e80002c28",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A15/v10-r02/A15-EN-v10-r02.docx",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.docx?download=1"
+    },
+    {
+      "file": "A15-EN-v10-r02.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 250760,
+      "sha256": "38dbb1d67e534cff69050d208a9f71ec79b55b60d1b388dc8d29238fde9f1609",
+      "git_blob": "9e235901be6a7ebc51da5e9a172c7ed80725054a",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A15/v10-r02/A15-EN-v10-r02.pdf",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.pdf?download=1"
+    },
+    {
+      "file": "A15-EN-v10-r02.fulltext.json",
+      "language": "en",
+      "format": "fulltext_json",
+      "bytes": 91950,
+      "sha256": "34f718f3e05bc84bd079370663a753ac81a9e2ee2eaea3b0351474f944423aa4",
+      "git_blob": "a05367fc2b0f2e1c391469beffc5c9972bc38bd6",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A15/v10-r02/A15-EN-v10-r02.fulltext.json",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/A15-EN-v10-r02.fulltext.json?download=1"
+    },
+    {
+      "file": "A15-KU-v10-r02.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 45170,
+      "sha256": "9e1ad28593f2d4de2df2b52328c51b8f76b46b3f0937ff17b5369743b8014831",
+      "git_blob": "955992a0e5ac943aaf8a232c585f58c1fee0cb04",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A15/v10-r02/A15-KU-v10-r02.md"
+    },
+    {
+      "file": "A15-KU-v10-r02.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 64904,
+      "sha256": "a9ed6f5ba0493bbe64ff75d3986065bc3f42b8a484bebde7df1395fb41fa645b",
+      "git_blob": "8f6cfd51022abeaceffb0b9add3870f7813580a7",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A15/v10-r02/A15-KU-v10-r02.html"
+    },
+    {
+      "file": "A15-KU-v10-r02.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 42534,
+      "sha256": "904425a7543cbb05e049f2f79b155290b175f36dbed8169aa62751a9def0112d",
+      "git_blob": "07c891e138ac8684fdff31da745545cfc3f8dff7",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A15/v10-r02/A15-KU-v10-r02.docx"
+    },
+    {
+      "file": "A15-KU-v10-r02.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 250959,
+      "sha256": "2edac2fc39152510d292051b44c4f3757d54051b3d2af901f9a43d89a09466a5",
+      "git_blob": "19f934a034d2e9664a6edbe782beb531733ef48d",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A15/v10-r02/A15-KU-v10-r02.pdf"
+    },
+    {
+      "file": "A15-KU-v10-r02.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext_json",
+      "bytes": 95548,
+      "sha256": "8ab5d7144c2b542d5d5ac10b3725d0d8a846e2e03278c004a0947e7038d4b1f0",
+      "git_blob": "365748192f6b97121c57c86cf629a369ebdc9e42",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A15/v10-r02/A15-KU-v10-r02.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "language": "language_neutral",
+      "format": "bib",
+      "bytes": 308,
+      "sha256": "f8bf2e899bf3dbdfe9bed5e7be9ac3eb592632779d64d6b1f4255bdd3429fda7",
+      "git_blob": "cff4b8079b4ac3a932236e1d8afe5d4bddebb39c",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A15/v10-r02/CITATION.bib",
+      "zenodo_url": "https://zenodo.org/records/25270061/files/CITATION.bib?download=1"
+    }
+  ],
+  "translation": {
+    "language": "kmr",
+    "scientific_version": "v10-r02",
+    "translated_from_language": "en",
+    "source_doi": "10.5281/zenodo.25270061",
+    "separate_doi": null
+  },
+  "doi_history": [
+    {
+      "version": "v09-r01",
+      "doi": "10.5281/zenodo.25136060",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A15/v09-r01/index.html",
+      "preserved": true
+    }
+  ],
+  "reproducibility_supplements": [
+    {
+      "file": "A15-models-v10-r02.py",
+      "language": "language_neutral",
+      "format": "PY",
+      "bytes": 8659,
+      "sha256": "2d507d606c0296fd736c8a569a2fff6873e268009c0e4bc017cea43ae936bbe6",
+      "url": "https://zenodo.org/records/25270061/files/A15-models-v10-r02.py?download=1"
+    },
+    {
+      "file": "A15-model-results-v10-r02.json",
+      "language": "language_neutral",
+      "format": "JSON",
+      "bytes": 5263,
+      "sha256": "eacd76992f6f4f89176e9810614f2a6d5a72ada4c914eb98d6815ed00a0b7614",
+      "url": "https://zenodo.org/records/25270061/files/A15-model-results-v10-r02.json?download=1"
+    },
+    {
+      "file": "requirements.txt",
+      "language": "language_neutral",
+      "format": "TXT",
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "url": "https://zenodo.org/records/25270061/files/requirements.txt?download=1"
+    }
+  ],
+  "source_verification": {
+    "approved_english_and_kurmanji_files_verified": 10,
+    "english_published_body_matches_approved_source": true,
+    "zenodo_live_file_md5_values_matched_to_receipt": 9,
+    "matching_research_site_publication_files": 11
+  },
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false
+}
