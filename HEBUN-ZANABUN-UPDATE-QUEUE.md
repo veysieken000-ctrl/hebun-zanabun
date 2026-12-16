@@ -30,7 +30,7 @@ ZS-CHEM-C03 v02-r01, [DOI25301143](https://doi.org/10.5281/zenodo.25301143) ile 
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
 4. [x] **H03 — Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25215323) · `LIVE_PUBLICATION_VERIFIED`
-5. [ ] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25268674) · `READY_FOR_SHOWCASE_UPDATE`
+5. [ ] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25268674) · `IN_PROGRESS`
 6. [x] **H04 — 6+Tek: İmkândan Sorumluluğa** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25229369) · `LIVE_PUBLICATION_VERIFIED`
 7. [x] **A03 — Merkez–çevre ilişkileri ve alanlar arası çıkarım** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25233519) · `LIVE_PUBLICATION_VERIFIED`
 8. [ ] **Y03-GECIS-01 — Boyutlar arası geçiş: kimlik, taşıyıcılar ve eşik koşulları** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25267499) · `READY_FOR_SHOWCASE_UPDATE`

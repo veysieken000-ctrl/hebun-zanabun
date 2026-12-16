@@ -21,7 +21,7 @@
       "title": "The Order of Existence and the System Map",
       "current_showcase_version": "v01-r04",
       "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "status": "IN_PROGRESS",
       "zenodo_doi": "10.5281/zenodo.25268674",
       "zenodo_url": "https://zenodo.org/records/25268674",
       "concept_doi": "10.5281/zenodo.25084836",
@@ -205,7 +205,13 @@
         }
       ],
       "handoff_note": "Update the existing article entry with the complete approved same-version English and Kurmanji files. Preserve the previous v01-r04 completion in history. Zenodo JSON/HTML/BibTeX differ from the source only in citation/publication metadata; scientific contents and source ZIP are unchanged. This task is unchecked and awaits the showcase role's start command.",
-      "claim": null,
+      "claim": {
+        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+        "task": "VAROLMA-DUZEN-SISTEM-01@v02-r01",
+        "purpose": "Showcase publication and immediate research-site queue handoff",
+        "claimed_at": "2026-12-16T18:13:20.598Z",
+        "base_commit": "0aa65b1d222521d9f0d69a4f086e3ee43aad485c"
+      },
       "completion_evidence": null,
       "handoff_state": "READY",
       "upstream_checked": true,
@@ -4171,8 +4177,14 @@
       "scientific_version": "v02-r01",
       "queue_key": "VAROLMA-DUZEN-SISTEM-01@v02-r01",
       "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
-      "claim": null,
+      "status": "IN_PROGRESS",
+      "claim": {
+        "owner_role": "HEBUN_ZANABUN_CONVERSATION",
+        "task": "VAROLMA-DUZEN-SISTEM-01@v02-r01",
+        "purpose": "Showcase publication and immediate research-site queue handoff",
+        "claimed_at": "2026-12-16T18:13:20.598Z",
+        "base_commit": "0aa65b1d222521d9f0d69a4f086e3ee43aad485c"
+      },
       "completion_evidence": null,
       "history": [
         {
