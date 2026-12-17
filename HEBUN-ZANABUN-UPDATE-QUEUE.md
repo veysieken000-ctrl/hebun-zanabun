@@ -1,12 +1,12 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **17/72**.
+Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **18/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** ZS-CHEM-C03@v02-r01.
+**Sıradaki açık kayıt:** ZS-BIO-C04@v02-r02.
 
 5. VAROLMA-DUZEN-SISTEM-01 v02-r01: İngilizce/Kurmancî tam metinler, okuma ve indirme dosyaları, dört şekil, DOI ve katalog bağlantıları vitrinde tamamlandı. 32 dosya sabit depo kaydından ve canlı yayından birebir doğrulandı. Aynı sürüm araştırma sitesi listesine devredilip iki liste dosyası geri okundu. Önceki onay engeli yazarın açık onayıyla kapandı. Site satırı yeni sürüm için işaretsizdir; Türkçe kaynak doğrulaması ve site yayını site sohbetinin görevidir. Sıradaki vitrin işi 8. Y03-GECIS-01 v03-r01.
 
@@ -24,8 +24,6 @@ ZS-PHY-C01 v02-r01, [DOI25286076](https://doi.org/10.5281/zenodo.25286076) ile m
 
 ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile mevcut Zenodo ailesinde yayımlandı; yedi dosya geri indirilerek doğrulandı. Aynı sabit Corpus sürümündeki EN/Kurmancî tam metinler ve ikişer şekil hazırdır. 13. sıra yeni sürüm için işaretsizdir; önceki İngilizce v01-r01 alındısı tarihçede, diğer bekleyen işler kendi sırasında korunur. Yayın alındısı Corpus `328dedeed61338aeab489e53b0270ab1f424b130` commitine bağlıdır. Vitrin güncellemesi bu sohbetin kendi başlatma komutunu bekler.
 
-ZS-CHEM-C03 v02-r01, [DOI25301143](https://doi.org/10.5281/zenodo.25301143) ile mevcut Zenodo ailesinde yayımlandı; yedi dosya canlı kayıttan geri indirilerek doğrulandı. Sabit kaynak sürümünün tam EN/Kurmancî dosyaları ve ikişer şekli hazırdır. 14. sıra yeni sürüm için işaretsizdir, önceki v01-r02 alındısı tarihçede korunur. Yayın alındısı Corpus `143e5ca5c7421d226166501560a0845374a50199` commitine bağlıdır. Vitrin sohbetinin kendi başlatma komutu beklenir; diğer bekleyen işler kendi sırasında korunur.
-
 8. Y03-GECIS-01 v03-r01: İngilizce ve Kurmancî tam metinler, indirmeler ve katalog bağlantıları vitrinde güncellendi; 21 dosyanın canlı yayını ve sabit depo kaydı birebir doğrulandı. Araştırma sitesi listesinde aynı sürüm zaten tamamlanmıştı. Canlı sitelerdeki 10 İngilizce/Kurmancî dosyanın kimlikleri eşleşti; mevcut site alındısı bu devirle eşleştirildi.
 
 9. A15 v10-r02’nin İngilizce ve Kurmancî tam metinleri, indirmeleri ve katalog bağlantıları vitrinde yayımlandı. Canlı yayındaki 22 dosya depo kaydıyla eşleşti. Araştırma sitesi listesinde aynı sürüm tamamlanmıştı. İki yayının İngilizce ve Kurmancî dosyaları ile BibTeX kaydı birebir eşleşti ve mevcut site alındısı vitrin kaydına bağlandı.
@@ -37,6 +35,8 @@ ZS-CHEM-C03 v02-r01, [DOI25301143](https://doi.org/10.5281/zenodo.25301143) ile 
 12. ZS-PHY-C01 v02-r01 [İngilizce ve Kurmancî tam metinlerle](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/index.html) yayımlandı. Canlı vitrindeki 29 dosya doğrulandı. Aynı sürüm [araştırma sitesi listesine](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/95afc6bcd3dc361d351474fd5f93843b73599f26/RESEARCH-SITE-UPDATE-QUEUE.md) devredildi ve iki liste dosyası geri okundu.
 
 13. ZS-COS-C02 v02-r01 İngilizce ve Kurmancî tam metinleriyle vitrinde yayımlandı. [Canlı okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/index.html). 27 dosya ve katalog bağlantıları doğrulandı. Aynı sürüm [Araştırma Sitesi listesinin 13. satırına](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/bac25fdae2e802c071d5df93c2a6a687f7d30e51/RESEARCH-SITE-UPDATE-QUEUE.md) devredildi ve geri okundu.
+
+14. ZS-CHEM-C03 v02-r01 İngilizce ve Kurmancî tam metinleriyle vitrinde yayımlandı. [Canlı okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/index.html). 27 dosya ve katalog bağlantıları doğrulandı. Araştırma Sitesi listesine devir bekliyor.
 
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
@@ -51,7 +51,7 @@ ZS-CHEM-C03 v02-r01, [DOI25301143](https://doi.org/10.5281/zenodo.25301143) ile 
 11. [x] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25283230) · `LIVE_PUBLICATION_VERIFIED`
 12. [x] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25286076) · `LIVE_PUBLICATION_VERIFIED`
 13. [x] **ZS-COS-C02 — Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25293286) · `LIVE_PUBLICATION_VERIFIED`
-14. [ ] **ZS-CHEM-C03 — Kimya ve Moleküler Varlık Sistemleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25301143) · `READY_FOR_SHOWCASE_UPDATE`
+14. [x] **ZS-CHEM-C03 — Kimya ve Moleküler Varlık Sistemleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25301143) · `LIVE_PUBLICATION_VERIFIED`
 15. [ ] **ZS-BIO-C04 — Biyoloji: Canlılığın Kuruluşu ve Gelişimi** · v02-r02 · [DOI](https://doi.org/10.5281/zenodo.25304806) · `READY_FOR_SHOWCASE_UPDATE`
 16. [ ] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25321178) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25321178)
 17. [ ] **ZAMAN-01 — Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** · v18-r01 · [DOI](https://doi.org/10.5281/zenodo.25330035) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25330035)
