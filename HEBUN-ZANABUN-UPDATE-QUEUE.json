@@ -1277,7 +1277,25 @@
         "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v02-r02/index.html",
         "queue_key": "ZS-BIO-C04@v02-r02"
       },
-      "handoff_state": "HANDOFF_PENDING"
+      "handoff_state": "ENQUEUED",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "1441768ee53e26924ac7530de40235abbd42b174",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/1441768ee53e26924ac7530de40235abbd42b174",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "18db95a19d4a357000c9e7ced9b1b5bd5d7437a3",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "ee9f5987b4b1ee178ddf7bdf85f36593886d8dc7",
+        "queue_position": 15,
+        "queue_key": "ZS-BIO-C04@v02-r02",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "7d672b7c399a88beb62b6dcb4581f53ac72e4447"
+      }
     }
   ],
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
@@ -7056,7 +7074,7 @@
           "upstream_checked": true
         }
       ],
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v02-r02",
       "article_route": "makaleler/ZS-BIO-C04.html",
       "current_reading_route": "publications/ZS-BIO-C04/v02-r02/index.html",
@@ -7068,7 +7086,25 @@
       "upstream_checked": true,
       "current_showcase_version": "v02-r02",
       "target_reading_route": "publications/ZS-BIO-C04/v02-r02/index.html",
-      "showcase_publication_commit": "7d672b7c399a88beb62b6dcb4581f53ac72e4447"
+      "showcase_publication_commit": "7d672b7c399a88beb62b6dcb4581f53ac72e4447",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "1441768ee53e26924ac7530de40235abbd42b174",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/1441768ee53e26924ac7530de40235abbd42b174",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "18db95a19d4a357000c9e7ced9b1b5bd5d7437a3",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "ee9f5987b4b1ee178ddf7bdf85f36593886d8dc7",
+        "queue_position": 15,
+        "queue_key": "ZS-BIO-C04@v02-r02",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "7d672b7c399a88beb62b6dcb4581f53ac72e4447"
+      }
     },
     {
       "queue_position": 16,
@@ -9260,6 +9296,24 @@
     "queue_key": "ZS-BIO-C04@v02-r02",
     "showcase_publication_commit": "7d672b7c399a88beb62b6dcb4581f53ac72e4447",
     "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v02-r02/index.html",
-    "handoff_state": "HANDOFF_PENDING"
+    "handoff_state": "ENQUEUED",
+    "downstream_handoff": {
+      "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+      "branch": "main",
+      "commit": "1441768ee53e26924ac7530de40235abbd42b174",
+      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/1441768ee53e26924ac7530de40235abbd42b174",
+      "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+      "queue_blob": "18db95a19d4a357000c9e7ced9b1b5bd5d7437a3",
+      "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+      "checklist_blob": "ee9f5987b4b1ee178ddf7bdf85f36593886d8dc7",
+      "queue_position": 15,
+      "queue_key": "ZS-BIO-C04@v02-r02",
+      "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "target_readback_exact": true,
+      "target_checked": false,
+      "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
+      "target_queue_write_performed_by_this_task": true,
+      "showcase_publication_commit": "7d672b7c399a88beb62b6dcb4581f53ac72e4447"
+    }
   }
 }
