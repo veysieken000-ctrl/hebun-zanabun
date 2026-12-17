@@ -8,207 +8,8 @@
     "en",
     "kmr"
   ],
-  "next_item": "ZAMAN-01@v18-r01",
-  "pending_items": [
-    {
-      "queue_key": "ZAMAN-01@v18-r01",
-      "queue_position": 17,
-      "execution_order": 17,
-      "article_id": "ZAMAN-01",
-      "code": "ZS-TIME-44",
-      "scientific_version": "v18-r01",
-      "target_version": "v18-r01",
-      "title": "Zeman: The Time of a Yek, the Time of Realms, and the Time of Judgment",
-      "title_tr": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
-      "current_showcase_version": "v17-r02",
-      "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
-      "zenodo_doi": "10.5281/zenodo.25330035",
-      "zenodo_url": "https://zenodo.org/records/25330035",
-      "concept_doi": "10.5281/zenodo.25176904",
-      "previous_version_doi": "10.5281/zenodo.25176905",
-      "license": "CC-BY-4.0",
-      "existing_article_route": "makaleler/ZAMAN-01.html",
-      "current_reading_route": "publications/ZAMAN-01/v17-r02/index.html",
-      "target_reading_route": "publications/ZAMAN-01/v18-r01/index.html",
-      "required_languages": [
-        "en",
-        "kmr"
-      ],
-      "english_publication_files": [
-        {
-          "filename": "ZAMAN-01-EN-v18-r01.md",
-          "language": "en",
-          "format": "md",
-          "bytes": 41221,
-          "sha256": "0266886bcd7ce0e750ffeeeb609a8743edd375c7e2ce2d5693375644a464b2bb",
-          "md5": "3e2964b0e11b4d232c1b47a41f7b0d16",
-          "url": "https://zenodo.org/records/25330035/files/ZAMAN-01-EN-v18-r01.md?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "ZAMAN-01-EN-v18-r01.docx",
-          "language": "en",
-          "format": "docx",
-          "bytes": 100325,
-          "sha256": "29bd02038edee424bd1190a059a6838ea98a4148786ddfe21abc9ca56feb0109",
-          "md5": "c64980ae39596da80d146d8533327175",
-          "url": "https://zenodo.org/records/25330035/files/ZAMAN-01-EN-v18-r01.docx?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "ZAMAN-01-EN-v18-r01.pdf",
-          "language": "en",
-          "format": "pdf",
-          "bytes": 380167,
-          "sha256": "41aa5a7f72475912428601d58931581ff743ec59331cb1a12531098088b7e5ef",
-          "md5": "e55cadf05abdffca72d4eaf4bcf30cf1",
-          "url": "https://zenodo.org/records/25330035/files/ZAMAN-01-EN-v18-r01.pdf?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "ZAMAN-01-EN-v18-r01.html",
-          "language": "en",
-          "format": "html",
-          "bytes": 68658,
-          "sha256": "ea5167ffb1e9f76a2e652c2129ad44c39316a166722a0b2041daa44a298d92b2",
-          "md5": "991c7bfcb02d9b0c4105f9fcf514a84d",
-          "url": "https://zenodo.org/records/25330035/files/ZAMAN-01-EN-v18-r01.html?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "ZAMAN-01-EN-v18-r01.fulltext.json",
-          "language": "en",
-          "format": "fulltext_json",
-          "bytes": 43025,
-          "sha256": "3919070edb91277b4ece30cf8b4a01c89fe350a3a83bfcf55c09671794962c28",
-          "md5": "8481341d3f708dec043696d11539f749",
-          "url": "https://zenodo.org/records/25330035/files/ZAMAN-01-EN-v18-r01.fulltext.json?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "ZAMAN-01-EN-v18-r01-sources.zip",
-          "language": "en",
-          "format": "zip",
-          "bytes": 96170,
-          "sha256": "63d4324afc5ac8fba5e40b6cc48420b64a483bb1461101f676d1e92271d5c43c",
-          "md5": "92139ff1fda522b4c63048057426f076",
-          "url": "https://zenodo.org/records/25330035/files/ZAMAN-01-EN-v18-r01-sources.zip?download=1",
-          "downloaded_byte_verified": true
-        }
-      ],
-      "upstream_completion_evidence": {
-        "version_doi": "10.5281/zenodo.25330035",
-        "record_url": "https://zenodo.org/records/25330035",
-        "all_six_live_md5_match": true,
-        "all_six_live_download_sha256_match": true
-      },
-      "showcase_start_requires_its_own_user_command": true,
-      "claim": null,
-      "completion_evidence": null,
-      "handoff_state": "ENQUEUED",
-      "upstream_checked": true
-    },
-    {
-      "queue_key": "L2-K04@v16-r01",
-      "queue_position": 18,
-      "execution_order": 18,
-      "article_id": "L2-K04",
-      "code": "ZS-TIME-54",
-      "scientific_version": "v16-r01",
-      "target_version": "v16-r01",
-      "title": "Time, Entropy and Maturation: Sustaining Constitution with Finite Resources",
-      "title_tr": "Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar",
-      "current_showcase_version": "v15-r01",
-      "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
-      "zenodo_doi": "10.5281/zenodo.25336772",
-      "zenodo_url": "https://zenodo.org/records/25336772",
-      "concept_doi": "10.5281/zenodo.25177268",
-      "previous_version_doi": "10.5281/zenodo.25177269",
-      "license": "CC-BY-4.0",
-      "existing_article_route": "makaleler/L2-K04.html",
-      "current_reading_route": "publications/L2-K04/v15-r01/index.html",
-      "target_reading_route": "publications/L2-K04/v16-r01/index.html",
-      "required_languages": [
-        "en",
-        "kmr"
-      ],
-      "english_publication_files": [
-        {
-          "filename": "L2-K04-EN-v16-r01.md",
-          "language": "en",
-          "format": "md",
-          "bytes": 40483,
-          "sha256": "e86a82c85ab3ca8b1830e42a9d5c5958d247f25d6b1788734c2ca218d230431d",
-          "md5": "190204349a91724270f3f5ebeaa85dc6",
-          "url": "https://zenodo.org/records/25336772/files/L2-K04-EN-v16-r01.md?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "L2-K04-EN-v16-r01.docx",
-          "language": "en",
-          "format": "docx",
-          "bytes": 127179,
-          "sha256": "1de253184265e5eb920282f0257346fe4089c034fd70526aefe25b7508c356a9",
-          "md5": "faecc1b5ffa68eba82fd8ae70071f300",
-          "url": "https://zenodo.org/records/25336772/files/L2-K04-EN-v16-r01.docx?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "L2-K04-EN-v16-r01.pdf",
-          "language": "en",
-          "format": "pdf",
-          "bytes": 447926,
-          "sha256": "fa3499b9df5b131128ee7f48765f7270099810c2c10601405a3dcae3df79ad40",
-          "md5": "58d5bb8eda965f3fbdaa109967b5ac34",
-          "url": "https://zenodo.org/records/25336772/files/L2-K04-EN-v16-r01.pdf?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "L2-K04-EN-v16-r01.html",
-          "language": "en",
-          "format": "html",
-          "bytes": 175063,
-          "sha256": "4aecd933bc4f5be6eca94ba59d8aac40e687aa1c8d652d88d7ef541db240d1df",
-          "md5": "0cdbdd645c55ef7c809b7b2cd0f70e3a",
-          "url": "https://zenodo.org/records/25336772/files/L2-K04-EN-v16-r01.html?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "L2-K04-EN-v16-r01.fulltext.json",
-          "language": "en",
-          "format": "fulltext_json",
-          "bytes": 42315,
-          "sha256": "ce7912d3f6d093a59dafa7ed0306ac370dcdc40e0e5a08acd1f1e31ffe78f22d",
-          "md5": "5c34f799046bc4b7f49a6d42264d1cad",
-          "url": "https://zenodo.org/records/25336772/files/L2-K04-EN-v16-r01.fulltext.json?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "L2-K04-EN-v16-r01-sources.zip",
-          "language": "en",
-          "format": "zip",
-          "bytes": 130385,
-          "sha256": "719399007cad83b5052f28b4ba5e82759cccddf6bffc79ab2834ceddf06c810e",
-          "md5": "66eb6b441ce7a13dc21b33010dbe3e7f",
-          "url": "https://zenodo.org/records/25336772/files/L2-K04-EN-v16-r01-sources.zip?download=1",
-          "downloaded_byte_verified": true
-        }
-      ],
-      "upstream_completion_evidence": {
-        "version_doi": "10.5281/zenodo.25336772",
-        "record_url": "https://zenodo.org/records/25336772",
-        "all_six_live_md5_match": true,
-        "all_six_live_download_sha256_match": true
-      },
-      "showcase_start_requires_its_own_user_command": true,
-      "claim": null,
-      "completion_evidence": null,
-      "handoff_state": "ENQUEUED",
-      "upstream_checked": true
-    }
-  ],
+  "next_item": "A13@v05",
+  "pending_items": [],
   "completed_items": [
     {
       "queue_position": 1,
@@ -1026,17 +827,51 @@
         "target_queue_write_performed_by_this_task": true,
         "showcase_publication_commit": "e294cce2e0a49deeea1d73939a2d703e452c20e0"
       }
+    },
+    {
+      "queue_position": 17,
+      "article_id": "ZAMAN-01",
+      "queue_key": "ZAMAN-01@v18-r01",
+      "version": "v18-r01",
+      "scientific_version": "v18-r01",
+      "doi": "10.5281/zenodo.25330035",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "article_route": "makaleler/ZAMAN-01.html",
+      "completion_evidence_reference": {
+        "commit": "ab4b3a3b165f9eaf3cecead5333d355cd4144075",
+        "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/index.html",
+        "queue_key": "ZAMAN-01@v18-r01"
+      },
+      "handoff_state": "HANDOFF_PENDING"
+    },
+    {
+      "queue_position": 18,
+      "article_id": "L2-K04",
+      "queue_key": "L2-K04@v16-r01",
+      "version": "v16-r01",
+      "scientific_version": "v16-r01",
+      "doi": "10.5281/zenodo.25336772",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "article_route": "makaleler/L2-K04.html",
+      "completion_evidence_reference": {
+        "commit": "ab4b3a3b165f9eaf3cecead5333d355cd4144075",
+        "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/index.html",
+        "queue_key": "L2-K04@v16-r01"
+      },
+      "handoff_state": "HANDOFF_PENDING"
     }
   ],
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 2,
-    "completed": 19,
+    "pending": 0,
+    "completed": 21,
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "unchecked": 53
+    "unchecked": 51
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -7331,10 +7166,272 @@
       "title": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
       "scientific_version": "v18-r01",
       "queue_key": "ZAMAN-01@v18-r01",
-      "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
-      "completion_evidence": null,
+      "completion_evidence": {
+        "verification_scope": "Live Pages responses were compared with the pinned public repository files. English and Kurmanji readings, downloads, stable route, catalogue and DOI were checked.",
+        "repository": "veysieken000-ctrl/hebun-zanabun",
+        "commit": "ab4b3a3b165f9eaf3cecead5333d355cd4144075",
+        "commit_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/commit/ab4b3a3b165f9eaf3cecead5333d355cd4144075",
+        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/index.html",
+        "published_version_doi": "10.5281/zenodo.25330035",
+        "checked_at": "2026-12-17T18:16:55.996568+00:00",
+        "languages": [
+          "en",
+          "kmr"
+        ],
+        "remote_readback_exact_files": 26,
+        "live_byte_equal_files": 26,
+        "zenodo_files_verified_in_pinned_receipt": 6,
+        "live_zenodo_files_byte_verified": false,
+        "zenodo_version_doi_verified": true,
+        "zenodo_record_url": "https://zenodo.org/records/25330035",
+        "doi_resolver_http_status": 302,
+        "doi_registry_verified": true,
+        "files": [
+          {
+            "path": "publications/ZAMAN-01/v18-r01/CITATION.bib",
+            "bytes": 241,
+            "sha256": "899f4c752f64e4b61fe5978b40679f015b573148bd463e5a15b601a6d2192dd6",
+            "git_blob": "21eeef51b19e4d89bda5bc360b925068ff9e7ced",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/CITATION.bib",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/CITATION.cff",
+            "bytes": 405,
+            "sha256": "92e7c1fee12d9d6102a4ba03db077b04fc112f920e795b16e8ecd48c5320a9e7",
+            "git_blob": "8428746532f8f964043b44955e50aa0b44d20b7f",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/CITATION.cff",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/MACHINE-READABLE.json",
+            "bytes": 7783,
+            "sha256": "a99cd67da1a5169b01f6a05cba556079dc1bb6175f6ab165d82a00f7133020a0",
+            "git_blob": "e909b348c865a780f45b14eed9486c6af6db7152",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/MACHINE-READABLE.json",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/PUBLICATION.json",
+            "bytes": 8793,
+            "sha256": "1d78d4f72cee71fef7db456f8e8e4c16c86d3329bc6f05f5f504b5af356cfbd2",
+            "git_blob": "47c32dcb4c3a2659f2ca3402d7c1062afd9a2359",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/PUBLICATION.json",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/article/ZAMAN-01-EN-v18-r01.docx",
+            "bytes": 100325,
+            "sha256": "29bd02038edee424bd1190a059a6838ea98a4148786ddfe21abc9ca56feb0109",
+            "git_blob": "0f114db695698cf19e555d724977c7de8e67c857",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/article/ZAMAN-01-EN-v18-r01.docx",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/article/ZAMAN-01-EN-v18-r01.fulltext.json",
+            "bytes": 43025,
+            "sha256": "3919070edb91277b4ece30cf8b4a01c89fe350a3a83bfcf55c09671794962c28",
+            "git_blob": "54c7b6c7094f3407f8ed41064cec1020cfebf657",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/article/ZAMAN-01-EN-v18-r01.fulltext.json",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/article/ZAMAN-01-EN-v18-r01.html",
+            "bytes": 68658,
+            "sha256": "ea5167ffb1e9f76a2e652c2129ad44c39316a166722a0b2041daa44a298d92b2",
+            "git_blob": "ed246cf58a341847a43b2afbce8e2ecdeb0bcdf0",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/article/ZAMAN-01-EN-v18-r01.html",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/article/ZAMAN-01-EN-v18-r01.md",
+            "bytes": 41221,
+            "sha256": "0266886bcd7ce0e750ffeeeb609a8743edd375c7e2ce2d5693375644a464b2bb",
+            "git_blob": "e038db4a33be8341b224fc40b64d687b6511f315",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/article/ZAMAN-01-EN-v18-r01.md",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/article/ZAMAN-01-EN-v18-r01.pdf",
+            "bytes": 380167,
+            "sha256": "41aa5a7f72475912428601d58931581ff743ec59331cb1a12531098088b7e5ef",
+            "git_blob": "b59874f2dae2ca742e34b0d0c38160d03e3724b5",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/article/ZAMAN-01-EN-v18-r01.pdf",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/article/ZAMAN-01-KU-v18-r01.docx",
+            "bytes": 101046,
+            "sha256": "f2eb3438872c9d95b6bc721eb2fcdf234dae5d5e4d09921e38ae80ce8e520a7a",
+            "git_blob": "5ecde64c8d2c7ecb2930bd034d2d8758d543bdf9",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/article/ZAMAN-01-KU-v18-r01.docx",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/article/ZAMAN-01-KU-v18-r01.fulltext.json",
+            "bytes": 46081,
+            "sha256": "342559089af25e3477b2caf1c44109afb6c430ffa889c4be30e84249c0992877",
+            "git_blob": "812fd7a8f324b9a12ea0041a42b3f3a5928ec664",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/article/ZAMAN-01-KU-v18-r01.fulltext.json",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/article/ZAMAN-01-KU-v18-r01.html",
+            "bytes": 71644,
+            "sha256": "daed62734b646aa975b79415d2cf1bde3054a01871b99ab5952af58c9f84a5d4",
+            "git_blob": "82f1d5f8348940d3e7449119240c25cca6040aff",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/article/ZAMAN-01-KU-v18-r01.html",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/article/ZAMAN-01-KU-v18-r01.md",
+            "bytes": 44287,
+            "sha256": "9bd121b166216186a49f901f41d10d955c188b51abd0822a743a62ba2769f413",
+            "git_blob": "e61f1ed693ba0f5e564183e068005ccd53357f47",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/article/ZAMAN-01-KU-v18-r01.md",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/article/ZAMAN-01-KU-v18-r01.pdf",
+            "bytes": 385339,
+            "sha256": "ab90de84e38fbc11481051d0232643bcce13c643bad1cb1a153dc08b20b21f60",
+            "git_blob": "9e6abcbb8caf7fc0811280cabda07cdddef696b7",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/article/ZAMAN-01-KU-v18-r01.pdf",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/en.html",
+            "bytes": 69689,
+            "sha256": "2f6edcc4212192ce248a6cca40a68105532d578a9b76242ef9eb7afbd0a8849f",
+            "git_blob": "c7d7c66acd522c1356bc9144a3c641816b722abc",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/en.html",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/figures/d4-meeting-en.png",
+            "bytes": 87382,
+            "sha256": "448827ec0e474191ff4283cf8c20824cbee92cef434502439bb969362c0f6c55",
+            "git_blob": "168bc92f07de9667761cb404dcc5f8e017d6e068",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/figures/d4-meeting-en.png",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/figures/d4-meeting-en.svg",
+            "bytes": 2017,
+            "sha256": "c5aa248f31b2dc69b2149ead913645ec311d534d5053a588eb20b986964feb9e",
+            "git_blob": "c4131fa54e19f69d12673a70aa7c0f5669c866f3",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/figures/d4-meeting-en.svg",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/figures/d4-meeting-ku.png",
+            "bytes": 87515,
+            "sha256": "0f55497c90b42a73168a1ffc0c0899d2a5e16cc14d300363aa787e920c716453",
+            "git_blob": "5bca95db559696e5929468afa5a3f2ef61833cd6",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/figures/d4-meeting-ku.png",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/figures/d4-meeting-ku.svg",
+            "bytes": 2039,
+            "sha256": "939828ad1d5c2eb4a2796b1c209275fb2dca838d2dc74624ea032285123a5d0e",
+            "git_blob": "6088d9d2c6e33dc107c60de7ef7b2cd4a67827c1",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/figures/d4-meeting-ku.svg",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/index.html",
+            "bytes": 4327,
+            "sha256": "e6d3a8bc9d54b4944be1abc1baa99f5f1b93d3b1d800969bdb6f383f930f29d5",
+            "git_blob": "ea043344455e88f2dc39806b3b33c38944973b04",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/index.html",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/ku.html",
+            "bytes": 72614,
+            "sha256": "43063666ec7e51b5e8514f59ede0b9627801f50adbb54a0d86f33c87ffeab52e",
+            "git_blob": "8288746571259de0a7e191958e3493d9c2fe9916",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/ku.html",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/llms.txt",
+            "bytes": 546,
+            "sha256": "6348100c7c05a53faf102e7a2d0cd20b5970f3ad860acbcc7bc32b4a79f3631a",
+            "git_blob": "0e5b3d30a6c20c9dbe17add53ddf1fb697c61659",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/llms.txt",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/ZAMAN-01/v18-r01/FILE-MANIFEST.json",
+            "bytes": 5751,
+            "sha256": "e9658a8dfefd39354a21ca01ba1c510b4441476da0a5c6d55cbf32e7e4c81352",
+            "git_blob": "da9e347f020dcaede7d42692b67d0d025d805a06",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/FILE-MANIFEST.json",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "makaleler/ZAMAN-01.html",
+            "bytes": 3393,
+            "sha256": "d870ca500bbada0be8b3fc7dd5c17ae0c2ac300f6478f57542c8f2ce24156a2d",
+            "git_blob": "e73152267d6bb641153c118445bc313eace8d370",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/ZAMAN-01.html",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publication-catalog.json",
+            "bytes": 85146,
+            "sha256": "c1d0c4de611e0a4622b153b993ecdeea6dcd5e200a26dda9d443cc6f9e595c25",
+            "git_blob": "5a85ef665db29ffbc2eccfe09c367763e1bc92a4",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publication-catalog.json",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "llms.txt",
+            "bytes": 25478,
+            "sha256": "b17e694a48ce0e6a08d3321da4ba4ffd75cfd9c206d58986d71234b784359bb9",
+            "git_blob": "018edd91258ab8f2bb289446bce65cac98ab2a6b",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/llms.txt",
+            "status": 200,
+            "repository_bytes_equal": true
+          }
+        ],
+        "deployment_checks": {
+          "canonical_pages_http_200": true,
+          "repository_bytes_exact": true,
+          "catalogue_article_count": 72,
+          "pages_workflow": "success"
+        }
+      },
       "history": [
         {
           "queue_position": 17,
@@ -7440,16 +7537,19 @@
           "upstream_checked": true
         }
       ],
-      "handoff_state": "ENQUEUED",
-      "current_public_version": "v17-r02",
+      "handoff_state": "HANDOFF_PENDING",
+      "current_public_version": "v18-r01",
       "article_route": "makaleler/ZAMAN-01.html",
-      "current_reading_route": "publications/ZAMAN-01/v17-r02/index.html",
+      "current_reading_route": "publications/ZAMAN-01/v18-r01/index.html",
       "published_version_doi": "10.5281/zenodo.25330035",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": true
+      "upstream_checked": true,
+      "current_showcase_version": "v18-r01",
+      "target_reading_route": "publications/ZAMAN-01/v18-r01/index.html",
+      "showcase_publication_commit": "ab4b3a3b165f9eaf3cecead5333d355cd4144075"
     },
     {
       "queue_position": 18,
@@ -7461,10 +7561,272 @@
       "title": "Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar",
       "scientific_version": "v16-r01",
       "queue_key": "L2-K04@v16-r01",
-      "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
-      "completion_evidence": null,
+      "completion_evidence": {
+        "verification_scope": "Live Pages responses were compared with the pinned public repository files. English and Kurmanji readings, downloads, stable route, catalogue and DOI were checked.",
+        "repository": "veysieken000-ctrl/hebun-zanabun",
+        "commit": "ab4b3a3b165f9eaf3cecead5333d355cd4144075",
+        "commit_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/commit/ab4b3a3b165f9eaf3cecead5333d355cd4144075",
+        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/index.html",
+        "published_version_doi": "10.5281/zenodo.25336772",
+        "checked_at": "2026-12-17T18:16:55.996568+00:00",
+        "languages": [
+          "en",
+          "kmr"
+        ],
+        "remote_readback_exact_files": 26,
+        "live_byte_equal_files": 26,
+        "zenodo_files_verified_in_pinned_receipt": 6,
+        "live_zenodo_files_byte_verified": false,
+        "zenodo_version_doi_verified": true,
+        "zenodo_record_url": "https://zenodo.org/records/25336772",
+        "doi_resolver_http_status": 302,
+        "doi_registry_verified": true,
+        "files": [
+          {
+            "path": "publications/L2-K04/v16-r01/CITATION.bib",
+            "bytes": 244,
+            "sha256": "ebca741f3b541f73499e7020e47f96382ac352ca1d39e771d84f74a779953e41",
+            "git_blob": "2bfd8abe274a2a8373fe983ed4f0051c57b14fa1",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/CITATION.bib",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/CITATION.cff",
+            "bytes": 408,
+            "sha256": "a09e92d7fa02f2d162697d8c7f59bb048b23fce68bad945fa475d4614ae9bd7b",
+            "git_blob": "d429cde4c99ad9927dd526edaa9be3cdf500e0dd",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/CITATION.cff",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/MACHINE-READABLE.json",
+            "bytes": 7755,
+            "sha256": "9889d2692df73d37b9b9ab1441fb34f0c0d32788c3ef9694d4a41681a14d9d9c",
+            "git_blob": "10160ddc9fe2e4f33702ba055ce30cfe4a68a9a5",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/MACHINE-READABLE.json",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/PUBLICATION.json",
+            "bytes": 8810,
+            "sha256": "e480cdad3e22e0adc6815c3d6d477e6b0022ccdaa910a01ce88a78809b370115",
+            "git_blob": "0e7300bc32391290f17291ad47b8f4a6910600d0",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/PUBLICATION.json",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/article/L2-K04-EN-v16-r01.docx",
+            "bytes": 127179,
+            "sha256": "1de253184265e5eb920282f0257346fe4089c034fd70526aefe25b7508c356a9",
+            "git_blob": "6d92d64cc3a2a895e89cc37c54e227822667257b",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/article/L2-K04-EN-v16-r01.docx",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/article/L2-K04-EN-v16-r01.fulltext.json",
+            "bytes": 42315,
+            "sha256": "ce7912d3f6d093a59dafa7ed0306ac370dcdc40e0e5a08acd1f1e31ffe78f22d",
+            "git_blob": "fad44aaabe5a25ef94da05515aa146b504239a4f",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/article/L2-K04-EN-v16-r01.fulltext.json",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/article/L2-K04-EN-v16-r01.html",
+            "bytes": 175063,
+            "sha256": "4aecd933bc4f5be6eca94ba59d8aac40e687aa1c8d652d88d7ef541db240d1df",
+            "git_blob": "465396c56fb438e636017bff5f742ac659b60225",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/article/L2-K04-EN-v16-r01.html",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/article/L2-K04-EN-v16-r01.md",
+            "bytes": 40483,
+            "sha256": "e86a82c85ab3ca8b1830e42a9d5c5958d247f25d6b1788734c2ca218d230431d",
+            "git_blob": "bdb4b0df327a48cec327e7feaea09924658d0ec2",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/article/L2-K04-EN-v16-r01.md",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/article/L2-K04-EN-v16-r01.pdf",
+            "bytes": 447926,
+            "sha256": "fa3499b9df5b131128ee7f48765f7270099810c2c10601405a3dcae3df79ad40",
+            "git_blob": "a32474606d9d1359d3355e02513b8f094e8ec22e",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/article/L2-K04-EN-v16-r01.pdf",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/article/L2-K04-KU-v16-r01.docx",
+            "bytes": 128038,
+            "sha256": "af7dacd51ec01cc5b62d10035ad736d42f8e80d75410663d25314ddd848977a8",
+            "git_blob": "ac5b1ca30e9215fcb2ee5d509e8e32b3141d265e",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/article/L2-K04-KU-v16-r01.docx",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/article/L2-K04-KU-v16-r01.fulltext.json",
+            "bytes": 45256,
+            "sha256": "865b8c3355d3e3e0e07d23c172d611c07ff79506f0cffb31df2482149ece5acd",
+            "git_blob": "70377b032e6c0289c51754ed8ed6140493f1d092",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/article/L2-K04-KU-v16-r01.fulltext.json",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/article/L2-K04-KU-v16-r01.html",
+            "bytes": 180014,
+            "sha256": "081004a5f8d9ca32af2308be7bd3ebcfee00d5f3c5b3478de263516c0c8e5d24",
+            "git_blob": "87b24ffd458c9c7c1fb4a24e26e5bd4247be72b1",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/article/L2-K04-KU-v16-r01.html",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/article/L2-K04-KU-v16-r01.md",
+            "bytes": 43409,
+            "sha256": "fe7b017eda8d2c164db396134c07097dd86fe867c2b62456ab654b5562a94435",
+            "git_blob": "92d556452ac988c2613ca324ff461990236f7a62",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/article/L2-K04-KU-v16-r01.md",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/article/L2-K04-KU-v16-r01.pdf",
+            "bytes": 449715,
+            "sha256": "ae033d66a17709117a0e8d294764b2683c766ce7c7d0b9e52824222abb598429",
+            "git_blob": "39bcb8e799665ab2170704bce962a8776df25107",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/article/L2-K04-KU-v16-r01.pdf",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/en.html",
+            "bytes": 176086,
+            "sha256": "e632ff850387858521e098a000131d8644353350211cc71344b28c030943ff08",
+            "git_blob": "47fbc6086d73a2fa8f8d6c5d3250cd527e80c3f0",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/en.html",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/figures/service-histories-en.png",
+            "bytes": 105180,
+            "sha256": "2724f49a4ad3150658cbd61c7b8ada86edb7dd38c2a539776b033ef5b6c57761",
+            "git_blob": "94e6a69bf6b589ee46130201942d72049514f0f4",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/figures/service-histories-en.png",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/figures/service-histories-en.svg",
+            "bytes": 48329,
+            "sha256": "f1809be4809b6c98220b10386bd37278e0bdb91037c263dc3736d10f0874d654",
+            "git_blob": "e2fb4a43c2897cd29ce45d4094ef35b09a4134b7",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/figures/service-histories-en.svg",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/figures/service-histories-ku.png",
+            "bytes": 106413,
+            "sha256": "ab983f0b55c85001e3b72d578b480f4869959e39a64d111217010b14d560d0ca",
+            "git_blob": "e7f8070ef4da9d8e20aa6c2251531d5d04101ae4",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/figures/service-histories-ku.png",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/figures/service-histories-ku.svg",
+            "bytes": 49808,
+            "sha256": "ac115a56eb5855b31f6f0259f7c10042bb0f3f8de8718f1e53289e8a8913736f",
+            "git_blob": "52a4322d89ffa8e3131255a695ca1c27f1ea6b65",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/figures/service-histories-ku.svg",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/index.html",
+            "bytes": 4344,
+            "sha256": "bb41aeb35989939eb7a160a2290fc75d8f54a3305f9a8cd5e4c0945921af954d",
+            "git_blob": "1b7ca1405b94743596eebf012ca8ded12cde9a57",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/index.html",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/ku.html",
+            "bytes": 180976,
+            "sha256": "5ed877763f3016ea519e2fb2e4034b393f831d715438454b997fc084856c299f",
+            "git_blob": "641068b499adcb014a513aeb18cd9f60ac855726",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/ku.html",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/llms.txt",
+            "bytes": 543,
+            "sha256": "1cac65b841787eb4c5ec6e70b506e21493176f17657321fee50bc0821a83e01e",
+            "git_blob": "2dfe112dfd6e0dabd79bed25b20fa02a028dbc82",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/llms.txt",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publications/L2-K04/v16-r01/FILE-MANIFEST.json",
+            "bytes": 5721,
+            "sha256": "b65e865bf23485221a8d21870fbcd623f33380f3c33ba82e0a6a46c331b7c76e",
+            "git_blob": "08865fc5f5305c3b1889b003ab902cb9106396b6",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/FILE-MANIFEST.json",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "makaleler/L2-K04.html",
+            "bytes": 3339,
+            "sha256": "12d9efdaeddac4ac4bb88d824bfe27914451db197a7db5715965c1d86cdb6df3",
+            "git_blob": "1ac8f27430eb6fa5831de2e6ecd3db7df5af3bbf",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/L2-K04.html",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "publication-catalog.json",
+            "bytes": 85146,
+            "sha256": "c1d0c4de611e0a4622b153b993ecdeea6dcd5e200a26dda9d443cc6f9e595c25",
+            "git_blob": "5a85ef665db29ffbc2eccfe09c367763e1bc92a4",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publication-catalog.json",
+            "status": 200,
+            "repository_bytes_equal": true
+          },
+          {
+            "path": "llms.txt",
+            "bytes": 25478,
+            "sha256": "b17e694a48ce0e6a08d3321da4ba4ffd75cfd9c206d58986d71234b784359bb9",
+            "git_blob": "018edd91258ab8f2bb289446bce65cac98ab2a6b",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/llms.txt",
+            "status": 200,
+            "repository_bytes_equal": true
+          }
+        ],
+        "deployment_checks": {
+          "canonical_pages_http_200": true,
+          "repository_bytes_exact": true,
+          "catalogue_article_count": 72,
+          "pages_workflow": "success"
+        }
+      },
       "history": [
         {
           "queue_position": 18,
@@ -7570,16 +7932,19 @@
           "upstream_checked": true
         }
       ],
-      "handoff_state": "ENQUEUED",
-      "current_public_version": "v15-r01",
+      "handoff_state": "HANDOFF_PENDING",
+      "current_public_version": "v16-r01",
       "article_route": "makaleler/L2-K04.html",
-      "current_reading_route": "publications/L2-K04/v15-r01/index.html",
+      "current_reading_route": "publications/L2-K04/v16-r01/index.html",
       "published_version_doi": "10.5281/zenodo.25336772",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": true
+      "upstream_checked": true,
+      "current_showcase_version": "v16-r01",
+      "target_reading_route": "publications/L2-K04/v16-r01/index.html",
+      "showcase_publication_commit": "ab4b3a3b165f9eaf3cecead5333d355cd4144075"
     },
     {
       "queue_position": 19,
@@ -9241,8 +9606,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "ZAMAN-01@v18-r01",
-  "next_ready_queue_key": "ZAMAN-01@v18-r01",
+  "next_queue_key": "A13@v05",
+  "next_ready_queue_key": null,
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
@@ -9401,30 +9766,12 @@
     ]
   },
   "last_completed_task": {
-    "queue_position": 16,
-    "article_id": "EVREN-GENISLEME-01",
-    "scientific_version": "v02-r01",
-    "queue_key": "EVREN-GENISLEME-01@v02-r01",
-    "showcase_publication_commit": "e294cce2e0a49deeea1d73939a2d703e452c20e0",
-    "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EVREN-GENISLEME-01/v02-r01/index.html",
-    "handoff_state": "ENQUEUED",
-    "downstream_handoff": {
-      "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
-      "branch": "main",
-      "commit": "89590d3e69020af31ea847b1c5156203424a7d04",
-      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/89590d3e69020af31ea847b1c5156203424a7d04",
-      "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
-      "queue_blob": "91e7db9f11ff35e4b6f9bae007450ba5a6dc79af",
-      "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
-      "checklist_blob": "e9842f2c0d5253ed5dc47471a0837993c92836d2",
-      "queue_position": 16,
-      "queue_key": "EVREN-GENISLEME-01@v02-r01",
-      "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "target_readback_exact": true,
-      "target_checked": false,
-      "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
-      "target_queue_write_performed_by_this_task": true,
-      "showcase_publication_commit": "e294cce2e0a49deeea1d73939a2d703e452c20e0"
-    }
+    "queue_position": 18,
+    "article_id": "L2-K04",
+    "scientific_version": "v16-r01",
+    "queue_key": "L2-K04@v16-r01",
+    "showcase_publication_commit": "ab4b3a3b165f9eaf3cecead5333d355cd4144075",
+    "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/index.html",
+    "handoff_state": "HANDOFF_PENDING"
   }
 }
