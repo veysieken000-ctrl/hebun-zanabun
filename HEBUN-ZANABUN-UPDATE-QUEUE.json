@@ -8,315 +8,8 @@
     "en",
     "kmr"
   ],
-  "next_item": "ZS-HEB-C06@v02-r01",
+  "next_item": "ZS-PHY-C01@v02-r01",
   "pending_items": [
-    {
-      "queue_key": "ZS-HEB-C06@v02-r01",
-      "queue_position": 11,
-      "execution_order": 11,
-      "article_id": "ZS-HEB-C06",
-      "code": "ZS-HEB-C06",
-      "target_version": "v02-r01",
-      "scientific_version": "v02-r01",
-      "title": "Essence, Tek and Yek: Identity and Wholeness",
-      "current_showcase_version": "v01-r02",
-      "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
-      "zenodo_doi": "10.5281/zenodo.25283230",
-      "zenodo_url": "https://zenodo.org/records/25283230",
-      "concept_doi": "10.5281/zenodo.25135780",
-      "previous_version_doi": "10.5281/zenodo.25135781",
-      "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386",
-      "source_manifest": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/PUBLICATION-FILES.json",
-      "source_manifest_git_blob": "fda6a4b097e84fa965e9686cae9cab8677ba296e",
-      "upstream_completion_evidence": {
-        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
-        "commit": "1c0c4961123d9ad2d108b7e1fe84ea4de7a6c54d",
-        "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/ZENODO-UPDATE-2026-12-16/ZENODO-PUBLICATION-RECEIPT.json",
-        "git_blob": "c70b21c86bd3ac33531dfe347c46a7e0ab33c6b9",
-        "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386",
-        "version_doi": "10.5281/zenodo.25283230",
-        "record_url": "https://zenodo.org/records/25283230",
-        "all_seven_public_downloads_byte_sha256_md5_verified": true
-      },
-      "existing_article_route": "makaleler/ZS-HEB-C06.html",
-      "current_reading_route": "publications/ZS-HEB-C06/v01-r02/index.html",
-      "target_reading_route": "publications/ZS-HEB-C06/v02-r01/index.html",
-      "english_publication_files": [
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01-sources.zip",
-          "language": "en",
-          "format": "ZIP",
-          "bytes": 22729,
-          "sha256": "bc2c11769f8c7ce742fce9ae004216d905fa47003a853697a68bde68ac223d8d",
-          "md5": "ed0c9a4acc005072f2da0bae354e2519",
-          "url": "https://zenodo.org/records/25283230/files/ZS-HEB-C06-EN-v02-r01-sources.zip?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01.docx",
-          "language": "en",
-          "format": "DOCX",
-          "bytes": 111623,
-          "sha256": "7f78ae3d481b3885edf50a9b423127bfbadfb6bc00bc6d0a11ecd1fbf5d0d30a",
-          "md5": "da4dceac18e6e15363e680944dff70f6",
-          "url": "https://zenodo.org/records/25283230/files/ZS-HEB-C06-EN-v02-r01.docx?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01.fulltext.json",
-          "language": "en",
-          "format": "FULLTEXT_JSON",
-          "bytes": 101338,
-          "sha256": "c964fb0782a8a7b34b3af761e639c104ec9bea68978fd6dd3cc222410ec7e7db",
-          "md5": "5be0557c27f216d2ae8c066c1c31e083",
-          "url": "https://zenodo.org/records/25283230/files/ZS-HEB-C06-EN-v02-r01.fulltext.json?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01.html",
-          "language": "en",
-          "format": "HTML",
-          "bytes": 74995,
-          "sha256": "e6acf193e11bfe135919354b87e442a8ef9a9707b5f3f42445430e13cad25920",
-          "md5": "24a7def05ae1cc3df0e37bb4745e18a0",
-          "url": "https://zenodo.org/records/25283230/files/ZS-HEB-C06-EN-v02-r01.html?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01.pdf",
-          "language": "en",
-          "format": "PDF",
-          "bytes": 314867,
-          "sha256": "b0dcb8ae3d38cf433e7ad4f8325b72f9dbe0f757999f38c84e803bd2ee6c9f39",
-          "md5": "dc045a58e0cbcf7c7a51023acab05c0a",
-          "url": "https://zenodo.org/records/25283230/files/ZS-HEB-C06-EN-v02-r01.pdf?download=1",
-          "downloaded_byte_verified": true
-        }
-      ],
-      "english_source_files": [
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01-sources.zip",
-          "language": "en",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/ZS-HEB-C06-EN-v02-r01-sources.zip",
-          "bytes": 22729,
-          "sha256": "bc2c11769f8c7ce742fce9ae004216d905fa47003a853697a68bde68ac223d8d",
-          "git_blob": "a2edec7ccedd9bf2931b618a68b5f25f86d31b19",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        },
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01.docx",
-          "language": "en",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/ZS-HEB-C06-EN-v02-r01.docx",
-          "bytes": 111623,
-          "sha256": "7f78ae3d481b3885edf50a9b423127bfbadfb6bc00bc6d0a11ecd1fbf5d0d30a",
-          "git_blob": "1f6ac483448ddd72ab37b019c12e167152c14b3b",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        },
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01.fulltext.json",
-          "language": "en",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/ZS-HEB-C06-EN-v02-r01.fulltext.json",
-          "bytes": 100964,
-          "sha256": "601fc06deb516a83a14d2ba5dcd349e339a0f6a99db8ee23931ad84ccc33eb06",
-          "git_blob": "ffb062665505baef6278397440859158f8c9a0bd",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        },
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01.html",
-          "language": "en",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/ZS-HEB-C06-EN-v02-r01.html",
-          "bytes": 74735,
-          "sha256": "5b816a1e8e03eb0d1a3a910f2a346e0aa8ad30e35a2d2886902863d4f0b314de",
-          "git_blob": "3ea78a89d60b6b151ae7b5d0cb0413b4fd794210",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        },
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01.md",
-          "language": "en",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/ZS-HEB-C06-EN-v02-r01.md",
-          "bytes": 41132,
-          "sha256": "62d0d6a0214c9effa2f9c29c84a7bae263b9ef1f8b288ef00395139b838446e5",
-          "git_blob": "415845895a341e6cad1375c3d1bdf801dc21add4",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        },
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01.pdf",
-          "language": "en",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/ZS-HEB-C06-EN-v02-r01.pdf",
-          "bytes": 314867,
-          "sha256": "b0dcb8ae3d38cf433e7ad4f8325b72f9dbe0f757999f38c84e803bd2ee6c9f39",
-          "git_blob": "f8f8bcf5fa8b18d86ab6bab0951bab42e9c0f6bc",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        },
-        {
-          "filename": "conflict-paths-en.svg",
-          "language": "en",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/figures/conflict-paths-en.svg",
-          "bytes": 12086,
-          "sha256": "3a595a48cae8db257406ede21fb8c6154604d45a38578cc38c2b40c79a464b07",
-          "git_blob": "e74b20efc4782096cbfedaf67e6a45ac08dd1859",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        }
-      ],
-      "reproducibility_supplements": [
-        {
-          "filename": "CITATION.bib",
-          "language": "language_neutral",
-          "format": "BIB",
-          "bytes": 331,
-          "sha256": "740fa1317afc384688e035e90430ad0e50f4f2a9ac8094a4d0a649d516c541f7",
-          "md5": "cc4973b2a41b583ad23f286afdaabeb0",
-          "url": "https://zenodo.org/records/25283230/files/CITATION.bib?download=1",
-          "downloaded_byte_verified": true
-        },
-        {
-          "filename": "LICENSE.txt",
-          "language": "language_neutral",
-          "format": "TXT",
-          "bytes": 139,
-          "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
-          "md5": "7483bb5ea4aedd505ee09fccabd98216",
-          "url": "https://zenodo.org/records/25283230/files/LICENSE.txt?download=1",
-          "downloaded_byte_verified": true
-        }
-      ],
-      "english_source_archive_members": [
-        {
-          "path": "ZS-HEB-C06-EN-v02-r01.md",
-          "bytes": 41132,
-          "sha256": "62d0d6a0214c9effa2f9c29c84a7bae263b9ef1f8b288ef00395139b838446e5"
-        },
-        {
-          "path": "figures/conflict-paths-en.svg",
-          "bytes": 12086,
-          "sha256": "3a595a48cae8db257406ede21fb8c6154604d45a38578cc38c2b40c79a464b07"
-        },
-        {
-          "path": "reproducibility/check_identity.py",
-          "bytes": 8758,
-          "sha256": "7662c1bf797e63464ad7d88cd202b37524a49014d2607a11042f591239cd5bc2"
-        },
-        {
-          "path": "reproducibility/finite-model-results.json",
-          "bytes": 2473,
-          "sha256": "9b2d80072d05f6d307655255ab9cbb21d92b3ffacb93f2f29b82745885d2636b"
-        },
-        {
-          "path": "reproducibility/README.md",
-          "bytes": 905,
-          "sha256": "bdb4488e4d259a4a6dd3ba531462ebdbb6534070674d5c28001cf9218bb59886"
-        },
-        {
-          "path": "LICENSE.txt",
-          "bytes": 139,
-          "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068"
-        }
-      ],
-      "required_languages": [
-        "en",
-        "kmr"
-      ],
-      "matching_kurmanji_full_text_ready": true,
-      "matching_kurmanji_source_files": [
-        {
-          "filename": "ZS-HEB-C06-KU-v02-r01.docx",
-          "language": "kmr",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/ZS-HEB-C06-KU-v02-r01.docx",
-          "bytes": 113127,
-          "sha256": "2abd175a0463297912ad4665f6a182be4ba0a3128b8c03065a4322079a4f2bf1",
-          "git_blob": "aec070f4fd864c2b7a201b64f8468425040d550d",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        },
-        {
-          "filename": "ZS-HEB-C06-KU-v02-r01.fulltext.json",
-          "language": "kmr",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/ZS-HEB-C06-KU-v02-r01.fulltext.json",
-          "bytes": 106399,
-          "sha256": "4e5ed5f027dda7db6c7e84d6adc83994cd179815fd65d49e501242efdd22efb1",
-          "git_blob": "9e54c4c4916a2227681ae11b780ccc2308685e0d",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        },
-        {
-          "filename": "ZS-HEB-C06-KU-v02-r01.html",
-          "language": "kmr",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/ZS-HEB-C06-KU-v02-r01.html",
-          "bytes": 77354,
-          "sha256": "b39f06420cd2571843262fed500d946fda377e0d34eeb005c7bcaa89e39868ad",
-          "git_blob": "ef4a58d1b5b75094dfe2fc703ac22081b64d76b5",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        },
-        {
-          "filename": "ZS-HEB-C06-KU-v02-r01.md",
-          "language": "kmr",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/ZS-HEB-C06-KU-v02-r01.md",
-          "bytes": 43600,
-          "sha256": "fcd0da81dae972af39cd1c6fbb8d5cb189e6607f3e226115d677eb04d5c097b9",
-          "git_blob": "63abaa29deacbb820a4f64c46292662be3651ab9",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        },
-        {
-          "filename": "ZS-HEB-C06-KU-v02-r01.pdf",
-          "language": "kmr",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/ZS-HEB-C06-KU-v02-r01.pdf",
-          "bytes": 318501,
-          "sha256": "29f9af0b321571e974592c4449afa285ef1476f110430317aef30ee79a739f2f",
-          "git_blob": "d9f0c7c656cec2ad3d1a45e0bd41c96356538899",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        },
-        {
-          "filename": "conflict-paths-ku.svg",
-          "language": "kmr",
-          "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/publication/figures/conflict-paths-ku.svg",
-          "bytes": 12099,
-          "sha256": "355b91df952128f3c739acc5620cddcb15bb6a7bb81452aacb0e9b6d0944a8d0",
-          "git_blob": "fd0e987bf5b7a820680b286c963e376bfbe7fe69",
-          "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386"
-        }
-      ],
-      "handoff_note": "Update the existing ZS-HEB-C06 entry using the same pinned English/Kurmanji version after the showcase conversation's own start command. Preserve v01-r02 history and the stable route. This v02-r01 Zenodo original is English; Turkish/Kurmanji were not deposited and no translation DOI was created. The English source ZIP contains the matching Markdown, SVG, reproducibility code/results and license only.",
-      "claim": null,
-      "completion_evidence": null,
-      "handoff_state": "READY",
-      "upstream_checked": true,
-      "scientific_final_author_acceptance": false,
-      "independent_language_review_complete": false,
-      "independent_peer_review_complete": false,
-      "zenodo_publication_receipt": {
-        "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
-        "commit": "1c0c4961123d9ad2d108b7e1fe84ea4de7a6c54d",
-        "path": "02-cekirdek-makaleler/ZS-HEB-C06-v02/r01/ZENODO-UPDATE-2026-12-16/ZENODO-PUBLICATION-RECEIPT.json",
-        "git_blob": "c70b21c86bd3ac33531dfe347c46a7e0ab33c6b9",
-        "source_commit": "f7a83988d8da8599ba5aa7f6c8acb0e87f9a9386",
-        "version_doi": "10.5281/zenodo.25283230",
-        "record_url": "https://zenodo.org/records/25283230",
-        "all_seven_public_downloads_byte_sha256_md5_verified": true
-      },
-      "publication_presentation": "zenodo-p01",
-      "presentation_checksum_differences": [
-        {
-          "filename": "CITATION.bib",
-          "source_sha256": "4859a32cc73791b661f395abb1a798745b16249b46f92d5d38c885d6fe34493f",
-          "published_sha256": "740fa1317afc384688e035e90430ad0e50f4f2a9ac8094a4d0a649d516c541f7",
-          "scope": "Citation/publication metadata only; scientific full text unchanged."
-        },
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01.fulltext.json",
-          "source_sha256": "601fc06deb516a83a14d2ba5dcd349e339a0f6a99db8ee23931ad84ccc33eb06",
-          "published_sha256": "c964fb0782a8a7b34b3af761e639c104ec9bea68978fd6dd3cc222410ec7e7db",
-          "scope": "Citation/publication metadata only; scientific full text unchanged."
-        },
-        {
-          "filename": "ZS-HEB-C06-EN-v02-r01.html",
-          "source_sha256": "5b816a1e8e03eb0d1a3a910f2a346e0aa8ad30e35a2d2886902863d4f0b314de",
-          "published_sha256": "e6acf193e11bfe135919354b87e442a8ef9a9707b5f3f42445430e13cad25920",
-          "scope": "Citation/publication metadata only; scientific full text unchanged."
-        }
-      ],
-      "showcase_start_requires_its_own_user_command": true,
-      "original_language": "en",
-      "previous_publication_original_language": "tr"
-    },
     {
       "queue_key": "ZS-PHY-C01@v02-r01",
       "queue_position": 12,
@@ -3081,17 +2774,52 @@
         "target_queue_write_performed_by_this_task": true,
         "showcase_publication_commit": "e16b40cb3c159ac2d620bf95db993b243b75f61a"
       }
+    },
+    {
+      "queue_position": 11,
+      "article_id": "ZS-HEB-C06",
+      "queue_key": "ZS-HEB-C06@v02-r01",
+      "version": "v02-r01",
+      "scientific_version": "v02-r01",
+      "doi": "10.5281/zenodo.25283230",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "article_route": "makaleler/ZS-HEB-C06.html",
+      "completion_evidence_reference": {
+        "commit": "670e41e80b96cf6198673ca8873b891a15532bc8",
+        "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/index.html",
+        "queue_key": "ZS-HEB-C06@v02-r01"
+      },
+      "handoff_state": "ENQUEUED",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "c448805606e3d8d9fbc21699f752c2fa61e47946",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c448805606e3d8d9fbc21699f752c2fa61e47946",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "bbce32908e2f9722b533638fa177c94c1cf93897",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "0f7618673208f0982d3e30c3acab41e7b9b5938e",
+        "queue_position": 11,
+        "queue_key": "ZS-HEB-C06@v02-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "670e41e80b96cf6198673ca8873b891a15532bc8"
+      }
     }
   ],
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 5,
-    "completed": 16,
+    "pending": 4,
+    "completed": 17,
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "unchecked": 56
+    "unchecked": 55
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -6445,10 +6173,249 @@
       "title": "Öz, Tek ve Yek: Kimlik ve Bütünlük",
       "scientific_version": "v02-r01",
       "queue_key": "ZS-HEB-C06@v02-r01",
-      "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
-      "completion_evidence": null,
+      "completion_evidence": {
+        "verification_scope": "The English and Kurmanji complete texts, approved figures, article route, catalogue and machine-readable records match the pinned repository tree and the live Pages deployment.",
+        "repository": "veysieken000-ctrl/hebun-zanabun",
+        "commit": "670e41e80b96cf6198673ca8873b891a15532bc8",
+        "commit_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/commit/670e41e80b96cf6198673ca8873b891a15532bc8",
+        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/index.html",
+        "published_version_doi": "10.5281/zenodo.25283230",
+        "checked_at": "2026-12-17T09:16:00.149Z",
+        "languages": [
+          "en",
+          "kmr"
+        ],
+        "remote_readback_exact_files": 25,
+        "live_byte_equal_files": 25,
+        "live_zenodo_files_byte_verified": 3,
+        "zenodo_files_verified_in_pinned_receipt": 7,
+        "live_zenodo_md5_values_matched_to_receipt": 7,
+        "files": [
+          {
+            "path": "llms.txt",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/llms.txt",
+            "http_status": 200,
+            "bytes": 21745,
+            "sha256": "4c727560b0de2969ec70688f96e676de66591aa3f198bf58c3e90409e02739e2",
+            "git_blob": "e547760eef3b239e6e49750e156f69bd3526fb98"
+          },
+          {
+            "path": "makaleler/ZS-HEB-C06.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/ZS-HEB-C06.html",
+            "http_status": 200,
+            "bytes": 3482,
+            "sha256": "94af41c0488a11ef7bcff895fc9ba1a2da3e613e888bcaeb09464e0c91cf1a3b",
+            "git_blob": "9f614139dfe99c9f203c4bb7011007a7e0744e67"
+          },
+          {
+            "path": "publication-catalog.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publication-catalog.json",
+            "http_status": 200,
+            "bytes": 85078,
+            "sha256": "18c24b6e33c85643f59de4ea2f098ff40c9a9b9d47426a2576cbe3b88370e1a4",
+            "git_blob": "d1b01ddfeef1feb2f418b8bfb2c95187443c29bc"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/CITATION.bib",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/CITATION.bib",
+            "http_status": 200,
+            "bytes": 331,
+            "sha256": "740fa1317afc384688e035e90430ad0e50f4f2a9ac8094a4d0a649d516c541f7",
+            "git_blob": "b5ddc1845a190cdf43824b0d4a9f65c6c4f778f7"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/CITATION.cff",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/CITATION.cff",
+            "http_status": 200,
+            "bytes": 381,
+            "sha256": "7e60b31e5170f511c4f3e4cf43387bc4e8f75f97c7147f71f8966f4dae6ee644",
+            "git_blob": "2db20f204e9a739c291d0fc3779160531222d164"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/FILE-MANIFEST.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/FILE-MANIFEST.json",
+            "http_status": 200,
+            "bytes": 5478,
+            "sha256": "37ae89b5116575b8ef14eb76659a0ecc4027641b0ecc0da3b8e2d024193b12ca",
+            "git_blob": "f80a447ca10c5d7d43ecbaeffa2ec3ea7634d663"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/LICENSE.txt",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/LICENSE.txt",
+            "http_status": 200,
+            "bytes": 139,
+            "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+            "git_blob": "3c2e6aa8da51d49802c9b9d142f28e641986e915"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/MACHINE-READABLE.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/MACHINE-READABLE.json",
+            "http_status": 200,
+            "bytes": 7635,
+            "sha256": "1f9fde7f728b13a13623ddd2d00108ed64ea4b8258291cbf7a805eb2f91b0667",
+            "git_blob": "7f8b8ddf03a58f6491db4ccb3a1518285e9af29c"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/PUBLICATION.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/PUBLICATION.json",
+            "http_status": 200,
+            "bytes": 8525,
+            "sha256": "a792029537b276341491c83f7942d03c28b4ad70f55f8c2f2baf789cdfdc998f",
+            "git_blob": "b7a0b86c23bb8e1c374a2de79a4238e6787df1c5"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-EN-v02-r01.docx",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-EN-v02-r01.docx",
+            "http_status": 200,
+            "bytes": 111623,
+            "sha256": "7f78ae3d481b3885edf50a9b423127bfbadfb6bc00bc6d0a11ecd1fbf5d0d30a",
+            "git_blob": "1f6ac483448ddd72ab37b019c12e167152c14b3b"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-EN-v02-r01.fulltext.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-EN-v02-r01.fulltext.json",
+            "http_status": 200,
+            "bytes": 101338,
+            "sha256": "c964fb0782a8a7b34b3af761e639c104ec9bea68978fd6dd3cc222410ec7e7db",
+            "git_blob": "b9b5946773fea4060f21aaa20022c99cdd09a192"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-EN-v02-r01.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-EN-v02-r01.html",
+            "http_status": 200,
+            "bytes": 74995,
+            "sha256": "e6acf193e11bfe135919354b87e442a8ef9a9707b5f3f42445430e13cad25920",
+            "git_blob": "e8da5f14ee5b64eac80501d1a41a4d66d71a0e27"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-EN-v02-r01.md",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-EN-v02-r01.md",
+            "http_status": 200,
+            "bytes": 41132,
+            "sha256": "62d0d6a0214c9effa2f9c29c84a7bae263b9ef1f8b288ef00395139b838446e5",
+            "git_blob": "415845895a341e6cad1375c3d1bdf801dc21add4"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-EN-v02-r01.pdf",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-EN-v02-r01.pdf",
+            "http_status": 200,
+            "bytes": 314867,
+            "sha256": "b0dcb8ae3d38cf433e7ad4f8325b72f9dbe0f757999f38c84e803bd2ee6c9f39",
+            "git_blob": "f8f8bcf5fa8b18d86ab6bab0951bab42e9c0f6bc"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-KU-v02-r01.docx",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-KU-v02-r01.docx",
+            "http_status": 200,
+            "bytes": 113127,
+            "sha256": "2abd175a0463297912ad4665f6a182be4ba0a3128b8c03065a4322079a4f2bf1",
+            "git_blob": "aec070f4fd864c2b7a201b64f8468425040d550d"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-KU-v02-r01.fulltext.json",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-KU-v02-r01.fulltext.json",
+            "http_status": 200,
+            "bytes": 106399,
+            "sha256": "4e5ed5f027dda7db6c7e84d6adc83994cd179815fd65d49e501242efdd22efb1",
+            "git_blob": "9e54c4c4916a2227681ae11b780ccc2308685e0d"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-KU-v02-r01.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-KU-v02-r01.html",
+            "http_status": 200,
+            "bytes": 77354,
+            "sha256": "b39f06420cd2571843262fed500d946fda377e0d34eeb005c7bcaa89e39868ad",
+            "git_blob": "ef4a58d1b5b75094dfe2fc703ac22081b64d76b5"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-KU-v02-r01.md",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-KU-v02-r01.md",
+            "http_status": 200,
+            "bytes": 43600,
+            "sha256": "fcd0da81dae972af39cd1c6fbb8d5cb189e6607f3e226115d677eb04d5c097b9",
+            "git_blob": "63abaa29deacbb820a4f64c46292662be3651ab9"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-KU-v02-r01.pdf",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/ZS-HEB-C06-KU-v02-r01.pdf",
+            "http_status": 200,
+            "bytes": 318501,
+            "sha256": "29f9af0b321571e974592c4449afa285ef1476f110430317aef30ee79a739f2f",
+            "git_blob": "d9f0c7c656cec2ad3d1a45e0bd41c96356538899"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/en.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/en.html",
+            "http_status": 200,
+            "bytes": 75982,
+            "sha256": "114f91d09d703dae0802a759e4c8474d449fd06f29d65ce6114a489e404417cd",
+            "git_blob": "872c2be102969e130084c21e3143a5e97f5e9729"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/figures/conflict-paths-en.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/figures/conflict-paths-en.svg",
+            "http_status": 200,
+            "bytes": 12086,
+            "sha256": "3a595a48cae8db257406ede21fb8c6154604d45a38578cc38c2b40c79a464b07",
+            "git_blob": "e74b20efc4782096cbfedaf67e6a45ac08dd1859"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/figures/conflict-paths-ku.svg",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/figures/conflict-paths-ku.svg",
+            "http_status": 200,
+            "bytes": 12099,
+            "sha256": "355b91df952128f3c739acc5620cddcb15bb6a7bb81452aacb0e9b6d0944a8d0",
+            "git_blob": "fd0e987bf5b7a820680b286c963e376bfbe7fe69"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/index.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/index.html",
+            "http_status": 200,
+            "bytes": 4093,
+            "sha256": "1455f2094d8754f7404b3d406cd813149d1187be914e211bb6848f252d9b2673",
+            "git_blob": "73d6b01ce4ac0df1f10c1c6e9b73be439bb4552c"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/ku.html",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/ku.html",
+            "http_status": 200,
+            "bytes": 78341,
+            "sha256": "bad4642c608df00b1f941a00f5b50b2c75e7991293f41a4f53734c01f31f4c94",
+            "git_blob": "04a29966a1db7f69083c83feaaa41bd242b25b49"
+          },
+          {
+            "path": "publications/ZS-HEB-C06/v02-r01/llms.txt",
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/llms.txt",
+            "http_status": 200,
+            "bytes": 515,
+            "sha256": "979ac73045f945721bace12f7dcc529ac23760d3a584047377e091f3433162f4",
+            "git_blob": "5807ad30383b16db3d2c518fc12555cf2b43b1c4"
+          }
+        ],
+        "deployment_checks": [
+          {
+            "name": "report-build-status",
+            "status": "completed",
+            "conclusion": "success",
+            "html_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/50018268499/job/154185059038"
+          },
+          {
+            "name": "deploy",
+            "status": "completed",
+            "conclusion": "success",
+            "html_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/50018268499/job/154185059006"
+          },
+          {
+            "name": "build",
+            "status": "completed",
+            "conclusion": "success",
+            "html_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/50018268499/job/154184894354"
+          }
+        ]
+      },
       "history": [
         {
           "kind": "PREVIOUS_COMPLETED_SHOWCASE_VERSION",
@@ -6573,10 +6540,10 @@
           }
         }
       ],
-      "handoff_state": "READY",
-      "current_public_version": "v01-r02",
+      "handoff_state": "ENQUEUED",
+      "current_public_version": "v02-r01",
       "article_route": "makaleler/ZS-HEB-C06.html",
-      "current_reading_route": "publications/ZS-HEB-C06/v01-r02/index.html",
+      "current_reading_route": "publications/ZS-HEB-C06/v02-r01/index.html",
       "published_version_doi": "10.5281/zenodo.25283230",
       "required_languages": [
         "en",
@@ -6584,7 +6551,7 @@
       ],
       "upstream_checked": true,
       "target_version": "v02-r01",
-      "current_showcase_version": "v01-r02",
+      "current_showcase_version": "v02-r01",
       "zenodo_doi": "10.5281/zenodo.25283230",
       "zenodo_url": "https://zenodo.org/records/25283230",
       "concept_doi": "10.5281/zenodo.25135780",
@@ -6869,7 +6836,26 @@
       ],
       "showcase_start_requires_its_own_user_command": true,
       "original_language": "en",
-      "previous_publication_original_language": "tr"
+      "previous_publication_original_language": "tr",
+      "showcase_publication_commit": "670e41e80b96cf6198673ca8873b891a15532bc8",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "c448805606e3d8d9fbc21699f752c2fa61e47946",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c448805606e3d8d9fbc21699f752c2fa61e47946",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "bbce32908e2f9722b533638fa177c94c1cf93897",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "0f7618673208f0982d3e30c3acab41e7b9b5938e",
+        "queue_position": 11,
+        "queue_key": "ZS-HEB-C06@v02-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "670e41e80b96cf6198673ca8873b891a15532bc8"
+      }
     },
     {
       "queue_position": 12,
@@ -9476,8 +9462,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "ZS-HEB-C06@v02-r01",
-  "next_ready_queue_key": "ZS-HEB-C06@v02-r01",
+  "next_queue_key": "ZS-PHY-C01@v02-r01",
+  "next_ready_queue_key": "ZS-PHY-C01@v02-r01",
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
@@ -9497,19 +9483,20 @@
     "latest_handoff": {
       "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
       "branch": "main",
-      "commit": "fc68d232a139360e34d3db7d3f3b1ac0fb5034dd",
-      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/fc68d232a139360e34d3db7d3f3b1ac0fb5034dd",
+      "commit": "c448805606e3d8d9fbc21699f752c2fa61e47946",
+      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c448805606e3d8d9fbc21699f752c2fa61e47946",
       "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
-      "queue_blob": "aaf30eed8076acdeb0f8e47490fcc81726e2accd",
+      "queue_blob": "bbce32908e2f9722b533638fa177c94c1cf93897",
       "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
-      "queue_position": 10,
-      "queue_key": "L2-VARLIK@v09-r01",
+      "checklist_blob": "0f7618673208f0982d3e30c3acab41e7b9b5938e",
+      "queue_position": 11,
+      "queue_key": "ZS-HEB-C06@v02-r01",
       "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
       "target_readback_exact": true,
       "target_checked": false,
       "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
       "target_queue_write_performed_by_this_task": true,
-      "showcase_publication_commit": "e16b40cb3c159ac2d620bf95db993b243b75f61a"
+      "showcase_publication_commit": "670e41e80b96cf6198673ca8873b891a15532bc8"
     },
     "pending_handoff": null,
     "handoff_history": [
@@ -9577,33 +9564,52 @@
         "site_receipt_git_blob": "ec5c39af10cd77552f428f10a8377163d77b76e2",
         "matching_live_english_and_kurmanji_files": 10,
         "matching_live_citation_files": 1
+      },
+      {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "c448805606e3d8d9fbc21699f752c2fa61e47946",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c448805606e3d8d9fbc21699f752c2fa61e47946",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "bbce32908e2f9722b533638fa177c94c1cf93897",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "0f7618673208f0982d3e30c3acab41e7b9b5938e",
+        "queue_position": 11,
+        "queue_key": "ZS-HEB-C06@v02-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "670e41e80b96cf6198673ca8873b891a15532bc8"
       }
     ]
   },
   "last_completed_task": {
-    "queue_position": 10,
-    "article_id": "L2-VARLIK",
-    "scientific_version": "v09-r01",
-    "queue_key": "L2-VARLIK@v09-r01",
-    "showcase_publication_commit": "e16b40cb3c159ac2d620bf95db993b243b75f61a",
-    "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-VARLIK/v09-r01/index.html",
+    "queue_position": 11,
+    "article_id": "ZS-HEB-C06",
+    "scientific_version": "v02-r01",
+    "queue_key": "ZS-HEB-C06@v02-r01",
+    "showcase_publication_commit": "670e41e80b96cf6198673ca8873b891a15532bc8",
+    "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-HEB-C06/v02-r01/index.html",
     "handoff_state": "ENQUEUED",
     "downstream_handoff": {
       "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
       "branch": "main",
-      "commit": "fc68d232a139360e34d3db7d3f3b1ac0fb5034dd",
-      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/fc68d232a139360e34d3db7d3f3b1ac0fb5034dd",
+      "commit": "c448805606e3d8d9fbc21699f752c2fa61e47946",
+      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c448805606e3d8d9fbc21699f752c2fa61e47946",
       "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
-      "queue_blob": "aaf30eed8076acdeb0f8e47490fcc81726e2accd",
+      "queue_blob": "bbce32908e2f9722b533638fa177c94c1cf93897",
       "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
-      "queue_position": 10,
-      "queue_key": "L2-VARLIK@v09-r01",
+      "checklist_blob": "0f7618673208f0982d3e30c3acab41e7b9b5938e",
+      "queue_position": 11,
+      "queue_key": "ZS-HEB-C06@v02-r01",
       "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
       "target_readback_exact": true,
       "target_checked": false,
       "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
       "target_queue_write_performed_by_this_task": true,
-      "showcase_publication_commit": "e16b40cb3c159ac2d620bf95db993b243b75f61a"
+      "showcase_publication_commit": "670e41e80b96cf6198673ca8873b891a15532bc8"
     }
   }
 }
