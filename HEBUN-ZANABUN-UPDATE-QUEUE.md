@@ -1,6 +1,6 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-18 · Europe/Istanbul. Tamamlanan: **20/72**.
+Güncelleme: 2026-12-18 · Europe/Istanbul. Tamamlanan: **19/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -67,7 +67,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 19. [ ] **L2-RUH-ZAMAN-01 — Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman** · v06-r02 · [DOI](https://doi.org/10.5281/zenodo.25339788) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25339788)
 20. [x] **ZAMAN-SAPMASI-NUH-01 — Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25182045) · `LIVE_PUBLICATION_VERIFIED`
 21. [ ] **A13 — Bütünleşik insanda öz, duygu, akıl ve etik** · v06-r01 · [DOI](https://doi.org/10.5281/zenodo.25343525) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25343525)
-22. [x] **A12 — Duygunun Oluşumu ve Ölçümü** · v05-r01 · [DOI](https://doi.org/10.5281/zenodo.25184519) · `LIVE_PUBLICATION_VERIFIED`
+22. [ ] **A12 — Duygunun oluşumu ve ölçümü** · v06-r01 · [DOI](https://doi.org/10.5281/zenodo.25354062) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25354062)
 23. [ ] **H05 — Mevcut bilgiden yeni bilgiye: yenilik ve akıl** · v08 · `AWAITING_ZENODO_HANDOFF`
 24. [ ] **A05 — Görev başarısından kapasiteye: bilgi üretimini yorumlamanın gerekçeleri** · v04 · `AWAITING_ZENODO_HANDOFF`
 25. [ ] **A06 — İkinci bilen ve belirli bir hata** · v10 · `AWAITING_ZENODO_HANDOFF`

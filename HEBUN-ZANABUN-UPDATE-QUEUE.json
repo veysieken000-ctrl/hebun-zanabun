@@ -208,6 +208,136 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "A12@v06-r01",
+      "queue_position": 22,
+      "execution_order": 22,
+      "article_id": "A12",
+      "code": "ZS-MIND-24",
+      "scientific_version": "v06-r01",
+      "target_version": "v06-r01",
+      "title": "Emotion Formation and Measurement",
+      "title_tr": "Duygunun oluşumu ve ölçümü",
+      "current_showcase_version": "v05-r01",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25354062",
+      "zenodo_url": "https://zenodo.org/records/25354062",
+      "concept_doi": "10.5281/zenodo.24993820",
+      "previous_version_doi": "10.5281/zenodo.25184519",
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/A12.html",
+      "current_reading_route": "publications/A12/v05-r01/index.html",
+      "target_reading_route": "publications/A12/v06-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A12-EN-v06-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 45430,
+          "sha256": "34278f27a748734b57af7d6ad7e2455617f4a99380394fa6a3c4f8f3f1cb1431",
+          "md5": "497afa66e3dd32570fcf68f444b1225f",
+          "url": "https://zenodo.org/records/25354062/files/A12-EN-v06-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A12-EN-v06-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 30411,
+          "sha256": "481b369612ea00c818796b2c047ac797ef6796e5aad513124e84b93b4e431e2b",
+          "md5": "ef5f981e9141d331a6d5cebee07317fb",
+          "url": "https://zenodo.org/records/25354062/files/A12-EN-v06-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A12-EN-v06-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 223780,
+          "sha256": "14919b21b39f9d83bb7cba11f5ed1a5233b76ab0ab65e46ce5d9b8dd49bab7c7",
+          "md5": "338e70c3b3ac32f48be3be5e8a95939b",
+          "url": "https://zenodo.org/records/25354062/files/A12-EN-v06-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A12-EN-v06-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 65103,
+          "sha256": "c08079cb6e0eb9c50952f80d3b72e87849da14a73756d265705032df117f27b4",
+          "md5": "d4286094484878ea0d27e55b3cb91121",
+          "url": "https://zenodo.org/records/25354062/files/A12-EN-v06-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A12-EN-v06-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 46276,
+          "sha256": "28f4ff0e47a6a33f1facd6e0d6e918f26e2043ab016fbfc6830ec63795f94634",
+          "md5": "e7f550b7dac086b07611e52c1ce19bce",
+          "url": "https://zenodo.org/records/25354062/files/A12-EN-v06-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "model.py",
+          "language": "zxx",
+          "format": "py",
+          "bytes": 8829,
+          "sha256": "bd24dcc4e81045a12605131f156dc039a48fc3d7bee0856c26051f7b1f1176a4",
+          "md5": "689a584520b29de7b34c7907b119c18a",
+          "url": "https://zenodo.org/records/25354062/files/model.py?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "orientation_model.py",
+          "language": "zxx",
+          "format": "py",
+          "bytes": 3816,
+          "sha256": "9856b5d5849f6fa74ef2a22ee021aff59dcadbb4b61e67cd7283ddfc86c78962",
+          "md5": "13a9e069eeb3eee8e7379e1de6c10c5e",
+          "url": "https://zenodo.org/records/25354062/files/orientation_model.py?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "MODEL-RESULTS.json",
+          "language": "zxx",
+          "format": "json",
+          "bytes": 1241,
+          "sha256": "9c72f289eabad94489d95e95e887318ce43ee2ab3fb3911070dcc47bd6caf5bb",
+          "md5": "b5c4402fc38996a5985ec102f31aac46",
+          "url": "https://zenodo.org/records/25354062/files/MODEL-RESULTS.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ORIENTATION-RESULTS.json",
+          "language": "zxx",
+          "format": "json",
+          "bytes": 1017,
+          "sha256": "f6a764c7d52a228e274478e8aeaeb4a2b09961ce60f51ea2beab987d31e8153d",
+          "md5": "556811a29f3f28c078575694fe94b187",
+          "url": "https://zenodo.org/records/25354062/files/ORIENTATION-RESULTS.json?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25354062",
+        "record_url": "https://zenodo.org/records/25354062",
+        "verified_file_count": 9,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1098,12 +1228,12 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 2,
-    "completed": 20,
+    "pending": 3,
+    "completed": 19,
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "unchecked": 52
+    "unchecked": 53
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -7943,104 +8073,130 @@
       "legacy_number": 24,
       "phase": "ZS",
       "title": "Duygunun Oluşumu ve Ölçümü",
-      "scientific_version": "v05-r01",
-      "queue_key": "A12@v05-r01",
-      "checked": true,
-      "status": "LIVE_PUBLICATION_VERIFIED",
+      "scientific_version": "v06-r01",
+      "queue_key": "A12@v06-r01",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
-      "completion_evidence": {
-        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
-        "repository": "veysieken000-ctrl/hebun-zanabun",
-        "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
-        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/index.html",
-        "files": [
-          {
-            "path": "makaleler/A12.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/A12.html",
-            "status": 200,
-            "sha256": "da65cb5b181883b6bbe10615043954e559313eb8bb5cd0380470ed22aa517071",
-            "repository_bytes_equal": true
+      "completion_evidence": null,
+      "history": [
+        {
+          "queue_position": 22,
+          "execution_order": 22,
+          "article_id": "A12",
+          "code": "ZS-MIND-24",
+          "legacy_number": 24,
+          "phase": "ZS",
+          "title": "Duygunun Oluşumu ve Ölçümü",
+          "scientific_version": "v05-r01",
+          "queue_key": "A12@v05-r01",
+          "checked": true,
+          "status": "LIVE_PUBLICATION_VERIFIED",
+          "claim": null,
+          "completion_evidence": {
+            "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+            "repository": "veysieken000-ctrl/hebun-zanabun",
+            "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
+            "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/index.html",
+            "files": [
+              {
+                "path": "makaleler/A12.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/A12.html",
+                "status": 200,
+                "sha256": "da65cb5b181883b6bbe10615043954e559313eb8bb5cd0380470ed22aa517071",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/A12/v05-r01/index.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/index.html",
+                "status": 200,
+                "sha256": "9eff3228a6b4518224ebfd6fead679fa79b41fc5a6cf94fe94f962ec213a5818",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/A12/v05-r01/MACHINE-READABLE.json",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/MACHINE-READABLE.json",
+                "status": 200,
+                "sha256": "5d075d4bb74400c39fccd7af2d90010fd9612617d50a4bdc54320638c2c675eb",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/A12/v05-r01/en.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/en.html",
+                "status": 200,
+                "sha256": "1450d0532e68b87a8a1683ea23cdb0da9ef01d51b9bec70fb531ad34c72d83a0",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/A12/v05-r01/ku.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/ku.html",
+                "status": 200,
+                "sha256": "725cfcfdf399e4b7ba7415c758f31a4131a9c6091476eb97e1bfb55fbc1368e4",
+                "repository_bytes_equal": true
+              }
+            ],
+            "downloads": [
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/A12-EN-v05-r01-p01.md",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/A12-KU-v05-r01-p01.md",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/MACHINE-READABLE.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/PUBLICATION.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/TRANSLATION-ALIGNMENT.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/files/A12-EN-v05-r01-p01.docx",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/files/A12-EN-v05-r01-p01.fulltext.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/files/A12-EN-v05-r01-p01.pdf",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/fulltext-en.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/fulltext-ku.json",
+                "status": 200
+              }
+            ],
+            "published_version_doi": "10.5281/zenodo.25184519",
+            "checked_at": "2026-12-14T23:18:00.092326+00:00"
           },
-          {
-            "path": "publications/A12/v05-r01/index.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/index.html",
-            "status": 200,
-            "sha256": "9eff3228a6b4518224ebfd6fead679fa79b41fc5a6cf94fe94f962ec213a5818",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/A12/v05-r01/MACHINE-READABLE.json",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/MACHINE-READABLE.json",
-            "status": 200,
-            "sha256": "5d075d4bb74400c39fccd7af2d90010fd9612617d50a4bdc54320638c2c675eb",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/A12/v05-r01/en.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/en.html",
-            "status": 200,
-            "sha256": "1450d0532e68b87a8a1683ea23cdb0da9ef01d51b9bec70fb531ad34c72d83a0",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/A12/v05-r01/ku.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/ku.html",
-            "status": 200,
-            "sha256": "725cfcfdf399e4b7ba7415c758f31a4131a9c6091476eb97e1bfb55fbc1368e4",
-            "repository_bytes_equal": true
-          }
-        ],
-        "downloads": [
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/A12-EN-v05-r01-p01.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/A12-KU-v05-r01-p01.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/MACHINE-READABLE.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/PUBLICATION.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/TRANSLATION-ALIGNMENT.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/files/A12-EN-v05-r01-p01.docx",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/files/A12-EN-v05-r01-p01.fulltext.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/files/A12-EN-v05-r01-p01.pdf",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/fulltext-en.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/fulltext-ku.json",
-            "status": 200
-          }
-        ],
-        "published_version_doi": "10.5281/zenodo.25184519",
-        "checked_at": "2026-12-14T23:18:00.092326+00:00"
-      },
-      "history": [],
+          "handoff_state": "ENQUEUED",
+          "current_public_version": "v05-r01",
+          "article_route": "makaleler/A12.html",
+          "current_reading_route": "publications/A12/v05-r01/index.html",
+          "published_version_doi": "10.5281/zenodo.25184519",
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": true
+        }
+      ],
       "handoff_state": "ENQUEUED",
       "current_public_version": "v05-r01",
       "article_route": "makaleler/A12.html",
       "current_reading_route": "publications/A12/v05-r01/index.html",
-      "published_version_doi": "10.5281/zenodo.25184519",
+      "published_version_doi": "10.5281/zenodo.25354062",
       "required_languages": [
         "en",
         "kmr"
