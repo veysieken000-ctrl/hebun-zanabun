@@ -1,0 +1,162 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "ZS-PHY-C01",
+  "scientific_version": "v02-r01",
+  "doi": "10.5281/zenodo.25286076",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/CITATION.bib",
+      "bytes": 340,
+      "sha256": "074551c3ee0c4c8714e127bb4832cd4a8d9a2ff7837af2cdd6ae6b95959c7e9a",
+      "git_blob": "ba1df80b149496a2a325c5fd0b407f1156843180"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/CITATION.cff",
+      "bytes": 390,
+      "sha256": "067e66a450103e1ca1b07f7076126609542a5428f88a56f93aa29c68264d572e",
+      "git_blob": "f7056d843c988a0f09e474c6e4dcca5b5f3b7d26"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/LICENSE.txt",
+      "bytes": 139,
+      "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+      "git_blob": "3c2e6aa8da51d49802c9b9d142f28e641986e915"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/MACHINE-READABLE.json",
+      "bytes": 9151,
+      "sha256": "78c86b5a11980529c1d9c791b774ae51b6a72beb940478388ffea9e5f1676720",
+      "git_blob": "eabfa687613ee0d5c3d6965845e39eee56d00a2d"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/PUBLICATION.json",
+      "bytes": 10212,
+      "sha256": "9714e8796dada6b14744de1a47ab18016398d9e333886aaa161c0fa92ea76ae1",
+      "git_blob": "a7db278345f3d2eaf6393dcf883fe7b972d98287"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.docx",
+      "bytes": 350232,
+      "sha256": "7892561d2d60ea46ee8705db7e89933564d27e44a308a39f1d69d62e54b3df83",
+      "git_blob": "a5e2f2e1526f06da904aca2d181e660658d7a362"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.fulltext.json",
+      "bytes": 280338,
+      "sha256": "b093538bb5716505ff1242705ffb48d8b944f562838aa770112e800bec325539",
+      "git_blob": "e1cd9929b7a0d3b9ff8ef534c25f3aa97dd49bc5"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.html",
+      "bytes": 215631,
+      "sha256": "59278dc15b45c5a22af4bc84ed8f894af08c07013f6ae39442ee9d5650951165",
+      "git_blob": "6298db831c4cbef5eeb3766d5aa232659a1d8606"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.md",
+      "bytes": 83949,
+      "sha256": "3af1953c79e2072c53fa0879cddbba32da125eae1bf07922276583e8f9b3ebe3",
+      "git_blob": "9ca1e7563671cc0c9a2b8267176e71604811fba9"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-EN-v02-r01.pdf",
+      "bytes": 800929,
+      "sha256": "7096a988e902269a116d0fd5d1765ea0a27ef63dd84a545ac16908075841dd68",
+      "git_blob": "4a693de251d79195d874bbac7496aa12ede1085f"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.docx",
+      "bytes": 363028,
+      "sha256": "3fdd399369a5683af2ca1c11b8c259159f0254eff6c135b5ca2be0d039c6c820",
+      "git_blob": "0cbd15267ba15d10a077947ed816f5d410bb5b00"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.fulltext.json",
+      "bytes": 296996,
+      "sha256": "21748a342fc66dff3d763be51f1ccda5d251d494dbec2faabd5efc2be6539560",
+      "git_blob": "074ec64200da8d09adcf81f071409ec577a73c9a"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.html",
+      "bytes": 224015,
+      "sha256": "e5162f864a863007cc4e8a0758c02d473025f86458458ae7f14836c2a4a1ccdd",
+      "git_blob": "a9868329f0aeceecad69b2f0a1ecc80965463470"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.md",
+      "bytes": 92395,
+      "sha256": "416757835eff4c1d3651253103191d7b895dfe080bedaec55e78f06e9a82e0a2",
+      "git_blob": "a9eabf92e47d88eb785ce86f8b0a43b3fcbb6a2f"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/ZS-PHY-C01-KU-v02-r01.pdf",
+      "bytes": 820116,
+      "sha256": "e45737d9ceb5c96cee5374473987d48d13b05a30de00424f409d02c306d88b13",
+      "git_blob": "76527692e361ce3193ef882d155cbc68f090fff3"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/en.html",
+      "bytes": 216618,
+      "sha256": "316e085934c8f5e4f7c2856c5b79148f4b4688077efebd5608bc0e119c7f8264",
+      "git_blob": "4004cdb1b1065a0fa4913522338da0556c1b52f5"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/figures/tidal-en.svg",
+      "bytes": 27850,
+      "sha256": "548b2808dc122737edaada7751ea03cca09687f6981fb16d37cda8acde32f8d9",
+      "git_blob": "d0808fd2f0c7f38288adde71b64dcf468416ac34"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/figures/tidal-ku.svg",
+      "bytes": 27877,
+      "sha256": "a62bc8b67a0d4a93d73ce5fad285d52222949c2e7db2d2bba048892fd7e2b1ab",
+      "git_blob": "a28bc438d794f2029c932e352968fb231a9b3e7a"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/figures/trace-en.svg",
+      "bytes": 22689,
+      "sha256": "94b63f06f24c8ed23aaa7aa2b11be6d89b57678f7a7cca57f386a4e584056813",
+      "git_blob": "3063d3a155f2100e78daf16bb96bffff8c0d2b6b"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/figures/trace-ku.svg",
+      "bytes": 22741,
+      "sha256": "fb2f1d545995e379783ecf9bb9ca91efe48399f3a2f80c1877444337b2a55eb7",
+      "git_blob": "d3be52babf6e084318ea47e74bf7e18ba5039378"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/figures/transfer-en.svg",
+      "bytes": 40143,
+      "sha256": "fb6c593a796c82afe850e1f6dcd0199f87e40a1e3db2871ffb94c0fe571a7df5",
+      "git_blob": "b9b60bbc216f54baba4dabab067b516548214188"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/figures/transfer-ku.svg",
+      "bytes": 40193,
+      "sha256": "d7732d36b0b1bf3c33a0a4535f2f9e2679d895d5bbec60c4a264f79ef8cb7cbd",
+      "git_blob": "5b5b07a8cecc280efacd83a6ad3856211eebf66c"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/index.html",
+      "bytes": 4129,
+      "sha256": "8ade9c58dce1d752763f5afc3e94399043673f48fd885a5e522cc80db1c19774",
+      "git_blob": "1825ef9fbd76c34328bdfc30dc661d9f0ecc6b4a"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/ku.html",
+      "bytes": 225002,
+      "sha256": "8180db05059ebff3f6b20813dd41f815bcfa469b76e55649ba758453ba4da80e",
+      "git_blob": "c95b79e462b72852c43c6623d2a903205b35e104"
+    },
+    {
+      "path": "publications/ZS-PHY-C01/v02-r01/llms.txt",
+      "bytes": 524,
+      "sha256": "28924e2c558146701989dd16be1c6f96d3776504bb52e44c4b88fc4241c06154",
+      "git_blob": "8452045281d40272d17a8e605ac3273ef6c77a58"
+    }
+  ]
+}
