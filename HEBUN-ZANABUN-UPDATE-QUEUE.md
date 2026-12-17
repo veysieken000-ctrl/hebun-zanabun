@@ -1,12 +1,12 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **17/72**.
+Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **18/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** ZS-COS-C02@v02-r01.
+**Sıradaki açık kayıt:** ZS-CHEM-C03@v02-r01.
 
 5. VAROLMA-DUZEN-SISTEM-01 v02-r01: İngilizce/Kurmancî tam metinler, okuma ve indirme dosyaları, dört şekil, DOI ve katalog bağlantıları vitrinde tamamlandı. 32 dosya sabit depo kaydından ve canlı yayından birebir doğrulandı. Aynı sürüm araştırma sitesi listesine devredilip iki liste dosyası geri okundu. Önceki onay engeli yazarın açık onayıyla kapandı. Site satırı yeni sürüm için işaretsizdir; Türkçe kaynak doğrulaması ve site yayını site sohbetinin görevidir. Sıradaki vitrin işi 8. Y03-GECIS-01 v03-r01.
 
@@ -36,6 +36,8 @@ ZS-CHEM-C03 v02-r01, [DOI25301143](https://doi.org/10.5281/zenodo.25301143) ile 
 
 12. ZS-PHY-C01 v02-r01 [İngilizce ve Kurmancî tam metinlerle](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v02-r01/index.html) yayımlandı. Canlı vitrindeki 29 dosya doğrulandı. Aynı sürüm [araştırma sitesi listesine](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/95afc6bcd3dc361d351474fd5f93843b73599f26/RESEARCH-SITE-UPDATE-QUEUE.md) devredildi ve iki liste dosyası geri okundu.
 
+13. ZS-COS-C02 v02-r01 İngilizce ve Kurmancî tam metinleriyle vitrinde yayımlandı. [Canlı okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/index.html). 27 dosya ve katalog bağlantıları doğrulandı. Araştırma Sitesi devri bekliyor.
+
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
@@ -48,7 +50,7 @@ ZS-CHEM-C03 v02-r01, [DOI25301143](https://doi.org/10.5281/zenodo.25301143) ile 
 10. [x] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25281449) · `LIVE_PUBLICATION_VERIFIED`
 11. [x] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25283230) · `LIVE_PUBLICATION_VERIFIED`
 12. [x] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25286076) · `LIVE_PUBLICATION_VERIFIED`
-13. [ ] **ZS-COS-C02 — Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25293286) · `READY_FOR_SHOWCASE_UPDATE`
+13. [x] **ZS-COS-C02 — Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25293286) · `LIVE_PUBLICATION_VERIFIED`
 14. [ ] **ZS-CHEM-C03 — Kimya ve Moleküler Varlık Sistemleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25301143) · `READY_FOR_SHOWCASE_UPDATE`
 15. [ ] **ZS-BIO-C04 — Biyoloji: Canlılığın Kuruluşu ve Gelişimi** · v02-r02 · [DOI](https://doi.org/10.5281/zenodo.25304806) · `READY_FOR_SHOWCASE_UPDATE`
 16. [ ] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25321178) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25321178)
