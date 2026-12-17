@@ -1,6 +1,6 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **20/72**.
+Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **19/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -59,7 +59,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 15. [x] **ZS-BIO-C04 — Biyoloji: Canlılığın Kuruluşu ve Gelişimi** · v02-r02 · [DOI](https://doi.org/10.5281/zenodo.25304806) · `LIVE_PUBLICATION_VERIFIED`
 16. [x] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v02-r01 · [DOI](https://zenodo.org/records/25321178) · `LIVE_PUBLICATION_VERIFIED`
 17. [ ] **ZAMAN-01 — Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** · v18-r01 · [DOI](https://doi.org/10.5281/zenodo.25330035) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25330035)
-18. [x] **L2-K04 — Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25177269) · `LIVE_PUBLICATION_VERIFIED`
+18. [ ] **L2-K04 — Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar** · v16-r01 · [DOI](https://doi.org/10.5281/zenodo.25336772) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25336772)
 19. [x] **L2-RUH-ZAMAN-01 — Ruh, karanlık madde, karanlık enerji ve kuantum fiziğinde zaman** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25178829) · `LIVE_PUBLICATION_VERIFIED`
 20. [x] **ZAMAN-SAPMASI-NUH-01 — Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25182045) · `LIVE_PUBLICATION_VERIFIED`
 21. [ ] **A13 — Bütünleşik insanda öz, duygu, akıl ve etik** · v05 · `AWAITING_ZENODO_HANDOFF`

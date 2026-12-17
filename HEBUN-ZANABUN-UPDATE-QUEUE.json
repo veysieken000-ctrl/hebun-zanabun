@@ -108,6 +108,105 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "L2-K04@v16-r01",
+      "queue_position": 18,
+      "execution_order": 18,
+      "article_id": "L2-K04",
+      "code": "ZS-TIME-54",
+      "scientific_version": "v16-r01",
+      "target_version": "v16-r01",
+      "title": "Time, Entropy and Maturation: Sustaining Constitution with Finite Resources",
+      "title_tr": "Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar",
+      "current_showcase_version": "v15-r01",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25336772",
+      "zenodo_url": "https://zenodo.org/records/25336772",
+      "concept_doi": "10.5281/zenodo.25177268",
+      "previous_version_doi": "10.5281/zenodo.25177269",
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/L2-K04.html",
+      "current_reading_route": "publications/L2-K04/v15-r01/index.html",
+      "target_reading_route": "publications/L2-K04/v16-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "L2-K04-EN-v16-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 40483,
+          "sha256": "e86a82c85ab3ca8b1830e42a9d5c5958d247f25d6b1788734c2ca218d230431d",
+          "md5": "190204349a91724270f3f5ebeaa85dc6",
+          "url": "https://zenodo.org/records/25336772/files/L2-K04-EN-v16-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K04-EN-v16-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 127179,
+          "sha256": "1de253184265e5eb920282f0257346fe4089c034fd70526aefe25b7508c356a9",
+          "md5": "faecc1b5ffa68eba82fd8ae70071f300",
+          "url": "https://zenodo.org/records/25336772/files/L2-K04-EN-v16-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K04-EN-v16-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 447926,
+          "sha256": "fa3499b9df5b131128ee7f48765f7270099810c2c10601405a3dcae3df79ad40",
+          "md5": "58d5bb8eda965f3fbdaa109967b5ac34",
+          "url": "https://zenodo.org/records/25336772/files/L2-K04-EN-v16-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K04-EN-v16-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 175063,
+          "sha256": "4aecd933bc4f5be6eca94ba59d8aac40e687aa1c8d652d88d7ef541db240d1df",
+          "md5": "0cdbdd645c55ef7c809b7b2cd0f70e3a",
+          "url": "https://zenodo.org/records/25336772/files/L2-K04-EN-v16-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K04-EN-v16-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext_json",
+          "bytes": 42315,
+          "sha256": "ce7912d3f6d093a59dafa7ed0306ac370dcdc40e0e5a08acd1f1e31ffe78f22d",
+          "md5": "5c34f799046bc4b7f49a6d42264d1cad",
+          "url": "https://zenodo.org/records/25336772/files/L2-K04-EN-v16-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K04-EN-v16-r01-sources.zip",
+          "language": "en",
+          "format": "zip",
+          "bytes": 130385,
+          "sha256": "719399007cad83b5052f28b4ba5e82759cccddf6bffc79ab2834ceddf06c810e",
+          "md5": "66eb6b441ce7a13dc21b33010dbe3e7f",
+          "url": "https://zenodo.org/records/25336772/files/L2-K04-EN-v16-r01-sources.zip?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25336772",
+        "record_url": "https://zenodo.org/records/25336772",
+        "all_six_live_md5_match": true,
+        "all_six_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -932,12 +1031,12 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 1,
-    "completed": 20,
+    "pending": 2,
+    "completed": 19,
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "unchecked": 52
+    "unchecked": 53
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -7360,96 +7459,122 @@
       "legacy_number": 54,
       "phase": "ZS",
       "title": "Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar",
-      "scientific_version": "v15-r01",
-      "queue_key": "L2-K04@v15-r01",
-      "checked": true,
-      "status": "LIVE_PUBLICATION_VERIFIED",
+      "scientific_version": "v16-r01",
+      "queue_key": "L2-K04@v16-r01",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
-      "completion_evidence": {
-        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
-        "repository": "veysieken000-ctrl/hebun-zanabun",
-        "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
-        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/index.html",
-        "files": [
-          {
-            "path": "makaleler/L2-K04.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/L2-K04.html",
-            "status": 200,
-            "sha256": "4ff390aa4c69e3fba1cc922371ce6339912d143710f639a9fe297cf5d5a0a410",
-            "repository_bytes_equal": true
+      "completion_evidence": null,
+      "history": [
+        {
+          "queue_position": 18,
+          "execution_order": 18,
+          "article_id": "L2-K04",
+          "code": "ZS-TIME-54",
+          "legacy_number": 54,
+          "phase": "ZS",
+          "title": "Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar",
+          "scientific_version": "v15-r01",
+          "queue_key": "L2-K04@v15-r01",
+          "checked": true,
+          "status": "LIVE_PUBLICATION_VERIFIED",
+          "claim": null,
+          "completion_evidence": {
+            "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+            "repository": "veysieken000-ctrl/hebun-zanabun",
+            "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
+            "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/index.html",
+            "files": [
+              {
+                "path": "makaleler/L2-K04.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/L2-K04.html",
+                "status": 200,
+                "sha256": "4ff390aa4c69e3fba1cc922371ce6339912d143710f639a9fe297cf5d5a0a410",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/L2-K04/v15-r01/index.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/index.html",
+                "status": 200,
+                "sha256": "41757bb0b892698eb331b12d0a9fd039291a0023d4d3886631e7fb79abb310be",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/L2-K04/v15-r01/MACHINE-READABLE.json",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/MACHINE-READABLE.json",
+                "status": 200,
+                "sha256": "09c14af5a7a3a785bf906f8dedc443584345a67a0c132f4d673cde1170b070a5",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/L2-K04/v15-r01/en.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/en.html",
+                "status": 200,
+                "sha256": "f480d5dac848d323aafc527ad48a91060e65ab7b7b5f127dbf7e4cc1e1d002f6",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/L2-K04/v15-r01/ku.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/ku.html",
+                "status": 200,
+                "sha256": "c9c8989469d902a1a8cd7fcf784219ac50808c9ecc9703b6574f493a58bd4145",
+                "repository_bytes_equal": true
+              }
+            ],
+            "downloads": [
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/MACHINE-READABLE.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/PUBLICATION.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/TRANSLATION-ALIGNMENT.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/files/L2-K04-EN-v15-r01.docx",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/files/L2-K04-EN-v15-r01.fulltext.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/files/L2-K04-EN-v15-r01.pdf",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/fulltext-en.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/fulltext-ku.json",
+                "status": 200
+              }
+            ],
+            "published_version_doi": "10.5281/zenodo.25177269",
+            "checked_at": "2026-12-14T23:17:48.616184+00:00"
           },
-          {
-            "path": "publications/L2-K04/v15-r01/index.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/index.html",
-            "status": 200,
-            "sha256": "41757bb0b892698eb331b12d0a9fd039291a0023d4d3886631e7fb79abb310be",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/L2-K04/v15-r01/MACHINE-READABLE.json",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/MACHINE-READABLE.json",
-            "status": 200,
-            "sha256": "09c14af5a7a3a785bf906f8dedc443584345a67a0c132f4d673cde1170b070a5",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/L2-K04/v15-r01/en.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/en.html",
-            "status": 200,
-            "sha256": "f480d5dac848d323aafc527ad48a91060e65ab7b7b5f127dbf7e4cc1e1d002f6",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/L2-K04/v15-r01/ku.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/ku.html",
-            "status": 200,
-            "sha256": "c9c8989469d902a1a8cd7fcf784219ac50808c9ecc9703b6574f493a58bd4145",
-            "repository_bytes_equal": true
-          }
-        ],
-        "downloads": [
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/MACHINE-READABLE.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/PUBLICATION.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/TRANSLATION-ALIGNMENT.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/files/L2-K04-EN-v15-r01.docx",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/files/L2-K04-EN-v15-r01.fulltext.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/files/L2-K04-EN-v15-r01.pdf",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/fulltext-en.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v15-r01/fulltext-ku.json",
-            "status": 200
-          }
-        ],
-        "published_version_doi": "10.5281/zenodo.25177269",
-        "checked_at": "2026-12-14T23:17:48.616184+00:00"
-      },
-      "history": [],
+          "handoff_state": "ENQUEUED",
+          "current_public_version": "v15-r01",
+          "article_route": "makaleler/L2-K04.html",
+          "current_reading_route": "publications/L2-K04/v15-r01/index.html",
+          "published_version_doi": "10.5281/zenodo.25177269",
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": true
+        }
+      ],
       "handoff_state": "ENQUEUED",
       "current_public_version": "v15-r01",
       "article_route": "makaleler/L2-K04.html",
       "current_reading_route": "publications/L2-K04/v15-r01/index.html",
-      "published_version_doi": "10.5281/zenodo.25177269",
+      "published_version_doi": "10.5281/zenodo.25336772",
       "required_languages": [
         "en",
         "kmr"
