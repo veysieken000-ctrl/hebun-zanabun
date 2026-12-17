@@ -1,12 +1,12 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **19/72**.
+Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **20/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** EVREN-GENISLEME-01@v02-r01.
+**Sıradaki açık kayıt:** ZAMAN-01@v18-r01.
 
 5. VAROLMA-DUZEN-SISTEM-01 v02-r01: İngilizce/Kurmancî tam metinler, okuma ve indirme dosyaları, dört şekil, DOI ve katalog bağlantıları vitrinde tamamlandı. 32 dosya sabit depo kaydından ve canlı yayından birebir doğrulandı. Aynı sürüm araştırma sitesi listesine devredilip iki liste dosyası geri okundu. Önceki onay engeli yazarın açık onayıyla kapandı. Site satırı yeni sürüm için işaretsizdir; Türkçe kaynak doğrulaması ve site yayını site sohbetinin görevidir. Sıradaki vitrin işi 8. Y03-GECIS-01 v03-r01.
 
@@ -40,6 +40,8 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 
 15. ZS-BIO-C04 v02-r02 İngilizce ve Kurmancî tam metinleriyle vitrinde yayımlandı. [Canlı okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-BIO-C04/v02-r02/index.html). 26 dosya ve katalog bağlantıları doğrulandı. Aynı sürüm [Araştırma Sitesi listesinin 15. satırına](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/1441768ee53e26924ac7530de40235abbd42b174/RESEARCH-SITE-UPDATE-QUEUE.md) devredildi ve geri okundu.
 
+16. EVREN-GENISLEME-01 v02-r01 İngilizce ve Kurmancî tam metinleriyle vitrinde yayımlandı. [Canlı okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EVREN-GENISLEME-01/v02-r01/index.html). 34 dosya ve katalog bağlantıları doğrulandı. Araştırma Sitesi listesine devir bekliyor. Sürüm DOI’si Zenodo kaydında doğrulandı. DOI çözümleyicisi kontrolde HTTP 404 verdi.
+
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
@@ -55,7 +57,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 13. [x] **ZS-COS-C02 — Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25293286) · `LIVE_PUBLICATION_VERIFIED`
 14. [x] **ZS-CHEM-C03 — Kimya ve Moleküler Varlık Sistemleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25301143) · `LIVE_PUBLICATION_VERIFIED`
 15. [x] **ZS-BIO-C04 — Biyoloji: Canlılığın Kuruluşu ve Gelişimi** · v02-r02 · [DOI](https://doi.org/10.5281/zenodo.25304806) · `LIVE_PUBLICATION_VERIFIED`
-16. [ ] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25321178) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25321178)
+16. [x] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v02-r01 · [DOI](https://zenodo.org/records/25321178) · `LIVE_PUBLICATION_VERIFIED`
 17. [ ] **ZAMAN-01 — Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** · v18-r01 · [DOI](https://doi.org/10.5281/zenodo.25330035) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25330035)
 18. [x] **L2-K04 — Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25177269) · `LIVE_PUBLICATION_VERIFIED`
 19. [x] **L2-RUH-ZAMAN-01 — Ruh, karanlık madde, karanlık enerji ve kuantum fiziğinde zaman** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25178829) · `LIVE_PUBLICATION_VERIFIED`
