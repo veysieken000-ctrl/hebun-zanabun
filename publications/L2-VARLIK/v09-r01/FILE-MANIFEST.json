@@ -1,0 +1,120 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "L2-VARLIK",
+  "scientific_version": "v09-r01",
+  "doi": "10.5281/zenodo.25281449",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "publications/L2-VARLIK/v09-r01/CITATION.bib",
+      "bytes": 337,
+      "sha256": "6a980d0d44fd10a950a947db91243a78e64b2fe416461b699bed127bb421cc89",
+      "git_blob": "e17afc43c38aeff2eb61e394f442f9d0c1e4f3ca"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/CITATION.cff",
+      "bytes": 410,
+      "sha256": "091d11de148383c880d7e5aefa45a19ce41f08a3c5a24551ff1b232e879b898f",
+      "git_blob": "a97ba13a9798bc472509028eab5d61b5b014e050"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.docx",
+      "bytes": 40527,
+      "sha256": "69fbb908904ce41694a426fcb1f7dc966840b41cb72ff7bf68970a24faf6b9d0",
+      "git_blob": "e16b367d54fd035e7b74e795bca5b6aca29539fc"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.fulltext.json",
+      "bytes": 82722,
+      "sha256": "36475ed51b62c5a777062e468a660f1000e80dbf5189e3fa0d2355e6cbfb5229",
+      "git_blob": "2185ae17f6db64b61f8ccf8cbf58b4715363f567"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.html",
+      "bytes": 69493,
+      "sha256": "34848ca4e10faa95d19c016fa91df480e4d0950939e7ca475ba3f92346be8dea",
+      "git_blob": "3e2de4bb2baa4ce395aa8dcec493862b6627b27f"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.md",
+      "bytes": 38332,
+      "sha256": "eb4775b0a195172604f7dedeade4b9b967f973307ae4a316310e90981d1244ca",
+      "git_blob": "bf823be58a6e3cfcd362053a1d930cbf1d5d6f01"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-EN-v09-r01.pdf",
+      "bytes": 241735,
+      "sha256": "c2c68308932aee8962710fba1b36420033db86207d173d680486ee4a43ca13f9",
+      "git_blob": "07c765f30eca1f181714886bc0216bad966f1170"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.docx",
+      "bytes": 40536,
+      "sha256": "3181bf4b3304cff550ea527230883ce7491a8068c19618b066bb25d88ab79416",
+      "git_blob": "f066b64b5903bce3c0f057f6fa57e6abd2ccf3d7"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.fulltext.json",
+      "bytes": 85363,
+      "sha256": "3b50c39939918ae688343c10896f3f0ccb44f811893d84dd9e1cd431bd4cf7cb",
+      "git_blob": "60373a87d30c5e6a122d2a6a7be79d73054329a3"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.html",
+      "bytes": 70778,
+      "sha256": "31c5f7d844f1f6426f020aad6664f1034c08e55868d4efd78e520f3a991766ae",
+      "git_blob": "ba7ab15109dba60653061fa99dbe8ad975fb00cf"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.md",
+      "bytes": 39723,
+      "sha256": "310265e8c3a8cb215e1fc342f477e9e9d3c4d9f23899096ba0ca88bf2f16acce",
+      "git_blob": "c9544990c526c48f98c514ed85e550f56869f1b7"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/L2-VARLIK-KU-v09-r01.pdf",
+      "bytes": 245763,
+      "sha256": "27275993c163b883b8ef65ff290ee86440aaa854e030a7f22ad7426189baa869",
+      "git_blob": "3931ab52a8928736e720e2cea1f9cc74d732bf3b"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/MACHINE-READABLE.json",
+      "bytes": 6944,
+      "sha256": "de79eef8612b47225509471aff4316952813ade7ef7a45108c65036ac353fa2b",
+      "git_blob": "c93c87f9e3e72ec3ed3973dd4bc641d3023771c2"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/PUBLICATION.json",
+      "bytes": 7976,
+      "sha256": "e35c069776475a12205a3babc2a6753a447e3bceb55596498c520ac2e73f1a03",
+      "git_blob": "1d93216c640f1e781f18aa30b6e396eed2171523"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/en.html",
+      "bytes": 70476,
+      "sha256": "38c752449718c0778e8ee5c9d8b7979385d1c098dc3a6b583f6a162964d833f4",
+      "git_blob": "878eabcaf7825a5b53f88f88df8c0dbd819e3b39"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/index.html",
+      "bytes": 4394,
+      "sha256": "e15387aebaf1e5c05d230676ed73e23a69989b16bc1713a5c4490e51815ab386",
+      "git_blob": "895f30a3afa2b1bffd0264b623a231bf14486ef7"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/ku.html",
+      "bytes": 71761,
+      "sha256": "528d4d4d419dd983b9108c195eeaec93a10950712dcff9296e61a1aea4abc61c",
+      "git_blob": "36a3197ff0a0035a67c56c40cc18583c4b991bb8"
+    },
+    {
+      "path": "publications/L2-VARLIK/v09-r01/llms.txt",
+      "bytes": 541,
+      "sha256": "a08d3d5e479d85fa2e8dc3dc55d01431842bfce932a09e61b224d3289146d4e9",
+      "git_blob": "a28fc943ebdb94541b7eea39baafd7c69ab62062"
+    }
+  ]
+}
