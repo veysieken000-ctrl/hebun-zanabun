@@ -1397,6 +1397,105 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "ZAMAN-01@v18-r01",
+      "queue_position": 17,
+      "execution_order": 17,
+      "article_id": "ZAMAN-01",
+      "code": "ZS-TIME-44",
+      "scientific_version": "v18-r01",
+      "target_version": "v18-r01",
+      "title": "Zeman: The Time of a Yek, the Time of Realms, and the Time of Judgment",
+      "title_tr": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
+      "current_showcase_version": "v17-r02",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25330035",
+      "zenodo_url": "https://zenodo.org/records/25330035",
+      "concept_doi": "10.5281/zenodo.25176904",
+      "previous_version_doi": "10.5281/zenodo.25176905",
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/ZAMAN-01.html",
+      "current_reading_route": "publications/ZAMAN-01/v17-r02/index.html",
+      "target_reading_route": "publications/ZAMAN-01/v18-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "ZAMAN-01-EN-v18-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 41221,
+          "sha256": "0266886bcd7ce0e750ffeeeb609a8743edd375c7e2ce2d5693375644a464b2bb",
+          "md5": "3e2964b0e11b4d232c1b47a41f7b0d16",
+          "url": "https://zenodo.org/records/25330035/files/ZAMAN-01-EN-v18-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZAMAN-01-EN-v18-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 100325,
+          "sha256": "29bd02038edee424bd1190a059a6838ea98a4148786ddfe21abc9ca56feb0109",
+          "md5": "c64980ae39596da80d146d8533327175",
+          "url": "https://zenodo.org/records/25330035/files/ZAMAN-01-EN-v18-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZAMAN-01-EN-v18-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 380167,
+          "sha256": "41aa5a7f72475912428601d58931581ff743ec59331cb1a12531098088b7e5ef",
+          "md5": "e55cadf05abdffca72d4eaf4bcf30cf1",
+          "url": "https://zenodo.org/records/25330035/files/ZAMAN-01-EN-v18-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZAMAN-01-EN-v18-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 68658,
+          "sha256": "ea5167ffb1e9f76a2e652c2129ad44c39316a166722a0b2041daa44a298d92b2",
+          "md5": "991c7bfcb02d9b0c4105f9fcf514a84d",
+          "url": "https://zenodo.org/records/25330035/files/ZAMAN-01-EN-v18-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZAMAN-01-EN-v18-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext_json",
+          "bytes": 43025,
+          "sha256": "3919070edb91277b4ece30cf8b4a01c89fe350a3a83bfcf55c09671794962c28",
+          "md5": "8481341d3f708dec043696d11539f749",
+          "url": "https://zenodo.org/records/25330035/files/ZAMAN-01-EN-v18-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZAMAN-01-EN-v18-r01-sources.zip",
+          "language": "en",
+          "format": "zip",
+          "bytes": 96170,
+          "sha256": "63d4324afc5ac8fba5e40b6cc48420b64a483bb1461101f676d1e92271d5c43c",
+          "md5": "92139ff1fda522b4c63048057426f076",
+          "url": "https://zenodo.org/records/25330035/files/ZAMAN-01-EN-v18-r01-sources.zip?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25330035",
+        "record_url": "https://zenodo.org/records/25330035",
+        "all_six_live_md5_match": true,
+        "all_six_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -2116,12 +2215,12 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 3,
-    "completed": 18,
+    "pending": 4,
+    "completed": 17,
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "unchecked": 54
+    "unchecked": 55
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -7509,96 +7608,122 @@
       "legacy_number": 44,
       "phase": "ZS",
       "title": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
-      "scientific_version": "v17-r02",
-      "queue_key": "ZAMAN-01@v17-r02",
-      "checked": true,
-      "status": "LIVE_PUBLICATION_VERIFIED",
+      "scientific_version": "v18-r01",
+      "queue_key": "ZAMAN-01@v18-r01",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
-      "completion_evidence": {
-        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
-        "repository": "veysieken000-ctrl/hebun-zanabun",
-        "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
-        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/index.html",
-        "files": [
-          {
-            "path": "makaleler/ZAMAN-01.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/ZAMAN-01.html",
-            "status": 200,
-            "sha256": "f7637d5c57640e30218f0c7d4b5f86ec069aefb27f6c1bf85b2fda45740d6ca1",
-            "repository_bytes_equal": true
+      "completion_evidence": null,
+      "history": [
+        {
+          "queue_position": 17,
+          "execution_order": 17,
+          "article_id": "ZAMAN-01",
+          "code": "ZS-TIME-44",
+          "legacy_number": 44,
+          "phase": "ZS",
+          "title": "Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı",
+          "scientific_version": "v17-r02",
+          "queue_key": "ZAMAN-01@v17-r02",
+          "checked": true,
+          "status": "LIVE_PUBLICATION_VERIFIED",
+          "claim": null,
+          "completion_evidence": {
+            "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+            "repository": "veysieken000-ctrl/hebun-zanabun",
+            "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
+            "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/index.html",
+            "files": [
+              {
+                "path": "makaleler/ZAMAN-01.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/ZAMAN-01.html",
+                "status": 200,
+                "sha256": "f7637d5c57640e30218f0c7d4b5f86ec069aefb27f6c1bf85b2fda45740d6ca1",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/ZAMAN-01/v17-r02/index.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/index.html",
+                "status": 200,
+                "sha256": "fadaaf582d4cdef75d9b1afdb5073fb5a13973280d00340d3a39d6d226998087",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/ZAMAN-01/v17-r02/MACHINE-READABLE.json",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/MACHINE-READABLE.json",
+                "status": 200,
+                "sha256": "ea3421617be7e5799ad4a01953844f246d5a445173f3e3a0d58571e7239ab315",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/ZAMAN-01/v17-r02/en.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/en.html",
+                "status": 200,
+                "sha256": "4a5f6192b37723fc2af5c46bb39b249d1c83593a30c3f1188e6911f543f1ad1f",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/ZAMAN-01/v17-r02/ku.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/ku.html",
+                "status": 200,
+                "sha256": "f38b8758fc864fcbcc44c75baa562eada2e6b72d104219187980a93dd9ccde4b",
+                "repository_bytes_equal": true
+              }
+            ],
+            "downloads": [
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/MACHINE-READABLE.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/PUBLICATION.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/TRANSLATION-ALIGNMENT.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/files/ZAMAN-01-EN-v17-r02-p01.docx",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/files/ZAMAN-01-EN-v17-r02-p01.fulltext.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/files/ZAMAN-01-EN-v17-r02-p01.pdf",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/fulltext-en.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/fulltext-ku.json",
+                "status": 200
+              }
+            ],
+            "published_version_doi": "10.5281/zenodo.25176905",
+            "checked_at": "2026-12-14T23:17:48.382634+00:00"
           },
-          {
-            "path": "publications/ZAMAN-01/v17-r02/index.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/index.html",
-            "status": 200,
-            "sha256": "fadaaf582d4cdef75d9b1afdb5073fb5a13973280d00340d3a39d6d226998087",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/ZAMAN-01/v17-r02/MACHINE-READABLE.json",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/MACHINE-READABLE.json",
-            "status": 200,
-            "sha256": "ea3421617be7e5799ad4a01953844f246d5a445173f3e3a0d58571e7239ab315",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/ZAMAN-01/v17-r02/en.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/en.html",
-            "status": 200,
-            "sha256": "4a5f6192b37723fc2af5c46bb39b249d1c83593a30c3f1188e6911f543f1ad1f",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/ZAMAN-01/v17-r02/ku.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/ku.html",
-            "status": 200,
-            "sha256": "f38b8758fc864fcbcc44c75baa562eada2e6b72d104219187980a93dd9ccde4b",
-            "repository_bytes_equal": true
-          }
-        ],
-        "downloads": [
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/MACHINE-READABLE.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/PUBLICATION.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/TRANSLATION-ALIGNMENT.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/files/ZAMAN-01-EN-v17-r02-p01.docx",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/files/ZAMAN-01-EN-v17-r02-p01.fulltext.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/files/ZAMAN-01-EN-v17-r02-p01.pdf",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/fulltext-en.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v17-r02/fulltext-ku.json",
-            "status": 200
-          }
-        ],
-        "published_version_doi": "10.5281/zenodo.25176905",
-        "checked_at": "2026-12-14T23:17:48.382634+00:00"
-      },
-      "history": [],
+          "handoff_state": "ENQUEUED",
+          "current_public_version": "v17-r02",
+          "article_route": "makaleler/ZAMAN-01.html",
+          "current_reading_route": "publications/ZAMAN-01/v17-r02/index.html",
+          "published_version_doi": "10.5281/zenodo.25176905",
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": true
+        }
+      ],
       "handoff_state": "ENQUEUED",
       "current_public_version": "v17-r02",
       "article_route": "makaleler/ZAMAN-01.html",
       "current_reading_route": "publications/ZAMAN-01/v17-r02/index.html",
-      "published_version_doi": "10.5281/zenodo.25176905",
+      "published_version_doi": "10.5281/zenodo.25330035",
       "required_languages": [
         "en",
         "kmr"
