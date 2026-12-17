@@ -1,0 +1,192 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "EVREN-GENISLEME-01",
+  "scientific_version": "v02-r01",
+  "doi": "10.5281/zenodo.25321178",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/CITATION.bib",
+      "bytes": 279,
+      "sha256": "5c61d8982e7ec78a36ae3db2c272062231e23ca5affe0abe7d0efa4f240d7113",
+      "git_blob": "33983710bb30c25cad423eb95ee11401020ba6e9"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/CITATION.cff",
+      "bytes": 452,
+      "sha256": "dab8061aa54d26cd18fcf105429f7fe33b2588a47f18dfae24b5a64e685ed3e5",
+      "git_blob": "b1993b9231173ad5221ee082a993d01c52c33cff"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/MACHINE-READABLE.json",
+      "bytes": 11583,
+      "sha256": "a4546617eaa626ac77e18c9dccbb4c6b0ea67643e5dd95b99714eb2c04992b2f",
+      "git_blob": "d614049d3c250d02de42bf30ab448e80ec129794"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/PUBLICATION.json",
+      "bytes": 12763,
+      "sha256": "43f78f8e18624fbbd14c1d9c2a0e5573fd17c8cceb39d98817fc3af3833210ed",
+      "git_blob": "caff2ddff2b390d369cb9f57d4dc8eba5df497a7"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.docx",
+      "bytes": 223315,
+      "sha256": "119e68b67e7ae945e663e74061383ecf96bb889b2d5c20262e1eb464afd7022e",
+      "git_blob": "0290cac50a38b4f0152ff351d189804213ed651e"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.fulltext.json",
+      "bytes": 94923,
+      "sha256": "755b7c9ac7bad2056a8119ff12d314a22cb1f0c6f79e49e4a282f36c4157f3bb",
+      "git_blob": "9e660dca1beadc24f8b08b6f70e37d327d6ee8f4"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.html",
+      "bytes": 193067,
+      "sha256": "a1f80aa98f5209d92f322fcd7a509bd86551c525003a9fd880387e1b3c83cf30",
+      "git_blob": "0367c79d419659f2f146fe3976d376a6b13f4bfd"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.md",
+      "bytes": 92630,
+      "sha256": "c385fce1ebca292e656589f2fa4df801b49bd774653dcd2fd7452dcd45ebf792",
+      "git_blob": "73e84db47846b7517d6c8447c29d6b0886706cf4"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-EN-v02-r01.pdf",
+      "bytes": 654315,
+      "sha256": "2bae1f06b7e462b1cb0e11277001ac3dfb270eaf624413a790d52cd0ba34f1bf",
+      "git_blob": "4257d718388021340563ec09eb18a32dcfea98f4"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.docx",
+      "bytes": 223879,
+      "sha256": "afbdd18ea727a033e0fd8d3a34c58918f026a50fe49eabd8b04b1a38a603b9d8",
+      "git_blob": "16f87b508d933a8166d814514a4ecfc21c19b9e1"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.fulltext.json",
+      "bytes": 95501,
+      "sha256": "7357774aecd715406135f675dd92c7ffe445382844f7d80c2c72aea50d244039",
+      "git_blob": "6a03094ec69b2bd14fa2ae71b8df0c5efea0b9ea"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.html",
+      "bytes": 194191,
+      "sha256": "2bb2a9d3a20372c5074acc32e456feef90ced26e225e5610576159f3a8a26151",
+      "git_blob": "1f9ce8d34791655e8bc046553c699e501f4b137f"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.md",
+      "bytes": 93235,
+      "sha256": "07be531198b9fa483c3f2d1ea6d2f56fda076169c32c26ecb248c1cc41c8ecef",
+      "git_blob": "c29686ae34183afbc7eaaf814cb0fcdad220f232"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/article/EVREN-GENISLEME-01-KU-v02-r01.pdf",
+      "bytes": 640394,
+      "sha256": "e3c301fd3425b9e1d62ada29d53380e58a947dc45d85039efc0d45573722d167",
+      "git_blob": "c1ad1fe97248503d20241c81d0c2b826ba47b1f2"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/en.html",
+      "bytes": 194138,
+      "sha256": "5f6ad1769cece6cc79997e017084d1784670437a27b73a39e10d8c75ac130f76",
+      "git_blob": "0b56da27cc2c8d04e71ffe609b8ff95dad82900b"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-en.png",
+      "bytes": 93485,
+      "sha256": "0946146f3ef3881e813459bfaa209d3ec5af2e257c7a9086216ffccea6aa0785",
+      "git_blob": "00aabc2359b088b1657341e5fd3cb0c5aedd8c94"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-en.svg",
+      "bytes": 34815,
+      "sha256": "18b4259162e7dcca4abe4c68d8d449fd623198a34b275798118e0c22434aeb15",
+      "git_blob": "f13f996e10eeda2529527e609b148030c7a4adba"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-ku.png",
+      "bytes": 95487,
+      "sha256": "baf9c085f3ac4284d2857f3d44623b8c64617fae789eb6d1db941ff9a6dd165c",
+      "git_blob": "057b43d3a11e215a411f956ff36d70662471ebf1"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/calibration-family-ku.svg",
+      "bytes": 35281,
+      "sha256": "f3a940c850cd24adb8d6965009b1beff301faea98defd1902f183d1f94530014",
+      "git_blob": "0acf6299c865876c88d9da4fa44a8a1256a832a8"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-en.png",
+      "bytes": 52257,
+      "sha256": "778540b93b60d6d46fb855bbe9528c821075690be24149dbb140579693678296",
+      "git_blob": "35b550c225f18e16c681112bd8d5b8aa44212e2f"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-en.svg",
+      "bytes": 8427,
+      "sha256": "184dda95b26301d39b49384f71d0158612d8dd1068eda8680e7e2dc64eee924b",
+      "git_blob": "addddb9bb10a669ef7657d45bdf69696a906bc96"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-ku.png",
+      "bytes": 48279,
+      "sha256": "07ab43600a868b7a7ddbe03d07b7d3206299d6bd8279aabd8a64adfe3dede603",
+      "git_blob": "b911249ff0d57500549daee400b4155348120ce4"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/domain-inclusion-ku.svg",
+      "bytes": 8645,
+      "sha256": "220161ecc9105cefdb49b7b911f4628d8674ed80d0919aad792ebdb8e45bf4c4",
+      "git_blob": "adb85f3d5e90b9ec3d4ad64dd791feb90b76c7d2"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-en.png",
+      "bytes": 38954,
+      "sha256": "1b5d784db0f1360ee8f5c84c645cdd30203315ad79b3c824c0a838413284f1dd",
+      "git_blob": "1f1a7a5968316494b467ee8f7addecd579e2231b"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-en.svg",
+      "bytes": 12535,
+      "sha256": "2586179fbf398847c935899d1b044c91c8072991d3a7336904c2101f524e8f78",
+      "git_blob": "ac4f3a5410c3b080d4ce4ab6c31f1668b22c3815"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-ku.png",
+      "bytes": 42952,
+      "sha256": "b397140ef09be9e8782b9e9c031e63a8b71a27db6723af47d2a136879ba9a0c5",
+      "git_blob": "6b56c8859352562fac6d8a546ec3ec190721f305"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/figures/tek-yek-nine-ku.svg",
+      "bytes": 12540,
+      "sha256": "e0dac27009975f20d2e878dec071a0d01e80c63a0a63cbd59d7349df3a3d2d13",
+      "git_blob": "126e73b42a7c6f34398eade5448251fdfdbca34e"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/index.html",
+      "bytes": 4609,
+      "sha256": "365c7928551f5d88dfa79c69d62dc0f02a594efda058ac567d02b8745235cd6a",
+      "git_blob": "144fc754e9ed9b91b2e68a0e8229d8067088a796"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/ku.html",
+      "bytes": 195201,
+      "sha256": "cbdc483aaad5f807e97dc85972330d53880421016851f2f853db76c9ec160422",
+      "git_blob": "57bcf3d4dee201b92b1ccbe26215d568ed660ef2"
+    },
+    {
+      "path": "publications/EVREN-GENISLEME-01/v02-r01/llms.txt",
+      "bytes": 545,
+      "sha256": "afa32ba7a3eb1069bd4f0969a73d61f5d903b4784fea9cf9b85fbd4c053536ca",
+      "git_blob": "2698eda635b44570e922ab4df5f30fb8f37f0f0f"
+    }
+  ]
+}

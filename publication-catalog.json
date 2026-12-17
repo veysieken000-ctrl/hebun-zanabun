@@ -926,19 +926,19 @@
       "question": "Bir boyutun başka bir boyut içinde genişlemesi; fizik–biyoloji–zihin–D4 birleşimi ve D5 ahlak–D6 hüküm ilişkisiyle nasıl açıklanabilir?",
       "route": "makaleler/EVREN-GENISLEME-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v01-r03",
+      "public_version": "v02-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/EVREN-GENISLEME-01/v01-r03/en.html"
+          "path": "publications/EVREN-GENISLEME-01/v02-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/EVREN-GENISLEME-01/v01-r03/ku.html"
+          "path": "publications/EVREN-GENISLEME-01/v02-r01/ku.html"
         }
       ],
-      "files_path": "publications/EVREN-GENISLEME-01/v01-r03/index.html",
-      "machine_path": "publications/EVREN-GENISLEME-01/v01-r03/MACHINE-READABLE.json",
+      "files_path": "publications/EVREN-GENISLEME-01/v02-r01/index.html",
+      "machine_path": "publications/EVREN-GENISLEME-01/v02-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ZS-PHY-C01",
         "ZS-COS-C02",
@@ -961,10 +961,10 @@
         "kmr"
       ],
       "publication_language": "en",
-      "doi": "10.5281/zenodo.25165310",
+      "doi": "10.5281/zenodo.25321178",
       "doi_language": "en",
       "zenodo_status": "published",
-      "zenodo_url": "https://zenodo.org/records/25165310",
+      "zenodo_url": "https://zenodo.org/records/25321178",
       "zenodo_file_count": 4,
       "scientific_status": "research_preprint",
       "independent_language_review_complete": false,
