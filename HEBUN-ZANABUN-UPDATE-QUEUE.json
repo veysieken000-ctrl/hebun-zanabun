@@ -8,8 +8,98 @@
     "en",
     "kmr"
   ],
-  "next_item": "A13@v05",
-  "pending_items": [],
+  "next_item": "L2-RUH-ZAMAN-01@v06-r02",
+  "pending_items": [
+    {
+      "queue_key": "L2-RUH-ZAMAN-01@v06-r02",
+      "queue_position": 19,
+      "execution_order": 19,
+      "article_id": "L2-RUH-ZAMAN-01",
+      "code": "ZS-TIME-57",
+      "scientific_version": "v06-r02",
+      "target_version": "v06-r02",
+      "title": "Ruh, Dark Matter, Dark Energy, and Time in Quantum Physics",
+      "title_tr": "Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman",
+      "current_showcase_version": "v03-r01",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25339788",
+      "zenodo_url": "https://zenodo.org/records/25339788",
+      "concept_doi": "10.5281/zenodo.25178828",
+      "previous_version_doi": "10.5281/zenodo.25178829",
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/L2-RUH-ZAMAN-01.html",
+      "current_reading_route": "publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
+      "target_reading_route": "publications/L2-RUH-ZAMAN-01/v06-r02/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "L2-RUH-ZAMAN-01-EN-v06-r02.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 54533,
+          "sha256": "5291bf8dcff705e6f41f4d5173eca150a4e01c311b9af7400cad724fc88a34dc",
+          "md5": "5759f215cc6b1c161a0acd09885c3f82",
+          "url": "https://zenodo.org/records/25339788/files/L2-RUH-ZAMAN-01-EN-v06-r02.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-RUH-ZAMAN-01-EN-v06-r02.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 35994,
+          "sha256": "6fe5da439232f306858a8d88b2d45524540bb84801f33cb9b034c6d56ed116e6",
+          "md5": "c963f0b72fb7fba46ce86cc280445ce5",
+          "url": "https://zenodo.org/records/25339788/files/L2-RUH-ZAMAN-01-EN-v06-r02.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-RUH-ZAMAN-01-EN-v06-r02.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 276954,
+          "sha256": "e627bb5f30aa984f46df728074cd662199faee6c3fc530125ed280706c2507d9",
+          "md5": "5d62f845449c78049d1066ad1535e8ae",
+          "url": "https://zenodo.org/records/25339788/files/L2-RUH-ZAMAN-01-EN-v06-r02.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-RUH-ZAMAN-01-EN-v06-r02.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 85067,
+          "sha256": "43d46bf4c7283c37d0b0791bf58f20e24ffd648a4480b523a915809b1f639564",
+          "md5": "32d3dc8b74955975c099c593d1cc0867",
+          "url": "https://zenodo.org/records/25339788/files/L2-RUH-ZAMAN-01-EN-v06-r02.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-RUH-ZAMAN-01-EN-v06-r02.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 55875,
+          "sha256": "47ccdce2c8ba0b22c6af67f3cf123cba0c9dc040c8b8972f557505310820a6a0",
+          "md5": "18889a908cdb6b15eb1ff2dbde17e95c",
+          "url": "https://zenodo.org/records/25339788/files/L2-RUH-ZAMAN-01-EN-v06-r02.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25339788",
+        "record_url": "https://zenodo.org/records/25339788",
+        "all_five_live_md5_match": true,
+        "all_five_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 1,
@@ -902,12 +992,12 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 0,
-    "completed": 21,
+    "pending": 1,
+    "completed": 20,
     "total": 72,
     "ZS": 36,
     "NK": 36,
-    "unchecked": 51
+    "unchecked": 52
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -8026,100 +8116,126 @@
       "legacy_number": 57,
       "phase": "ZS",
       "title": "Ruh, karanlık madde, karanlık enerji ve kuantum fiziğinde zaman",
-      "scientific_version": "v03-r01",
-      "queue_key": "L2-RUH-ZAMAN-01@v03-r01",
-      "checked": true,
-      "status": "LIVE_PUBLICATION_VERIFIED",
+      "scientific_version": "v06-r02",
+      "queue_key": "L2-RUH-ZAMAN-01@v06-r02",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
-      "completion_evidence": {
-        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
-        "repository": "veysieken000-ctrl/hebun-zanabun",
-        "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
-        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
-        "files": [
-          {
-            "path": "makaleler/L2-RUH-ZAMAN-01.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/L2-RUH-ZAMAN-01.html",
-            "status": 200,
-            "sha256": "715bc3e67f8137fdb52f6f823f143ec6195b0beca2c2e88184f8ee0c8e7a6950",
-            "repository_bytes_equal": true
+      "completion_evidence": null,
+      "history": [
+        {
+          "queue_position": 19,
+          "execution_order": 19,
+          "article_id": "L2-RUH-ZAMAN-01",
+          "code": "ZS-TIME-57",
+          "legacy_number": 57,
+          "phase": "ZS",
+          "title": "Ruh, karanlık madde, karanlık enerji ve kuantum fiziğinde zaman",
+          "scientific_version": "v03-r01",
+          "queue_key": "L2-RUH-ZAMAN-01@v03-r01",
+          "checked": true,
+          "status": "LIVE_PUBLICATION_VERIFIED",
+          "claim": null,
+          "completion_evidence": {
+            "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+            "repository": "veysieken000-ctrl/hebun-zanabun",
+            "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
+            "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
+            "files": [
+              {
+                "path": "makaleler/L2-RUH-ZAMAN-01.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/L2-RUH-ZAMAN-01.html",
+                "status": 200,
+                "sha256": "715bc3e67f8137fdb52f6f823f143ec6195b0beca2c2e88184f8ee0c8e7a6950",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
+                "status": 200,
+                "sha256": "d245ff67a53eb322d25de398aa752d97bcee61d2693670fd3d4a220b9405181d",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/L2-RUH-ZAMAN-01/v03-r01/MACHINE-READABLE.json",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/MACHINE-READABLE.json",
+                "status": 200,
+                "sha256": "c270abfd9092f57ba4ff5a730ae6463d28d03b7d1b21f5eb89ff9a46da16c47d",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/L2-RUH-ZAMAN-01/v03-r01/en.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/en.html",
+                "status": 200,
+                "sha256": "5f76ddea2954d3b27ac5d3b26b00c21ed4b417df8790b3f41f78bd8d5afdd07b",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/L2-RUH-ZAMAN-01/v03-r01/ku.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/ku.html",
+                "status": 200,
+                "sha256": "2b48c10691423d63b1d6cfcf9ec2c3b2813fc2ecbb15ec8b066ac863283dd309",
+                "repository_bytes_equal": true
+              }
+            ],
+            "downloads": [
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/MACHINE-READABLE.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/PUBLICATION.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/en.fulltext.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/en.md",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/files/L2-RUH-ZAMAN-01-EN-v03-r01-p01.docx",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/files/L2-RUH-ZAMAN-01-EN-v03-r01-p01.fulltext.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/files/L2-RUH-ZAMAN-01-EN-v03-r01-p01.pdf",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/ku.fulltext.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/ku.md",
+                "status": 200
+              }
+            ],
+            "published_version_doi": "10.5281/zenodo.25178829",
+            "checked_at": "2026-12-14T23:17:54.697937+00:00"
           },
-          {
-            "path": "publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
-            "status": 200,
-            "sha256": "d245ff67a53eb322d25de398aa752d97bcee61d2693670fd3d4a220b9405181d",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/L2-RUH-ZAMAN-01/v03-r01/MACHINE-READABLE.json",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/MACHINE-READABLE.json",
-            "status": 200,
-            "sha256": "c270abfd9092f57ba4ff5a730ae6463d28d03b7d1b21f5eb89ff9a46da16c47d",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/L2-RUH-ZAMAN-01/v03-r01/en.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/en.html",
-            "status": 200,
-            "sha256": "5f76ddea2954d3b27ac5d3b26b00c21ed4b417df8790b3f41f78bd8d5afdd07b",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/L2-RUH-ZAMAN-01/v03-r01/ku.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/ku.html",
-            "status": 200,
-            "sha256": "2b48c10691423d63b1d6cfcf9ec2c3b2813fc2ecbb15ec8b066ac863283dd309",
-            "repository_bytes_equal": true
-          }
-        ],
-        "downloads": [
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/MACHINE-READABLE.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/PUBLICATION.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/en.fulltext.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/en.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/files/L2-RUH-ZAMAN-01-EN-v03-r01-p01.docx",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/files/L2-RUH-ZAMAN-01-EN-v03-r01-p01.fulltext.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/files/L2-RUH-ZAMAN-01-EN-v03-r01-p01.pdf",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/ku.fulltext.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v03-r01/ku.md",
-            "status": 200
-          }
-        ],
-        "published_version_doi": "10.5281/zenodo.25178829",
-        "checked_at": "2026-12-14T23:17:54.697937+00:00"
-      },
-      "history": [],
+          "handoff_state": "ENQUEUED",
+          "current_public_version": "v03-r01",
+          "article_route": "makaleler/L2-RUH-ZAMAN-01.html",
+          "current_reading_route": "publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
+          "published_version_doi": "10.5281/zenodo.25178829",
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": true
+        }
+      ],
       "handoff_state": "ENQUEUED",
       "current_public_version": "v03-r01",
       "article_route": "makaleler/L2-RUH-ZAMAN-01.html",
       "current_reading_route": "publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
-      "published_version_doi": "10.5281/zenodo.25178829",
+      "published_version_doi": "10.5281/zenodo.25339788",
       "required_languages": [
         "en",
         "kmr"
@@ -9678,8 +9794,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "A13@v05",
-  "next_ready_queue_key": null,
+  "next_queue_key": "L2-RUH-ZAMAN-01@v06-r02",
+  "next_ready_queue_key": "L2-RUH-ZAMAN-01@v06-r02",
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",

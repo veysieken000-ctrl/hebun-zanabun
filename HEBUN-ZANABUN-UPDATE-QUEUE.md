@@ -1,12 +1,12 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **21/72**.
+Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **20/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** A13@v05.
+**Sıradaki açık kayıt:** L2-RUH-ZAMAN-01@v06-r02.
 
 5. VAROLMA-DUZEN-SISTEM-01 v02-r01: İngilizce/Kurmancî tam metinler, okuma ve indirme dosyaları, dört şekil, DOI ve katalog bağlantıları vitrinde tamamlandı. 32 dosya sabit depo kaydından ve canlı yayından birebir doğrulandı. Aynı sürüm araştırma sitesi listesine devredilip iki liste dosyası geri okundu. Önceki onay engeli yazarın açık onayıyla kapandı. Site satırı yeni sürüm için işaretsizdir; Türkçe kaynak doğrulaması ve site yayını site sohbetinin görevidir. Sıradaki vitrin işi 8. Y03-GECIS-01 v03-r01.
 
@@ -64,7 +64,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 16. [x] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v02-r01 · [DOI](https://zenodo.org/records/25321178) · `LIVE_PUBLICATION_VERIFIED`
 17. [x] **ZAMAN-01 — Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** · v18-r01 · [DOI](https://doi.org/10.5281/zenodo.25330035) · `LIVE_PUBLICATION_VERIFIED`
 18. [x] **L2-K04 — Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar** · v16-r01 · [DOI](https://doi.org/10.5281/zenodo.25336772) · `LIVE_PUBLICATION_VERIFIED`
-19. [x] **L2-RUH-ZAMAN-01 — Ruh, karanlık madde, karanlık enerji ve kuantum fiziğinde zaman** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25178829) · `LIVE_PUBLICATION_VERIFIED`
+19. [ ] **L2-RUH-ZAMAN-01 — Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman** · v06-r02 · [DOI](https://doi.org/10.5281/zenodo.25339788) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25339788)
 20. [x] **ZAMAN-SAPMASI-NUH-01 — Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25182045) · `LIVE_PUBLICATION_VERIFIED`
 21. [ ] **A13 — Bütünleşik insanda öz, duygu, akıl ve etik** · v05 · `AWAITING_ZENODO_HANDOFF`
 22. [x] **A12 — Duygunun Oluşumu ve Ölçümü** · v05-r01 · [DOI](https://doi.org/10.5281/zenodo.25184519) · `LIVE_PUBLICATION_VERIFIED`
