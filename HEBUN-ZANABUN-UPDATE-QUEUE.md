@@ -1,6 +1,6 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **18/72**.
+Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **17/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -51,7 +51,7 @@ ZS-CHEM-C03 v02-r01, [DOI25301143](https://doi.org/10.5281/zenodo.25301143) ile 
 13. [ ] **ZS-COS-C02 — Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25293286) · `READY_FOR_SHOWCASE_UPDATE`
 14. [ ] **ZS-CHEM-C03 — Kimya ve Moleküler Varlık Sistemleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25301143) · `READY_FOR_SHOWCASE_UPDATE`
 15. [ ] **ZS-BIO-C04 — Biyoloji: Canlılığın Kuruluşu ve Gelişimi** · v02-r02 · [DOI](https://doi.org/10.5281/zenodo.25304806) · `READY_FOR_SHOWCASE_UPDATE`
-16. [x] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v01-r03 · [DOI](https://doi.org/10.5281/zenodo.25165310) · `LIVE_PUBLICATION_VERIFIED`
+16. [ ] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25321178) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25321178)
 17. [x] **ZAMAN-01 — Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** · v17-r02 · [DOI](https://doi.org/10.5281/zenodo.25176905) · `LIVE_PUBLICATION_VERIFIED`
 18. [x] **L2-K04 — Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25177269) · `LIVE_PUBLICATION_VERIFIED`
 19. [x] **L2-RUH-ZAMAN-01 — Ruh, karanlık madde, karanlık enerji ve kuantum fiziğinde zaman** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25178829) · `LIVE_PUBLICATION_VERIFIED`
