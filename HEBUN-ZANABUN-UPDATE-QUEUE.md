@@ -1,6 +1,6 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-17 · Europe/Istanbul. Tamamlanan: **20/72**.
+Güncelleme: 2026-12-18 · Europe/Istanbul. Tamamlanan: **20/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -20,9 +20,9 @@ ZS-HEB-C06 v02-r01, [DOI25283230](https://doi.org/10.5281/zenodo.25283230) ile y
 
 Ayrıntılı sürüm, dosya özeti, kaynak ve durumlar aynı adlı JSON dosyasındadır. Başlangıç ve devir düzeni: [PUBLICATION-PIPELINE.json](PUBLICATION-PIPELINE.json).
 
-ZS-PHY-C01 v02-r01, [DOI25286076](https://doi.org/10.5281/zenodo.25286076) ile mevcut Zenodo ailesinde yayımlandı; yedi dosya geri indirilerek doğrulandı. Aynı sabit Corpus sürümüne bağlı EN/Kurmancî tam metinler ve üçer şekil hazırdır. 12. sıra yeni sürüm için işaretsizdir; önceki v01-r03 alındısı tarihçede, diğer bekleyen işler kendi sırasında korunur. Yayın alındısı Corpus `a94472b6a3a957fc645b4bd56edd67e2187d3053` commitine bağlıdır. Vitrin güncellemesi bu sohbetin kendi başlatma komutunu bekler.
+ZS-PHY-C01 v02-r01, [DOI25286076](https://doi.org/10.5281/zenodo.25286076) ile mevcut Zenodo ailesinde yayımlandı; yedi dosya geri indirilerek doğrulandı. Aynı sabit Corpus sürümüne bağlı EN/Kurmancî tam metinler ve üçer şekil hazırdır. 12. sıra yeni sürüm için işaretsizdir; önceki v01-r03 alındısı tarihçede, diğer bekleyen işler kendi sırasında korunur. Vitrin güncellemesi bu sohbetin kendi başlatma komutunu bekler.
 
-ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile mevcut Zenodo ailesinde yayımlandı; yedi dosya geri indirilerek doğrulandı. Aynı sabit Corpus sürümündeki EN/Kurmancî tam metinler ve ikişer şekil hazırdır. 13. sıra yeni sürüm için işaretsizdir; önceki İngilizce v01-r01 alındısı tarihçede, diğer bekleyen işler kendi sırasında korunur. Yayın alındısı Corpus `328dedeed61338aeab489e53b0270ab1f424b130` commitine bağlıdır. Vitrin güncellemesi bu sohbetin kendi başlatma komutunu bekler.
+ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile mevcut Zenodo ailesinde yayımlandı; yedi dosya geri indirilerek doğrulandı. Aynı sabit Corpus sürümündeki EN/Kurmancî tam metinler ve ikişer şekil hazırdır. 13. sıra yeni sürüm için işaretsizdir; önceki İngilizce v01-r01 alındısı tarihçede, diğer bekleyen işler kendi sırasında korunur. Vitrin güncellemesi bu sohbetin kendi başlatma komutunu bekler.
 
 8. Y03-GECIS-01 v03-r01: İngilizce ve Kurmancî tam metinler, indirmeler ve katalog bağlantıları vitrinde güncellendi; 21 dosyanın canlı yayını ve sabit depo kaydı birebir doğrulandı. Araştırma sitesi listesinde aynı sürüm zaten tamamlanmıştı. Canlı sitelerdeki 10 İngilizce/Kurmancî dosyanın kimlikleri eşleşti; mevcut site alındısı bu devirle eşleştirildi.
 
@@ -66,7 +66,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 18. [x] **L2-K04 — Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar** · v16-r01 · [DOI](https://doi.org/10.5281/zenodo.25336772) · `LIVE_PUBLICATION_VERIFIED`
 19. [ ] **L2-RUH-ZAMAN-01 — Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman** · v06-r02 · [DOI](https://doi.org/10.5281/zenodo.25339788) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25339788)
 20. [x] **ZAMAN-SAPMASI-NUH-01 — Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25182045) · `LIVE_PUBLICATION_VERIFIED`
-21. [ ] **A13 — Bütünleşik insanda öz, duygu, akıl ve etik** · v05 · `AWAITING_ZENODO_HANDOFF`
+21. [ ] **A13 — Bütünleşik insanda öz, duygu, akıl ve etik** · v06-r01 · [DOI](https://doi.org/10.5281/zenodo.25343525) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25343525)
 22. [x] **A12 — Duygunun Oluşumu ve Ölçümü** · v05-r01 · [DOI](https://doi.org/10.5281/zenodo.25184519) · `LIVE_PUBLICATION_VERIFIED`
 23. [ ] **H05 — Mevcut bilgiden yeni bilgiye: yenilik ve akıl** · v08 · `AWAITING_ZENODO_HANDOFF`
 24. [ ] **A05 — Görev başarısından kapasiteye: bilgi üretimini yorumlamanın gerekçeleri** · v04 · `AWAITING_ZENODO_HANDOFF`
