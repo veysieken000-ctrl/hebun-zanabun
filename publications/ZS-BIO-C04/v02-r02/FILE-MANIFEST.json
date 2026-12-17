@@ -1,0 +1,144 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "ZS-BIO-C04",
+  "scientific_version": "v02-r02",
+  "doi": "10.5281/zenodo.25304806",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/CITATION.bib",
+      "bytes": 303,
+      "sha256": "bcb78a45b2f17991def7d73becef01589fd247a678321af472fc75e00d5ad7da",
+      "git_blob": "c599c8e37743cf4a5d0e3d3e4eb78730cfb5f53f"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/CITATION.cff",
+      "bytes": 470,
+      "sha256": "d9972487c5e19a45dd293c2cf858f99aa069171afb68d1f7678c7f85a562f04b",
+      "git_blob": "d6467f339939a39ec2aaa45c0d13bf353f57768e"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/MACHINE-READABLE.json",
+      "bytes": 7883,
+      "sha256": "1106f2050d2bf23d9688a2d7a369c7963295dda739e78b7f9205100235125749",
+      "git_blob": "3050fd05ec53b6629bf7cf1cd99f7076cc5d56b5"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/PUBLICATION.json",
+      "bytes": 9133,
+      "sha256": "b16bd9d940730ff26fec1cb0f34d193aec62cbf584b4109e0cbb2fcc85ca14db",
+      "git_blob": "7022983aff0891b34815360faf0f707b9fb38d46"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.docx",
+      "bytes": 160356,
+      "sha256": "0ea33204cdff13f5808c97cec5958d6deaa01bf32a21bd135430fff1fece76d0",
+      "git_blob": "4083d5c5521d79578e944d9da19d0da0974ebee6"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.fulltext.json",
+      "bytes": 1003500,
+      "sha256": "683eba527e953459a0f8eecb50e7c428f804c694b9fe18e77d5fb97bcfc9cbd4",
+      "git_blob": "03f625a0ee80f45aba10ad17e04264180b3bd4d6"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.html",
+      "bytes": 239920,
+      "sha256": "3e171d3da04818c444054d3b3009998e835db45848d738d5bbf2cedac19a2eb5",
+      "git_blob": "6ee7c3a24c55674978cbb4948c7e72f5ba766ad1"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.md",
+      "bytes": 46494,
+      "sha256": "77366ae56d54e14289db280959b47877085bcfeeb45a9a37733cefaa107a5599",
+      "git_blob": "01580305e90b13ba3bac271b4bb94a1e9067cef7"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-EN-v02-r02.pdf",
+      "bytes": 428110,
+      "sha256": "d70523e9f62e6b76874918a40f26a006417204102ee3c2b4e08c6d3eb0cc5dc8",
+      "git_blob": "a3751768bd7d61bafcc4d6bae6a9b9b765a294a0"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.docx",
+      "bytes": 158575,
+      "sha256": "14b1184e083b92bc8d607af8fc41b14ae6dccf862f57f8df50220f2e9684afd6",
+      "git_blob": "845fc78b61d9c2763fc727ef2dfa84f8027f11bb"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.fulltext.json",
+      "bytes": 1066709,
+      "sha256": "c5d86fcb2254c676fcbc488781a6bc61c72261ae8b80b733278d10fcbe795066",
+      "git_blob": "3447063a5792abe461977d5c4404c44f2d2d1764"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.html",
+      "bytes": 238447,
+      "sha256": "4c001d7e3328ab21c7bd6635faf84f0556be6d9a8bdc3c05bd0f7cb1500a6003",
+      "git_blob": "f200077c210f20a9c50be25725478709e1c9910f"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.md",
+      "bytes": 48148,
+      "sha256": "442ea078cac30ea0d86d47f3e9f39ffe4f35e04135c702fecd4c95bf9ffe67df",
+      "git_blob": "95bd28790e5b71582a187002e7fa12e9499e2d8f"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/article/ZS-BIO-C04-KU-v02-r02.pdf",
+      "bytes": 424679,
+      "sha256": "ea0142b26947f6fcb88a1456ec3fa6708b0a344e026914a613a5e3bff9e4d822",
+      "git_blob": "d220c38f51ea32245e14b25d4fdf5ef20e69b000"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/en.html",
+      "bytes": 240978,
+      "sha256": "b50d96dc312897588a854d90c6a67ba16bd7b8a69eeb101425d8e6abda97b759",
+      "git_blob": "8079a526f15d12d124478d2549f9ca6cfbb9da54"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/figures/life-cycle-EN.png",
+      "bytes": 127635,
+      "sha256": "0ef67729452edbec1ddf2154dc00fe11f6ca03ab69e767e3ea4d423da56a1e62",
+      "git_blob": "1d4e00169e9329c23b568b7da7a054022ee85ba7"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/figures/life-cycle-EN.svg",
+      "bytes": 34308,
+      "sha256": "c4c26bc2f940d5f7e9927a5a16e793446e08ef97da781c790cecc332d27be9b6",
+      "git_blob": "521479a3ba3da7017f747f109b2c18402a7c77db"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/figures/life-cycle-KU.png",
+      "bytes": 125487,
+      "sha256": "844822e89a897bb6a920d83483d89a150789e3070bd13dd24df4c747f50652dd",
+      "git_blob": "0d9d3d784a6d2da1715a53e53d9053feecec8a9b"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/figures/life-cycle-KU.svg",
+      "bytes": 35014,
+      "sha256": "1bad59159e0a79736bfd40e7a67383ae7004d4c99db34d3f1f744b6a5fbadafb",
+      "git_blob": "19d50559203ebafa2a73622178e034e26217e195"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/index.html",
+      "bytes": 4605,
+      "sha256": "c294e4cbf305d3b4fbabcc8e888d96a57e6783a97554f2f1fccb3824850c6c31",
+      "git_blob": "9e7b0131631ba9de651901bb33fe1151817d561d"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/ku.html",
+      "bytes": 239446,
+      "sha256": "c947f85ab298eb40f9d0f90c15425f703a656233fd00b41f397b80d27adf67f0",
+      "git_blob": "aa8bc84a1802e341d5f80febf90833ab6ba248cb"
+    },
+    {
+      "path": "publications/ZS-BIO-C04/v02-r02/llms.txt",
+      "bytes": 517,
+      "sha256": "a93f0eaeb4d820701e9a77e96f3b15b6944fb9bb8ac1c7a5d4514924bf4c5b34",
+      "git_blob": "1fb7340a240c47f6faa3ce5acfd8e8c83e56e5e2"
+    }
+  ]
+}
