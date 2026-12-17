@@ -1538,7 +1538,25 @@
         "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/index.html",
         "queue_key": "ZS-CHEM-C03@v02-r01"
       },
-      "handoff_state": "HANDOFF_PENDING"
+      "handoff_state": "ENQUEUED",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "62cf330b1a505d8b5c9ed9a43855987b331f6cdc",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/62cf330b1a505d8b5c9ed9a43855987b331f6cdc",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "8fd87f70bddb3bcbec3e447b1387261ca38eeb12",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "d3ad22f94533b5bcd7cc707235bb359cf070c2fc",
+        "queue_position": 14,
+        "queue_key": "ZS-CHEM-C03@v02-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f"
+      }
     }
   ],
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
@@ -6906,7 +6924,7 @@
           ]
         }
       ],
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v02-r01",
       "article_route": "makaleler/ZS-CHEM-C03.html",
       "current_reading_route": "publications/ZS-CHEM-C03/v02-r01/index.html",
@@ -6919,7 +6937,25 @@
       "zenodo_url": "https://zenodo.org/records/25301143",
       "target_reading_route": "publications/ZS-CHEM-C03/v02-r01/index.html",
       "current_showcase_version": "v02-r01",
-      "showcase_publication_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f"
+      "showcase_publication_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "62cf330b1a505d8b5c9ed9a43855987b331f6cdc",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/62cf330b1a505d8b5c9ed9a43855987b331f6cdc",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "8fd87f70bddb3bcbec3e447b1387261ca38eeb12",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "d3ad22f94533b5bcd7cc707235bb359cf070c2fc",
+        "queue_position": 14,
+        "queue_key": "ZS-CHEM-C03@v02-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f"
+      }
     },
     {
       "queue_position": 15,
@@ -9241,6 +9277,24 @@
     "queue_key": "ZS-CHEM-C03@v02-r01",
     "showcase_publication_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f",
     "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/index.html",
-    "handoff_state": "HANDOFF_PENDING"
+    "handoff_state": "ENQUEUED",
+    "downstream_handoff": {
+      "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+      "branch": "main",
+      "commit": "62cf330b1a505d8b5c9ed9a43855987b331f6cdc",
+      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/62cf330b1a505d8b5c9ed9a43855987b331f6cdc",
+      "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+      "queue_blob": "8fd87f70bddb3bcbec3e447b1387261ca38eeb12",
+      "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+      "checklist_blob": "d3ad22f94533b5bcd7cc707235bb359cf070c2fc",
+      "queue_position": 14,
+      "queue_key": "ZS-CHEM-C03@v02-r01",
+      "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "target_readback_exact": true,
+      "target_checked": false,
+      "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
+      "target_queue_write_performed_by_this_task": true,
+      "showcase_publication_commit": "c736051be85dad38729f35dec94f3f3ffa4d161f"
+    }
   }
 }

@@ -36,7 +36,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 
 13. ZS-COS-C02 v02-r01 İngilizce ve Kurmancî tam metinleriyle vitrinde yayımlandı. [Canlı okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/index.html). 27 dosya ve katalog bağlantıları doğrulandı. Aynı sürüm [Araştırma Sitesi listesinin 13. satırına](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/bac25fdae2e802c071d5df93c2a6a687f7d30e51/RESEARCH-SITE-UPDATE-QUEUE.md) devredildi ve geri okundu.
 
-14. ZS-CHEM-C03 v02-r01 İngilizce ve Kurmancî tam metinleriyle vitrinde yayımlandı. [Canlı okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/index.html). 27 dosya ve katalog bağlantıları doğrulandı. Araştırma Sitesi listesine devir bekliyor.
+14. ZS-CHEM-C03 v02-r01 İngilizce ve Kurmancî tam metinleriyle vitrinde yayımlandı. [Canlı okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-CHEM-C03/v02-r01/index.html). 27 dosya ve katalog bağlantıları doğrulandı. Aynı sürüm [Araştırma Sitesi listesinin 14. satırına](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/62cf330b1a505d8b5c9ed9a43855987b331f6cdc/RESEARCH-SITE-UPDATE-QUEUE.md) devredildi ve geri okundu.
 
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
