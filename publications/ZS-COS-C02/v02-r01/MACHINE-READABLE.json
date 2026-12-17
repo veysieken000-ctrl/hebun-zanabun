@@ -1,0 +1,189 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "ZS-COS-C02",
+  "version": "v02-r01",
+  "scientific_version": "v02-r01",
+  "doi": "10.5281/zenodo.25293286",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "author": "Veysi yê MALA SAF",
+  "texts": [
+    {
+      "language": "en",
+      "html": "en.html",
+      "full_text_json": "ZS-COS-C02-EN-v02-r01.fulltext.json",
+      "markdown": "ZS-COS-C02-EN-v02-r01.md",
+      "role": "DOI_BEARING_ENGLISH_PUBLICATION"
+    },
+    {
+      "language": "kmr",
+      "html": "ku.html",
+      "full_text_json": "ZS-COS-C02-KU-v02-r01.fulltext.json",
+      "markdown": "ZS-COS-C02-KU-v02-r01.md",
+      "role": "KURMANJI_TRANSLATION_OF_THE_SAME_ENGLISH_VERSION",
+      "source_doi": "10.5281/zenodo.25293286",
+      "separate_doi": null
+    }
+  ],
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "language": "und",
+      "format": "BIB",
+      "bytes": 347,
+      "sha256": "3a5d4c3063d622dd00ce80f27e82c75119aff1b4e6eb162fdf0bf8faf6774350",
+      "git_blob": "dd80f6750ea423f57519e4bd14f9118a86881ff4",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/CITATION.bib",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/CITATION.bib?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "LICENSE.txt",
+      "language": "und",
+      "format": "TXT",
+      "bytes": 139,
+      "sha256": "4a2b46ca7772fc387eabef1aef976acea30dee08f6161788bd5e428255c31068",
+      "git_blob": "3c2e6aa8da51d49802c9b9d142f28e641986e915",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/LICENSE.txt",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/LICENSE.txt?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "ZS-COS-C02-EN-v02-r01.docx",
+      "language": "en",
+      "format": "DOCX",
+      "bytes": 238867,
+      "sha256": "185d8b904c5cc2e75310f1c4ea28395120841fec88659f9d3f22e62f79406749",
+      "git_blob": "c85f6b1ebc622dcded07c3e669f43df34c6ca9c3",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "ZS-COS-C02-EN-v02-r01.fulltext.json",
+      "language": "en",
+      "format": "JSON_FULLTEXT",
+      "bytes": 179901,
+      "sha256": "dbca7769bce5edf2912af4ab06716a280170b8de32857b72811305991877aea6",
+      "git_blob": "3d610f5b4ccfc6982f22499fe807fa8d4102d769",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.fulltext.json",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.fulltext.json?download=1",
+      "zenodo_bytes_match": false
+    },
+    {
+      "file": "ZS-COS-C02-EN-v02-r01.html",
+      "language": "en",
+      "format": "HTML",
+      "bytes": 161140,
+      "sha256": "be55f61f4d186b71ba0aac119cf31f96f672a8dd0e89fc734d037bed5b844027",
+      "git_blob": "3627b8800351298b0c7a45fd4f512ea3d2057378",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.html",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.html?download=1",
+      "zenodo_bytes_match": false
+    },
+    {
+      "file": "ZS-COS-C02-EN-v02-r01.md",
+      "language": "en",
+      "format": "MD",
+      "bytes": 50441,
+      "sha256": "6fe8443ab041b12b06bc813a8d14cb9ea75ab29b2a09739003ed28d81c92b594",
+      "git_blob": "7ba333797159a20b371a2a8b5fae6ea70d9d1b83",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.md"
+    },
+    {
+      "file": "ZS-COS-C02-EN-v02-r01.pdf",
+      "language": "en",
+      "format": "PDF",
+      "bytes": 536211,
+      "sha256": "678480223e3b5c8377624a03d2cb30a8da2bfd5cd0d5c211c614c248a092e8b3",
+      "git_blob": "50e59d802b9db560075be67c6ff9745e6827be43",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-EN-v02-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25293286/files/ZS-COS-C02-EN-v02-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "ZS-COS-C02-KU-v02-r01.docx",
+      "language": "kmr",
+      "format": "DOCX",
+      "bytes": 233770,
+      "sha256": "8b97d8a8aaa6c63dd1b3512b2464e58f1d985697b6b379cf21572b83cfd9fda1",
+      "git_blob": "50531bcacb5a49aad0078fe91c54888c520743df",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.docx"
+    },
+    {
+      "file": "ZS-COS-C02-KU-v02-r01.fulltext.json",
+      "language": "kmr",
+      "format": "JSON_FULLTEXT",
+      "bytes": 178024,
+      "sha256": "21bbe9b418963aba1103d063dd444648e0e92d30e92d86f8474ad6d09db301b4",
+      "git_blob": "61b3f3352d66fd609a755b872946b924b15706e2",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.fulltext.json"
+    },
+    {
+      "file": "ZS-COS-C02-KU-v02-r01.html",
+      "language": "kmr",
+      "format": "HTML",
+      "bytes": 160533,
+      "sha256": "1cfb26bb239e18d934a38657499f4e202db980a6bf7a531ac173272ae7f08619",
+      "git_blob": "8ec910e70e6a08fa3baedc8ed0dc68e84f1293bc",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.html"
+    },
+    {
+      "file": "ZS-COS-C02-KU-v02-r01.md",
+      "language": "kmr",
+      "format": "MD",
+      "bytes": 50012,
+      "sha256": "552dbe68725e3fe5524751070667daf7ce5672c742ea827e66b078b88de951e0",
+      "git_blob": "a8771911fe526fe92e109068249303925b12b638",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.md"
+    },
+    {
+      "file": "ZS-COS-C02-KU-v02-r01.pdf",
+      "language": "kmr",
+      "format": "PDF",
+      "bytes": 532231,
+      "sha256": "393ff2e664c0456775bd60868d2ee1acea22f28e8bc9d7618a16b2d6201dacdb",
+      "git_blob": "e2da34155862c0d5a417f551dc067144d4e9096b",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/ZS-COS-C02-KU-v02-r01.pdf"
+    },
+    {
+      "file": "figures/expansion-growth-en.svg",
+      "language": "en",
+      "format": "SVG",
+      "bytes": 36909,
+      "sha256": "1fb9b6d4b5e433bca7bfa937270a9d890613e335d72aa2cc1c06736bb4e24a54",
+      "git_blob": "35d8c4d98b488bd05e22fa7433e6c4d89cdb141f",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/figures/expansion-growth-en.svg"
+    },
+    {
+      "file": "figures/expansion-growth-ku.svg",
+      "language": "kmr",
+      "format": "SVG",
+      "bytes": 36916,
+      "sha256": "f0bad288cc1e5944a48adacb5d2d812d48c0d699bf54ba7f5b3d49de384840ee",
+      "git_blob": "2fee10a4a612e3c486135bb6ff0e0ff92319a12c",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/figures/expansion-growth-ku.svg"
+    },
+    {
+      "file": "figures/response-family-en.svg",
+      "language": "en",
+      "format": "SVG",
+      "bytes": 28067,
+      "sha256": "52fb1a2f0d3f7979b3d2318c128dd363c2b5e9867ea7cf1abd14ed680df349d4",
+      "git_blob": "0d8e815e6fd00dc78b861b09cf7f8d496a67bf96",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/figures/response-family-en.svg"
+    },
+    {
+      "file": "figures/response-family-ku.svg",
+      "language": "kmr",
+      "format": "SVG",
+      "bytes": 28081,
+      "sha256": "010b9c6198f6bdc543b650c25f492aaed11249dfe83c5646b8915742d7e98f33",
+      "git_blob": "956a4f0b9944ebecd773cc1daf8b9218df264b9a",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-COS-C02/v02-r01/figures/response-family-ku.svg"
+    }
+  ]
+}
