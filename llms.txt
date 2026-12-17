@@ -1,3 +1,17 @@
+L2-K04 v16-r01: Time, Entropy and Maturation: Sustaining Constitution with Finite Resources
+Author: Veysi yê MALA SAF. CC BY 4.0.
+English preprint: https://zenodo.org/records/25336772 · DOI 10.5281/zenodo.25336772
+English: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/en.html
+Kurmanji translation: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/ku.html
+Full texts and formats: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/MACHINE-READABLE.json
+
+ZAMAN-01 v18-r01: Zeman: The Time of a Yek, the Time of Realms, and the Time of Judgment
+Author: Veysi yê MALA SAF. CC BY 4.0.
+English preprint: https://zenodo.org/records/25330035 · DOI 10.5281/zenodo.25330035
+English: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/en.html
+Kurmanji translation: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/ku.html
+Full texts and formats: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZAMAN-01/v18-r01/MACHINE-READABLE.json
+
 EVREN-GENISLEME-01 v02-r01: The Expansion of the Universe
 Author: Veysi yê MALA SAF. CC BY 4.0.
 English preprint: https://zenodo.org/records/25321178 · DOI 10.5281/zenodo.25321178
