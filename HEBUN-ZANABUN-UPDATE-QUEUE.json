@@ -338,6 +338,116 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "H05@v09-r01",
+      "queue_position": 23,
+      "execution_order": 23,
+      "article_id": "H05",
+      "code": "ZS-MIND-16",
+      "scientific_version": "v09-r01",
+      "target_version": "v09-r01",
+      "title": "From Existing Knowledge to New Knowledge: Novelty and Akıl",
+      "title_tr": "Mevcut bilgiden yeni bilgiye: yenilik ve akıl",
+      "current_showcase_version": "v08",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25368687",
+      "zenodo_url": "https://zenodo.org/records/25368687",
+      "concept_doi": "10.5281/zenodo.24862927",
+      "previous_version_doi": "10.5281/zenodo.24862928",
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/H05.html",
+      "current_reading_route": "publications/H05/v08/index.html",
+      "target_reading_route": "publications/H05/v09-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "H05-EN-v09-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 41705,
+          "sha256": "0ef6200eb89edeadbdbba9baecaa33d2483048ab51c6db46605fac75a3020959",
+          "md5": "91d916c13447056eca0415158dbfa22d",
+          "url": "https://zenodo.org/records/25368687/files/H05-EN-v09-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "H05-EN-v09-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 29010,
+          "sha256": "38e3451523e745cfae21f0a098a4e136972965d3319b045fcb42bbf1f0612a21",
+          "md5": "4b067762f673f16b7516d6308efa8982",
+          "url": "https://zenodo.org/records/25368687/files/H05-EN-v09-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "H05-EN-v09-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 194684,
+          "sha256": "ce37d8e495b1c5b8df875ee3b2d8af3b4a0094fb7e407891be3509fc6a8c73f3",
+          "md5": "6b95dd1e1056aa633506a966ef75892e",
+          "url": "https://zenodo.org/records/25368687/files/H05-EN-v09-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "H05-EN-v09-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 59905,
+          "sha256": "64c7ad9a5be1ff19ab9031f6a61fe611566ec4f68d04da49d4d509da5d1853ac",
+          "md5": "875236f6468e769159b73065febb1ad8",
+          "url": "https://zenodo.org/records/25368687/files/H05-EN-v09-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "H05-EN-v09-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 42542,
+          "sha256": "caa3624da71608977ab86d5e0d4e6f2ec6478496e87e69a2c09e35667779b3aa",
+          "md5": "9ccc81a3b0181ade0c5c8e8fe84286c8",
+          "url": "https://zenodo.org/records/25368687/files/H05-EN-v09-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "MODEL-CHECK.py",
+          "language": "zxx",
+          "format": "py",
+          "bytes": 5962,
+          "sha256": "5bc667d6fb84bc6212e4d1a8e6cc817384c4bcdb4f45f17754ef663a138d05af",
+          "md5": "99041fb31f7456cc6bc97e03795ef95a",
+          "url": "https://zenodo.org/records/25368687/files/MODEL-CHECK.py?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "MODEL-RESULTS.json",
+          "language": "zxx",
+          "format": "json",
+          "bytes": 2720,
+          "sha256": "50a8356fbabb4eb2c003cdde03080e6aebfd06f0185f4f7827022008ac506302",
+          "md5": "83808c1a2a09e40b17a794c87cd3f069",
+          "url": "https://zenodo.org/records/25368687/files/MODEL-RESULTS.json?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25368687",
+        "record_url": "https://zenodo.org/records/25368687",
+        "verified_file_count": 7,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1228,7 +1338,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 3,
+    "pending": 4,
     "completed": 19,
     "total": 72,
     "ZS": 36,
@@ -8211,23 +8321,49 @@
       "legacy_number": 16,
       "phase": "ZS",
       "title": "Mevcut bilgiden yeni bilgiye: yenilik ve akıl",
-      "scientific_version": "v08",
-      "queue_key": "H05@v08",
+      "scientific_version": "v09-r01",
+      "queue_key": "H05@v09-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 23,
+          "execution_order": 23,
+          "article_id": "H05",
+          "code": "ZS-MIND-16",
+          "legacy_number": 16,
+          "phase": "ZS",
+          "title": "Mevcut bilgiden yeni bilgiye: yenilik ve akıl",
+          "scientific_version": "v08",
+          "queue_key": "H05@v08",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": "v08",
+          "article_route": "makaleler/H05.html",
+          "current_reading_route": "publications/H05/v08/index.html",
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v08",
       "article_route": "makaleler/H05.html",
       "current_reading_route": "publications/H05/v08/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25368687",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true
     },
     {
       "queue_position": 24,
