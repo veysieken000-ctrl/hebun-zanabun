@@ -1556,27 +1556,29 @@
       "related_topics": [],
       "science_order": 32,
       "science_section": 6,
-      "title": "Arkeolojik dönem göstergeleri ve ahlaki faillik",
-      "title_en": "Archaeological Period Markers and Moral Agency: Dates, Practices and Responsibility",
-      "question": "Arkeolojik tarihlemeyle ahlaki faillik hakkında ne söylenebilir?",
+      "title": "Faillik ve Sorumluluk",
+      "title_en": "Agency and Responsibility",
+      "question": "Faillik ve sorumluluk ortak bir olayda nasıl kurulur, nasıl bilinir ve dil bunların hangi yönünü görünür kılar?",
       "route": "makaleler/L2-K03.html",
       "reading_status": "public_full_text",
-      "public_version": "v09",
+      "public_version": "v10-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/L2-K03/v09/en.html"
+          "path": "publications/L2-K03/v10-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/L2-K03/v09/ku.html"
+          "path": "publications/L2-K03/v10-r01/ku.html"
         }
       ],
-      "files_path": "publications/L2-K03/v09/index.html",
-      "machine_path": "publications/L2-K03/v09/MACHINE-READABLE.json",
+      "files_path": "publications/L2-K03/v10-r01/index.html",
+      "machine_path": "publications/L2-K03/v10-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25416085",
+      "zenodo_url": "https://zenodo.org/records/25416085"
     },
     {
       "key": "Y03-FORMAL-01",

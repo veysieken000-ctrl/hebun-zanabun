@@ -1,0 +1,165 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "L2-K03",
+  "queue_position": 32,
+  "version": "v10-r01",
+  "scientific_version": "v10-r01",
+  "title": "Agency and Responsibility",
+  "titles": {
+    "en": "Agency and Responsibility",
+    "tr": "Faillik ve Sorumluluk",
+    "kmr": "Kirdekarî û Berpirsiyarî"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-19",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25416085",
+  "doi_url": "https://doi.org/10.5281/zenodo.25416085",
+  "zenodo_record_url": "https://zenodo.org/records/25416085",
+  "concept_doi": "10.5281/zenodo.24759829",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/L2-K03/v10-r01/index.html",
+  "english": "publications/L2-K03/v10-r01/en.html",
+  "kurmanci": "publications/L2-K03/v10-r01/ku.html",
+  "machine_readable": "publications/L2-K03/v10-r01/MACHINE-READABLE.json",
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "bytes": 258,
+      "sha256": "51e2d2200abbca7dce4a7dbf552f3bd0468a458cb92da8f655eb503dabce8b59",
+      "git_blob": "fbfca9f94e2e9d901774fc3da25fc9e5c7170302",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/CITATION.bib"
+    },
+    {
+      "file": "article/L2-K03-EN-v10-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 22083,
+      "sha256": "b7cda1338a8b65557a4a6a9b3042cd8a78ecc4b72ab37e8b62fd261bedb1d051",
+      "git_blob": "482dd3bb304ae24e3bf8a2bbc3f6e58dab3cd260",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/article/L2-K03-EN-v10-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25416085/files/L2-K03-EN-v10-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-K03-EN-v10-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 19051,
+      "sha256": "094c6bafe946543ee9d183d902483b1ca125faac674f054867312271d80a1e72",
+      "git_blob": "238da8646c2faf6c7034aeb558e62a55fc07e700",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/article/L2-K03-EN-v10-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25416085/files/L2-K03-EN-v10-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-K03-EN-v10-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 105892,
+      "sha256": "91b0e833e36535dade58d67907807c6acc5c240c4880c09628f2f8b3351a729c",
+      "git_blob": "73ff2bf77b55a753b9b7cc60a90de392d4793c37",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/article/L2-K03-EN-v10-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25416085/files/L2-K03-EN-v10-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-K03-EN-v10-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 25461,
+      "sha256": "e0d6612d9afbce4089b45f3254d0754cc31103152cbfc38ef605915c91dd1d55",
+      "git_blob": "33862e24ad47d9ba9528a9f728330130037d8c70",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/article/L2-K03-EN-v10-r01.html",
+      "zenodo_url": "https://zenodo.org/records/25416085/files/L2-K03-EN-v10-r01.html?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-K03-EN-v10-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 22481,
+      "sha256": "4c423564ddfab747d7374286fdd94014f39c87965a723445fcbf4c61b052c3d1",
+      "git_blob": "2f438631424f62b21a09e71413de13872ce8530e",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/article/L2-K03-EN-v10-r01.fulltext.json",
+      "zenodo_url": "https://zenodo.org/records/25416085/files/L2-K03-EN-v10-r01.fulltext.json?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-K03-EN-v10-r01.metadata.json",
+      "language": "en",
+      "format": "metadata.json",
+      "bytes": 1655,
+      "sha256": "55d52aab229af509e255debe4bbca9e77b8b2da34055ea5b4a4245ab6ef257b5",
+      "git_blob": "083712d6c6f7ea1d0c57307229a285e85165d692",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/article/L2-K03-EN-v10-r01.metadata.json",
+      "zenodo_url": "https://zenodo.org/records/25416085/files/L2-K03-EN-v10-r01.metadata.json?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-K03-KU-v10-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 18213,
+      "sha256": "66b92027421d642031ee3c1e635a87fa125f61dcc8c0af5e66e4a9c455a29300",
+      "git_blob": "3223223b81d3043f505a640a34bedf512314aadc",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/article/L2-K03-KU-v10-r01.md"
+    },
+    {
+      "file": "article/L2-K03-KU-v10-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 17393,
+      "sha256": "7ab2f2316f724110e0931249e3c6887e4b671a579137db033086cb8a349c3347",
+      "git_blob": "b120992e0537622a5cc4d16396064b996b838d17",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/article/L2-K03-KU-v10-r01.docx"
+    },
+    {
+      "file": "article/L2-K03-KU-v10-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 89428,
+      "sha256": "800773a967976de34a8253e2aed11650c0c0c162ec79c0f47b0fc867d3dba6a9",
+      "git_blob": "0a28c5a9b4a2786fde248cadcc570b872934f13b",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/article/L2-K03-KU-v10-r01.pdf"
+    },
+    {
+      "file": "article/L2-K03-KU-v10-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 21449,
+      "sha256": "731d573f98b6da818be905f7d5708c8dce6a4eb18eccf2f955b958105bc02ad7",
+      "git_blob": "89f67a7e2624496f5fe2e1851da880c39e0f1105",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/article/L2-K03-KU-v10-r01.html"
+    },
+    {
+      "file": "article/L2-K03-KU-v10-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 18608,
+      "sha256": "6485551d2ddb2248058375802f25ab103cf72b1414a54874eb8be15770274978",
+      "git_blob": "8de89c33e70f4297b011c9f23ab608c6eb62abf4",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/article/L2-K03-KU-v10-r01.fulltext.json"
+    }
+  ],
+  "reproducibility_supplements": [],
+  "translation": {
+    "language": "kmr",
+    "scientific_version": "v10-r01",
+    "translated_from_language": "en",
+    "source_doi": "10.5281/zenodo.25416085",
+    "separate_doi": null
+  }
+}

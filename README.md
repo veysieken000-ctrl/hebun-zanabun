@@ -111,12 +111,11 @@ Niyet, Kirin, Encam û Berpirsiyarî
 
 **Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement** · [DOI](https://doi.org/10.5281/zenodo.24764050) · [English](publications/Y03-KULTUR-DEGER-01/v03/en.html) · [Kurmancî](publications/Y03-KULTUR-DEGER-01/v03/ku.html) · [Machine-readable text](publications/Y03-KULTUR-DEGER-01/v03/MACHINE-READABLE.json). CC BY 4.0; AI assistance disclosed; final human translation acceptance not recorded.
 
-**L2-K03 v09 — Archaeological Period Markers and Moral Agency: Dates, Practices and Responsibility** [açık preprint](https://zenodo.org/records/24759830), CC BY 4.0.
+**L2-K03 v10-r01 — Faillik ve Sorumluluk · Agency and Responsibility** · [DOI 10.5281/zenodo.25416085](https://doi.org/10.5281/zenodo.25416085) · CC BY 4.0.
 
-- [İngilizce tam metin](publications/L2-K03/v09/en.html) · [Kurmancî tam çeviri v09-ku-t01](publications/L2-K03/v09/ku.html)
-- [İki dilde tam metin JSON](publications/L2-K03/v09/MACHINE-READABLE.json) · [İngilizce JSON-LD](publications/L2-K03/v09/en.jsonld) · [Kurmancî JSON-LD](publications/L2-K03/v09/ku.jsonld) · [Özgün PDF](publications/L2-K03/v09/L2-K03-v09-EN.pdf)
+[English](publications/L2-K03/v10-r01/en.html) · [Kurmancî](publications/L2-K03/v10-r01/ku.html) · [Okuma ve indirme](publications/L2-K03/v10-r01/index.html) · [Makine okuması](publications/L2-K03/v10-r01/MACHINE-READABLE.json).
 
-DOI: https://doi.org/10.5281/zenodo.24759830 · Veysi yê MALA SAF. Yazar ön baskısı. AI desteği açıklanmıştır. Kurmancî çevirinin son insan kabulü kayıtlı değildir; çeviriye ayrı DOI verilmemiştir.
+[Önceki v09 okuma kaydı](publications/L2-K03/v09/index.html) · [Önceki sürüm DOI’si](https://doi.org/10.5281/zenodo.24759830).
 
 **H04 v15-r01 — Six-plus-Tek: From Possibility to Responsibility** · [Yayımlanmış sürüm DOI’si](https://doi.org/10.5281/zenodo.25229369).
 
