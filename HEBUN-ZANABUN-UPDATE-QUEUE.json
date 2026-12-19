@@ -121,6 +121,332 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "Y03-BILIM-DIN-01@v03-r01",
+      "queue_position": 34,
+      "execution_order": 34,
+      "article_id": "Y03-BILIM-DIN-01",
+      "code": "ZS-METHOD-47",
+      "scientific_version": "v03-r01",
+      "target_version": "v03-r01",
+      "title": "Science and Religion: Explanatory Domains, Interpretive Bridges, and Reciprocal Testing",
+      "title_tr": "Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama",
+      "title_kmr": "Zanist û Dîn: Qadên Ravekirinê, Pirên Şîrovekirinê û Ceribandina Du Alî",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25424393",
+      "zenodo_url": "https://zenodo.org/records/25424393",
+      "concept_doi": "10.5281/zenodo.25424392",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-19",
+      "existing_article_route": "makaleler/Y03-BILIM-DIN-01.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/Y03-BILIM-DIN-01/v03-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "Y03-BILIM-DIN-01-EN-v03-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 23539,
+          "sha256": "c9090f97a0aecfb622b6576f4147111253bb9e0a6389135bc9915c444dc9d088",
+          "md5": "38a410d660d4e9af1a8a437edd5b9a3b",
+          "url": "https://zenodo.org/records/25424393/files/Y03-BILIM-DIN-01-EN-v03-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-BILIM-DIN-01-EN-v03-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 21919,
+          "sha256": "117954832e3f663f5ada4f43d22ee8a37b1a4ffb5254661808f3a49fe478697a",
+          "md5": "3dab406a0e37d1a2ed64521730ba8aae",
+          "url": "https://zenodo.org/records/25424393/files/Y03-BILIM-DIN-01-EN-v03-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-BILIM-DIN-01-EN-v03-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 141779,
+          "sha256": "a371651cd5915c856dddc0ec32bb8705339412be466b26d3a594b05e6e93c6c1",
+          "md5": "713cd2be1bc345fd55c24ca9f7ccdab9",
+          "url": "https://zenodo.org/records/25424393/files/Y03-BILIM-DIN-01-EN-v03-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-BILIM-DIN-01-EN-v03-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 28720,
+          "sha256": "aaaff9191d47d2b773a397dcf584db3ff1d795bef911afe039d13a08bbdd9616",
+          "md5": "b63a7d1fc06962269115c37c9f180987",
+          "url": "https://zenodo.org/records/25424393/files/Y03-BILIM-DIN-01-EN-v03-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-BILIM-DIN-01-EN-v03-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 24027,
+          "sha256": "5cbc1d57e14db1d97fdf47804712f5241122a1b45771916937aa1748369a3464",
+          "md5": "1f549dd7b31d8a2122617f344e2cf6d0",
+          "url": "https://zenodo.org/records/25424393/files/Y03-BILIM-DIN-01-EN-v03-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-BILIM-DIN-01-EN-v03-r01.metadata.json",
+          "language": "en",
+          "format": "metadata.json",
+          "bytes": 1733,
+          "sha256": "4472473ff3ed9d48a8f8c41b0b35c2120adac8d6a9a97e7b55b50edf6e8383b5",
+          "md5": "6603df796fd751d481c76b1281a8b37d",
+          "url": "https://zenodo.org/records/25424393/files/Y03-BILIM-DIN-01-EN-v03-r01.metadata.json?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25424393",
+        "record_url": "https://zenodo.org/records/25424393",
+        "verified_file_count": 6,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
+      "queue_key": "L2-ENF@v08-r01",
+      "queue_position": 35,
+      "execution_order": 35,
+      "article_id": "L2-ENF",
+      "code": "ZS-METHOD-32",
+      "scientific_version": "v08-r01",
+      "target_version": "v08-r01",
+      "title": "Approving a Claim and Its Transmission Path: Source, Record and Code Errors",
+      "title_tr": "Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları",
+      "title_kmr": "Qebûlkirina Îdîayê û Rêya Veguhastina Wê: Çewtiyên Çavkanî, Tomar û Kodê",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25424429",
+      "zenodo_url": "https://zenodo.org/records/25424429",
+      "concept_doi": "10.5281/zenodo.25424428",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-19",
+      "existing_article_route": "makaleler/L2-ENF.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/L2-ENF/v08-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "L2-ENF-EN-v08-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 18436,
+          "sha256": "b7b5bf9d2911fd6dba5ea81205ff1bea8e7ca62bd2f4ef41253a7eda9a966562",
+          "md5": "c9299b01d440a2a2e4ac1619c9ec8a73",
+          "url": "https://zenodo.org/records/25424429/files/L2-ENF-EN-v08-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-ENF-EN-v08-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 20397,
+          "sha256": "0485d41947999512b0eb88680c5b01d807f60f019c183bcc4e19644455e91ca6",
+          "md5": "66fe4dafd8750c4681a762ca4a6abe6c",
+          "url": "https://zenodo.org/records/25424429/files/L2-ENF-EN-v08-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-ENF-EN-v08-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 185136,
+          "sha256": "3e3bccfa5537634860e536f97f8e487ce6378d924b6de81d7f652175ff9659dc",
+          "md5": "7f0335aff5110a9a25b885ca98a6a3b4",
+          "url": "https://zenodo.org/records/25424429/files/L2-ENF-EN-v08-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-ENF-EN-v08-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 42181,
+          "sha256": "aa8a0098963e1c0ec95219f43a7b15b4e3d06f602f2f3dbcb25a6caf0535ee1b",
+          "md5": "d63d43d2cfee401e02cb3883f32256c3",
+          "url": "https://zenodo.org/records/25424429/files/L2-ENF-EN-v08-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-ENF-EN-v08-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 18971,
+          "sha256": "d2d1489b32235cfdba7e08b5d9c32bc526b10056f6e4d4ee83bf3356567bf9b3",
+          "md5": "14c0679cb19e9c439764d514d6fe11c5",
+          "url": "https://zenodo.org/records/25424429/files/L2-ENF-EN-v08-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-ENF-EN-v08-r01.metadata.json",
+          "language": "en",
+          "format": "metadata.json",
+          "bytes": 1642,
+          "sha256": "daac769474998f9f637d23f3d3e6edd2b232ac03b31da09b42f40cc42e5f44fe",
+          "md5": "0ec13cf958f2ffec57bfb7c0f9d3d036",
+          "url": "https://zenodo.org/records/25424429/files/L2-ENF-EN-v08-r01.metadata.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-ENF-v08-r01-checks.py",
+          "language": "zxx",
+          "format": "py",
+          "bytes": 8308,
+          "sha256": "c972afd2e52b7d1d9ceafa984dfe8e5e08ff46bf881f19d24a8f40dc40bddf5b",
+          "md5": "b4a7e7e75f6b64a6dd60742edc7033dd",
+          "url": "https://zenodo.org/records/25424429/files/L2-ENF-v08-r01-checks.py?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25424429",
+        "record_url": "https://zenodo.org/records/25424429",
+        "verified_file_count": 7,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
+      "queue_key": "Y03-KANIT-KABUL-01@v04-r01",
+      "queue_position": 36,
+      "execution_order": 36,
+      "article_id": "Y03-KANIT-KABUL-01",
+      "code": "ZS-METHOD-27",
+      "scientific_version": "v04-r01",
+      "target_version": "v04-r01",
+      "title": "From Scientific Evidence to Responsible Assent: Truth, Correction, and Authority in Zanistarast",
+      "title_tr": "Bilimsel Kanıttan Sorumlu Kabule",
+      "title_kmr": "Ji Delîla Zanistî Ber bi Pejirandina Berpirsiyar ve: Rastî, Sererastkirin û Desthilat di Zanistarastê de",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25424465",
+      "zenodo_url": "https://zenodo.org/records/25424465",
+      "concept_doi": "10.5281/zenodo.25424464",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-19",
+      "existing_article_route": "makaleler/Y03-KANIT-KABUL-01.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/Y03-KANIT-KABUL-01/v04-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "Y03-KANIT-KABUL-01-EN-v04-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 20797,
+          "sha256": "456b6eee1f19a68771f10d1cd75e314fa257aa0f6590f0bb42ad12f57ed39ba5",
+          "md5": "4835751a7b04dc667bda55ae9b656971",
+          "url": "https://zenodo.org/records/25424465/files/Y03-KANIT-KABUL-01-EN-v04-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-KANIT-KABUL-01-EN-v04-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 21388,
+          "sha256": "56cb86e8d6c3c7b5feb4a49cad48f6adaf741df8ccd3e11ec55e8e5b2d35772f",
+          "md5": "e3977a0b245070004aa0f3a3fdb784ba",
+          "url": "https://zenodo.org/records/25424465/files/Y03-KANIT-KABUL-01-EN-v04-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-KANIT-KABUL-01-EN-v04-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 188189,
+          "sha256": "91da3f371dbf5afb14b0c34d0c9de74a8802428490968d56e407bb9b0e2e71b3",
+          "md5": "b302382c91b13153eff0eecf69d0a47a",
+          "url": "https://zenodo.org/records/25424465/files/Y03-KANIT-KABUL-01-EN-v04-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-KANIT-KABUL-01-EN-v04-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 48958,
+          "sha256": "70c45a5fb00de1e14365e539343ae8c5c41ade928651b15ce85a5fc437a25c13",
+          "md5": "a2c91b12a9cb3ccf85698cefd85991eb",
+          "url": "https://zenodo.org/records/25424465/files/Y03-KANIT-KABUL-01-EN-v04-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-KANIT-KABUL-01-EN-v04-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 21321,
+          "sha256": "b838ca9f8930c54e29745d07fd6183732ef14a87a3192515360cc066a46ff16b",
+          "md5": "b13f1d3544ccc2561d7b37f07fdebaa6",
+          "url": "https://zenodo.org/records/25424465/files/Y03-KANIT-KABUL-01-EN-v04-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-KANIT-KABUL-01-EN-v04-r01.metadata.json",
+          "language": "en",
+          "format": "metadata.json",
+          "bytes": 1910,
+          "sha256": "6d2c4d2bb52bf94dac397fe04985b966ad5af08ace70153b3debf990f6f5f779",
+          "md5": "87bf552c4e5e2cf35bf3a4b3a0c04b32",
+          "url": "https://zenodo.org/records/25424465/files/Y03-KANIT-KABUL-01-EN-v04-r01.metadata.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-KANIT-KABUL-01-v04-r01-checks.py",
+          "language": "zxx",
+          "format": "py",
+          "bytes": 10586,
+          "sha256": "bcf4aae586a78d2be424a23e76c31ae5530b023136c6d72d1b6e3a6d0eeeccbb",
+          "md5": "e3276631d5f210df07ecf0ca248b29f1",
+          "url": "https://zenodo.org/records/25424465/files/Y03-KANIT-KABUL-01-v04-r01-checks.py?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25424465",
+        "record_url": "https://zenodo.org/records/25424465",
+        "verified_file_count": 7,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1466,7 +1792,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 1,
+    "pending": 4,
     "completed": 32,
     "total": 72,
     "ZS": 36,
@@ -11737,24 +12063,51 @@
       "code": "ZS-METHOD-47",
       "legacy_number": 47,
       "phase": "ZS",
-      "title": "Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama",
-      "scientific_version": "v02",
-      "queue_key": "Y03-BILIM-DIN-01@v02",
+      "title": "Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama",
+      "scientific_version": "v03-r01",
+      "queue_key": "Y03-BILIM-DIN-01@v03-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 34,
+          "execution_order": 34,
+          "article_id": "Y03-BILIM-DIN-01",
+          "code": "ZS-METHOD-47",
+          "legacy_number": 47,
+          "phase": "ZS",
+          "title": "Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama",
+          "scientific_version": "v02",
+          "queue_key": "Y03-BILIM-DIN-01@v02",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/Y03-BILIM-DIN-01.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/Y03-BILIM-DIN-01.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25424393",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/Y03-BILIM-DIN-01/v03-r01/index.html"
     },
     {
       "queue_position": 35,
@@ -11763,24 +12116,51 @@
       "code": "ZS-METHOD-32",
       "legacy_number": 32,
       "phase": "ZS",
-      "title": "Savın ve aktarım yolunun kabulü: kaynak, kayıt ve kod hataları",
-      "scientific_version": "v07",
-      "queue_key": "L2-ENF@v07",
+      "title": "Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları",
+      "scientific_version": "v08-r01",
+      "queue_key": "L2-ENF@v08-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 35,
+          "execution_order": 35,
+          "article_id": "L2-ENF",
+          "code": "ZS-METHOD-32",
+          "legacy_number": 32,
+          "phase": "ZS",
+          "title": "Savın ve aktarım yolunun kabulü: kaynak, kayıt ve kod hataları",
+          "scientific_version": "v07",
+          "queue_key": "L2-ENF@v07",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/L2-ENF.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/L2-ENF.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25424429",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/L2-ENF/v08-r01/index.html"
     },
     {
       "queue_position": 36,
@@ -11789,24 +12169,51 @@
       "code": "ZS-METHOD-27",
       "legacy_number": 27,
       "phase": "ZS",
-      "title": "Bilimsel kanıttan sorumlu kabule",
-      "scientific_version": "v03-r01",
-      "queue_key": "Y03-KANIT-KABUL-01@v03-r01",
+      "title": "Bilimsel Kanıttan Sorumlu Kabule",
+      "scientific_version": "v04-r01",
+      "queue_key": "Y03-KANIT-KABUL-01@v04-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 36,
+          "execution_order": 36,
+          "article_id": "Y03-KANIT-KABUL-01",
+          "code": "ZS-METHOD-27",
+          "legacy_number": 27,
+          "phase": "ZS",
+          "title": "Bilimsel kanıttan sorumlu kabule",
+          "scientific_version": "v03-r01",
+          "queue_key": "Y03-KANIT-KABUL-01@v03-r01",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/Y03-KANIT-KABUL-01.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/Y03-KANIT-KABUL-01.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25424465",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/Y03-KANIT-KABUL-01/v04-r01/index.html"
     },
     {
       "queue_position": 37,

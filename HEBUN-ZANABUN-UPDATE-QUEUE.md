@@ -1,5 +1,11 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
+**36. Y03-KANIT-KABUL-01 v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424465).
+
+**35. L2-ENF v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424429).
+
+**34. Y03-BILIM-DIN-01 v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424393).
+
 **33. Y03-FORMAL-01 v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424330).
 
 Güncelleme: 2026-12-19 · Europe/Istanbul. Tamamlanan: **32/72**.
@@ -107,9 +113,9 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 31. [x] **L2-K02 — Jeolojik Devirler ve Gelişimin Yönü** · v09-r05 · [DOI](https://doi.org/10.5281/zenodo.25405510) · `LIVE_PUBLICATION_VERIFIED`
 32. [x] **L2-K03 — Faillik ve Sorumluluk** · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25416085) · `LIVE_PUBLICATION_VERIFIED`
 33. [ ] **Y03-FORMAL-01 — Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25424330) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25424330).
-34. [ ] **Y03-BILIM-DIN-01 — Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama** · v02 · `AWAITING_ZENODO_HANDOFF`
-35. [ ] **L2-ENF — Savın ve aktarım yolunun kabulü: kaynak, kayıt ve kod hataları** · v07 · `AWAITING_ZENODO_HANDOFF`
-36. [ ] **Y03-KANIT-KABUL-01 — Bilimsel kanıttan sorumlu kabule** · v03-r01 · `AWAITING_ZENODO_HANDOFF`
+34. [ ] **Y03-BILIM-DIN-01 — Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25424393) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25424393).
+35. [ ] **L2-ENF — Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları** · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25424429) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25424429).
+36. [ ] **Y03-KANIT-KABUL-01 — Bilimsel Kanıttan Sorumlu Kabule** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25424465) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25424465).
 37. [ ] **NEWROZA-KAWA-01 — Newroza Kawa Uygarlığı** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 38. [ ] **A11 — Rabûn’da temsil ve itiraza açık karara giden yol** · v08 · `AWAITING_ZENODO_HANDOFF`
 39. [ ] **A22 — Toplumsal roller ve belirli bir işlem için sorumluluk** · v09 · `AWAITING_ZENODO_HANDOFF`
