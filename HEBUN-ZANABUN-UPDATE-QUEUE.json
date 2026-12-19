@@ -1038,6 +1038,106 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "INSAN-TARIHI-01@v09-r01",
+      "queue_position": 30,
+      "execution_order": 30,
+      "article_id": "INSAN-TARIHI-01",
+      "code": "ZS-HIST-29",
+      "scientific_version": "v09-r01",
+      "target_version": "v09-r01",
+      "title": "Human History: Evidence, Voluntary Agency, and Institutional Responsibility",
+      "title_tr": "İnsan tarihi: kanıt, iradî faillik ve kurumsal sorumluluk",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25405486",
+      "zenodo_url": "https://zenodo.org/records/25405486",
+      "concept_doi": "10.5281/zenodo.25405485",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/INSAN-TARIHI-01.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/INSAN-TARIHI-01/v09-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "INSAN-TARIHI-01-EN-v09-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 31679,
+          "sha256": "d40fe821b5af04fd5878e482d21aa6c3847122df0f69b5918628b2b3ffb25c8f",
+          "md5": "ae1022ef9752490a88665ef88652cef0",
+          "url": "https://zenodo.org/records/25405486/files/INSAN-TARIHI-01-EN-v09-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "INSAN-TARIHI-01-EN-v09-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 28273,
+          "sha256": "9319cbccaa20114530dff43471e1055d7b6fb6f67d3384189efa03f419e81c70",
+          "md5": "21b717b029e29d1b4d35492aa4e19ba2",
+          "url": "https://zenodo.org/records/25405486/files/INSAN-TARIHI-01-EN-v09-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "INSAN-TARIHI-01-EN-v09-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 196230,
+          "sha256": "95fbbbe30ef651f824fc69bc62510afb29194104cfc8ce4e56110e3e6869c697",
+          "md5": "a3e8be87d9adbe6c176076252ebe4cf5",
+          "url": "https://zenodo.org/records/25405486/files/INSAN-TARIHI-01-EN-v09-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "INSAN-TARIHI-01-EN-v09-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 38696,
+          "sha256": "b2e7bf0943ea1b1063a6d1678d175ee7e342660f2321938c83621f0a2fcdffa2",
+          "md5": "78b837c0b4399d7669205b84e5e749ba",
+          "url": "https://zenodo.org/records/25405486/files/INSAN-TARIHI-01-EN-v09-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "INSAN-TARIHI-01-EN-v09-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 32275,
+          "sha256": "8b4002ae534971c49f8db9476725ee5bda5ed0de5759fc35a21ecde5fdb29f20",
+          "md5": "9812ed33914f949f51a81a48d2b0979e",
+          "url": "https://zenodo.org/records/25405486/files/INSAN-TARIHI-01-EN-v09-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "INSAN-TARIHI-01-v09-r01-case-coding.csv",
+          "language": "zxx",
+          "format": "csv",
+          "bytes": 6141,
+          "sha256": "8ca2ca3e94c4e7099e9e7b1b24252e0af5a0243a601a3665b2db2a997c1e4eae",
+          "md5": "8e1a45c36a1bc5628a5f06c0083a13bc",
+          "url": "https://zenodo.org/records/25405486/files/INSAN-TARIHI-01-v09-r01-case-coding.csv?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25405486",
+        "record_url": "https://zenodo.org/records/25405486",
+        "verified_file_count": 6,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1928,7 +2028,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 10,
+    "pending": 11,
     "completed": 19,
     "total": 72,
     "ZS": 36,
@@ -9119,23 +9219,23 @@
       "legacy_number": 29,
       "phase": "ZS",
       "title": "İnsan tarihi: kanıt, iradî faillik ve kurumsal sorumluluk",
-      "scientific_version": "v08",
-      "queue_key": "INSAN-TARIHI-01@v08",
+      "scientific_version": "v09-r01",
+      "queue_key": "INSAN-TARIHI-01@v09-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
       "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/INSAN-TARIHI-01.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25405486",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true
     },
     {
       "queue_position": 31,

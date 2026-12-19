@@ -75,7 +75,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 27. [ ] **ZS-MIND-C05 — Zihin, Zekâ ve Akıl** · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25405403) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405403)
 28. [ ] **VARLIK-TARIHI-01 — Varlık tarihinde bağımlılık, kronoloji ve sorumluluk** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25405433) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405433)
 29. [ ] **JEOLOJI-01 — Jeolojik hazırlık, biyolojik işlev ve sıfırlama açıklamalarının sınırları** · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25405459) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405459)
-30. [ ] **INSAN-TARIHI-01 — İnsan tarihi: kanıt, iradî faillik ve kurumsal sorumluluk** · v08 · `AWAITING_ZENODO_HANDOFF`
+30. [ ] **INSAN-TARIHI-01 — İnsan tarihi: kanıt, iradî faillik ve kurumsal sorumluluk** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25405486) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405486)
 31. [ ] **L2-K02 — Jeolojik daralma, rakip öngörüler ve örnekleme** · v08 · `AWAITING_ZENODO_HANDOFF`
 32. [ ] **L2-K03 — Arkeolojik dönem göstergeleri ve ahlaki faillik** · v09 · `AWAITING_ZENODO_HANDOFF`
 33. [ ] **Y03-FORMAL-01 — Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma** · v03 · `AWAITING_ZENODO_HANDOFF`
