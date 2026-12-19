@@ -89,6 +89,34 @@ English: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v
 Kurmanji: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/ku.html
 Full texts and formats: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/index.html
 
+Y03-FORMAL-01 v04-r01: Composition, Revisable Verification and Termination in Zanistarast Operators
+Author: Veysi yê MALA SAF. CC BY 4.0.
+English preprint: https://zenodo.org/records/25424330 · DOI 10.5281/zenodo.25424330
+English: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-FORMAL-01/v04-r01/en.html
+Kurmanji: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-FORMAL-01/v04-r01/ku.html
+Full texts and formats: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-FORMAL-01/v04-r01/index.html
+
+Y03-BILIM-DIN-01 v03-r01: Science and Religion: Explanatory Domains, Interpretive Bridges, and Reciprocal Testing
+Author: Veysi yê MALA SAF. CC BY 4.0.
+English preprint: https://zenodo.org/records/25424393 · DOI 10.5281/zenodo.25424393
+English: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/en.html
+Kurmanji: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/ku.html
+Full texts and formats: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/index.html
+
+L2-ENF v08-r01: Approving a Claim and Its Transmission Path: Source, Record and Code Errors
+Author: Veysi yê MALA SAF. CC BY 4.0.
+English preprint: https://zenodo.org/records/25424429 · DOI 10.5281/zenodo.25424429
+English: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/en.html
+Kurmanji: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/ku.html
+Full texts and formats: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/index.html
+
+Y03-KANIT-KABUL-01 v04-r01: From Scientific Evidence to Responsible Assent: Truth, Correction, and Authority in Zanistarast
+Author: Veysi yê MALA SAF. CC BY 4.0.
+English preprint: https://zenodo.org/records/25424465 · DOI 10.5281/zenodo.25424465
+English: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KANIT-KABUL-01/v04-r01/en.html
+Kurmanji: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KANIT-KABUL-01/v04-r01/ku.html
+Full texts and formats: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KANIT-KABUL-01/v04-r01/index.html
+
 L2-K04 v16-r01: Time, Entropy and Maturation: Sustaining Constitution with Finite Resources
 Author: Veysi yê MALA SAF. CC BY 4.0.
 English preprint: https://zenodo.org/records/25336772 · DOI 10.5281/zenodo.25336772

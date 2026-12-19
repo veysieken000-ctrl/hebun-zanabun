@@ -1,0 +1,126 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "Y03-BILIM-DIN-01",
+  "scientific_version": "v03-r01",
+  "doi": "10.5281/zenodo.25424393",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/CITATION.bib",
+      "bytes": 315,
+      "sha256": "804f92188423d32003ece26225136f1258844fcb93ef9de462ac6363ff7060fe",
+      "git_blob": "9613e3994ea3e743456369e4e039b78f03624e56"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/CITATION.cff",
+      "bytes": 461,
+      "sha256": "4c2105de43a44aa109563fcd282b5bd58fbdbeb93f158571de1e97b1859374e2",
+      "git_blob": "25016ccbd22c0d5767d68117bad69ecda8f69efa"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/MACHINE-READABLE.json",
+      "bytes": 7254,
+      "sha256": "5ecfa71659ef39ac86fcd1d615b3b6f10e765b3c8a3e11abd90efb7cd289bdf0",
+      "git_blob": "9f832e9d7128391868343d0ffcd60287b56c28b4"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/PUBLICATION.json",
+      "bytes": 7706,
+      "sha256": "394c57a3493dcb62766285cf8c0dc6b5402c3ce167ff3e6c9a24625ac3b86da4",
+      "git_blob": "fb36454cef95ff9bee4697b07284583d2ffa1cf3"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.docx",
+      "bytes": 21919,
+      "sha256": "117954832e3f663f5ada4f43d22ee8a37b1a4ffb5254661808f3a49fe478697a",
+      "git_blob": "643c9d8f34beacb6d70b96ff551fafedc80cd1ed"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.fulltext.json",
+      "bytes": 24027,
+      "sha256": "5cbc1d57e14db1d97fdf47804712f5241122a1b45771916937aa1748369a3464",
+      "git_blob": "65edf0ac7c1a847f39e6c8a97be566a671a93386"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.html",
+      "bytes": 28720,
+      "sha256": "aaaff9191d47d2b773a397dcf584db3ff1d795bef911afe039d13a08bbdd9616",
+      "git_blob": "4e95cf20357db4eb0528e6f0da0f6740cb46313f"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.md",
+      "bytes": 23539,
+      "sha256": "c9090f97a0aecfb622b6576f4147111253bb9e0a6389135bc9915c444dc9d088",
+      "git_blob": "54a9f7729200ccb741a54a9fb2a952401f994afa"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.metadata.json",
+      "bytes": 1733,
+      "sha256": "4472473ff3ed9d48a8f8c41b0b35c2120adac8d6a9a97e7b55b50edf6e8383b5",
+      "git_blob": "6fa6e96a92276dd1078fb1303252c2f43c81dcdb"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.pdf",
+      "bytes": 141779,
+      "sha256": "a371651cd5915c856dddc0ec32bb8705339412be466b26d3a594b05e6e93c6c1",
+      "git_blob": "9c66db9fe3fdbd4081faa617cec540ac1685b0ef"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.docx",
+      "bytes": 20812,
+      "sha256": "a11830bd9f65a4de8dbd913cd4cdf84a2c2fc58cee167e1fccd2229dd149ea74",
+      "git_blob": "051d629fa3361c73ad33fa54df646ff3dcad5b82"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.fulltext.json",
+      "bytes": 21433,
+      "sha256": "761fe5852ba9e33b4db5dbdc19ceae2335da4ece538f4a903d536bcef70032e2",
+      "git_blob": "b60ae831f66d4b4ffa39add100f23fcc97740d5d"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.html",
+      "bytes": 26029,
+      "sha256": "731391bf402632f703e57481346bd2adaa7ff2e0e7b53517751c78f9a53e2731",
+      "git_blob": "b17a16e212f7a5b1ba74792b3312b31d3a756cc5"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.md",
+      "bytes": 20960,
+      "sha256": "a14b092f6ee8734c1d90fd02c9b68b937eaf3e8f6811a188e004e45f2458a263",
+      "git_blob": "eac7489a6aba2cd11e606eeed23cea079f7118ee"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.pdf",
+      "bytes": 137544,
+      "sha256": "20e5ce5a1fd4c402970eff753dbd1b65b2b1ed8437692eacb42d077d125b8818",
+      "git_blob": "e70628fef2fbac3f29d1b2f091b11100cf8f6cab"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/en.html",
+      "bytes": 29843,
+      "sha256": "e7e579e27f761568c2fe0eca9e6d47bba906fd4e24cfe15f98eae65d14b24a58",
+      "git_blob": "1c08fe77600d697a7efaa83a03308f4d0b124fa2"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/index.html",
+      "bytes": 4696,
+      "sha256": "fdc612581aa2b2aa97e52444afc576eda0e675d71f71c678fcda67102324dbf3",
+      "git_blob": "4a0487827d2c7da1ba5dcc430c52ee8a7cbfa1d0"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/ku.html",
+      "bytes": 27152,
+      "sha256": "6deba1fa4c9429749b2edb80fa99b62ddc6a91f9b7e90a19fe0b43af4e87c09b",
+      "git_blob": "e39e91946944fe2226efc8a1083d8684f8523407"
+    },
+    {
+      "path": "publications/Y03-BILIM-DIN-01/v03-r01/llms.txt",
+      "bytes": 556,
+      "sha256": "27d45f2d3e199e331d78230c84086fc2a6693330165a2712bf7be21df9861069",
+      "git_blob": "38ea8ae8acc7497c1107e6a5caa11b60bae36dfd"
+    }
+  ]
+}

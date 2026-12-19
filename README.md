@@ -117,6 +117,22 @@ Niyet, Kirin, Encam û Berpirsiyarî
 
 [Önceki v09 okuma kaydı](publications/L2-K03/v09/index.html) · [Önceki sürüm DOI’si](https://doi.org/10.5281/zenodo.24759830).
 
+**Y03-FORMAL-01 v04-r01 — Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma · Composition, Revisable Verification and Termination in Zanistarast Operators** · [DOI 10.5281/zenodo.25424330](https://doi.org/10.5281/zenodo.25424330) · CC BY 4.0.
+
+[English](publications/Y03-FORMAL-01/v04-r01/en.html) · [Kurmancî](publications/Y03-FORMAL-01/v04-r01/ku.html) · [Okuma ve indirme](publications/Y03-FORMAL-01/v04-r01/index.html) · [Makine okuması](publications/Y03-FORMAL-01/v04-r01/MACHINE-READABLE.json).
+
+**Y03-BILIM-DIN-01 v03-r01 — Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama · Science and Religion: Explanatory Domains, Interpretive Bridges, and Reciprocal Testing** · [DOI 10.5281/zenodo.25424393](https://doi.org/10.5281/zenodo.25424393) · CC BY 4.0.
+
+[English](publications/Y03-BILIM-DIN-01/v03-r01/en.html) · [Kurmancî](publications/Y03-BILIM-DIN-01/v03-r01/ku.html) · [Okuma ve indirme](publications/Y03-BILIM-DIN-01/v03-r01/index.html) · [Makine okuması](publications/Y03-BILIM-DIN-01/v03-r01/MACHINE-READABLE.json).
+
+**L2-ENF v08-r01 — Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları · Approving a Claim and Its Transmission Path: Source, Record and Code Errors** · [DOI 10.5281/zenodo.25424429](https://doi.org/10.5281/zenodo.25424429) · CC BY 4.0.
+
+[English](publications/L2-ENF/v08-r01/en.html) · [Kurmancî](publications/L2-ENF/v08-r01/ku.html) · [Okuma ve indirme](publications/L2-ENF/v08-r01/index.html) · [Makine okuması](publications/L2-ENF/v08-r01/MACHINE-READABLE.json).
+
+**Y03-KANIT-KABUL-01 v04-r01 — Bilimsel Kanıttan Sorumlu Kabule · From Scientific Evidence to Responsible Assent: Truth, Correction, and Authority in Zanistarast** · [DOI 10.5281/zenodo.25424465](https://doi.org/10.5281/zenodo.25424465) · CC BY 4.0.
+
+[English](publications/Y03-KANIT-KABUL-01/v04-r01/en.html) · [Kurmancî](publications/Y03-KANIT-KABUL-01/v04-r01/ku.html) · [Okuma ve indirme](publications/Y03-KANIT-KABUL-01/v04-r01/index.html) · [Makine okuması](publications/Y03-KANIT-KABUL-01/v04-r01/MACHINE-READABLE.json).
+
 **H04 v15-r01 — Six-plus-Tek: From Possibility to Responsibility** · [Yayımlanmış sürüm DOI’si](https://doi.org/10.5281/zenodo.25229369).
 
 [English](publications/H04/v15-r01/en.html) · [Kurmancî tam çeviri](publications/H04/v15-r01/ku.html) · [Okuma ve indirme](publications/H04/v15-r01/index.html) · [Makine okuması](publications/H04/v15-r01/MACHINE-READABLE.json). İngilizce yayın ve Kurmancî çeviri aynı sürüme bağlıdır; çeviri aynı kaynak DOI’sini kullanır.

@@ -1,0 +1,9 @@
+# Composition, Revisable Verification and Termination in Zanistarast Operators
+
+Y03-FORMAL-01 · v04-r01 · Veysi yê MALA SAF
+
+- [English](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-FORMAL-01/v04-r01/en.html)
+- [Kurmancî](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-FORMAL-01/v04-r01/ku.html)
+- [Publication](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-FORMAL-01/v04-r01/index.html)
+- [Zenodo](https://zenodo.org/records/25424330)
+- DOI 10.5281/zenodo.25424330

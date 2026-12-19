@@ -1592,19 +1592,30 @@
       ],
       "science_order": 33,
       "science_section": 7,
-      "title": "Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma",
+      "title": "Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma",
       "title_en": "Composition, Revisable Verification and Termination in Zanistarast Operators",
       "question": "Düzeltilebilir doğrulama hangi koşullarda sonlanır?",
       "route": "makaleler/Y03-FORMAL-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v04-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-FORMAL-01/v04-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-FORMAL-01/v04-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-FORMAL-01/v04-r01/index.html",
+      "machine_path": "publications/Y03-FORMAL-01/v04-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H03"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25424330",
+      "zenodo_url": "https://zenodo.org/records/25424330"
     },
     {
       "key": "Y03-BILIM-DIN-01",
@@ -1618,19 +1629,30 @@
       ],
       "science_order": 34,
       "science_section": 7,
-      "title": "Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama",
+      "title": "Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama",
       "title_en": "Science and Religion: Explanatory Domains, Interpretive Bridges, and Reciprocal Testing",
       "question": "Bilimsel ve dinî yorumlar hangi koşullarda birbirini sınar?",
       "route": "makaleler/Y03-BILIM-DIN-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-BILIM-DIN-01/v03-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-BILIM-DIN-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-BILIM-DIN-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-BILIM-DIN-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H03"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25424393",
+      "zenodo_url": "https://zenodo.org/records/25424393"
     },
     {
       "key": "L2-ENF",
@@ -1645,19 +1667,30 @@
       ],
       "science_order": 35,
       "science_section": 7,
-      "title": "Savın ve aktarım yolunun kabulü: kaynak, kayıt ve kod hataları",
+      "title": "Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları",
       "title_en": "Approving a Claim and Its Transmission Path: Source, Record and Code Errors",
       "question": "Aktarım hatası ile savın yanlışlığı nasıl ayrılır?",
       "route": "makaleler/L2-ENF.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v08-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/L2-ENF/v08-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/L2-ENF/v08-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/L2-ENF/v08-r01/index.html",
+      "machine_path": "publications/L2-ENF/v08-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H03"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25424429",
+      "zenodo_url": "https://zenodo.org/records/25424429"
     },
     {
       "key": "Y03-KANIT-KABUL-01",
@@ -1671,19 +1704,30 @@
       ],
       "science_order": 36,
       "science_section": 7,
-      "title": "Bilimsel kanıttan sorumlu kabule",
+      "title": "Bilimsel Kanıttan Sorumlu Kabule",
       "title_en": "From Scientific Evidence to Responsible Assent: Truth, Correction, and Authority in Zanistarast",
       "question": "Kanıttan sorumlu kabule hangi gerekçelerle geçilir?",
       "route": "makaleler/Y03-KANIT-KABUL-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v04-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-KANIT-KABUL-01/v04-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-KANIT-KABUL-01/v04-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-KANIT-KABUL-01/v04-r01/index.html",
+      "machine_path": "publications/Y03-KANIT-KABUL-01/v04-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H03"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25424465",
+      "zenodo_url": "https://zenodo.org/records/25424465"
     },
     {
       "key": "NEWROZA-KAWA-01",

@@ -1,0 +1,172 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "L2-ENF",
+  "queue_position": 35,
+  "version": "v08-r01",
+  "scientific_version": "v08-r01",
+  "title": "Approving a Claim and Its Transmission Path: Source, Record and Code Errors",
+  "titles": {
+    "en": "Approving a Claim and Its Transmission Path: Source, Record and Code Errors",
+    "tr": "Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları",
+    "kmr": "Qebûlkirina Îdîayê û Rêya Veguhastina Wê: Çewtiyên Çavkanî, Tomar û Kodê"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-19",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25424429",
+  "doi_url": "https://doi.org/10.5281/zenodo.25424429",
+  "zenodo_record_url": "https://zenodo.org/records/25424429",
+  "concept_doi": "10.5281/zenodo.25424428",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/L2-ENF/v08-r01/index.html",
+  "english": "publications/L2-ENF/v08-r01/en.html",
+  "kurmanci": "publications/L2-ENF/v08-r01/ku.html",
+  "machine_readable": "publications/L2-ENF/v08-r01/MACHINE-READABLE.json",
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "bytes": 293,
+      "sha256": "53ab7db9b1cf4b8cb28c7351339279852b444831688c7446ca55cd85ecf690be",
+      "git_blob": "5659aed81d27e2402688d8ba3565080b589b64cd",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/CITATION.bib"
+    },
+    {
+      "file": "article/L2-ENF-EN-v08-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 18436,
+      "sha256": "b7b5bf9d2911fd6dba5ea81205ff1bea8e7ca62bd2f4ef41253a7eda9a966562",
+      "git_blob": "8c603b01d1216ae8aaca0a3092628845f8853eba",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25424429/files/L2-ENF-EN-v08-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-ENF-EN-v08-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 20397,
+      "sha256": "0485d41947999512b0eb88680c5b01d807f60f019c183bcc4e19644455e91ca6",
+      "git_blob": "f35f057971a65bd4b37278a757d54658bd8b3f7d",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25424429/files/L2-ENF-EN-v08-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-ENF-EN-v08-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 185136,
+      "sha256": "3e3bccfa5537634860e536f97f8e487ce6378d924b6de81d7f652175ff9659dc",
+      "git_blob": "47706220c160e5015d660ea26bae2250229c8775",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25424429/files/L2-ENF-EN-v08-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-ENF-EN-v08-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 42181,
+      "sha256": "aa8a0098963e1c0ec95219f43a7b15b4e3d06f602f2f3dbcb25a6caf0535ee1b",
+      "git_blob": "1b36930a593bf5f9e153caa04259abb6ea7dd20e",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.html",
+      "zenodo_url": "https://zenodo.org/records/25424429/files/L2-ENF-EN-v08-r01.html?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-ENF-EN-v08-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 18971,
+      "sha256": "d2d1489b32235cfdba7e08b5d9c32bc526b10056f6e4d4ee83bf3356567bf9b3",
+      "git_blob": "b050c97dd710d2938a09177c809f52c0efad4082",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.fulltext.json",
+      "zenodo_url": "https://zenodo.org/records/25424429/files/L2-ENF-EN-v08-r01.fulltext.json?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-ENF-EN-v08-r01.metadata.json",
+      "language": "en",
+      "format": "metadata.json",
+      "bytes": 1642,
+      "sha256": "daac769474998f9f637d23f3d3e6edd2b232ac03b31da09b42f40cc42e5f44fe",
+      "git_blob": "868ae96ace85c45cba1e9d2272587365ebb58fe2",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/article/L2-ENF-EN-v08-r01.metadata.json",
+      "zenodo_url": "https://zenodo.org/records/25424429/files/L2-ENF-EN-v08-r01.metadata.json?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-ENF-KU-v08-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 18461,
+      "sha256": "03af4e5b4afd26b22b04defae788223b7dd72fa1ad11fbc89ba852fef2b484ff",
+      "git_blob": "d7752ced9354a5476022e016d2578c897d79774f",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.md"
+    },
+    {
+      "file": "article/L2-ENF-KU-v08-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 20336,
+      "sha256": "f33f5de7e19b175be06d2d9376a3b79e6b08b9c23f4ce63027d17c82ca197868",
+      "git_blob": "ec68ff18c1a308d9d918b0ea9dc28890f3256981",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.docx"
+    },
+    {
+      "file": "article/L2-ENF-KU-v08-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 196647,
+      "sha256": "bf13991174b2eb05f1c0e177c654fbaf5457487917dfbef66f5cd249bc1795d4",
+      "git_blob": "e248591a8780f597239f61e873eee17d8227aaae",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.pdf"
+    },
+    {
+      "file": "article/L2-ENF-KU-v08-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 50011,
+      "sha256": "480f7f7209bd46f352593d3e7e510bd6cbbcf0ec806bcf104c68b05d0857d990",
+      "git_blob": "1319782f36a9d92f1096960e562fef2534e8b893",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.html"
+    },
+    {
+      "file": "article/L2-ENF-KU-v08-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 18981,
+      "sha256": "cac81d4a4ecfd7b7f2f09e4d8ecd7e6274cc9eb69cb87cd927b2e09be319cbbe",
+      "git_blob": "7a1c8387eb33752229d17c7e47de4c8c25a83de2",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/article/L2-ENF-KU-v08-r01.fulltext.json"
+    }
+  ],
+  "reproducibility_supplements": [
+    {
+      "file": "L2-ENF-v08-r01-checks.py",
+      "url": "https://zenodo.org/records/25424429/files/L2-ENF-v08-r01-checks.py?download=1",
+      "bytes": 8308,
+      "sha256": "c972afd2e52b7d1d9ceafa984dfe8e5e08ff46bf881f19d24a8f40dc40bddf5b"
+    }
+  ],
+  "translation": {
+    "language": "kmr",
+    "scientific_version": "v08-r01",
+    "translated_from_language": "en",
+    "source_doi": "10.5281/zenodo.25424429",
+    "separate_doi": null
+  }
+}

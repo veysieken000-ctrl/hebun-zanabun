@@ -1,0 +1,165 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "Y03-BILIM-DIN-01",
+  "queue_position": 34,
+  "version": "v03-r01",
+  "scientific_version": "v03-r01",
+  "title": "Science and Religion: Explanatory Domains, Interpretive Bridges, and Reciprocal Testing",
+  "titles": {
+    "en": "Science and Religion: Explanatory Domains, Interpretive Bridges, and Reciprocal Testing",
+    "tr": "Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama",
+    "kmr": "Zanist û Dîn: Qadên Ravekirinê, Pirên Şîrovekirinê û Ceribandina Du Alî"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-19",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25424393",
+  "doi_url": "https://doi.org/10.5281/zenodo.25424393",
+  "zenodo_record_url": "https://zenodo.org/records/25424393",
+  "concept_doi": "10.5281/zenodo.25424392",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/Y03-BILIM-DIN-01/v03-r01/index.html",
+  "english": "publications/Y03-BILIM-DIN-01/v03-r01/en.html",
+  "kurmanci": "publications/Y03-BILIM-DIN-01/v03-r01/ku.html",
+  "machine_readable": "publications/Y03-BILIM-DIN-01/v03-r01/MACHINE-READABLE.json",
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "bytes": 315,
+      "sha256": "804f92188423d32003ece26225136f1258844fcb93ef9de462ac6363ff7060fe",
+      "git_blob": "9613e3994ea3e743456369e4e039b78f03624e56",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/CITATION.bib"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-EN-v03-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 23539,
+      "sha256": "c9090f97a0aecfb622b6576f4147111253bb9e0a6389135bc9915c444dc9d088",
+      "git_blob": "54a9f7729200ccb741a54a9fb2a952401f994afa",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25424393/files/Y03-BILIM-DIN-01-EN-v03-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-EN-v03-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 21919,
+      "sha256": "117954832e3f663f5ada4f43d22ee8a37b1a4ffb5254661808f3a49fe478697a",
+      "git_blob": "643c9d8f34beacb6d70b96ff551fafedc80cd1ed",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25424393/files/Y03-BILIM-DIN-01-EN-v03-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-EN-v03-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 141779,
+      "sha256": "a371651cd5915c856dddc0ec32bb8705339412be466b26d3a594b05e6e93c6c1",
+      "git_blob": "9c66db9fe3fdbd4081faa617cec540ac1685b0ef",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25424393/files/Y03-BILIM-DIN-01-EN-v03-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-EN-v03-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 28720,
+      "sha256": "aaaff9191d47d2b773a397dcf584db3ff1d795bef911afe039d13a08bbdd9616",
+      "git_blob": "4e95cf20357db4eb0528e6f0da0f6740cb46313f",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.html",
+      "zenodo_url": "https://zenodo.org/records/25424393/files/Y03-BILIM-DIN-01-EN-v03-r01.html?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-EN-v03-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 24027,
+      "sha256": "5cbc1d57e14db1d97fdf47804712f5241122a1b45771916937aa1748369a3464",
+      "git_blob": "65edf0ac7c1a847f39e6c8a97be566a671a93386",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.fulltext.json",
+      "zenodo_url": "https://zenodo.org/records/25424393/files/Y03-BILIM-DIN-01-EN-v03-r01.fulltext.json?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-EN-v03-r01.metadata.json",
+      "language": "en",
+      "format": "metadata.json",
+      "bytes": 1733,
+      "sha256": "4472473ff3ed9d48a8f8c41b0b35c2120adac8d6a9a97e7b55b50edf6e8383b5",
+      "git_blob": "6fa6e96a92276dd1078fb1303252c2f43c81dcdb",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-EN-v03-r01.metadata.json",
+      "zenodo_url": "https://zenodo.org/records/25424393/files/Y03-BILIM-DIN-01-EN-v03-r01.metadata.json?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-KU-v03-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 20960,
+      "sha256": "a14b092f6ee8734c1d90fd02c9b68b937eaf3e8f6811a188e004e45f2458a263",
+      "git_blob": "eac7489a6aba2cd11e606eeed23cea079f7118ee",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.md"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-KU-v03-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 20812,
+      "sha256": "a11830bd9f65a4de8dbd913cd4cdf84a2c2fc58cee167e1fccd2229dd149ea74",
+      "git_blob": "051d629fa3361c73ad33fa54df646ff3dcad5b82",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.docx"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-KU-v03-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 137544,
+      "sha256": "20e5ce5a1fd4c402970eff753dbd1b65b2b1ed8437692eacb42d077d125b8818",
+      "git_blob": "e70628fef2fbac3f29d1b2f091b11100cf8f6cab",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.pdf"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-KU-v03-r01.html",
+      "language": "kmr",
+      "format": "html",
+      "bytes": 26029,
+      "sha256": "731391bf402632f703e57481346bd2adaa7ff2e0e7b53517751c78f9a53e2731",
+      "git_blob": "b17a16e212f7a5b1ba74792b3312b31d3a756cc5",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.html"
+    },
+    {
+      "file": "article/Y03-BILIM-DIN-01-KU-v03-r01.fulltext.json",
+      "language": "kmr",
+      "format": "fulltext.json",
+      "bytes": 21433,
+      "sha256": "761fe5852ba9e33b4db5dbdc19ceae2335da4ece538f4a903d536bcef70032e2",
+      "git_blob": "b60ae831f66d4b4ffa39add100f23fcc97740d5d",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/article/Y03-BILIM-DIN-01-KU-v03-r01.fulltext.json"
+    }
+  ],
+  "reproducibility_supplements": [],
+  "translation": {
+    "language": "kmr",
+    "scientific_version": "v03-r01",
+    "translated_from_language": "en",
+    "source_doi": "10.5281/zenodo.25424393",
+    "separate_doi": null
+  }
+}

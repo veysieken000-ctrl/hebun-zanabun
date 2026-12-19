@@ -1,0 +1,126 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "Y03-KANIT-KABUL-01",
+  "scientific_version": "v04-r01",
+  "doi": "10.5281/zenodo.25424465",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/CITATION.bib",
+      "bytes": 325,
+      "sha256": "b12433dc20e01777451d76ba42e40ca089cfb94ac416ee05e53bfa4f6a30e1b3",
+      "git_blob": "bb071c091d04b489cd798bbe7dde4da50c5294a7"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/CITATION.cff",
+      "bytes": 471,
+      "sha256": "d114e53e4bbcaa90e9a5112614518d228144ce97a81d0b176fa5f1da82112fe0",
+      "git_blob": "302292e1a17eb436cfea5f21d1f423f69f000127"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/MACHINE-READABLE.json",
+      "bytes": 7344,
+      "sha256": "3b2be0899c9fe60477e11db20d34c874a98cfc63a980ffc30b9df71319086ce0",
+      "git_blob": "7ac2444d86ba6f153e5b3ca1d81d6c4cda3debd0"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/PUBLICATION.json",
+      "bytes": 8074,
+      "sha256": "6f14d5e774c71bb602c9a19deca8905dcd5f1db5cb4b8482feb18ee1dd5b734c",
+      "git_blob": "49e5ea38e23f6d25573f29b0d7b08be20e23b97d"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/article/Y03-KANIT-KABUL-01-EN-v04-r01.docx",
+      "bytes": 21388,
+      "sha256": "56cb86e8d6c3c7b5feb4a49cad48f6adaf741df8ccd3e11ec55e8e5b2d35772f",
+      "git_blob": "6a65a7cb68b6c52b28bf16e3521bf5c52f048516"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/article/Y03-KANIT-KABUL-01-EN-v04-r01.fulltext.json",
+      "bytes": 21321,
+      "sha256": "b838ca9f8930c54e29745d07fd6183732ef14a87a3192515360cc066a46ff16b",
+      "git_blob": "21cb7124a28760ba403387e819b05fadd6223b75"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/article/Y03-KANIT-KABUL-01-EN-v04-r01.html",
+      "bytes": 48958,
+      "sha256": "70c45a5fb00de1e14365e539343ae8c5c41ade928651b15ce85a5fc437a25c13",
+      "git_blob": "0adccb3e3316afedd7eccca2bc538a6c69236388"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/article/Y03-KANIT-KABUL-01-EN-v04-r01.md",
+      "bytes": 20797,
+      "sha256": "456b6eee1f19a68771f10d1cd75e314fa257aa0f6590f0bb42ad12f57ed39ba5",
+      "git_blob": "db7abd6e16db03432b6bfd3ab6b990e4a1aa391f"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/article/Y03-KANIT-KABUL-01-EN-v04-r01.metadata.json",
+      "bytes": 1910,
+      "sha256": "6d2c4d2bb52bf94dac397fe04985b966ad5af08ace70153b3debf990f6f5f779",
+      "git_blob": "a9eb67194a91dc9f78440f9b5a24e097b2754d14"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/article/Y03-KANIT-KABUL-01-EN-v04-r01.pdf",
+      "bytes": 188189,
+      "sha256": "91da3f371dbf5afb14b0c34d0c9de74a8802428490968d56e407bb9b0e2e71b3",
+      "git_blob": "27afdb2c8f5ac5aa7ae8f0f99343fe384869092d"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/article/Y03-KANIT-KABUL-01-KU-v04-r01.docx",
+      "bytes": 19562,
+      "sha256": "f0daf0e8e1c8470afb935b3ab3968d84d48ffaabcb1f7cb585af646526ed0a3d",
+      "git_blob": "83b6a48b7df804645126b0734aff86e312174868"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/article/Y03-KANIT-KABUL-01-KU-v04-r01.fulltext.json",
+      "bytes": 17223,
+      "sha256": "cbea23635551f82616aa4733e620b41307c0669b55966186088c3c81d83c143c",
+      "git_blob": "226ac498a56f82e0f0f846adcef43998469d4b53"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/article/Y03-KANIT-KABUL-01-KU-v04-r01.html",
+      "bytes": 42574,
+      "sha256": "d63faca6869b37eb98adf991d52a9c2ed6c612b5124a72954d010298be8d95ab",
+      "git_blob": "c890c5abecc19fa0b58c3a0d83596e8af1901362"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/article/Y03-KANIT-KABUL-01-KU-v04-r01.md",
+      "bytes": 16676,
+      "sha256": "7d4486a66d42eacfeed4ac903a5f3047f5a932615fea0b4c25218b92669e15dc",
+      "git_blob": "e34f55d4c35a3898d54fcc2c4de871c08b5a50df"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/article/Y03-KANIT-KABUL-01-KU-v04-r01.pdf",
+      "bytes": 179005,
+      "sha256": "aa0c5dcdd299d2adf62137540f0ff88a15306f91320e58ad7313b34b27fa2b70",
+      "git_blob": "9b33f8fe51058d136b2224efa6b48962643a8efb"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/en.html",
+      "bytes": 50089,
+      "sha256": "e19a66bc7e1834f7079a424e87bcf9886f54d9218da029df7692aed4d5d968f8",
+      "git_blob": "f099b45aae9312a6677041c1fe0644536f702832"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/index.html",
+      "bytes": 4878,
+      "sha256": "bd25c7fc828983746c8d8f9b90666e4f4fbf3ca1b08aaec4b3902ddda113721f",
+      "git_blob": "c0159b27ed1fe49a9272a64cfe0d4f416ea41f3e"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/ku.html",
+      "bytes": 43705,
+      "sha256": "9c1ea17703f51139dde937b16745c14e3044d0fdbf5ac5124726f48f08f8c544",
+      "git_blob": "705b7be419d44a423ec40b7e81fa413624b55a85"
+    },
+    {
+      "path": "publications/Y03-KANIT-KABUL-01/v04-r01/llms.txt",
+      "bytes": 572,
+      "sha256": "299a61b74df2554ec25e0a01a3e4da4b2456a96a97b29c2f095fc8f3616339ad",
+      "git_blob": "8721c71ca8f6959787f5a71221f1741280571b93"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# From Scientific Evidence to Responsible Assent: Truth, Correction, and Authority in Zanistarast
+
+Y03-KANIT-KABUL-01 · v04-r01 · Veysi yê MALA SAF
+
+- [English](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KANIT-KABUL-01/v04-r01/en.html)
+- [Kurmancî](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KANIT-KABUL-01/v04-r01/ku.html)
+- [Publication](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KANIT-KABUL-01/v04-r01/index.html)
+- [Zenodo](https://zenodo.org/records/25424465)
+- DOI 10.5281/zenodo.25424465
