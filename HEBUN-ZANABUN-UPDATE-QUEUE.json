@@ -1138,6 +1138,106 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "L2-K02@v09-r05",
+      "queue_position": 31,
+      "execution_order": 31,
+      "article_id": "L2-K02",
+      "code": "ZS-HIST-35",
+      "scientific_version": "v09-r05",
+      "target_version": "v09-r05",
+      "title": "Geological Eras and the Direction of Development",
+      "title_tr": "Jeolojik Devirler ve Gelişimin Yönü",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25405510",
+      "zenodo_url": "https://zenodo.org/records/25405510",
+      "concept_doi": "10.5281/zenodo.25405509",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/L2-K02.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/L2-K02/v09-r05/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "L2-K02-EN-v09-r05.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 57186,
+          "sha256": "474355ded6cc92d3fb55443f0b1467b6be37cfe292c15a6921fe4f8554b0bd82",
+          "md5": "7426044ee4dce260ad0b2d639e9a9d22",
+          "url": "https://zenodo.org/records/25405510/files/L2-K02-EN-v09-r05.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K02-EN-v09-r05.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 37170,
+          "sha256": "75d3357916cf4147d9e402f3505c9eb9321b111b0479af718ef9a58819a5f64c",
+          "md5": "44fa589bbee9786f2e155c0b11230e2b",
+          "url": "https://zenodo.org/records/25405510/files/L2-K02-EN-v09-r05.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K02-EN-v09-r05.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 263136,
+          "sha256": "ee769a96fb23dc958cc9ba209a0c47463b019ff6643ab3050d7c3a2251fd9cef",
+          "md5": "c35ce9150e30419364476257f7176d1f",
+          "url": "https://zenodo.org/records/25405510/files/L2-K02-EN-v09-r05.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K02-EN-v09-r05.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 64263,
+          "sha256": "525e90bf866415e109e180fe396e2f3eaf9e2cc0f8780b4d5ea8f3c8045e7a2e",
+          "md5": "a265cd6c235dd0831d05a03504d54cc1",
+          "url": "https://zenodo.org/records/25405510/files/L2-K02-EN-v09-r05.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K02-EN-v09-r05.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 57944,
+          "sha256": "7175fc0a94b0f1716c67ec15995c8d222cdc49a478cdc47dc88868d114385548",
+          "md5": "7d3ca2ad24f678fee538b4812c7d34f4",
+          "url": "https://zenodo.org/records/25405510/files/L2-K02-EN-v09-r05.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K02-v09-r05-pilot-cases.csv",
+          "language": "zxx",
+          "format": "csv",
+          "bytes": 1158,
+          "sha256": "947a8b8a602d17dc1d9108ca8d3d933119ba74e0630fc0f67938e2743cf8e9a9",
+          "md5": "fa36b15a15c373e1230157d5a54a9b2f",
+          "url": "https://zenodo.org/records/25405510/files/L2-K02-v09-r05-pilot-cases.csv?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25405510",
+        "record_url": "https://zenodo.org/records/25405510",
+        "verified_file_count": 6,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -2028,7 +2128,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 11,
+    "pending": 12,
     "completed": 19,
     "total": 72,
     "ZS": 36,
@@ -9244,24 +9344,24 @@
       "code": "ZS-HIST-35",
       "legacy_number": 35,
       "phase": "ZS",
-      "title": "Jeolojik daralma, rakip öngörüler ve örnekleme",
-      "scientific_version": "v08",
-      "queue_key": "L2-K02@v08",
+      "title": "Jeolojik Devirler ve Gelişimin Yönü",
+      "scientific_version": "v09-r05",
+      "queue_key": "L2-K02@v09-r05",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
       "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/L2-K02.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25405510",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true
     },
     {
       "queue_position": 32,
