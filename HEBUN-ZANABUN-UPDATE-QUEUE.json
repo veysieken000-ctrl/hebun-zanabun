@@ -648,6 +648,96 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "Y03-SEVGI-01@v03-r01",
+      "queue_position": 26,
+      "execution_order": 26,
+      "article_id": "Y03-SEVGI-01",
+      "code": "ZS-MIND-19",
+      "scientific_version": "v03-r01",
+      "target_version": "v03-r01",
+      "title": "Love, the Orientation to Knowing, and Epistemic Warrant",
+      "title_tr": "Sevgi, Bilme Yönelimi ve Epistemik Gerekçe",
+      "current_showcase_version": "v02",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25405358",
+      "zenodo_url": "https://zenodo.org/records/25405358",
+      "concept_doi": "10.5281/zenodo.24915472",
+      "previous_version_doi": "10.5281/zenodo.24915473",
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/Y03-SEVGI-01.html",
+      "current_reading_route": "publications/Y03-SEVGI-01/v02/index.html",
+      "target_reading_route": "publications/Y03-SEVGI-01/v03-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "Y03-SEVGI-01-EN-v03-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 29161,
+          "sha256": "4dcaddd1670442742de879c9f028b6a869ec1d447d611b8d89386243633b3b97",
+          "md5": "7392823db7833ee22c8126db25e6f0b7",
+          "url": "https://zenodo.org/records/25405358/files/Y03-SEVGI-01-EN-v03-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-SEVGI-01-EN-v03-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 24496,
+          "sha256": "a725f047e3e990b84cb08e0c5304638d6e6105bcfc2d44712258134768aa14d9",
+          "md5": "29911ca6a5a4e9a180e097cd6bbf7eef",
+          "url": "https://zenodo.org/records/25405358/files/Y03-SEVGI-01-EN-v03-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-SEVGI-01-EN-v03-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 178055,
+          "sha256": "7924a11c6b9bcabdc625aaf9f903c2e23170e0a792f6e73988cffb05771a9af7",
+          "md5": "247d9ca41b465fc45e5986c15f4f1544",
+          "url": "https://zenodo.org/records/25405358/files/Y03-SEVGI-01-EN-v03-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-SEVGI-01-EN-v03-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 43106,
+          "sha256": "e81b53b499c07f6bf7aeb12bc0129137ee0d8950d65a89880af8b58a0794cdfb",
+          "md5": "c1752604d23eaaa0cdf3e852253a35a4",
+          "url": "https://zenodo.org/records/25405358/files/Y03-SEVGI-01-EN-v03-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-SEVGI-01-EN-v03-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 29733,
+          "sha256": "8bb09b99e96dfde9dd8a9a8485bde86272dd163f21e789f19096011fb9436a35",
+          "md5": "14de0ed12fc2700672d2fc0c92611938",
+          "url": "https://zenodo.org/records/25405358/files/Y03-SEVGI-01-EN-v03-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25405358",
+        "record_url": "https://zenodo.org/records/25405358",
+        "verified_file_count": 5,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1538,7 +1628,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 6,
+    "pending": 7,
     "completed": 19,
     "total": 72,
     "ZS": 36,
@@ -8624,24 +8714,24 @@
       "code": "ZS-MIND-19",
       "legacy_number": 19,
       "phase": "ZS",
-      "title": "Sevgi, bilmeye yöneliş ve epistemik gerekçe",
-      "scientific_version": "v02",
-      "queue_key": "Y03-SEVGI-01@v02",
+      "title": "Sevgi, Bilme Yönelimi ve Epistemik Gerekçe",
+      "scientific_version": "v03-r01",
+      "queue_key": "Y03-SEVGI-01@v03-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
       "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v02",
       "article_route": "makaleler/Y03-SEVGI-01.html",
       "current_reading_route": "publications/Y03-SEVGI-01/v02/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25405358",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true
     },
     {
       "queue_position": 27,
