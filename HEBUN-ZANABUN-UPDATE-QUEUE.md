@@ -1,12 +1,12 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-19 · Europe/Istanbul. Tamamlanan: **19/72**.
+Güncelleme: 2026-12-19 · Europe/Istanbul. Tamamlanan: **31/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** L2-RUH-ZAMAN-01@v06-r02.
+**Sıradaki açık kayıt:** L2-K03@v09.
 
 5. VAROLMA-DUZEN-SISTEM-01 v02-r01: İngilizce/Kurmancî tam metinler, okuma ve indirme dosyaları, dört şekil, DOI ve katalog bağlantıları vitrinde tamamlandı. 32 dosya sabit depo kaydından ve canlı yayından birebir doğrulandı. Aynı sürüm araştırma sitesi listesine devredilip iki liste dosyası geri okundu. Önceki onay engeli yazarın açık onayıyla kapandı. Site satırı yeni sürüm için işaretsizdir; Türkçe kaynak doğrulaması ve site yayını site sohbetinin görevidir. Sıradaki vitrin işi 8. Y03-GECIS-01 v03-r01.
 
@@ -46,6 +46,30 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 
 18. L2-K04 v16-r01 İngilizce ve Kurmancî tam metinleriyle vitrinde yayımlandı. [Canlı okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/index.html). 26 dosya ve katalog bağlantıları doğrulandı. Aynı sürüm [Araştırma Sitesi listesinin 18. satırına](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/1c2f5753e3bccf5900f4e00496eb13b64b632dfe/RESEARCH-SITE-UPDATE-QUEUE.md) devredildi ve geri okundu.
 
+19. L2-RUH-ZAMAN-01 v06-r02 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v06-r02/index.html). 21 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+
+21. A13 v06-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/index.html). 21 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+
+22. A12 v06-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/index.html). 21 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+
+23. H05 v09-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H05/v09-r01/index.html). 20 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+
+24. A05 v05-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A05/v05-r01/index.html). 20 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+
+25. A06 v11-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A06/v11-r01/index.html). 20 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+
+26. Y03-SEVGI-01 v03-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v03-r01/index.html). 20 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+
+27. ZS-MIND-C05 v01-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-MIND-C05/v01-r01/index.html). 18 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+
+28. VARLIK-TARIHI-01 v09-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VARLIK-TARIHI-01/v09-r01/index.html). 18 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+
+29. JEOLOJI-01 v10-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/index.html). 18 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+
+30. INSAN-TARIHI-01 v09-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/INSAN-TARIHI-01/v09-r01/index.html). 18 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+
+31. L2-K02 v09-r05 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K02/v09-r05/index.html). 20 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
@@ -64,19 +88,19 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 16. [x] **EVREN-GENISLEME-01 — Evrenin Genişlemesi** · v02-r01 · [DOI](https://zenodo.org/records/25321178) · `LIVE_PUBLICATION_VERIFIED`
 17. [x] **ZAMAN-01 — Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** · v18-r01 · [DOI](https://doi.org/10.5281/zenodo.25330035) · `LIVE_PUBLICATION_VERIFIED`
 18. [x] **L2-K04 — Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar** · v16-r01 · [DOI](https://doi.org/10.5281/zenodo.25336772) · `LIVE_PUBLICATION_VERIFIED`
-19. [ ] **L2-RUH-ZAMAN-01 — Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman** · v06-r02 · [DOI](https://doi.org/10.5281/zenodo.25339788) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25339788)
+19. [x] **L2-RUH-ZAMAN-01 — Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman** · v06-r02 · [DOI](https://doi.org/10.5281/zenodo.25339788) · `LIVE_PUBLICATION_VERIFIED`
 20. [x] **ZAMAN-SAPMASI-NUH-01 — Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25182045) · `LIVE_PUBLICATION_VERIFIED`
-21. [ ] **A13 — Bütünleşik insanda öz, duygu, akıl ve etik** · v06-r01 · [DOI](https://doi.org/10.5281/zenodo.25343525) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25343525)
-22. [ ] **A12 — Duygunun oluşumu ve ölçümü** · v06-r01 · [DOI](https://doi.org/10.5281/zenodo.25354062) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25354062)
-23. [ ] **H05 — Mevcut bilgiden yeni bilgiye: yenilik ve akıl** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25368687) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25368687)
-24. [ ] **A05 — İyi Nedir, Kötü Nedir?** · v05-r01 · [DOI](https://doi.org/10.5281/zenodo.25405219) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405219)
-25. [ ] **A06 — İkinci bilen ve belirli bir hata** · v11-r01 · [DOI](https://doi.org/10.5281/zenodo.25405295) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405295)
-26. [ ] **Y03-SEVGI-01 — Sevgi, Bilme Yönelimi ve Epistemik Gerekçe** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25405358) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405358)
-27. [ ] **ZS-MIND-C05 — Zihin, Zekâ ve Akıl** · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25405403) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405403)
-28. [ ] **VARLIK-TARIHI-01 — Varlık tarihinde bağımlılık, kronoloji ve sorumluluk** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25405433) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405433)
-29. [ ] **JEOLOJI-01 — Jeolojik hazırlık, biyolojik işlev ve sıfırlama açıklamalarının sınırları** · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25405459) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405459)
-30. [ ] **INSAN-TARIHI-01 — İnsan tarihi: kanıt, iradî faillik ve kurumsal sorumluluk** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25405486) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405486)
-31. [ ] **L2-K02 — Jeolojik Devirler ve Gelişimin Yönü** · v09-r05 · [DOI](https://doi.org/10.5281/zenodo.25405510) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405510)
+21. [x] **A13 — Bütünleşik insanda öz, duygu, akıl ve etik** · v06-r01 · [DOI](https://doi.org/10.5281/zenodo.25343525) · `LIVE_PUBLICATION_VERIFIED`
+22. [x] **A12 — Duygunun oluşumu ve ölçümü** · v06-r01 · [DOI](https://doi.org/10.5281/zenodo.25354062) · `LIVE_PUBLICATION_VERIFIED`
+23. [x] **H05 — Mevcut bilgiden yeni bilgiye: yenilik ve akıl** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25368687) · `LIVE_PUBLICATION_VERIFIED`
+24. [x] **A05 — İyi Nedir, Kötü Nedir?** · v05-r01 · [DOI](https://doi.org/10.5281/zenodo.25405219) · `LIVE_PUBLICATION_VERIFIED`
+25. [x] **A06 — İkinci Bilenin Değerlendirmeye Katkısı: Belirli Bir Hata İçin Ek Gerekçe** · v11-r01 · [DOI](https://doi.org/10.5281/zenodo.25405295) · `LIVE_PUBLICATION_VERIFIED`
+26. [x] **Y03-SEVGI-01 — Sevgi, Bilme Yönelimi ve Epistemik Gerekçe** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25405358) · `LIVE_PUBLICATION_VERIFIED`
+27. [x] **ZS-MIND-C05 — Zihin, Zekâ ve Akıl** · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25405403) · `LIVE_PUBLICATION_VERIFIED`
+28. [x] **VARLIK-TARIHI-01 — Varlık Tarihinde Bağımlılık, Kronoloji ve Sorumluluk** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25405433) · `LIVE_PUBLICATION_VERIFIED`
+29. [x] **JEOLOJI-01 — Jeolojik Hazırlık, Biyolojik İşlev ve Sıfırlama Açıklamalarının Sınırları** · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25405459) · `LIVE_PUBLICATION_VERIFIED`
+30. [x] **INSAN-TARIHI-01 — İnsan Tarihi: Kanıt, İradî Faillik ve Kurumsal Sorumluluk** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25405486) · `LIVE_PUBLICATION_VERIFIED`
+31. [x] **L2-K02 — Jeolojik Devirler ve Gelişimin Yönü** · v09-r05 · [DOI](https://doi.org/10.5281/zenodo.25405510) · `LIVE_PUBLICATION_VERIFIED`
 32. [ ] **L2-K03 — Arkeolojik dönem göstergeleri ve ahlaki faillik** · v09 · `READY_FOR_SHOWCASE_UPDATE` · [DOI 10.5281/zenodo.24759830](https://doi.org/10.5281/zenodo.24759830). Canlı İngilizce ve Kurmancî yayınına ait aynı sürümün kaydı vitrin doğrulamasına devredildi.
 33. [ ] **Y03-FORMAL-01 — Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma** · v03 · `AWAITING_ZENODO_HANDOFF`
 34. [ ] **Y03-BILIM-DIN-01 — Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama** · v02 · `AWAITING_ZENODO_HANDOFF`
