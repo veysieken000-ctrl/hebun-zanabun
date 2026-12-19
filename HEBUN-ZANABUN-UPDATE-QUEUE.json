@@ -1487,7 +1487,25 @@
       "status": "LIVE_PUBLICATION_VERIFIED",
       "article_route": "makaleler/EKOSISTEM-TOPARLANMA-01.html",
       "completion_evidence_reference": "EKOSISTEM-TOPARLANMA-01@v01-r01",
-      "handoff_state": "HANDOFF_PENDING"
+      "handoff_state": "ENQUEUED",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "2ffff7ad4860f8b14f4dbacfea26b4be144404b8",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/2ffff7ad4860f8b14f4dbacfea26b4be144404b8",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "9deb99fda01139b6beef9b76563058330f6e00fd",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "32f981ad445ddb80ab091453000ff56c25eb6387",
+        "queue_position": 20,
+        "queue_key": "EKOSISTEM-TOPARLANMA-01@v01-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "ENQUEUED_READBACK_VERIFIED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "2274267d72529986b4e8246645a864d567044c75"
+      }
     }
   ],
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
@@ -8954,7 +8972,7 @@
           "upstream_checked": true
         }
       ],
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v01-r01",
       "article_route": "makaleler/EKOSISTEM-TOPARLANMA-01.html",
       "current_reading_route": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html",
@@ -8966,7 +8984,25 @@
       "upstream_checked": true,
       "target_reading_route": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html",
       "current_showcase_version": "v01-r01",
-      "showcase_publication_commit": "2274267d72529986b4e8246645a864d567044c75"
+      "showcase_publication_commit": "2274267d72529986b4e8246645a864d567044c75",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "2ffff7ad4860f8b14f4dbacfea26b4be144404b8",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/2ffff7ad4860f8b14f4dbacfea26b4be144404b8",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "9deb99fda01139b6beef9b76563058330f6e00fd",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "32f981ad445ddb80ab091453000ff56c25eb6387",
+        "queue_position": 20,
+        "queue_key": "EKOSISTEM-TOPARLANMA-01@v01-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "ENQUEUED_READBACK_VERIFIED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "2274267d72529986b4e8246645a864d567044c75"
+      }
     },
     {
       "queue_position": 21,
@@ -14324,7 +14360,24 @@
     "queue_key": "EKOSISTEM-TOPARLANMA-01@v01-r01",
     "showcase_publication_commit": "2274267d72529986b4e8246645a864d567044c75",
     "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html",
-    "handoff_state": "HANDOFF_PENDING",
-    "downstream_handoff": null
+    "handoff_state": "ENQUEUED",
+    "downstream_handoff": {
+      "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+      "branch": "main",
+      "commit": "2ffff7ad4860f8b14f4dbacfea26b4be144404b8",
+      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/2ffff7ad4860f8b14f4dbacfea26b4be144404b8",
+      "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+      "queue_blob": "9deb99fda01139b6beef9b76563058330f6e00fd",
+      "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+      "checklist_blob": "32f981ad445ddb80ab091453000ff56c25eb6387",
+      "queue_position": 20,
+      "queue_key": "EKOSISTEM-TOPARLANMA-01@v01-r01",
+      "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "target_readback_exact": true,
+      "target_checked": false,
+      "disposition": "ENQUEUED_READBACK_VERIFIED",
+      "target_queue_write_performed_by_this_task": true,
+      "showcase_publication_commit": "2274267d72529986b4e8246645a864d567044c75"
+    }
   }
 }
