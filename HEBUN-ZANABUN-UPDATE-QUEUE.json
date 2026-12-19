@@ -548,6 +548,106 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "A06@v11-r01",
+      "queue_position": 25,
+      "execution_order": 25,
+      "article_id": "A06",
+      "code": "ZS-MIND-36",
+      "scientific_version": "v11-r01",
+      "target_version": "v11-r01",
+      "title": "A Second Knower and a Specified Error: What Another Assessment Adds",
+      "title_tr": "İkinci bilen ve belirli bir hata",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25405295",
+      "zenodo_url": "https://zenodo.org/records/25405295",
+      "concept_doi": "10.5281/zenodo.25405294",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/A06.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/A06/v11-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A06-EN-v11-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 31171,
+          "sha256": "fd9633fb4a9ca8625ebe7835762de7ce1235b433e201ee75eb7bc7a3a2b4d0fc",
+          "md5": "1a78580b854e92249eaa0f5aaa8e8363",
+          "url": "https://zenodo.org/records/25405295/files/A06-EN-v11-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A06-EN-v11-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 45038,
+          "sha256": "d7a08d0767f09ab6970de4502d275f31d93795cd5a53bd28b6456d6826d374d8",
+          "md5": "fd14b8887e321d980d0ad4bf76774f9f",
+          "url": "https://zenodo.org/records/25405295/files/A06-EN-v11-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A06-EN-v11-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 92017,
+          "sha256": "27b0386970a7d8e275eed44dc9f5edbeb124a96c9d252aece04b23446174e7b1",
+          "md5": "2f3c88d2f0937883379fb7a5330e37f2",
+          "url": "https://zenodo.org/records/25405295/files/A06-EN-v11-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A06-EN-v11-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 44248,
+          "sha256": "a48e0e59085ed2f2497a4d78d635754fc0388574f38f877706f29b7fc5e57158",
+          "md5": "423745afe4b864ca9416e21510779d8d",
+          "url": "https://zenodo.org/records/25405295/files/A06-EN-v11-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A06-EN-v11-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 257086,
+          "sha256": "c969f1329c2bd3f786e493bf493001a164cd97d1155b461d287ffbba38c223b3",
+          "md5": "814bce9ae1fb2268ad1220ad68e3ce53",
+          "url": "https://zenodo.org/records/25405295/files/A06-EN-v11-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "rasterast_cases.py",
+          "language": "zxx",
+          "format": "py",
+          "bytes": 7439,
+          "sha256": "29d554da0cc1643812a55b422de211d54ece1fc9b06999ddc84682ae986048d8",
+          "md5": "02f36e96f4d34b4d326b43cebd261d25",
+          "url": "https://zenodo.org/records/25405295/files/rasterast_cases.py?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25405295",
+        "record_url": "https://zenodo.org/records/25405295",
+        "verified_file_count": 6,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1438,7 +1538,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 5,
+    "pending": 6,
     "completed": 19,
     "total": 72,
     "ZS": 36,
@@ -8499,23 +8599,23 @@
       "legacy_number": 36,
       "phase": "ZS",
       "title": "İkinci bilen ve belirli bir hata",
-      "scientific_version": "v10",
-      "queue_key": "A06@v10",
+      "scientific_version": "v11-r01",
+      "queue_key": "A06@v11-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
       "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/A06.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25405295",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true
     },
     {
       "queue_position": 26,
