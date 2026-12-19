@@ -8,13 +8,13 @@
 
 **33. Y03-FORMAL-01 v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424330).
 
-Güncelleme: 2026-12-19 · Europe/Istanbul. Tamamlanan: **32/72**.
+Güncelleme: 2026-12-19 · Europe/Istanbul. Tamamlanan: **36/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** Y03-FORMAL-01@v04-r01.
+**Sıradaki açık kayıt:** NEWROZA-KAWA-01@UNVERSIONED.
 
 5. VAROLMA-DUZEN-SISTEM-01 v02-r01: İngilizce/Kurmancî tam metinler, okuma ve indirme dosyaları, dört şekil, DOI ve katalog bağlantıları vitrinde tamamlandı. 32 dosya sabit depo kaydından ve canlı yayından birebir doğrulandı. Aynı sürüm araştırma sitesi listesine devredilip iki liste dosyası geri okundu. Önceki onay engeli yazarın açık onayıyla kapandı. Site satırı yeni sürüm için işaretsizdir; Türkçe kaynak doğrulaması ve site yayını site sohbetinin görevidir. Sıradaki vitrin işi 8. Y03-GECIS-01 v03-r01.
 
@@ -80,6 +80,14 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 
 32. L2-K03 v10-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/index.html). 26 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/69e03f22e769f0604841f489d27ba8e1b1ad31ba/RESEARCH-SITE-UPDATE-QUEUE.md).
 
+33. Y03-FORMAL-01 v04-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-FORMAL-01/v04-r01/index.html). 22 dosya canlıdan birebir doğrulandı. Araştırma sitesi devrinin geri okuması bekleniyor.
+
+34. Y03-BILIM-DIN-01 v03-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-BILIM-DIN-01/v03-r01/index.html). 22 dosya canlıdan birebir doğrulandı. Araştırma sitesi devrinin geri okuması bekleniyor.
+
+35. L2-ENF v08-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-ENF/v08-r01/index.html). 22 dosya canlıdan birebir doğrulandı. Araştırma sitesi devrinin geri okuması bekleniyor.
+
+36. Y03-KANIT-KABUL-01 v04-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KANIT-KABUL-01/v04-r01/index.html). 22 dosya canlıdan birebir doğrulandı. Araştırma sitesi devrinin geri okuması bekleniyor.
+
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
@@ -112,10 +120,10 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 30. [x] **INSAN-TARIHI-01 — İnsan Tarihi: Kanıt, İradî Faillik ve Kurumsal Sorumluluk** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25405486) · `LIVE_PUBLICATION_VERIFIED`
 31. [x] **L2-K02 — Jeolojik Devirler ve Gelişimin Yönü** · v09-r05 · [DOI](https://doi.org/10.5281/zenodo.25405510) · `LIVE_PUBLICATION_VERIFIED`
 32. [x] **L2-K03 — Faillik ve Sorumluluk** · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25416085) · `LIVE_PUBLICATION_VERIFIED`
-33. [ ] **Y03-FORMAL-01 — Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25424330) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25424330).
-34. [ ] **Y03-BILIM-DIN-01 — Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25424393) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25424393).
-35. [ ] **L2-ENF — Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları** · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25424429) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25424429).
-36. [ ] **Y03-KANIT-KABUL-01 — Bilimsel Kanıttan Sorumlu Kabule** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25424465) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25424465).
+33. [x] **Y03-FORMAL-01 — Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25424330) · `LIVE_PUBLICATION_VERIFIED`
+34. [x] **Y03-BILIM-DIN-01 — Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25424393) · `LIVE_PUBLICATION_VERIFIED`
+35. [x] **L2-ENF — Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları** · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25424429) · `LIVE_PUBLICATION_VERIFIED`
+36. [x] **Y03-KANIT-KABUL-01 — Bilimsel Kanıttan Sorumlu Kabule** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25424465) · `LIVE_PUBLICATION_VERIFIED`
 37. [ ] **NEWROZA-KAWA-01 — Newroza Kawa Uygarlığı** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 38. [ ] **A11 — Rabûn’da temsil ve itiraza açık karara giden yol** · v08 · `AWAITING_ZENODO_HANDOFF`
 39. [ ] **A22 — Toplumsal roller ve belirli bir işlem için sorumluluk** · v09 · `AWAITING_ZENODO_HANDOFF`
