@@ -1329,7 +1329,25 @@
         "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/index.html",
         "queue_key": "L2-K03@v10-r01"
       },
-      "handoff_state": "HANDOFF_PENDING"
+      "handoff_state": "ENQUEUED",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "69e03f22e769f0604841f489d27ba8e1b1ad31ba",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/69e03f22e769f0604841f489d27ba8e1b1ad31ba",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "24a5f92cefc61126fc15e8bccfdf96e8c0175d92",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "14a03987cf376e3d248612aa5438d8576a51fc24",
+        "queue_position": 32,
+        "queue_key": "L2-K03@v10-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "5cffc852ec485dde6c1a774baec63462c92c674f"
+      }
     }
   ],
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
@@ -11514,7 +11532,7 @@
           }
         }
       ],
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v10-r01",
       "article_route": "makaleler/L2-K03.html",
       "current_reading_route": "publications/L2-K03/v10-r01/index.html",
@@ -11526,7 +11544,25 @@
       "upstream_checked": true,
       "current_showcase_version": "v10-r01",
       "target_reading_route": "publications/L2-K03/v10-r01/index.html",
-      "showcase_publication_commit": "5cffc852ec485dde6c1a774baec63462c92c674f"
+      "showcase_publication_commit": "5cffc852ec485dde6c1a774baec63462c92c674f",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "69e03f22e769f0604841f489d27ba8e1b1ad31ba",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/69e03f22e769f0604841f489d27ba8e1b1ad31ba",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "24a5f92cefc61126fc15e8bccfdf96e8c0175d92",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "14a03987cf376e3d248612aa5438d8576a51fc24",
+        "queue_position": 32,
+        "queue_key": "L2-K03@v10-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "5cffc852ec485dde6c1a774baec63462c92c674f"
+      }
     },
     {
       "queue_position": 33,
@@ -12619,6 +12655,24 @@
     "queue_key": "L2-K03@v10-r01",
     "showcase_publication_commit": "5cffc852ec485dde6c1a774baec63462c92c674f",
     "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/index.html",
-    "handoff_state": "HANDOFF_PENDING"
+    "handoff_state": "ENQUEUED",
+    "downstream_handoff": {
+      "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+      "branch": "main",
+      "commit": "69e03f22e769f0604841f489d27ba8e1b1ad31ba",
+      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/69e03f22e769f0604841f489d27ba8e1b1ad31ba",
+      "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+      "queue_blob": "24a5f92cefc61126fc15e8bccfdf96e8c0175d92",
+      "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+      "checklist_blob": "14a03987cf376e3d248612aa5438d8576a51fc24",
+      "queue_position": 32,
+      "queue_key": "L2-K03@v10-r01",
+      "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "target_readback_exact": true,
+      "target_checked": false,
+      "disposition": "SAME_VERSION_SITE_HANDOFF_PERSISTED",
+      "target_queue_write_performed_by_this_task": true,
+      "showcase_publication_commit": "5cffc852ec485dde6c1a774baec63462c92c674f"
+    }
   }
 }

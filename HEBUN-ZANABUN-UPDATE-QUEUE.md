@@ -70,7 +70,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 
 31. L2-K02 v09-r05 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K02/v09-r05/index.html). 20 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-32. L2-K03 v10-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/index.html). 26 dosya canlıdan birebir doğrulandı. Araştırma sitesi devrinin geri okuması bekleniyor.
+32. L2-K03 v10-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v10-r01/index.html). 26 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/69e03f22e769f0604841f489d27ba8e1b1ad31ba/RESEARCH-SITE-UPDATE-QUEUE.md).
 
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
