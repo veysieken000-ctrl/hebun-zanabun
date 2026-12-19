@@ -107,7 +107,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 17. [x] **ZAMAN-01 — Zeman: Yek’in zamanı, âlemlerin zamanı ve hükmün zamanı** · v18-r01 · [DOI](https://doi.org/10.5281/zenodo.25330035) · `LIVE_PUBLICATION_VERIFIED`
 18. [x] **L2-K04 — Zaman, Entropi ve Olgunlaşma: Kuruluşun Sürdürülmesi ve Sonlu Kaynaklar** · v16-r01 · [DOI](https://doi.org/10.5281/zenodo.25336772) · `LIVE_PUBLICATION_VERIFIED`
 19. [x] **L2-RUH-ZAMAN-01 — Ruh, Karanlık Madde, Karanlık Enerji ve Kuantum Fiziğinde Zaman** · v06-r02 · [DOI](https://doi.org/10.5281/zenodo.25339788) · `LIVE_PUBLICATION_VERIFIED`
-20. [x] **ZAMAN-SAPMASI-NUH-01 — Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25182045) · `LIVE_PUBLICATION_VERIFIED`
+20. [ ] **EKOSISTEM-TOPARLANMA-01 — Ekolojik Eşikler ve Toparlanma** · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25427857) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25427857).
 21. [x] **A13 — Bütünleşik insanda öz, duygu, akıl ve etik** · v06-r01 · [DOI](https://doi.org/10.5281/zenodo.25343525) · `LIVE_PUBLICATION_VERIFIED`
 22. [x] **A12 — Duygunun oluşumu ve ölçümü** · v06-r01 · [DOI](https://doi.org/10.5281/zenodo.25354062) · `LIVE_PUBLICATION_VERIFIED`
 23. [x] **H05 — Mevcut bilgiden yeni bilgiye: yenilik ve akıl** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25368687) · `LIVE_PUBLICATION_VERIFIED`
