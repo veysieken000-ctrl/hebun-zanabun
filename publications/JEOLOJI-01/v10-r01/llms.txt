@@ -1,0 +1,9 @@
+# Geological Preparation, Biological Function, and the Limits of Reset Explanations
+
+JEOLOJI-01 · v10-r01 · Veysi yê MALA SAF
+
+- [English](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/en.html)
+- [Kurmancî](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/ku.html)
+- [Publication](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/index.html)
+- [Zenodo](https://zenodo.org/records/25405459)
+- DOI 10.5281/zenodo.25405459

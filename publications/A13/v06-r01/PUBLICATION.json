@@ -1,0 +1,178 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "A13",
+  "queue_position": 21,
+  "version": "v06-r01",
+  "scientific_version": "v06-r01",
+  "title": "Self, Feeling, Reason and Ethics in an Integrated Human Being",
+  "titles": {
+    "en": "Self, Feeling, Reason and Ethics in an Integrated Human Being",
+    "tr": "Bütünleşik insanda öz, duygu, akıl ve etik",
+    "kmr": "Xwe, hîs, aqil û etîk di mirovekî yekgirtî de"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-17",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25343525",
+  "doi_url": "https://doi.org/10.5281/zenodo.25343525",
+  "concept_doi": "10.5281/zenodo.24886024",
+  "zenodo_record_url": "https://zenodo.org/records/25343525",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/A13/v06-r01/index.html",
+  "english": "publications/A13/v06-r01/en.html",
+  "kurmanci": "publications/A13/v06-r01/ku.html",
+  "machine_readable": "publications/A13/v06-r01/MACHINE-READABLE.json",
+  "files": [
+    {
+      "file": "article/A13-EN-v06-r01.md",
+      "language": "en",
+      "format": "MD",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/article/A13-EN-v06-r01.md",
+      "bytes": 64017,
+      "sha256": "f7861b5f701a4b742529b8dea2068c38f140cc4f760d36327e1df89a4745f573",
+      "git_blob": "62393f30671ac223af500b4f5557e63cc219ee74",
+      "zenodo_url": "https://zenodo.org/records/25343525/files/A13-EN-v06-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A13-EN-v06-r01.docx",
+      "language": "en",
+      "format": "DOCX",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/article/A13-EN-v06-r01.docx",
+      "bytes": 36440,
+      "sha256": "7576b186e20a44ee982869dd8a2d2f5a23b11802b5b77e2a230733a4a0fe068e",
+      "git_blob": "402c963c38003ad0b7f952c538d77cfaafd23ca8",
+      "zenodo_url": "https://zenodo.org/records/25343525/files/A13-EN-v06-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A13-EN-v06-r01.pdf",
+      "language": "en",
+      "format": "PDF",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/article/A13-EN-v06-r01.pdf",
+      "bytes": 258626,
+      "sha256": "40ccff3e1319ae6ec20d6e377425bb76c0ab0c3c449ea9ee43717bb92a8179e0",
+      "git_blob": "62b079fb8499811b456c2b4d0fe2cc363f1adfe4",
+      "zenodo_url": "https://zenodo.org/records/25343525/files/A13-EN-v06-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A13-EN-v06-r01.html",
+      "language": "en",
+      "format": "HTML",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/article/A13-EN-v06-r01.html",
+      "bytes": 74341,
+      "sha256": "10832f174bba76350693accc37f2fbad9ee706a7c990234f64fcb5adcce4b681",
+      "git_blob": "5763bbf39cd2221518f3ed3934e5017262059a76",
+      "zenodo_url": "https://zenodo.org/records/25343525/files/A13-EN-v06-r01.html?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A13-EN-v06-r01.fulltext.json",
+      "language": "en",
+      "format": "JSON_FULLTEXT",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/article/A13-EN-v06-r01.fulltext.json",
+      "bytes": 64892,
+      "sha256": "e3e373a9b83136b2ebed7eb70cba5a2466af1453c7b48b332b034f7c0890f1f4",
+      "git_blob": "a94389ce9f5e40d2b97b439811e9c1a6adf46dd8",
+      "zenodo_url": "https://zenodo.org/records/25343525/files/A13-EN-v06-r01.fulltext.json?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A13-KU-v06-r01.md",
+      "language": "kmr",
+      "format": "MD",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/article/A13-KU-v06-r01.md",
+      "bytes": 66635,
+      "sha256": "dbca3d6c83e34e63c425a0357ab6a337296180e3288d72074a660f10ca10acfa",
+      "git_blob": "336c688e44aa50f20ab7b858af69dc24cf9d0818"
+    },
+    {
+      "file": "article/A13-KU-v06-r01.docx",
+      "language": "kmr",
+      "format": "DOCX",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/article/A13-KU-v06-r01.docx",
+      "bytes": 36879,
+      "sha256": "1d6e5f29aa810abe035b7c7becfe7a78847e84037c092e5807cd62cfb8d5d6c8",
+      "git_blob": "1b72821ee4fb2f2a221886561e44f4ffbb07de4c"
+    },
+    {
+      "file": "article/A13-KU-v06-r01.pdf",
+      "language": "kmr",
+      "format": "PDF",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/article/A13-KU-v06-r01.pdf",
+      "bytes": 255446,
+      "sha256": "7a8a54c67a5e25e197497716b7c1ba04cc1af3013d42639e78941b47decb2453",
+      "git_blob": "3feeb3c743d62b994e9af64f17ce10d9d46f82b9"
+    },
+    {
+      "file": "article/A13-KU-v06-r01.fulltext.json",
+      "language": "kmr",
+      "format": "JSON_FULLTEXT",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/article/A13-KU-v06-r01.fulltext.json",
+      "rendered_from": "article/A13-KU-v06-r01.md",
+      "bytes": 67951,
+      "sha256": "dcead8015cbc144948d1a6485dad8ed4aa5dc6700f1fdb23012bcc30fa824514",
+      "git_blob": "8bb065adfc29ba57f420f5c540e7e42de1f74ea6"
+    },
+    {
+      "file": "article/A13-KU-v06-r01.html",
+      "language": "kmr",
+      "format": "HTML",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/article/A13-KU-v06-r01.html",
+      "rendered_from": "article/A13-KU-v06-r01.md",
+      "bytes": 76749,
+      "sha256": "193b2ead29c66e7fc18afbdd5ddfffeb2ad503c01ec615d01866effbb8fb38eb",
+      "git_blob": "dfc5cc92c3f6840bcfc9aee429ed1ca212123a69"
+    },
+    {
+      "file": "CITATION.bib",
+      "language": "und",
+      "format": "BIB",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/CITATION.bib",
+      "bytes": 227,
+      "sha256": "47ddd7f5a10dff9482313e0e5cc66b39fe4bf02ea8167174dc31bb24c625b89d",
+      "git_blob": "30d6b1afff2082856f89bbe19e4d5b729f321e71"
+    }
+  ],
+  "translation": {
+    "language": "kmr",
+    "scientific_version": "v06-r01",
+    "translated_from_language": "en",
+    "source_doi": "10.5281/zenodo.25343525",
+    "separate_doi": null
+  },
+  "doi_history": [
+    {
+      "version": "v05",
+      "doi": "10.5281/zenodo.24886025",
+      "language": "en",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v05/index.html",
+      "preserved": true
+    }
+  ],
+  "reproducibility_supplements": [
+    {
+      "filename": "FINITE_CHECK.py",
+      "bytes": 6325,
+      "sha256": "96d32d0dae1cc63cccdeaad856e5b6cf73af64afe652ec417bcc1101e13d9d48",
+      "url": "https://zenodo.org/records/25343525/files/FINITE_CHECK.py?download=1"
+    },
+    {
+      "filename": "FINITE_CHECK_RESULTS.json",
+      "bytes": 2605,
+      "sha256": "86926bc50088a9535b1005f23974a4022dac080acf67ace3c51e1ce2fba13279",
+      "url": "https://zenodo.org/records/25343525/files/FINITE_CHECK_RESULTS.json?download=1"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "JEOLOJI-01",
+  "scientific_version": "v10-r01",
+  "doi": "10.5281/zenodo.25405459",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/CITATION.bib",
+      "bytes": 254,
+      "sha256": "9a969a6dd771fd3f8488b5ec4474dcd0ad2dbeab35b65296a90bac082c4f9789",
+      "git_blob": "d632f351c8f34880e0318b62b9e71d1f6a710ee9"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/MACHINE-READABLE.json",
+      "bytes": 5414,
+      "sha256": "4b77a5dc172c65f50a3418480f0160a651de9297b69e4c2154e772713e83fddb",
+      "git_blob": "894cbbfdf4407210c41ee42058e5dd29f6e1f369"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/PUBLICATION.json",
+      "bytes": 6281,
+      "sha256": "d2ce697fbc82471b3be5c8b6781210c10175fe730c9ee55a785fa13c03c07712",
+      "git_blob": "f72a4090d51538b0f177e20fd2858f579fe73ede"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.docx",
+      "bytes": 24549,
+      "sha256": "ccaefbf145865662594c7621493339b5a58b5678e56743f32d855f4369e9bac4",
+      "git_blob": "7a27830725ffbc7dbd570293c0f112aaa1f483c0"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.fulltext.json",
+      "bytes": 28472,
+      "sha256": "f750edd418d2a42c3a2f9a617f241bba1476adf128653c79cb23d3c18084d119",
+      "git_blob": "9cca264ce60ef1de1694f5c1658f756dbb023926"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.html",
+      "bytes": 34739,
+      "sha256": "4be85f350775a1a29725c4b63f814338ae1d72c0edf4360caae2642b12d6a65f",
+      "git_blob": "53ddbbe22339ce378cb9af6b54bc094bc0b4a551"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.md",
+      "bytes": 27879,
+      "sha256": "ea574696a2750412f5b0915dab7efc4eb7360684d11ba2f9c2c56bacaa398f74",
+      "git_blob": "6cfb05da101245287d3a39ce0754207b299d42c3"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.pdf",
+      "bytes": 185802,
+      "sha256": "241fd16f0619a6fad55af0d520301c6c610fb6ad7472a8f6b56a8625f7054543",
+      "git_blob": "ec199d7ee98e54a78c160d29a422abbddb732372"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.docx",
+      "bytes": 24116,
+      "sha256": "dd6ebdb1fc6d6e6c6fb97057ea42b110a811c4318efcfb0b7a9ea58afad07752",
+      "git_blob": "801d9c9152c64ddd593350e2b9ee6c293cba4f02"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.md",
+      "bytes": 26655,
+      "sha256": "8ef0587a92049c1191fe6da5b6bdf3eb856cb99cd95ed0c50a7be5e2b85bcebc",
+      "git_blob": "39564111426eb22ecc7bddfd83ecda82da130c74"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.pdf",
+      "bytes": 180690,
+      "sha256": "e44ad8f765b10eab11679048ebd5c9330c33dd07f2a137bf3612d3adc6eab204",
+      "git_blob": "2691b4fe6ae93def3c175067b40d0c542a080870"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/en.html",
+      "bytes": 35868,
+      "sha256": "653a73ad337c008807a2a2692e5158dd92fadb03e4ecce42dd6e2953fecbce78",
+      "git_blob": "b011cd7254d5d18a1c99882dee5a9d7de6e3a2b8"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/index.html",
+      "bytes": 4584,
+      "sha256": "56615d1944ec781b65fec2ca91171721175c9e76871e8862577d961150baf197",
+      "git_blob": "9a3aea06210e77d988720a34038b63dd758824a7"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/ku.html",
+      "bytes": 31399,
+      "sha256": "a5a86a3e7f1ddaf3a0331ef0d3bd301c055e624f36352be53dac2122099b0958",
+      "git_blob": "ecce03f889d0422ed1c6996135c42a42b9be997b"
+    },
+    {
+      "path": "publications/JEOLOJI-01/v10-r01/llms.txt",
+      "bytes": 526,
+      "sha256": "1cb9cb59316839bdf1c5621c8059496b93e0df01123074e6a7391c2b7b24c665",
+      "git_blob": "5d983293c7945322b67a43b396303bc125be1554"
+    }
+  ]
+}

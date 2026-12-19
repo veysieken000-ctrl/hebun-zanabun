@@ -1,0 +1,102 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "INSAN-TARIHI-01",
+  "scientific_version": "v09-r01",
+  "doi": "10.5281/zenodo.25405486",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/CITATION.bib",
+      "bytes": 253,
+      "sha256": "3b78ce42d0837bdd1da8c0dc4073c27ee9fe2a60bf1c8fba681595d6b7db68ae",
+      "git_blob": "382b0db7f57aaab5d9afad49eea358c68ddabb39"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/MACHINE-READABLE.json",
+      "bytes": 5584,
+      "sha256": "e7b8be4921efc79e10b91afd5d3385f1eceea93b9fdf805a964b3d541efcfabb",
+      "git_blob": "aad993df72af1db055423a73d72a998f3f123fff"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/PUBLICATION.json",
+      "bytes": 6406,
+      "sha256": "340b5b14bf0cbbe657bf0d194b96da4052c0903ed179f9abe8ac81073211a4df",
+      "git_blob": "e82127099199073b3066997d63689640d5fa084c"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.docx",
+      "bytes": 28273,
+      "sha256": "9319cbccaa20114530dff43471e1055d7b6fb6f67d3384189efa03f419e81c70",
+      "git_blob": "20d9acc799bf2bc2460e14347089bfd9621d6850"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.fulltext.json",
+      "bytes": 32275,
+      "sha256": "8b4002ae534971c49f8db9476725ee5bda5ed0de5759fc35a21ecde5fdb29f20",
+      "git_blob": "a1ae4b0ad3f33b52dc3e02eb17b22a8c66e5cf3d"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.html",
+      "bytes": 38696,
+      "sha256": "b2e7bf0943ea1b1063a6d1678d175ee7e342660f2321938c83621f0a2fcdffa2",
+      "git_blob": "8d209431595185bd4f73747e4b1701e9e4c94fd3"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.md",
+      "bytes": 31679,
+      "sha256": "d40fe821b5af04fd5878e482d21aa6c3847122df0f69b5918628b2b3ffb25c8f",
+      "git_blob": "440e77d81725492788e1d40be5a92dda9892ced4"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-EN-v09-r01.pdf",
+      "bytes": 196230,
+      "sha256": "95fbbbe30ef651f824fc69bc62510afb29194104cfc8ce4e56110e3e6869c697",
+      "git_blob": "50181867dd19d67635cdbd1976f2297e047ccd46"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.docx",
+      "bytes": 27678,
+      "sha256": "0918e2aca554a87b85e004197fccc2907f4b5a4926261b10a90b663e62ffee58",
+      "git_blob": "d882b749621a5034cc2875c6097a678f92d00970"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.md",
+      "bytes": 30316,
+      "sha256": "7783e699679b98341167b4ba7673ed387edc0e60bc9316572643f7b9b13d0f85",
+      "git_blob": "e7559295e2be08f04a492052dea78cfeed755f62"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/article/INSAN-TARIHI-01-KU-v09-r01.pdf",
+      "bytes": 202210,
+      "sha256": "38bcf0b31f89545d9c1226e9e0535527123e1904f9dcd9017518b45d0b57d00f",
+      "git_blob": "00b74b51748f4a66b8551e4223bbd4da260ac31e"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/en.html",
+      "bytes": 39845,
+      "sha256": "a4cb891803a9150f74e52643ca0d78e89b2d8b04e935d460ce6e977bbd2b902f",
+      "git_blob": "b5e8c344e64c6566370d05eab7fee98c8967ed8e"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/index.html",
+      "bytes": 4575,
+      "sha256": "0d276cd0a756d21b143e46cf433111c8c102bb6e7f99662eb82fb94a26b161aa",
+      "git_blob": "4acfae4598f29f7ec579175191a2f015f65cec79"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/ku.html",
+      "bytes": 35146,
+      "sha256": "810ae77b9b67f2ad2c23b98491dea82ae043b279ab4113bf3f40a7e10dc84f5b",
+      "git_blob": "e14a4acee4ae8089629251027ead9b2eb550b07d"
+    },
+    {
+      "path": "publications/INSAN-TARIHI-01/v09-r01/llms.txt",
+      "bytes": 540,
+      "sha256": "6088b897b3f15f6a97140c9dbdc0af7dd52c8cb5cf8f049056da956a1f5b0417",
+      "git_blob": "43bed2377acb70c74cbbc0f960fe470c3745c1d8"
+    }
+  ]
+}

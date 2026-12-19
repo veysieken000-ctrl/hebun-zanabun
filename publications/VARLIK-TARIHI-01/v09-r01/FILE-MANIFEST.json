@@ -1,0 +1,102 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "VARLIK-TARIHI-01",
+  "scientific_version": "v09-r01",
+  "doi": "10.5281/zenodo.25405433",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/CITATION.bib",
+      "bytes": 243,
+      "sha256": "3e417624374bda78fafaa62c0e160c78cd962744b165fe9d02bcc42b518ad6bd",
+      "git_blob": "6533a34e01e72321702c27834ef4a18252d26c36"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/MACHINE-READABLE.json",
+      "bytes": 5618,
+      "sha256": "9d32385097e70298a58fb0ff1a90610f00de2770c284bcfca5c1a878bea3b354",
+      "git_blob": "89ba12cd2cc4b3acf74af20456bc1a6beffeab26"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/PUBLICATION.json",
+      "bytes": 6613,
+      "sha256": "db0d61eb720b410fa3e6a85a6c08de29eb07c620691e5852947e2c9170864d99",
+      "git_blob": "fbe1c754b465355523fb3031df99b8be05719ada"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.docx",
+      "bytes": 20918,
+      "sha256": "c5b98ecf942cfa3cb219285d3ca1372715e1e37801e3316036f04901a4240369",
+      "git_blob": "7b5c37c6577312ed4f265d869904cfab8fbb2ae9"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.fulltext.json",
+      "bytes": 22896,
+      "sha256": "6259e2fed74f90c85ff9bac6439a1692dce4ac6e3fd1ee9a7cfa94e170dfe2a7",
+      "git_blob": "138f02a6eea93500f79c1dab8a844366a76df448"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.html",
+      "bytes": 36140,
+      "sha256": "4762f33e9d137fb01aad9103ad7d1b1172c569abccb6c354708610863dc0e2c0",
+      "git_blob": "a13c62ab89041483541e60d1ed404ffdd636591b"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.md",
+      "bytes": 21325,
+      "sha256": "3af99716bc6ef710c056ff5100106e9e91e7f5ef4eb16b7dbc1304ec8d4088bd",
+      "git_blob": "3629ecca0e2db873df1f661ccfc102e91c8c080a"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-EN-v09-r01.pdf",
+      "bytes": 161649,
+      "sha256": "1c9a3162f3a91e87298e6a0233f8731eaf5610d22a72b02be40f3678927d0cbc",
+      "git_blob": "19a2d40a7b66ad13ffccce2e77a3dc5a8e151e59"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.docx",
+      "bytes": 20812,
+      "sha256": "47810534665d62d6523ef12637412ea5fb4ecc201dba1d80c75879fa2649159e",
+      "git_blob": "8659094018944705261e7200467a90236fdbb6dc"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.md",
+      "bytes": 20953,
+      "sha256": "77dd20728834f98df96d60a9298582f65e3192a6c267df4c2dd8115fff554e8e",
+      "git_blob": "510ff73b0ecc3075433c44daf092db8962460311"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/article/VARLIK-TARIHI-01-KU-v09-r01.pdf",
+      "bytes": 165591,
+      "sha256": "2d469396bb8cdfd0687ed16f34eba88f1edfe3cc85648ebdc545aa2c1e6dbf3e",
+      "git_blob": "945245810879777a91b26fcee7b15647e9b3e920"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/en.html",
+      "bytes": 37293,
+      "sha256": "57a669bfac7d77bef5403e2be8879691785850b4a36a06f49ca067e33e8e35a1",
+      "git_blob": "2d73d3ed49c3fd5436e75184997ddba92db15222"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/index.html",
+      "bytes": 4654,
+      "sha256": "789d8114077e1a051f4448bb56136b2a5789e7e98d1d6d6e92a20409d575c72a",
+      "git_blob": "755300d43168961b7e060b794904a105534532c0"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/ku.html",
+      "bytes": 36414,
+      "sha256": "c1f0dd2dd787e60770224a9f48483e4700cac711bf16792271b2dccb600ca067",
+      "git_blob": "2cfc0cb9946835464ad8ff8d548d9f063bd299f4"
+    },
+    {
+      "path": "publications/VARLIK-TARIHI-01/v09-r01/llms.txt",
+      "bytes": 533,
+      "sha256": "52049cce0ad91f0709697a7b05a1dece2ddae475ea862cd4af779f799a9370be",
+      "git_blob": "65f9149df26baa9470132963bf7f2e5e404f9bcf"
+    }
+  ]
+}

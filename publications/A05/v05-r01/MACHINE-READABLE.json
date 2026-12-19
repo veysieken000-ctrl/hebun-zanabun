@@ -1,0 +1,130 @@
+{
+  "schema": "zanistarast.machine-readable.v2",
+  "article_id": "A05",
+  "version": "v05-r01",
+  "scientific_version": "v05-r01",
+  "doi": "10.5281/zenodo.25405219",
+  "author": "Veysi yê MALA SAF",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "filename": "A05-EN-v05-r01.docx",
+      "bytes": 27256,
+      "sha256": "8011bdb9478f1a75560fa200d39295a2b4ddaef0f6c9ecdd7eac7f27a1056084",
+      "git_blob": "506d6774d4232d3a6dd2e8b5b124388854c64606",
+      "language": "en",
+      "format": "docx",
+      "file": "article/A05-EN-v05-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A05/v05-r01/article/A05-EN-v05-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25405219/files/A05-EN-v05-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "filename": "A05-EN-v05-r01.fulltext.json",
+      "bytes": 36426,
+      "sha256": "cff64042ab9ffb6c2b3713ba8bd637516812ae497acf611dd60799e3a54a7a23",
+      "git_blob": "169022fc21959b6f39f946e791de1935ec1d5944",
+      "language": "en",
+      "format": "fulltext.json",
+      "file": "article/A05-EN-v05-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A05/v05-r01/article/A05-EN-v05-r01.fulltext.json",
+      "zenodo_url": "https://zenodo.org/records/25405219/files/A05-EN-v05-r01.fulltext.json?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "filename": "A05-EN-v05-r01.html",
+      "bytes": 42821,
+      "sha256": "b94f372a9d6f8224a00e65f5b0edba4a914e897848d8f668f3fd63394631d628",
+      "git_blob": "a6d807362d9c378a31d3322917dc5e2bd5e7826f",
+      "language": "en",
+      "format": "html",
+      "file": "article/A05-EN-v05-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A05/v05-r01/article/A05-EN-v05-r01.html",
+      "zenodo_url": "https://zenodo.org/records/25405219/files/A05-EN-v05-r01.html?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "filename": "A05-EN-v05-r01.md",
+      "bytes": 35940,
+      "sha256": "b62c5a19c62e8e017cf7e51777e41541bb04020f5aac3802e3ef0720deee39c5",
+      "git_blob": "c7d47c35a7b5a59953d3ca4b9199952d4ba020ad",
+      "language": "en",
+      "format": "md",
+      "file": "article/A05-EN-v05-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A05/v05-r01/article/A05-EN-v05-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25405219/files/A05-EN-v05-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "filename": "A05-EN-v05-r01.pdf",
+      "bytes": 206314,
+      "sha256": "260f964f33b63621e4c811d639e50e9beec736c9dbd7150271eed648f50ad312",
+      "git_blob": "a755fd2b345aaea295571588f625e022c7014895",
+      "language": "en",
+      "format": "pdf",
+      "file": "article/A05-EN-v05-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A05/v05-r01/article/A05-EN-v05-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25405219/files/A05-EN-v05-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "filename": "A05-KU-v05-r01.docx",
+      "bytes": 26932,
+      "sha256": "0d11c801783908cec998217a9c46f86387a87aa9148728607127dc87945362bc",
+      "git_blob": "579871d1e868f30676ef3755dde08b8c996f9bf7",
+      "language": "kmr",
+      "format": "docx",
+      "file": "article/A05-KU-v05-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A05/v05-r01/article/A05-KU-v05-r01.docx"
+    },
+    {
+      "filename": "A05-KU-v05-r01.md",
+      "bytes": 36150,
+      "sha256": "62522b517630070d607a9e30dff25fcab2c24ce01ea103e0a6db1e902f0acc6c",
+      "git_blob": "e1b40cdbb6397adc8237a99ec4ab9d226a15ee96",
+      "language": "kmr",
+      "format": "md",
+      "file": "article/A05-KU-v05-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A05/v05-r01/article/A05-KU-v05-r01.md"
+    },
+    {
+      "filename": "A05-KU-v05-r01.pdf",
+      "bytes": 204909,
+      "sha256": "caff1e27f5bb79018fa9af63f65bd7ca1b4d089cd715fe55d0f693f270f5506c",
+      "git_blob": "44ec9e8666b516d2ef5b70d3a2edc145d309c84f",
+      "language": "kmr",
+      "format": "pdf",
+      "file": "article/A05-KU-v05-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A05/v05-r01/article/A05-KU-v05-r01.pdf"
+    },
+    {
+      "file": "CITATION.bib",
+      "filename": "CITATION.bib",
+      "format": "bib",
+      "language": "und",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A05/v05-r01/CITATION.bib",
+      "bytes": 193,
+      "sha256": "4dff525518d330e2884ca8eefd6126e64d8a68d3223bbfb77b4114432f94e6c5",
+      "git_blob": "c34251ee48809acb4033d7dbc4b3c5c794037afa"
+    }
+  ],
+  "publication_record": "PUBLICATION.json",
+  "texts": [
+    {
+      "language": "en",
+      "full_text_json": "article/A05-EN-v05-r01.fulltext.json",
+      "markdown": "article/A05-EN-v05-r01.md",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT"
+    },
+    {
+      "language": "kmr",
+      "full_text_json": "A05-KU-v05-r01.presentation.fulltext.json",
+      "markdown": "article/A05-KU-v05-r01.md",
+      "full_text_json_role": "READING_PRESENTATION",
+      "source_doi": "10.5281/zenodo.25405219"
+    }
+  ]
+}

@@ -1072,29 +1072,30 @@
       "science_order": 19,
       "science_section": 4,
       "title": "Ruh, karanlık madde, karanlık enerji ve kuantum fiziğinde zaman",
-      "title_en": "Ruh, Dark Matter, Dark Energy and Time in Quantum Physics",
+      "title_en": "Ruh, Dark Matter, Dark Energy, and Time in Quantum Physics",
       "question": "Farklı zaman ve görünmezlik kavramları hangi çıkarımlara izin verir?",
       "route": "makaleler/L2-RUH-ZAMAN-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v03-r01",
+      "public_version": "v06-r02",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/L2-RUH-ZAMAN-01/v03-r01/en.html"
+          "path": "publications/L2-RUH-ZAMAN-01/v06-r02/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/L2-RUH-ZAMAN-01/v03-r01/ku.html"
+          "path": "publications/L2-RUH-ZAMAN-01/v06-r02/ku.html"
         }
       ],
-      "files_path": "publications/L2-RUH-ZAMAN-01/v03-r01/index.html",
-      "machine_path": "publications/L2-RUH-ZAMAN-01/v03-r01/MACHINE-READABLE.json",
+      "files_path": "publications/L2-RUH-ZAMAN-01/v06-r02/index.html",
+      "machine_path": "publications/L2-RUH-ZAMAN-01/v06-r02/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
       ],
-      "doi": "10.5281/zenodo.25178829",
+      "doi": "10.5281/zenodo.25339788",
       "doi_state": "REGISTERED",
-      "zenodo_state": "published"
+      "zenodo_state": "published",
+      "zenodo_url": "https://zenodo.org/records/25339788"
     },
     {
       "key": "ZAMAN-SAPMASI-NUH-01",
@@ -1159,23 +1160,25 @@
       "question": "Öz, duygu ve akıl etik değerlendirmede nasıl birleşir?",
       "route": "makaleler/A13.html",
       "reading_status": "public_full_text",
-      "public_version": "v05",
+      "public_version": "v06-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A13/v05/en.html"
+          "path": "publications/A13/v06-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/A13/v05/ku.html"
+          "path": "publications/A13/v06-r01/ku.html"
         }
       ],
-      "files_path": "publications/A13/v05/index.html",
-      "machine_path": "publications/A13/v05/MACHINE-READABLE.json",
+      "files_path": "publications/A13/v06-r01/index.html",
+      "machine_path": "publications/A13/v06-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H02"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25343525",
+      "zenodo_url": "https://zenodo.org/records/25343525"
     },
     {
       "key": "A12",
@@ -1192,24 +1195,24 @@
       "question": "Fıtrî duygusal ve iradî mantıksal yöneliş nasıl birleşir; karar için hangi ek soru yeterlidir?",
       "route": "makaleler/A12.html",
       "reading_status": "public_full_text",
-      "public_version": "v05-r01",
+      "public_version": "v06-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A12/v05-r01/en.html"
+          "path": "publications/A12/v06-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/A12/v05-r01/ku.html"
+          "path": "publications/A12/v06-r01/ku.html"
         }
       ],
-      "files_path": "publications/A12/v05-r01/index.html",
-      "machine_path": "publications/A12/v05-r01/MACHINE-READABLE.json",
+      "files_path": "publications/A12/v06-r01/index.html",
+      "machine_path": "publications/A12/v06-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H02"
       ],
-      "doi": "10.5281/zenodo.25184519",
+      "doi": "10.5281/zenodo.25354062",
       "zenodo_status": "published",
       "publication_history": [
         {
@@ -1217,7 +1220,8 @@
           "doi": "10.5281/zenodo.24993821",
           "files_path": "publications/A12/v04/index.html"
         }
-      ]
+      ],
+      "zenodo_url": "https://zenodo.org/records/25354062"
     },
     {
       "key": "H05",
@@ -1236,23 +1240,25 @@
       "question": "Mevcut bilgiden üretim ne zaman yenidir?",
       "route": "makaleler/H05.html",
       "reading_status": "public_full_text",
-      "public_version": "v08",
+      "public_version": "v09-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/H05/v08/en.html"
+          "path": "publications/H05/v09-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/H05/v08/ku.html"
+          "path": "publications/H05/v09-r01/ku.html"
         }
       ],
-      "files_path": "publications/H05/v08/index.html",
-      "machine_path": "publications/H05/v08/MACHINE-READABLE.json",
+      "files_path": "publications/H05/v09-r01/index.html",
+      "machine_path": "publications/H05/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H02"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25368687",
+      "zenodo_url": "https://zenodo.org/records/25368687"
     },
     {
       "key": "A05",
@@ -1267,19 +1273,30 @@
       ],
       "science_order": 24,
       "science_section": 5,
-      "title": "Görev başarısından kapasiteye: bilgi üretimini yorumlamanın gerekçeleri",
-      "title_en": "From Task Success to Capacity: Warrants for Interpreting Knowledge Production",
-      "question": "Görev başarısı hangi kapasite çıkarımına izin verir?",
+      "title": "İyi Nedir, Kötü Nedir?",
+      "title_en": "What Is Good? What Is Evil?",
+      "question": "Bir eylemin amacı, yolu ve sonuçları iyilik, kötülük ve sorumluluk değerlendirmesini nasıl belirler?",
       "route": "makaleler/A05.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v05-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A05/v05-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A05/v05-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A05/v05-r01/index.html",
+      "machine_path": "publications/A05/v05-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H02"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25405219",
+      "zenodo_url": "https://zenodo.org/records/25405219"
     },
     {
       "key": "A06",
@@ -1297,15 +1314,26 @@
       "title_en": "A Second Knower and a Specified Error: What Another Assessment Adds",
       "question": "İkinci bilen hangi özgül hatayı yakalayabilir?",
       "route": "makaleler/A06.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v11-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A06/v11-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A06/v11-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A06/v11-r01/index.html",
+      "machine_path": "publications/A06/v11-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H02"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25405295",
+      "zenodo_url": "https://zenodo.org/records/25405295"
     },
     {
       "key": "Y03-SEVGI-01",
@@ -1324,23 +1352,25 @@
       "question": "Sevgi bilme isteğini ve gerekçeyi nasıl etkiler?",
       "route": "makaleler/Y03-SEVGI-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v02",
+      "public_version": "v03-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/Y03-SEVGI-01/v02/en.html"
+          "path": "publications/Y03-SEVGI-01/v03-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/Y03-SEVGI-01/v02/ku.html"
+          "path": "publications/Y03-SEVGI-01/v03-r01/ku.html"
         }
       ],
-      "files_path": "publications/Y03-SEVGI-01/v02/index.html",
-      "machine_path": "publications/Y03-SEVGI-01/v02/MACHINE-READABLE.json",
+      "files_path": "publications/Y03-SEVGI-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-SEVGI-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01",
         "H02"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25405358",
+      "zenodo_url": "https://zenodo.org/records/25405358"
     },
     {
       "key": "ZS-MIND-C05",
@@ -1356,18 +1386,29 @@
       "title_en": "Mind, Intelligence and Reason",
       "question": "Aynı görev başarısı farklı gerekçelendirme yetilerini gizleyebilir mi?",
       "route": "makaleler/ZS-MIND-C05.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/ZS-MIND-C05/v01-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/ZS-MIND-C05/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/ZS-MIND-C05/v01-r01/index.html",
+      "machine_path": "publications/ZS-MIND-C05/v01-r01/MACHINE-READABLE.json",
       "related_articles": [
         "A13",
         "H05",
         "A12",
         "A05",
         "A06"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25405403",
+      "zenodo_url": "https://zenodo.org/records/25405403"
     },
     {
       "key": "VARLIK-TARIHI-01",
@@ -1384,22 +1425,24 @@
       "question": "Bağımlılık sırası kronolojiye nasıl bağlanır?",
       "route": "makaleler/VARLIK-TARIHI-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v08",
+      "public_version": "v09-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/VARLIK-TARIHI-01/v08/en.html"
+          "path": "publications/VARLIK-TARIHI-01/v09-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/VARLIK-TARIHI-01/v08/ku.html"
+          "path": "publications/VARLIK-TARIHI-01/v09-r01/ku.html"
         }
       ],
-      "files_path": "publications/VARLIK-TARIHI-01/v08/index.html",
-      "machine_path": "publications/VARLIK-TARIHI-01/v08/MACHINE-READABLE.json",
+      "files_path": "publications/VARLIK-TARIHI-01/v09-r01/index.html",
+      "machine_path": "publications/VARLIK-TARIHI-01/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25405433",
+      "zenodo_url": "https://zenodo.org/records/25405433"
     },
     {
       "key": "JEOLOJI-01",
@@ -1415,14 +1458,25 @@
       "title_en": "Geological Preparation, Biological Function, and the Limits of Reset Explanations",
       "question": "Jeolojik önkoşullardan biyolojik işlev hakkında ne çıkarılabilir?",
       "route": "makaleler/JEOLOJI-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v10-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/JEOLOJI-01/v10-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/JEOLOJI-01/v10-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/JEOLOJI-01/v10-r01/index.html",
+      "machine_path": "publications/JEOLOJI-01/v10-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25405459",
+      "zenodo_url": "https://zenodo.org/records/25405459"
     },
     {
       "key": "INSAN-TARIHI-01",
@@ -1438,14 +1492,25 @@
       "title_en": "Human History: Evidence, Voluntary Agency, and Institutional Responsibility",
       "question": "Tarihsel iz ne ölçüde iradî ve kurumsal sorumluluk gösterir?",
       "route": "makaleler/INSAN-TARIHI-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v09-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/INSAN-TARIHI-01/v09-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/INSAN-TARIHI-01/v09-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/INSAN-TARIHI-01/v09-r01/index.html",
+      "machine_path": "publications/INSAN-TARIHI-01/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25405486",
+      "zenodo_url": "https://zenodo.org/records/25405486"
     },
     {
       "key": "L2-K02",
@@ -1457,18 +1522,29 @@
       "related_topics": [],
       "science_order": 31,
       "science_section": 6,
-      "title": "Jeolojik daralma, rakip öngörüler ve örnekleme",
-      "title_en": "Geological Contraction, Rival Predictions and Sampling: A Body-Mass Pilot Protocol",
-      "question": "Hangi örnekleme rakip jeolojik öngörüleri ayırır?",
+      "title": "Jeolojik Devirler ve Gelişimin Yönü",
+      "title_en": "Geological Eras and the Direction of Development",
+      "question": "Jeolojik devirlerde işlevlerin korunması, kaybı ve kazanılması gelişimin yönünü nasıl gösterir?",
       "route": "makaleler/L2-K02.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v09-r05",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/L2-K02/v09-r05/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/L2-K02/v09-r05/ku.html"
+        }
+      ],
+      "files_path": "publications/L2-K02/v09-r05/index.html",
+      "machine_path": "publications/L2-K02/v09-r05/MACHINE-READABLE.json",
       "related_articles": [
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25405510",
+      "zenodo_url": "https://zenodo.org/records/25405510"
     },
     {
       "key": "L2-K03",

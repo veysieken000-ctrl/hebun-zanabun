@@ -1,0 +1,143 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "JEOLOJI-01",
+  "queue_position": 29,
+  "version": "v10-r01",
+  "scientific_version": "v10-r01",
+  "title": "Geological Preparation, Biological Function, and the Limits of Reset Explanations",
+  "titles": {
+    "en": "Geological Preparation, Biological Function, and the Limits of Reset Explanations",
+    "tr": "Jeolojik Hazırlık, Biyolojik İşlev ve Sıfırlama Açıklamalarının Sınırları",
+    "kmr": "Amadekariya Jeolojîk, Fonksiyona Biyolojîk û Sînorên Ravekirinên Destpêkirina ji Nû Ve"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-19",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25405459",
+  "doi_url": "https://doi.org/10.5281/zenodo.25405459",
+  "zenodo_record_url": "https://zenodo.org/records/25405459",
+  "concept_doi": "10.5281/zenodo.25405458",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/JEOLOJI-01/v10-r01/index.html",
+  "english": "publications/JEOLOJI-01/v10-r01/en.html",
+  "kurmanci": "publications/JEOLOJI-01/v10-r01/ku.html",
+  "machine_readable": "publications/JEOLOJI-01/v10-r01/MACHINE-READABLE.json",
+  "files": [
+    {
+      "file": "CITATION.bib",
+      "bytes": 254,
+      "sha256": "9a969a6dd771fd3f8488b5ec4474dcd0ad2dbeab35b65296a90bac082c4f9789",
+      "git_blob": "d632f351c8f34880e0318b62b9e71d1f6a710ee9",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/CITATION.bib"
+    },
+    {
+      "file": "article/JEOLOJI-01-EN-v10-r01.md",
+      "language": "en",
+      "format": "md",
+      "bytes": 27879,
+      "sha256": "ea574696a2750412f5b0915dab7efc4eb7360684d11ba2f9c2c56bacaa398f74",
+      "git_blob": "6cfb05da101245287d3a39ce0754207b299d42c3",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25405459/files/JEOLOJI-01-EN-v10-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/JEOLOJI-01-EN-v10-r01.docx",
+      "language": "en",
+      "format": "docx",
+      "bytes": 24549,
+      "sha256": "ccaefbf145865662594c7621493339b5a58b5678e56743f32d855f4369e9bac4",
+      "git_blob": "7a27830725ffbc7dbd570293c0f112aaa1f483c0",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25405459/files/JEOLOJI-01-EN-v10-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/JEOLOJI-01-EN-v10-r01.pdf",
+      "language": "en",
+      "format": "pdf",
+      "bytes": 185802,
+      "sha256": "241fd16f0619a6fad55af0d520301c6c610fb6ad7472a8f6b56a8625f7054543",
+      "git_blob": "ec199d7ee98e54a78c160d29a422abbddb732372",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25405459/files/JEOLOJI-01-EN-v10-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/JEOLOJI-01-EN-v10-r01.html",
+      "language": "en",
+      "format": "html",
+      "bytes": 34739,
+      "sha256": "4be85f350775a1a29725c4b63f814338ae1d72c0edf4360caae2642b12d6a65f",
+      "git_blob": "53ddbbe22339ce378cb9af6b54bc094bc0b4a551",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.html",
+      "zenodo_url": "https://zenodo.org/records/25405459/files/JEOLOJI-01-EN-v10-r01.html?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/JEOLOJI-01-EN-v10-r01.fulltext.json",
+      "language": "en",
+      "format": "fulltext.json",
+      "bytes": 28472,
+      "sha256": "f750edd418d2a42c3a2f9a617f241bba1476adf128653c79cb23d3c18084d119",
+      "git_blob": "9cca264ce60ef1de1694f5c1658f756dbb023926",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-EN-v10-r01.fulltext.json",
+      "zenodo_url": "https://zenodo.org/records/25405459/files/JEOLOJI-01-EN-v10-r01.fulltext.json?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/JEOLOJI-01-KU-v10-r01.docx",
+      "language": "kmr",
+      "format": "docx",
+      "bytes": 24116,
+      "sha256": "dd6ebdb1fc6d6e6c6fb97057ea42b110a811c4318efcfb0b7a9ea58afad07752",
+      "git_blob": "801d9c9152c64ddd593350e2b9ee6c293cba4f02",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.docx"
+    },
+    {
+      "file": "article/JEOLOJI-01-KU-v10-r01.md",
+      "language": "kmr",
+      "format": "md",
+      "bytes": 26655,
+      "sha256": "8ef0587a92049c1191fe6da5b6bdf3eb856cb99cd95ed0c50a7be5e2b85bcebc",
+      "git_blob": "39564111426eb22ecc7bddfd83ecda82da130c74",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.md"
+    },
+    {
+      "file": "article/JEOLOJI-01-KU-v10-r01.pdf",
+      "language": "kmr",
+      "format": "pdf",
+      "bytes": 180690,
+      "sha256": "e44ad8f765b10eab11679048ebd5c9330c33dd07f2a137bf3612d3adc6eab204",
+      "git_blob": "2691b4fe6ae93def3c175067b40d0c542a080870",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/article/JEOLOJI-01-KU-v10-r01.pdf"
+    }
+  ],
+  "reproducibility_supplements": [
+    {
+      "filename": "JEOLOJI-01-v10-r01-chronology.csv",
+      "bytes": 3930,
+      "sha256": "6fccc7ef1a9ad1ce5df73c76eafdcdbbde4845fdcb0a977984ba2f9a1dbbcfc9",
+      "url": "https://zenodo.org/records/25405459/files/JEOLOJI-01-v10-r01-chronology.csv?download=1"
+    }
+  ],
+  "translation": {
+    "language": "kmr",
+    "scientific_version": "v10-r01",
+    "translated_from_language": "en",
+    "source_doi": "10.5281/zenodo.25405459",
+    "separate_doi": null
+  }
+}

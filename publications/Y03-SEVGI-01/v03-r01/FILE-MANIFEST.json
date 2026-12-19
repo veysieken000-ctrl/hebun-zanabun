@@ -1,0 +1,114 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "Y03-SEVGI-01",
+  "scientific_version": "v03-r01",
+  "doi": "10.5281/zenodo.25405358",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "CITATION.bib",
+      "bytes": 230,
+      "sha256": "1241b913adf0c259f452ed42b21157efe6a1ba5b5b16101c75a36ade69e85b60",
+      "git_blob": "bec4ab32d8f75a4b5470da904e411b104c1a0ffb"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 394,
+      "sha256": "4ee8075355aae89b46af0b2b4d526ace95ccb7c8f82ca3bb8cd4fcba546bc6ef",
+      "git_blob": "2cde339d0e56b70b626bced055b22c17adbd1c66"
+    },
+    {
+      "path": "MACHINE-READABLE.json",
+      "bytes": 5698,
+      "sha256": "a516114f5bd9095a4e5cf3cdc3e19d9fd1cd6e35ac244afc310508f088b54dcc",
+      "git_blob": "888f4a3e98ad084ca97f1318f6826653fdb616fe"
+    },
+    {
+      "path": "PUBLICATION.json",
+      "bytes": 6601,
+      "sha256": "0fd92e3dc71fe1664d3937cedb7815be1ba8100b00c361e4048bcb358cff09c0",
+      "git_blob": "3ed5d2d5b318c990134f01e7e47a760f2917fe27"
+    },
+    {
+      "path": "Y03-SEVGI-01-KU-v03-r01.presentation.fulltext.json",
+      "bytes": 26467,
+      "sha256": "23920fc678ffe5910fb8adb02d16b7845f27d761b498be91d0247ed820668103",
+      "git_blob": "46e43f38415a5ef2ded14a2fe13437635c484221"
+    },
+    {
+      "path": "article/Y03-SEVGI-01-EN-v03-r01.docx",
+      "bytes": 24496,
+      "sha256": "a725f047e3e990b84cb08e0c5304638d6e6105bcfc2d44712258134768aa14d9",
+      "git_blob": "488d31e47e57b195cb02c9018d51066dc87cfcc3"
+    },
+    {
+      "path": "article/Y03-SEVGI-01-EN-v03-r01.fulltext.json",
+      "bytes": 29733,
+      "sha256": "8bb09b99e96dfde9dd8a9a8485bde86272dd163f21e789f19096011fb9436a35",
+      "git_blob": "5d73b3f2de76643253e96037e69d22c22b69eff2"
+    },
+    {
+      "path": "article/Y03-SEVGI-01-EN-v03-r01.html",
+      "bytes": 43106,
+      "sha256": "e81b53b499c07f6bf7aeb12bc0129137ee0d8950d65a89880af8b58a0794cdfb",
+      "git_blob": "805e11b7958963058c0d9b317f83407f16b0d451"
+    },
+    {
+      "path": "article/Y03-SEVGI-01-EN-v03-r01.md",
+      "bytes": 29161,
+      "sha256": "4dcaddd1670442742de879c9f028b6a869ec1d447d611b8d89386243633b3b97",
+      "git_blob": "bdd2c06488a842e5de4f2ab3277bd38492a67fc6"
+    },
+    {
+      "path": "article/Y03-SEVGI-01-EN-v03-r01.pdf",
+      "bytes": 178055,
+      "sha256": "7924a11c6b9bcabdc625aaf9f903c2e23170e0a792f6e73988cffb05771a9af7",
+      "git_blob": "cdee947f595bcf6904ecbb857a20884581c76185"
+    },
+    {
+      "path": "article/Y03-SEVGI-01-KU-v03-r01.docx",
+      "bytes": 22960,
+      "sha256": "0134ada8c16098a4a99baac7ae63e3a5dc3855518d6b2fe977180e751f2bc367",
+      "git_blob": "f93024fef72009e80eec8c54b26b335da9c745c3"
+    },
+    {
+      "path": "article/Y03-SEVGI-01-KU-v03-r01.md",
+      "bytes": 25775,
+      "sha256": "57c9b9d8ff3b1ebd38c5e112fa6dfc4d35b363b86e97eb68890f4e30f20d6394",
+      "git_blob": "fb9dce6d430407120580fd4b136b94da39400fcc"
+    },
+    {
+      "path": "article/Y03-SEVGI-01-KU-v03-r01.pdf",
+      "bytes": 165419,
+      "sha256": "0eb0c1f23e3b2449cdfd8e0ffce4773e6bbba126cbe19a203a25a184f6c99333",
+      "git_blob": "a266f39243e6d2c9bcb7b747be0a70d15a339149"
+    },
+    {
+      "path": "en.html",
+      "bytes": 44051,
+      "sha256": "ebb517be1da45f68540a6d9ee07eee252d1f467df0a2147fa8ecb598c2ad2a9e",
+      "git_blob": "8e9fb993921c6acfbeadd7961defa876e2840333"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3683,
+      "sha256": "fb4f6c7af0a11fb2402e3d2a8f2fa40589edd81c9f8fcf987361ed1a9fd0061a",
+      "git_blob": "d4f841ae95f5337a5dc684e9006b1953aeaf6d18"
+    },
+    {
+      "path": "ku.html",
+      "bytes": 33572,
+      "sha256": "de417a27fbd736409577293b902bb614db3d33c87b22b64c8f07d4d7d3e3c23c",
+      "git_blob": "67ca0712738884ef66bb2fd88f5107366ddb092c"
+    },
+    {
+      "path": "llms.txt",
+      "bytes": 498,
+      "sha256": "2efe7911ccc5ef209ba17af96a75bf299df0a052232d37bc4d05dc15b9c1a4d1",
+      "git_blob": "130c357e5d392ce9875cc79c97ca7ea45501fdfd"
+    }
+  ]
+}

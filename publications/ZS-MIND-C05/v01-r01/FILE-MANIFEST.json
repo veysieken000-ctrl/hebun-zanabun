@@ -1,0 +1,102 @@
+{
+  "schema": "zanistarast.publication-file-manifest.v2",
+  "article_id": "ZS-MIND-C05",
+  "scientific_version": "v01-r01",
+  "doi": "10.5281/zenodo.25405403",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "files": [
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/CITATION.bib",
+      "bytes": 203,
+      "sha256": "38181ffe05687c5c7d03324ef75254681ef96c5c684c165dabf0686ef250e01b",
+      "git_blob": "608c09bbbe6e03a9fcb9f2abfcaa0b21160687fa"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/MACHINE-READABLE.json",
+      "bytes": 5448,
+      "sha256": "0c6f48282db65992513b17066bdb40ef40101acecccd0acd839c18e3f661e71b",
+      "git_blob": "c65a53873da5e227b31cfaeb2adcbdc968101da9"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/PUBLICATION.json",
+      "bytes": 6064,
+      "sha256": "69237c53cd8568039389669ff5d9059f07b031eefc7ca65716b8735f260b22a1",
+      "git_blob": "003a0ac8ae6d0b686bfd1331e221dff54058e946"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.docx",
+      "bytes": 21578,
+      "sha256": "22a9811429555f5ab6b4a5f399fddcbc08fdc5a27cfc30a055527f33efa7c9de",
+      "git_blob": "9ab19723b307ddc61a43741f84c64a4ae9110414"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.fulltext.json",
+      "bytes": 23097,
+      "sha256": "71330364c1d926e75177b53ae0f3fa6b9a59d4760f72519d237b6a10b61f58e0",
+      "git_blob": "6105dfa74fd0725d001fc5713833ffb135e5332e"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.html",
+      "bytes": 39241,
+      "sha256": "935760e58d6f633c4b05bbcfad10f0b2bdc0aa6fff4b3f782e8e85937bd5042d",
+      "git_blob": "2fd9254b7ebff7bac23c56b98744af77fb026380"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.md",
+      "bytes": 22570,
+      "sha256": "fc6a9d16d79e12e81eb616fdb848917dc9c9ccefc0dc2bed11885dccef4ab3d1",
+      "git_blob": "5c7329c90bdfaa6750e4bbccd5c0012e61f88ffd"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-EN-v01-r01.pdf",
+      "bytes": 165148,
+      "sha256": "5068c9a3e03738f9eec7dd50ee14b846764350ed396d23f66e385e0db65a85f8",
+      "git_blob": "f1938071742a1efb26d5eb82fb9da19dee0f327a"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.docx",
+      "bytes": 20480,
+      "sha256": "3a451af9cc5d2e30a84ddda4628b4818e4fcdd6ccba292f20b48c27e0d7c98a2",
+      "git_blob": "3e480681b13cf33c836b5e548fe85dbf34fa5190"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.md",
+      "bytes": 21739,
+      "sha256": "66a5c7490223251bfd4739bb75e9f66f9383c095bb78c2ba98bd99c149180268",
+      "git_blob": "1bbe447d83e8813ff09bf5cabe220de7e645f015"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/article/ZS-MIND-C05-KU-v01-r01.pdf",
+      "bytes": 150651,
+      "sha256": "da4f76d4c731c84ed7baff0f413eab0a4d40fdbe0d4a543c730ffa9d729c4827",
+      "git_blob": "cdc3079fb9a0a86489b778a8aa7c79dedb75d264"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/en.html",
+      "bytes": 40374,
+      "sha256": "579669d53cd8900e049daac1064acd32b3e8af028a9b9812749475febddaf3f8",
+      "git_blob": "b84eb7d85d9e77274326ab415bcf0892bfedf970"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/index.html",
+      "bytes": 4194,
+      "sha256": "9d4bca8065c54e14111ba6cd97c8b3982eb4f2cc435233fe50bbf8a3de4a8ff4",
+      "git_blob": "55ff93ad0b69a9dc2a1848ad774eb5f3f26dbe18"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/ku.html",
+      "bytes": 27065,
+      "sha256": "c962c4bc8b39f0086253a7af54042350e52ab19fc2f039187d49e4e9a912d0e8",
+      "git_blob": "d8f0a34ef62e3f06e4fbb9ec577fadc7a49a7527"
+    },
+    {
+      "path": "publications/ZS-MIND-C05/v01-r01/llms.txt",
+      "bytes": 478,
+      "sha256": "c686840aaff8ca4b2800b04f73c473a8b7d0610cfd4262acfe165dedcab6a7c9",
+      "git_blob": "47f3c70b235d743ac717d02e2f9c9a43e51d7ffb"
+    }
+  ]
+}

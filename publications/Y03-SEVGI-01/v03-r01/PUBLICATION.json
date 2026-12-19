@@ -1,0 +1,153 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "Y03-SEVGI-01",
+  "queue_position": 26,
+  "version": "v03-r01",
+  "scientific_version": "v03-r01",
+  "title": "Love, the Orientation to Knowing, and Epistemic Warrant",
+  "titles": {
+    "en": "Love, the Orientation to Knowing, and Epistemic Warrant",
+    "kmr": "Evîn, berê zanînê û piştgiriya epistemîk",
+    "tr": "Sevgi, Bilme Yönelimi ve Epistemik Gerekçe"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-19",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25405358",
+  "doi_url": "https://doi.org/10.5281/zenodo.25405358",
+  "concept_doi": "10.5281/zenodo.24915472",
+  "zenodo_record_url": "https://zenodo.org/records/25405358",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/Y03-SEVGI-01/v03-r01/index.html",
+  "english": "publications/Y03-SEVGI-01/v03-r01/en.html",
+  "kurmanci": "publications/Y03-SEVGI-01/v03-r01/ku.html",
+  "machine_readable": "publications/Y03-SEVGI-01/v03-r01/MACHINE-READABLE.json",
+  "files": [
+    {
+      "filename": "Y03-SEVGI-01-EN-v03-r01.md",
+      "bytes": 29161,
+      "sha256": "4dcaddd1670442742de879c9f028b6a869ec1d447d611b8d89386243633b3b97",
+      "git_blob": "bdd2c06488a842e5de4f2ab3277bd38492a67fc6",
+      "language": "en",
+      "format": "md",
+      "file": "article/Y03-SEVGI-01-EN-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25405358/files/Y03-SEVGI-01-EN-v03-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "filename": "Y03-SEVGI-01-EN-v03-r01.docx",
+      "bytes": 24496,
+      "sha256": "a725f047e3e990b84cb08e0c5304638d6e6105bcfc2d44712258134768aa14d9",
+      "git_blob": "488d31e47e57b195cb02c9018d51066dc87cfcc3",
+      "language": "en",
+      "format": "docx",
+      "file": "article/Y03-SEVGI-01-EN-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25405358/files/Y03-SEVGI-01-EN-v03-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "filename": "Y03-SEVGI-01-EN-v03-r01.pdf",
+      "bytes": 178055,
+      "sha256": "7924a11c6b9bcabdc625aaf9f903c2e23170e0a792f6e73988cffb05771a9af7",
+      "git_blob": "cdee947f595bcf6904ecbb857a20884581c76185",
+      "language": "en",
+      "format": "pdf",
+      "file": "article/Y03-SEVGI-01-EN-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25405358/files/Y03-SEVGI-01-EN-v03-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "filename": "Y03-SEVGI-01-EN-v03-r01.html",
+      "bytes": 43106,
+      "sha256": "e81b53b499c07f6bf7aeb12bc0129137ee0d8950d65a89880af8b58a0794cdfb",
+      "git_blob": "805e11b7958963058c0d9b317f83407f16b0d451",
+      "language": "en",
+      "format": "html",
+      "file": "article/Y03-SEVGI-01-EN-v03-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.html",
+      "zenodo_url": "https://zenodo.org/records/25405358/files/Y03-SEVGI-01-EN-v03-r01.html?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "filename": "Y03-SEVGI-01-EN-v03-r01.fulltext.json",
+      "bytes": 29733,
+      "sha256": "8bb09b99e96dfde9dd8a9a8485bde86272dd163f21e789f19096011fb9436a35",
+      "git_blob": "5d73b3f2de76643253e96037e69d22c22b69eff2",
+      "language": "en",
+      "format": "fulltext.json",
+      "file": "article/Y03-SEVGI-01-EN-v03-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-EN-v03-r01.fulltext.json",
+      "zenodo_url": "https://zenodo.org/records/25405358/files/Y03-SEVGI-01-EN-v03-r01.fulltext.json?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "filename": "Y03-SEVGI-01-KU-v03-r01.md",
+      "bytes": 25775,
+      "sha256": "57c9b9d8ff3b1ebd38c5e112fa6dfc4d35b363b86e97eb68890f4e30f20d6394",
+      "git_blob": "fb9dce6d430407120580fd4b136b94da39400fcc",
+      "language": "kmr",
+      "format": "md",
+      "file": "article/Y03-SEVGI-01-KU-v03-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.md"
+    },
+    {
+      "filename": "Y03-SEVGI-01-KU-v03-r01.docx",
+      "bytes": 22960,
+      "sha256": "0134ada8c16098a4a99baac7ae63e3a5dc3855518d6b2fe977180e751f2bc367",
+      "git_blob": "f93024fef72009e80eec8c54b26b335da9c745c3",
+      "language": "kmr",
+      "format": "docx",
+      "file": "article/Y03-SEVGI-01-KU-v03-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.docx"
+    },
+    {
+      "filename": "Y03-SEVGI-01-KU-v03-r01.pdf",
+      "bytes": 165419,
+      "sha256": "0eb0c1f23e3b2449cdfd8e0ffce4773e6bbba126cbe19a203a25a184f6c99333",
+      "git_blob": "a266f39243e6d2c9bcb7b747be0a70d15a339149",
+      "language": "kmr",
+      "format": "pdf",
+      "file": "article/Y03-SEVGI-01-KU-v03-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v03-r01/article/Y03-SEVGI-01-KU-v03-r01.pdf"
+    },
+    {
+      "file": "CITATION.bib",
+      "filename": "CITATION.bib",
+      "format": "bib",
+      "language": "und",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v03-r01/CITATION.bib",
+      "bytes": 230,
+      "sha256": "1241b913adf0c259f452ed42b21157efe6a1ba5b5b16101c75a36ade69e85b60",
+      "git_blob": "bec4ab32d8f75a4b5470da904e411b104c1a0ffb"
+    }
+  ],
+  "translation": {
+    "language": "kmr",
+    "scientific_version": "v03-r01",
+    "translated_from_language": "en",
+    "source_doi": "10.5281/zenodo.25405358",
+    "separate_doi": null
+  },
+  "doi_history": [
+    {
+      "version": "v02",
+      "doi": "10.5281/zenodo.24915473",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v02/index.html",
+      "preserved": true
+    }
+  ],
+  "reproducibility_supplements": []
+}

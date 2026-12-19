@@ -1,0 +1,190 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "A12",
+  "queue_position": 22,
+  "version": "v06-r01",
+  "scientific_version": "v06-r01",
+  "title": "Emotion Formation and Measurement",
+  "titles": {
+    "en": "Emotion Formation and Measurement",
+    "tr": "Duygunun oluşumu ve ölçümü",
+    "kmr": "Pêkhatin û Pîvandina Hestan"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-17",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25354062",
+  "doi_url": "https://doi.org/10.5281/zenodo.25354062",
+  "concept_doi": "10.5281/zenodo.24993820",
+  "zenodo_record_url": "https://zenodo.org/records/25354062",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/A12/v06-r01/index.html",
+  "english": "publications/A12/v06-r01/en.html",
+  "kurmanci": "publications/A12/v06-r01/ku.html",
+  "machine_readable": "publications/A12/v06-r01/MACHINE-READABLE.json",
+  "files": [
+    {
+      "file": "article/A12-EN-v06-r01.md",
+      "language": "en",
+      "format": "MD",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/article/A12-EN-v06-r01.md",
+      "bytes": 45430,
+      "sha256": "34278f27a748734b57af7d6ad7e2455617f4a99380394fa6a3c4f8f3f1cb1431",
+      "git_blob": "b675198049bc63f8b66d13164ffdf18f8b99de34",
+      "zenodo_url": "https://zenodo.org/records/25354062/files/A12-EN-v06-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A12-EN-v06-r01.docx",
+      "language": "en",
+      "format": "DOCX",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/article/A12-EN-v06-r01.docx",
+      "bytes": 30411,
+      "sha256": "481b369612ea00c818796b2c047ac797ef6796e5aad513124e84b93b4e431e2b",
+      "git_blob": "f79ee6533734fc0006de450f829c0fb93ec06bc8",
+      "zenodo_url": "https://zenodo.org/records/25354062/files/A12-EN-v06-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A12-EN-v06-r01.pdf",
+      "language": "en",
+      "format": "PDF",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/article/A12-EN-v06-r01.pdf",
+      "bytes": 223780,
+      "sha256": "14919b21b39f9d83bb7cba11f5ed1a5233b76ab0ab65e46ce5d9b8dd49bab7c7",
+      "git_blob": "9ae5ed39ac81e52ef15c3e1f800dfdcd568fd10a",
+      "zenodo_url": "https://zenodo.org/records/25354062/files/A12-EN-v06-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A12-EN-v06-r01.html",
+      "language": "en",
+      "format": "HTML",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/article/A12-EN-v06-r01.html",
+      "bytes": 65103,
+      "sha256": "c08079cb6e0eb9c50952f80d3b72e87849da14a73756d265705032df117f27b4",
+      "git_blob": "166152a184291e080c58a0456ce41d400221b9e6",
+      "zenodo_url": "https://zenodo.org/records/25354062/files/A12-EN-v06-r01.html?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A12-EN-v06-r01.fulltext.json",
+      "language": "en",
+      "format": "JSON_FULLTEXT",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/article/A12-EN-v06-r01.fulltext.json",
+      "bytes": 46276,
+      "sha256": "28f4ff0e47a6a33f1facd6e0d6e918f26e2043ab016fbfc6830ec63795f94634",
+      "git_blob": "5b4177be120f8eb869aa889a2662160dd2aa2bef",
+      "zenodo_url": "https://zenodo.org/records/25354062/files/A12-EN-v06-r01.fulltext.json?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A12-KU-v06-r01.md",
+      "language": "kmr",
+      "format": "MD",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/article/A12-KU-v06-r01.md",
+      "bytes": 46659,
+      "sha256": "d4dedf0891496eddcac5213ad646d3baab821400e7ebcc43314575886f70d0f7",
+      "git_blob": "404eca6ace7fd1e914876265e963248cbd3fad0f"
+    },
+    {
+      "file": "article/A12-KU-v06-r01.docx",
+      "language": "kmr",
+      "format": "DOCX",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/article/A12-KU-v06-r01.docx",
+      "bytes": 30693,
+      "sha256": "82489324dac55f571b155aa36dd84cd13f0fab07d48139195f06743e695451ad",
+      "git_blob": "01db52f44a4aa9411dc6572781ecb2d2aea01c54"
+    },
+    {
+      "file": "article/A12-KU-v06-r01.pdf",
+      "language": "kmr",
+      "format": "PDF",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/article/A12-KU-v06-r01.pdf",
+      "bytes": 220698,
+      "sha256": "a2c494da6e4828b6bd18b88752a3d94e45b18f2a5b2aa2e07c88a9ff083f0392",
+      "git_blob": "24dab81b96e3957633ec5af2b6ab49c5a58859be"
+    },
+    {
+      "file": "article/A12-KU-v06-r01.fulltext.json",
+      "language": "kmr",
+      "format": "JSON_FULLTEXT",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/article/A12-KU-v06-r01.fulltext.json",
+      "rendered_from": "article/A12-KU-v06-r01.md",
+      "bytes": 48334,
+      "sha256": "99b82723e46eba3daf2be19228c9eabfbc0cf480ab7a06d965124f47c0b5d620",
+      "git_blob": "4469cb6d5efacf6db0906798cc05a7600dd1421f"
+    },
+    {
+      "file": "article/A12-KU-v06-r01.html",
+      "language": "kmr",
+      "format": "HTML",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/article/A12-KU-v06-r01.html",
+      "rendered_from": "article/A12-KU-v06-r01.md",
+      "bytes": 66215,
+      "sha256": "ad723614151a83e924cef6048b370ed3601b3801096a9ac793fdd3f376a4a132",
+      "git_blob": "94873b55b3e8883d78b391f15f4c52dbf9954665"
+    },
+    {
+      "file": "CITATION.bib",
+      "language": "und",
+      "format": "BIB",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/CITATION.bib",
+      "bytes": 199,
+      "sha256": "df77a5ca804e01b704a2461ace74a206e6f50a20852373051d962d253c8a3084",
+      "git_blob": "5b634544a0a0372b2805fe0ada7ad5053c26660a"
+    }
+  ],
+  "translation": {
+    "language": "kmr",
+    "scientific_version": "v06-r01",
+    "translated_from_language": "en",
+    "source_doi": "10.5281/zenodo.25354062",
+    "separate_doi": null
+  },
+  "doi_history": [
+    {
+      "version": "v05-r01",
+      "doi": "10.5281/zenodo.25184519",
+      "language": "en",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v05-r01/index.html",
+      "preserved": true
+    }
+  ],
+  "reproducibility_supplements": [
+    {
+      "filename": "model.py",
+      "bytes": 8829,
+      "sha256": "bd24dcc4e81045a12605131f156dc039a48fc3d7bee0856c26051f7b1f1176a4",
+      "url": "https://zenodo.org/records/25354062/files/model.py?download=1"
+    },
+    {
+      "filename": "orientation_model.py",
+      "bytes": 3816,
+      "sha256": "9856b5d5849f6fa74ef2a22ee021aff59dcadbb4b61e67cd7283ddfc86c78962",
+      "url": "https://zenodo.org/records/25354062/files/orientation_model.py?download=1"
+    },
+    {
+      "filename": "MODEL-RESULTS.json",
+      "bytes": 1241,
+      "sha256": "9c72f289eabad94489d95e95e887318ce43ee2ab3fb3911070dcc47bd6caf5bb",
+      "url": "https://zenodo.org/records/25354062/files/MODEL-RESULTS.json?download=1"
+    },
+    {
+      "filename": "ORIENTATION-RESULTS.json",
+      "bytes": 1017,
+      "sha256": "f6a764c7d52a228e274478e8aeaeb4a2b09961ce60f51ea2beab987d31e8153d",
+      "url": "https://zenodo.org/records/25354062/files/ORIENTATION-RESULTS.json?download=1"
+    }
+  ]
+}

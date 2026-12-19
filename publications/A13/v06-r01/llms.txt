@@ -1,0 +1,9 @@
+# Self, Feeling, Reason and Ethics in an Integrated Human Being
+
+Version v06-r01. English and Kurmancî.
+
+- [Publication](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/index.html)
+- [English](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/en.html)
+- [Kurmancî](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/ku.html)
+- [Machine-readable](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/MACHINE-READABLE.json)
+- [Zenodo](https://zenodo.org/records/25343525)

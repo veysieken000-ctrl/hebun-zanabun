@@ -1,0 +1,9 @@
+# Geological Eras and the Direction of Development
+
+L2-K02 · v09-r05 · Veysi yê MALA SAF
+
+- [English](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K02/v09-r05/en.html)
+- [Kurmancî](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K02/v09-r05/ku.html)
+- [Publication](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K02/v09-r05/index.html)
+- [Zenodo](https://zenodo.org/records/25405510)
+- DOI 10.5281/zenodo.25405510
