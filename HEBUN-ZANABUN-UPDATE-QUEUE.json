@@ -8,8 +8,121 @@
     "en",
     "kmr"
   ],
-  "next_item": "Y03-FORMAL-01@v03",
-  "pending_items": [],
+  "next_item": "Y03-FORMAL-01@v04-r01",
+  "pending_items": [
+    {
+      "queue_key": "Y03-FORMAL-01@v04-r01",
+      "queue_position": 33,
+      "execution_order": 33,
+      "article_id": "Y03-FORMAL-01",
+      "code": "ZS-METHOD-52",
+      "scientific_version": "v04-r01",
+      "target_version": "v04-r01",
+      "title": "Composition, Revisable Verification and Termination in Zanistarast Operators",
+      "title_tr": "Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma",
+      "title_kmr": "Pêkvekirin, Piştrastkirina Sererastbar û Bidawîbûn di Operatorên Zanistarastê de",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25424330",
+      "zenodo_url": "https://zenodo.org/records/25424330",
+      "concept_doi": "10.5281/zenodo.25424329",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-19",
+      "existing_article_route": "makaleler/Y03-FORMAL-01.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/Y03-FORMAL-01/v04-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "Y03-FORMAL-01-EN-v04-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 22995,
+          "sha256": "268926e71ee8d1f78f91700f31405651ad96a4fe17a0528f3de5ba08361000ef",
+          "md5": "3677ed8e70f9c2b3d5499399a1854105",
+          "url": "https://zenodo.org/records/25424330/files/Y03-FORMAL-01-EN-v04-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-FORMAL-01-EN-v04-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 21813,
+          "sha256": "7e5aa4ba8f3a5fcfbc040941e0a8aba04894e026f5a2d460d881bb1ffd8d0b53",
+          "md5": "f716aa6d7a1e10117540a0e38ed2a7f6",
+          "url": "https://zenodo.org/records/25424330/files/Y03-FORMAL-01-EN-v04-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-FORMAL-01-EN-v04-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 179727,
+          "sha256": "b8e2e2d2726a5ab9e4e6ca0aa5daae1e63064903429046ad6e20a91381422568",
+          "md5": "5ab72d5ee2bf6a9d5dcd81379d70360a",
+          "url": "https://zenodo.org/records/25424330/files/Y03-FORMAL-01-EN-v04-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-FORMAL-01-EN-v04-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 40709,
+          "sha256": "f043be1606c8e42180b79c865de46160fade5a07318f8f31cfe1b17cc891e9b9",
+          "md5": "a1fc8fd1f3089319e303c3de8b85d4ca",
+          "url": "https://zenodo.org/records/25424330/files/Y03-FORMAL-01-EN-v04-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-FORMAL-01-EN-v04-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 23554,
+          "sha256": "80705fa6bc7982df40bd37a59c1058f679ef1db733f12fec02c67329e74749f5",
+          "md5": "3cbd8f7eacfd98bf7e45e01656512b17",
+          "url": "https://zenodo.org/records/25424330/files/Y03-FORMAL-01-EN-v04-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-FORMAL-01-EN-v04-r01.metadata.json",
+          "language": "en",
+          "format": "metadata.json",
+          "bytes": 1803,
+          "sha256": "4aff5003cea6778718643bd8815ec7d59af68492a8143300d96b4792cb19a4ac",
+          "md5": "adc97ee8bf3b6e84f4f5227aafd4d1cf",
+          "url": "https://zenodo.org/records/25424330/files/Y03-FORMAL-01-EN-v04-r01.metadata.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "Y03-FORMAL-01-v04-r01-checks.py",
+          "language": "zxx",
+          "format": "py",
+          "bytes": 9274,
+          "sha256": "bfd5c1d7df4cf1b7807400b9146039376dc23819820ee41bb76c113361184c16",
+          "md5": "5c744b24aed22eb7d97bfa8c67808e49",
+          "url": "https://zenodo.org/records/25424330/files/Y03-FORMAL-01-v04-r01-checks.py?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25424330",
+        "record_url": "https://zenodo.org/records/25424330",
+        "verified_file_count": 7,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 1,
@@ -1353,7 +1466,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 0,
+    "pending": 1,
     "completed": 32,
     "total": 72,
     "ZS": 36,
@@ -11571,24 +11684,51 @@
       "code": "ZS-METHOD-52",
       "legacy_number": 52,
       "phase": "ZS",
-      "title": "Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma",
-      "scientific_version": "v03",
-      "queue_key": "Y03-FORMAL-01@v03",
+      "title": "Zanistarast İşleçlerinde Bileşim, Düzeltilebilir Doğrulama ve Sonlanma",
+      "scientific_version": "v04-r01",
+      "queue_key": "Y03-FORMAL-01@v04-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 33,
+          "execution_order": 33,
+          "article_id": "Y03-FORMAL-01",
+          "code": "ZS-METHOD-52",
+          "legacy_number": 52,
+          "phase": "ZS",
+          "title": "Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma",
+          "scientific_version": "v03",
+          "queue_key": "Y03-FORMAL-01@v03",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/Y03-FORMAL-01.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/Y03-FORMAL-01.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25424330",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/Y03-FORMAL-01/v04-r01/index.html"
     },
     {
       "queue_position": 34,
@@ -12610,8 +12750,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "Y03-FORMAL-01@v03",
-  "next_ready_queue_key": null,
+  "next_queue_key": "Y03-FORMAL-01@v04-r01",
+  "next_ready_queue_key": "Y03-FORMAL-01@v04-r01",
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
