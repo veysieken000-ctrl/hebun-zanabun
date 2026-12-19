@@ -938,6 +938,106 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "JEOLOJI-01@v10-r01",
+      "queue_position": 29,
+      "execution_order": 29,
+      "article_id": "JEOLOJI-01",
+      "code": "ZS-HIST-30",
+      "scientific_version": "v10-r01",
+      "target_version": "v10-r01",
+      "title": "Geological Preparation, Biological Function, and the Limits of Reset Explanations",
+      "title_tr": "Jeolojik hazırlık, biyolojik işlev ve sıfırlama açıklamalarının sınırları",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25405459",
+      "zenodo_url": "https://zenodo.org/records/25405459",
+      "concept_doi": "10.5281/zenodo.25405458",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/JEOLOJI-01.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/JEOLOJI-01/v10-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "JEOLOJI-01-EN-v10-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 27879,
+          "sha256": "ea574696a2750412f5b0915dab7efc4eb7360684d11ba2f9c2c56bacaa398f74",
+          "md5": "04041177e531c65e31a0db60d78213cd",
+          "url": "https://zenodo.org/records/25405459/files/JEOLOJI-01-EN-v10-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "JEOLOJI-01-EN-v10-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 24549,
+          "sha256": "ccaefbf145865662594c7621493339b5a58b5678e56743f32d855f4369e9bac4",
+          "md5": "07f167e09fb3afa579afc7a8b39840de",
+          "url": "https://zenodo.org/records/25405459/files/JEOLOJI-01-EN-v10-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "JEOLOJI-01-EN-v10-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 185802,
+          "sha256": "241fd16f0619a6fad55af0d520301c6c610fb6ad7472a8f6b56a8625f7054543",
+          "md5": "9a994a8577c34f730f090e63992ada54",
+          "url": "https://zenodo.org/records/25405459/files/JEOLOJI-01-EN-v10-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "JEOLOJI-01-EN-v10-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 34739,
+          "sha256": "4be85f350775a1a29725c4b63f814338ae1d72c0edf4360caae2642b12d6a65f",
+          "md5": "0d7b37953f6ae136984cb6248fb8af2e",
+          "url": "https://zenodo.org/records/25405459/files/JEOLOJI-01-EN-v10-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "JEOLOJI-01-EN-v10-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 28472,
+          "sha256": "f750edd418d2a42c3a2f9a617f241bba1476adf128653c79cb23d3c18084d119",
+          "md5": "f28018856584ad12ef9e698555ec6ccb",
+          "url": "https://zenodo.org/records/25405459/files/JEOLOJI-01-EN-v10-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "JEOLOJI-01-v10-r01-chronology.csv",
+          "language": "zxx",
+          "format": "csv",
+          "bytes": 3930,
+          "sha256": "6fccc7ef1a9ad1ce5df73c76eafdcdbbde4845fdcb0a977984ba2f9a1dbbcfc9",
+          "md5": "241de574ea13d06f176582d5be9586f9",
+          "url": "https://zenodo.org/records/25405459/files/JEOLOJI-01-v10-r01-chronology.csv?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25405459",
+        "record_url": "https://zenodo.org/records/25405459",
+        "verified_file_count": 6,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1828,7 +1928,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 9,
+    "pending": 10,
     "completed": 19,
     "total": 72,
     "ZS": 36,
@@ -8993,23 +9093,23 @@
       "legacy_number": 30,
       "phase": "ZS",
       "title": "Jeolojik hazırlık, biyolojik işlev ve sıfırlama açıklamalarının sınırları",
-      "scientific_version": "v09",
-      "queue_key": "JEOLOJI-01@v09",
+      "scientific_version": "v10-r01",
+      "queue_key": "JEOLOJI-01@v10-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
       "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/JEOLOJI-01.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25405459",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true
     },
     {
       "queue_position": 30,
