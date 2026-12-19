@@ -1,6 +1,6 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
-Güncelleme: 2026-12-18 · Europe/Istanbul. Tamamlanan: **19/72**.
+Güncelleme: 2026-12-19 · Europe/Istanbul. Tamamlanan: **19/72**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -69,7 +69,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 21. [ ] **A13 — Bütünleşik insanda öz, duygu, akıl ve etik** · v06-r01 · [DOI](https://doi.org/10.5281/zenodo.25343525) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25343525)
 22. [ ] **A12 — Duygunun oluşumu ve ölçümü** · v06-r01 · [DOI](https://doi.org/10.5281/zenodo.25354062) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25354062)
 23. [ ] **H05 — Mevcut bilgiden yeni bilgiye: yenilik ve akıl** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25368687) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25368687)
-24. [ ] **A05 — Görev başarısından kapasiteye: bilgi üretimini yorumlamanın gerekçeleri** · v04 · `AWAITING_ZENODO_HANDOFF`
+24. [ ] **A05 — İyi Nedir, Kötü Nedir?** · v05-r01 · [DOI](https://doi.org/10.5281/zenodo.25405219) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405219)
 25. [ ] **A06 — İkinci bilen ve belirli bir hata** · v10 · `AWAITING_ZENODO_HANDOFF`
 26. [ ] **Y03-SEVGI-01 — Sevgi, bilmeye yöneliş ve epistemik gerekçe** · v02 · `AWAITING_ZENODO_HANDOFF`
 27. [ ] **ZS-MIND-C05 — Zihin, Zekâ ve Akıl** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`

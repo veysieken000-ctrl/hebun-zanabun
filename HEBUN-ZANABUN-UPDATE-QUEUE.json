@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.showcase-update-queue.v1",
-  "updated_on": "2026-12-18",
+  "updated_on": "2026-12-19",
   "repository": "veysieken000-ctrl/hebun-zanabun",
   "owner_role": "HEBUN_ZANABUN_CONVERSATION",
   "default_start_command": "sıradaki işe başla",
@@ -440,6 +440,106 @@
         "version_doi": "10.5281/zenodo.25368687",
         "record_url": "https://zenodo.org/records/25368687",
         "verified_file_count": 7,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
+      "queue_key": "A05@v05-r01",
+      "queue_position": 24,
+      "execution_order": 24,
+      "article_id": "A05",
+      "code": "ZS-MIND-43",
+      "scientific_version": "v05-r01",
+      "target_version": "v05-r01",
+      "title": "What Is Good? What Is Evil?",
+      "title_tr": "İyi Nedir, Kötü Nedir?",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25405219",
+      "zenodo_url": "https://zenodo.org/records/25405219",
+      "concept_doi": "10.5281/zenodo.25405218",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/A05.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/A05/v05-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A05-EN-v05-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 27256,
+          "sha256": "8011bdb9478f1a75560fa200d39295a2b4ddaef0f6c9ecdd7eac7f27a1056084",
+          "md5": "b05719acfa7e50d183fe08f20de6303d",
+          "url": "https://zenodo.org/records/25405219/files/A05-EN-v05-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A05-EN-v05-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 36426,
+          "sha256": "cff64042ab9ffb6c2b3713ba8bd637516812ae497acf611dd60799e3a54a7a23",
+          "md5": "9f9e462c4727fcfb1c3990492cd4e75a",
+          "url": "https://zenodo.org/records/25405219/files/A05-EN-v05-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A05-EN-v05-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 42821,
+          "sha256": "b94f372a9d6f8224a00e65f5b0edba4a914e897848d8f668f3fd63394631d628",
+          "md5": "7d804c05985e8421fd6c0f40ce2e0cfd",
+          "url": "https://zenodo.org/records/25405219/files/A05-EN-v05-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A05-EN-v05-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 35940,
+          "sha256": "b62c5a19c62e8e017cf7e51777e41541bb04020f5aac3802e3ef0720deee39c5",
+          "md5": "6851eeb2b2cf061cc67a4b9b82e5615f",
+          "url": "https://zenodo.org/records/25405219/files/A05-EN-v05-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "A05-EN-v05-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 206314,
+          "sha256": "260f964f33b63621e4c811d639e50e9beec736c9dbd7150271eed648f50ad312",
+          "md5": "f7916bf437e4fc2273082e55bfabd3e8",
+          "url": "https://zenodo.org/records/25405219/files/A05-EN-v05-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "rasterast_cases.py",
+          "language": "zxx",
+          "format": "py",
+          "bytes": 3112,
+          "sha256": "07c03990dcf0c43e34b90ac2adc96633850259a634f43081fa4a17f98b79f501",
+          "md5": "dfb55631d484add9828bf5ae87becd33",
+          "url": "https://zenodo.org/records/25405219/files/rasterast_cases.py?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25405219",
+        "record_url": "https://zenodo.org/records/25405219",
+        "verified_file_count": 6,
         "all_live_download_sha256_match": true,
         "all_live_md5_match": true
       },
@@ -1338,7 +1438,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 4,
+    "pending": 5,
     "completed": 19,
     "total": 72,
     "ZS": 36,
@@ -8372,24 +8472,24 @@
       "code": "ZS-MIND-43",
       "legacy_number": 43,
       "phase": "ZS",
-      "title": "Görev başarısından kapasiteye: bilgi üretimini yorumlamanın gerekçeleri",
-      "scientific_version": "v04",
-      "queue_key": "A05@v04",
+      "title": "İyi Nedir, Kötü Nedir?",
+      "scientific_version": "v05-r01",
+      "queue_key": "A05@v05-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
       "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/A05.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25405219",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true
     },
     {
       "queue_position": 25,
