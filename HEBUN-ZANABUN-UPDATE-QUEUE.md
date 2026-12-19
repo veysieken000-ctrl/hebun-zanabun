@@ -46,29 +46,29 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 
 18. L2-K04 v16-r01 İngilizce ve Kurmancî tam metinleriyle vitrinde yayımlandı. [Canlı okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K04/v16-r01/index.html). 26 dosya ve katalog bağlantıları doğrulandı. Aynı sürüm [Araştırma Sitesi listesinin 18. satırına](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/1c2f5753e3bccf5900f4e00496eb13b64b632dfe/RESEARCH-SITE-UPDATE-QUEUE.md) devredildi ve geri okundu.
 
-19. L2-RUH-ZAMAN-01 v06-r02 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v06-r02/index.html). 21 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+19. L2-RUH-ZAMAN-01 v06-r02 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-RUH-ZAMAN-01/v06-r02/index.html). 21 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-21. A13 v06-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/index.html). 21 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+21. A13 v06-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A13/v06-r01/index.html). 21 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-22. A12 v06-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/index.html). 21 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+22. A12 v06-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A12/v06-r01/index.html). 21 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-23. H05 v09-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H05/v09-r01/index.html). 20 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+23. H05 v09-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H05/v09-r01/index.html). 20 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-24. A05 v05-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A05/v05-r01/index.html). 20 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+24. A05 v05-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A05/v05-r01/index.html). 20 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-25. A06 v11-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A06/v11-r01/index.html). 20 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+25. A06 v11-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A06/v11-r01/index.html). 20 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-26. Y03-SEVGI-01 v03-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v03-r01/index.html). 20 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+26. Y03-SEVGI-01 v03-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-SEVGI-01/v03-r01/index.html). 20 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-27. ZS-MIND-C05 v01-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-MIND-C05/v01-r01/index.html). 18 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+27. ZS-MIND-C05 v01-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-MIND-C05/v01-r01/index.html). 18 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-28. VARLIK-TARIHI-01 v09-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VARLIK-TARIHI-01/v09-r01/index.html). 18 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+28. VARLIK-TARIHI-01 v09-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/VARLIK-TARIHI-01/v09-r01/index.html). 18 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-29. JEOLOJI-01 v10-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/index.html). 18 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+29. JEOLOJI-01 v10-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/JEOLOJI-01/v10-r01/index.html). 18 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-30. INSAN-TARIHI-01 v09-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/INSAN-TARIHI-01/v09-r01/index.html). 18 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+30. INSAN-TARIHI-01 v09-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/INSAN-TARIHI-01/v09-r01/index.html). 18 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-31. L2-K02 v09-r05 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K02/v09-r05/index.html). 20 dosya canlıdan birebir doğrulandı. Araştırma sitesi devri bekleniyor.
+31. L2-K02 v09-r05 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K02/v09-r05/index.html). 20 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/d0af954f0c9d90d47c3721707b134413f51ea879/RESEARCH-SITE-UPDATE-QUEUE.md).
 
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
