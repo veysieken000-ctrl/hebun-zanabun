@@ -738,6 +738,106 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "ZS-MIND-C05@v01-r01",
+      "queue_position": 27,
+      "execution_order": 27,
+      "article_id": "ZS-MIND-C05",
+      "code": "ZS-MIND-C05",
+      "scientific_version": "v01-r01",
+      "target_version": "v01-r01",
+      "title": "Mind, Intelligence and Reason",
+      "title_tr": "Zihin, Zekâ ve Akıl",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25405403",
+      "zenodo_url": "https://zenodo.org/records/25405403",
+      "concept_doi": "10.5281/zenodo.25405402",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/ZS-MIND-C05.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/ZS-MIND-C05/v01-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "ZS-MIND-C05-EN-v01-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 22570,
+          "sha256": "fc6a9d16d79e12e81eb616fdb848917dc9c9ccefc0dc2bed11885dccef4ab3d1",
+          "md5": "0b16a75b449eb0b34510bd1a7537ffb9",
+          "url": "https://zenodo.org/records/25405403/files/ZS-MIND-C05-EN-v01-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-MIND-C05-EN-v01-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 21578,
+          "sha256": "22a9811429555f5ab6b4a5f399fddcbc08fdc5a27cfc30a055527f33efa7c9de",
+          "md5": "8fc6b30cac5fe018c70189536ed2df03",
+          "url": "https://zenodo.org/records/25405403/files/ZS-MIND-C05-EN-v01-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-MIND-C05-EN-v01-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 165148,
+          "sha256": "5068c9a3e03738f9eec7dd50ee14b846764350ed396d23f66e385e0db65a85f8",
+          "md5": "7f50e34f6495132b6a5dad5c967ae665",
+          "url": "https://zenodo.org/records/25405403/files/ZS-MIND-C05-EN-v01-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-MIND-C05-EN-v01-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 39241,
+          "sha256": "935760e58d6f633c4b05bbcfad10f0b2bdc0aa6fff4b3f782e8e85937bd5042d",
+          "md5": "1c23d621ce2db112374e8900802a29b1",
+          "url": "https://zenodo.org/records/25405403/files/ZS-MIND-C05-EN-v01-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-MIND-C05-EN-v01-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 23097,
+          "sha256": "71330364c1d926e75177b53ae0f3fa6b9a59d4760f72519d237b6a10b61f58e0",
+          "md5": "674207b8ecfd2b23862ab7c73e8b07ee",
+          "url": "https://zenodo.org/records/25405403/files/ZS-MIND-C05-EN-v01-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "ZS-MIND-C05-v01-r01-cases.py",
+          "language": "zxx",
+          "format": "py",
+          "bytes": 4281,
+          "sha256": "3b118f53927decffd274811c4d5e7eae3ae291d179dc6255557e0ded811663b4",
+          "md5": "2bbeb8d21198a83f7505da326aec67c7",
+          "url": "https://zenodo.org/records/25405403/files/ZS-MIND-C05-v01-r01-cases.py?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25405403",
+        "record_url": "https://zenodo.org/records/25405403",
+        "verified_file_count": 6,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1628,7 +1728,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 7,
+    "pending": 8,
     "completed": 19,
     "total": 72,
     "ZS": 36,
@@ -8741,23 +8841,23 @@
       "legacy_number": null,
       "phase": "ZS",
       "title": "Zihin, Zekâ ve Akıl",
-      "scientific_version": null,
-      "queue_key": "ZS-MIND-C05@UNVERSIONED",
+      "scientific_version": "v01-r01",
+      "queue_key": "ZS-MIND-C05@v01-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
       "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/ZS-MIND-C05.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25405403",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true
     },
     {
       "queue_position": 28,
