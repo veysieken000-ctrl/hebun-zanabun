@@ -1,3 +1,11 @@
+EKOSISTEM-TOPARLANMA-01 v01-r01: Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes
+Author: Veysi yê MALA SAF. CC BY 4.0.
+English preprint: https://zenodo.org/records/25427857 · DOI 10.5281/zenodo.25427857
+English: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/en.html
+Kurmancî: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/ku.html
+Full texts and formats: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html
+Machine-readable: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/MACHINE-READABLE.json
+
 L2-RUH-ZAMAN-01 v06-r02: Ruh, Dark Matter, Dark Energy, and Time in Quantum Physics
 Author: Veysi yê MALA SAF. CC BY 4.0.
 English preprint: https://zenodo.org/records/25339788 · DOI 10.5281/zenodo.25339788

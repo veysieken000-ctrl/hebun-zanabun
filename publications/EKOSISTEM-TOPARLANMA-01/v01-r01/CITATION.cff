@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the English author preprint using its DOI."
+title: "Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes"
+authors:
+  - name: "Veysi yê MALA SAF"
+    orcid: "https://orcid.org/0009-0000-8560-6826"
+version: "v01-r01"
+date-released: "2026-12-19"
+doi: "10.5281/zenodo.25427857"
+license: CC-BY-4.0

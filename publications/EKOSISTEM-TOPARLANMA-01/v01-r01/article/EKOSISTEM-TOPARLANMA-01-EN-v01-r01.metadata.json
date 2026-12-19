@@ -1,0 +1,22 @@
+{
+  "article_id": "EKOSISTEM-TOPARLANMA-01",
+  "scientific_version": "v01-r01",
+  "language": "en",
+  "title": "Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes",
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "abstract": "A shallow lake can remain turbid after a reduction in its external phosphorus load because ecological recovery takes time or because feedback maintains a different regime. I derive a test for one bounded single-equilibrium model using two recovery histories under common stationary forcing. A predeclared evaluation horizon, an independently supported upper bound on the relaxation time and a bound on measurement error determine how far apart the two histories may remain. An observed separation above that ceiling rejects the specified model under its stated conditions. The test calls for separate evidence to distinguish state-dependent feedback from unmatched forcing, spatial differences and unmeasured slow processes.",
+  "keywords": [
+    "shallow lakes",
+    "eutrophication",
+    "phosphorus",
+    "ecological recovery",
+    "hysteresis",
+    "alternative stable states"
+  ],
+  "source_doi": "10.5281/zenodo.25427857",
+  "doi": "10.5281/zenodo.25427857",
+  "license": "CC-BY-4.0"
+}

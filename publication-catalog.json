@@ -1,7 +1,7 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
   "version": "publication-navigation-2026-12-13-v2",
-  "updated_on": "2026-12-17",
+  "updated_on": "2026-12-19",
   "author": "Veysi yê MALA SAF",
   "counts": {
     "total": 72,
@@ -1098,49 +1098,52 @@
       "zenodo_url": "https://zenodo.org/records/25339788"
     },
     {
-      "key": "ZAMAN-SAPMASI-NUH-01",
-      "code": "ZS-TIME-06",
-      "legacy_number": 6,
+      "key": "EKOSISTEM-TOPARLANMA-01",
+      "code": "ZS-ECO-01",
+      "legacy_number": null,
       "phase": "ZS",
-      "component": "ZS-TIME",
-      "primary_topic": "zaman",
+      "component": "ZS-ECO",
+      "primary_topic": "biyoloji",
       "related_topics": [],
       "science_order": 20,
       "science_section": 4,
-      "title": "Nûh Tufanı, fiziksel zaman ve arkeolojik kronoloji",
-      "title_en": "Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis",
-      "question": "Su örtüsü hipotezini hangi nicel sınırlar kısıtlar?",
-      "route": "makaleler/ZAMAN-SAPMASI-NUH-01.html",
+      "title": "Ekolojik Eşikler ve Toparlanma",
+      "title_en": "Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes",
+      "title_ku": "Sînorên Ekolojîk û Veger: Cudakirina Vegera Hêdî û Guherîna Rejîmê li Golên Kêmkûr",
+      "question": "Sığ göllerde yavaş toparlanma ile ekolojik rejim değişimi nasıl ayırt edilir?",
+      "route": "makaleler/EKOSISTEM-TOPARLANMA-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v04-r01",
+      "public_version": "v01-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/en.html"
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/ku.html"
+          "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/ku.html"
         }
       ],
-      "files_path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/index.html",
-      "machine_path": "publications/ZAMAN-SAPMASI-NUH-01/v04-r01/MACHINE-READABLE.json",
+      "files_path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html",
+      "machine_path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/MACHINE-READABLE.json",
       "related_articles": [
-        "ANA-SENTEZ-01"
+        "ANA-SENTEZ-01",
+        "ZS-BIO-C04",
+        "L2-K04"
       ],
       "site_languages": [
         "en",
         "kmr"
       ],
       "publication_language": "en",
-      "doi": "10.5281/zenodo.25182045",
-      "zenodo_url": "https://zenodo.org/records/25182045",
+      "doi": "10.5281/zenodo.25427857",
+      "zenodo_url": "https://zenodo.org/records/25427857",
       "zenodo_status": "published",
-      "zenodo_file_count": 3,
+      "zenodo_file_count": 9,
       "scientific_status": "research_preprint",
       "peer_reviewed": false,
       "independent_language_review_complete": false,
-      "zenodo_uploaded_file_count": 3
+      "zenodo_uploaded_file_count": 9
     },
     {
       "key": "A13",

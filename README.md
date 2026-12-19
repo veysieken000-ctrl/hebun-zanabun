@@ -4,6 +4,12 @@
 
 Yerleşim [kalıcı kurala](docs/YAYIN-YERLESIM-KURALI.md) ve [tek kataloğa](publication-catalog.json) bağlıdır. Yayımlanmış HTML metinler dil bağlantılarıyla açılır; diğer çalışmaların tam metin durumu kendi girişinde belirtilir.
 
+## 20. Ekolojik Eşikler ve Toparlanma
+
+[Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes](https://doi.org/10.5281/zenodo.25427857) · CC BY 4.0.
+
+[English](publications/EKOSISTEM-TOPARLANMA-01/v01-r01/en.html) · [Kurmancî](publications/EKOSISTEM-TOPARLANMA-01/v01-r01/ku.html) · [Okuma ve indirmeler](publications/EKOSISTEM-TOPARLANMA-01/v01-r01/index.html) · [Makine okuması](publications/EKOSISTEM-TOPARLANMA-01/v01-r01/MACHINE-READABLE.json).
+
 ## Rasterast, bilim ve toplum
 
 H03 v14-r01: [English](publications/H03/v14-r01/en.html), [Kurmancî tam çeviri](publications/H03/v14-r01/ku.html), [okuma ve indirmeler](publications/H03/v14-r01/index.html), [makine okuması](publications/H03/v14-r01/MACHINE-READABLE.json). [Yayımlanmış sürüm DOI’si](https://doi.org/10.5281/zenodo.25215323).
@@ -158,7 +164,7 @@ Author preprint; kabul veya bağımsız dış hakemlik sonucu değildir. AI dest
 - [Tam metin JSON](publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json) · [JSON-LD](publications/Y03-KOTULUK-01/v02/scholarly-article.jsonld) · [Özgün PDF](publications/Y03-KOTULUK-01/v02/Y03-KOTULUK-01-v02-EN.pdf)
 - DOI: https://doi.org/10.5281/zenodo.24725810 · CC BY 4.0 · Veysi yê MALA SAF. Yazar ön baskısı. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
 
-**Nûh v03 — Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24716766).
+**Arşiv · Nûh v03 — Noah’s Flood, Physical Time and Archaeological Chronology: Quantitative Limits of the Water-Cover Hypothesis** [açık preprint olarak yayımlandı](https://zenodo.org/records/24716766).
 
 - [İngilizce tam metin](publications/ZAMAN-SAPMASI-NUH-01/v03/en.html) · [Kurmancî tam çeviri v03-ku-t01](publications/ZAMAN-SAPMASI-NUH-01/v03/ku.html)
 - [Tam metin JSON](publications/ZAMAN-SAPMASI-NUH-01/v03/MACHINE-READABLE.json) · [JSON-LD](publications/ZAMAN-SAPMASI-NUH-01/v03/scholarly-article.jsonld) · [Özgün PDF](publications/ZAMAN-SAPMASI-NUH-01/v03/NUH-v03-EN.pdf) · [Araştırma eki](publications/ZAMAN-SAPMASI-NUH-01/v03/NUH-v03-research-supplement.zip)

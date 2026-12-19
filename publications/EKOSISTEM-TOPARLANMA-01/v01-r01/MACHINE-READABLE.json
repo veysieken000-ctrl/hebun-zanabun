@@ -1,0 +1,181 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "EKOSISTEM-TOPARLANMA-01",
+  "version": "v01-r01",
+  "scientific_version": "v01-r01",
+  "doi": "10.5281/zenodo.25427857",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "author": "Veysi yê MALA SAF",
+  "files": [
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.md",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.md",
+      "bytes": 13312,
+      "sha256": "73da3efc2135b20370e1d310a84427aea4525e3d834c74fb79e4381d3287df23",
+      "git_blob": "0fa1a37a974642355ed8fcaa7c06acec4900fa7c",
+      "language": "en",
+      "format": "md",
+      "title": "Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.docx",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.docx",
+      "bytes": 18244,
+      "sha256": "04b53c7cd4814a2b58e68f42dc0d1703d4f27fd6de19662e2e9ed1f08fbb6d7e",
+      "git_blob": "cae7428bb03af3b0481229abbfdc506322cdc965",
+      "language": "en",
+      "format": "docx",
+      "title": "Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.pdf",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.pdf",
+      "bytes": 133886,
+      "sha256": "9ca72dcad6ad887595a2e221e32907866df5d15bf3f33627c5c692ffa80c9093",
+      "git_blob": "04e138491b1380f8e6f18de571deff1dfe8ca21a",
+      "language": "en",
+      "format": "pdf",
+      "title": "Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.html",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.html",
+      "bytes": 31259,
+      "sha256": "049c88f69a693a42aebf7f91772ca25b05b7a5f6d204ddbf208b349123f2506c",
+      "git_blob": "67277147749453b08011fe3e0eac625903e5cd92",
+      "language": "en",
+      "format": "html",
+      "title": "Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.metadata.json",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.metadata.json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.metadata.json",
+      "bytes": 1328,
+      "sha256": "a80527102c40bf156331cac47c248c4f96f40aedf309ec2d2d90e09b7b8a88cb",
+      "git_blob": "11b2e2315aecc57b10c08079a189627c836dac7a",
+      "language": "en",
+      "format": "json",
+      "title": "Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.fulltext.json",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.fulltext.json",
+      "bytes": 43008,
+      "sha256": "347927b233e079b2af5d3248cd726f0729d25084a1d356efb1f764a92448385c",
+      "git_blob": "eb416742903f5058111df5958c5cedfefb564bfe",
+      "language": "en",
+      "format": "json",
+      "title": "Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.md",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.md",
+      "bytes": 13643,
+      "sha256": "fa714d1e229132252fe6222a4db783f9bfd621e72a07f4ef04f989eb767f6501",
+      "git_blob": "2d421924c84ac0658071b7805a18c3b1d9b1ec79",
+      "language": "kmr",
+      "format": "md",
+      "title": "Sînorên Ekolojîk û Veger: Cudakirina Vegera Hêdî û Guherîna Rejîmê li Golên Kêmkûr"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.docx",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.docx",
+      "bytes": 18748,
+      "sha256": "d78938c263a9a272a8e93906103a5891ecf6cb2c3cfb1bef812e6054b9e9b5be",
+      "git_blob": "4d6a4e62619322a2145edbded7cea85c7b8bc4ac",
+      "language": "kmr",
+      "format": "docx",
+      "title": "Sînorên Ekolojîk û Veger: Cudakirina Vegera Hêdî û Guherîna Rejîmê li Golên Kêmkûr"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.pdf",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.pdf",
+      "bytes": 160924,
+      "sha256": "8443dd8d173e4080759db74d5ffc35bdc6cc34e62218645cc8ad70fcaca4be6e",
+      "git_blob": "a34c3614c870f41ff529b9e9f84044974feccb15",
+      "language": "kmr",
+      "format": "pdf",
+      "title": "Sînorên Ekolojîk û Veger: Cudakirina Vegera Hêdî û Guherîna Rejîmê li Golên Kêmkûr"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.html",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.html",
+      "bytes": 34853,
+      "sha256": "3d8fa44792b84c327732857abfd7993ec13e51d2825f458768cf1cf4f40d726d",
+      "git_blob": "c3b7e75e443433b6c537acc4c88938785fbbf513",
+      "language": "kmr",
+      "format": "html",
+      "title": "Sînorên Ekolojîk û Veger: Cudakirina Vegera Hêdî û Guherîna Rejîmê li Golên Kêmkûr"
+    },
+    {
+      "file": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.fulltext.json",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.fulltext.json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.fulltext.json",
+      "bytes": 47322,
+      "sha256": "c6249ff292dc3a8518cb002e019baf1eaf8d4bc52853978126136ef613f84233",
+      "git_blob": "c49aa7a2fa7168def21a906999e9ab088f4ae3af",
+      "language": "kmr",
+      "format": "json",
+      "title": "Sînorên Ekolojîk û Veger: Cudakirina Vegera Hêdî û Guherîna Rejîmê li Golên Kêmkûr"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/CITATION.bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/CITATION.bib",
+      "bytes": 290,
+      "sha256": "c40ef9e7142a09c31b69d634cb575ec523fc497a699334105a40de4a4577d0bc",
+      "git_blob": "37eae9f0b99f06180be6dbb9c835194f9ed59d60",
+      "language": "und",
+      "format": "bib",
+      "title": "Citation"
+    },
+    {
+      "file": "CITATION.cff",
+      "path": "publications/EKOSISTEM-TOPARLANMA-01/v01-r01/CITATION.cff",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/EKOSISTEM-TOPARLANMA-01/v01-r01/CITATION.cff",
+      "bytes": 376,
+      "sha256": "815eac4e2e7e7c5187efa642cd9ab8ec69c77273d78e86b6ea7a1f239255cbe4",
+      "git_blob": "1d21075549003fb4f0a4fd7217d8392efca89b91",
+      "language": "und",
+      "format": "cff",
+      "title": "Citation"
+    }
+  ],
+  "texts": [
+    {
+      "language": "en",
+      "title": "Ecological Thresholds and Recovery: Distinguishing Slow Recovery from Regime Change in Shallow Lakes",
+      "html": "en.html",
+      "role": "DOI_BEARING_ENGLISH_PUBLICATION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "markdown": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.md",
+      "full_text_json": "article/EKOSISTEM-TOPARLANMA-01-EN-v01-r01.fulltext.json",
+      "full_text_json_role": "SHOWCASE_MACHINE_READABLE_FULL_TEXT"
+    },
+    {
+      "language": "kmr",
+      "title": "Sînorên Ekolojîk û Veger: Cudakirina Vegera Hêdî û Guherîna Rejîmê li Golên Kêmkûr",
+      "html": "ku.html",
+      "role": "FULL_TRANSLATION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "markdown": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.md",
+      "full_text_json": "article/EKOSISTEM-TOPARLANMA-01-KU-v01-r01.fulltext.json",
+      "full_text_json_role": "SHOWCASE_MACHINE_READABLE_FULL_TEXT"
+    }
+  ],
+  "publication_record": "PUBLICATION.json"
+}
