@@ -77,7 +77,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 29. [ ] **JEOLOJI-01 — Jeolojik hazırlık, biyolojik işlev ve sıfırlama açıklamalarının sınırları** · v10-r01 · [DOI](https://doi.org/10.5281/zenodo.25405459) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405459)
 30. [ ] **INSAN-TARIHI-01 — İnsan tarihi: kanıt, iradî faillik ve kurumsal sorumluluk** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25405486) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405486)
 31. [ ] **L2-K02 — Jeolojik Devirler ve Gelişimin Yönü** · v09-r05 · [DOI](https://doi.org/10.5281/zenodo.25405510) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405510)
-32. [ ] **L2-K03 — Arkeolojik dönem göstergeleri ve ahlaki faillik** · v09 · `AWAITING_ZENODO_HANDOFF`
+32. [ ] **L2-K03 — Arkeolojik dönem göstergeleri ve ahlaki faillik** · v09 · `READY_FOR_SHOWCASE_UPDATE` · [DOI 10.5281/zenodo.24759830](https://doi.org/10.5281/zenodo.24759830). Canlı İngilizce ve Kurmancî yayınına ait aynı sürümün kaydı vitrin doğrulamasına devredildi.
 33. [ ] **Y03-FORMAL-01 — Zanistarast işleçlerinde bileşim, düzeltilebilir doğrulama ve sonlanma** · v03 · `AWAITING_ZENODO_HANDOFF`
 34. [ ] **Y03-BILIM-DIN-01 — Bilim ve din: açıklama alanları, yorum köprüleri ve karşılıklı sınama** · v02 · `AWAITING_ZENODO_HANDOFF`
 35. [ ] **L2-ENF — Savın ve aktarım yolunun kabulü: kaynak, kayıt ve kod hataları** · v07 · `AWAITING_ZENODO_HANDOFF`

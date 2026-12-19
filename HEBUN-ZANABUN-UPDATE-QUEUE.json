@@ -1238,6 +1238,124 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "L2-K03@v09",
+      "queue_position": 32,
+      "execution_order": 32,
+      "article_id": "L2-K03",
+      "code": "ZS-HIST-10",
+      "scientific_version": "v09",
+      "target_version": "v09",
+      "title": "Archaeological Period Markers and Moral Agency: Dates, Practices and Responsibility",
+      "title_tr": "Arkeolojik dönem göstergeleri ve ahlaki faillik",
+      "current_showcase_version": "v09",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.24759830",
+      "zenodo_url": "https://zenodo.org/records/24759830",
+      "concept_doi": "10.5281/zenodo.24759829",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-02",
+      "existing_article_route": "makaleler/L2-K03.html",
+      "current_reading_route": "publications/L2-K03/v09/index.html",
+      "target_reading_route": "publications/L2-K03/v09/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "L2-K03-v09-EN.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 51486,
+          "sha256": "c378a344a759220740ad83faab43638df4e0789385eaecb1996e780d5d9b99ad",
+          "md5": "aba6223e082d0fc3529400279b2fb711",
+          "url": "https://zenodo.org/records/24759830/files/L2-K03-v09-EN.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K03-v09-EN.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 186568,
+          "sha256": "3b391db04fa7ca81faf7ffb22e63a35c1e79f6695753afe8205821a72e66c518",
+          "md5": "4bd53b8ec43a7e791d836aecc020e8bb",
+          "url": "https://zenodo.org/records/24759830/files/L2-K03-v09-EN.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K03-v09-EN.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 126389,
+          "sha256": "be899fcf230a55eef142552bf6cce1f1e84972385b05cf9a9f42bff514d4affc",
+          "md5": "4e0d5270b1e2938b34fb6381c7bae560",
+          "url": "https://zenodo.org/records/24759830/files/L2-K03-v09-EN.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K03-v09-fulltext-en.json",
+          "language": "en",
+          "format": "json",
+          "bytes": 143124,
+          "sha256": "1d2dfe25ecdacbd913ae399a837e4ca69f0348a42488394029a7ef0f1ce61178",
+          "md5": "9cec3d5d9432c40a4fdf2d1aa29c609d",
+          "url": "https://zenodo.org/records/24759830/files/L2-K03-v09-fulltext-en.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K03-v09-en.jsonld",
+          "language": "en",
+          "format": "jsonld",
+          "bytes": 56007,
+          "sha256": "3a439cf453e950e1c6769bf7f9f14433be8251e79f44ea511f17208383aee3d5",
+          "md5": "44555a0daa47a0d134e9f539d1151460",
+          "url": "https://zenodo.org/records/24759830/files/L2-K03-v09-en.jsonld?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K03-v09-metadata.json",
+          "language": "en",
+          "format": "json",
+          "bytes": 1630,
+          "sha256": "ce5d294aa557d25f4940bd8fd32980987cbc9e8ddd84da7ee41823858e20e8ba",
+          "md5": "ee93289ddaecb917f6cf680809435c93",
+          "url": "https://zenodo.org/records/24759830/files/L2-K03-v09-metadata.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "L2-K03-v09-README.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 1299,
+          "sha256": "a295d0f9748815a26d58fe9e04a7d09373937a621387c35ae8a2a3e515a47cc7",
+          "md5": "dcee12fc5a08113a0f22c933d254acb4",
+          "url": "https://zenodo.org/records/24759830/files/L2-K03-v09-README.md?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.24759830",
+        "record_url": "https://zenodo.org/records/24759830",
+        "verified_file_count": 7,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true,
+        "historical_release_reconciled": true
+      },
+      "existing_public_release": {
+        "version": "v09",
+        "landing_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v09/index.html",
+        "english_reading_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v09/en.html",
+        "kurmanji_reading_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K03/v09/ku.html"
+      },
+      "showcase_work_scope": "RECONCILE_EXISTING_PUBLIC_RELEASE",
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -2128,7 +2246,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 12,
+    "pending": 13,
     "completed": 19,
     "total": 72,
     "ZS": 36,
@@ -9374,20 +9492,20 @@
       "scientific_version": "v09",
       "queue_key": "L2-K03@v09",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
       "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v09",
       "article_route": "makaleler/L2-K03.html",
       "current_reading_route": "publications/L2-K03/v09/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.24759830",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true
     },
     {
       "queue_position": 33,
