@@ -73,7 +73,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 25. [ ] **A06 — İkinci bilen ve belirli bir hata** · v11-r01 · [DOI](https://doi.org/10.5281/zenodo.25405295) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405295)
 26. [ ] **Y03-SEVGI-01 — Sevgi, Bilme Yönelimi ve Epistemik Gerekçe** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25405358) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405358)
 27. [ ] **ZS-MIND-C05 — Zihin, Zekâ ve Akıl** · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25405403) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405403)
-28. [ ] **VARLIK-TARIHI-01 — Varlık tarihinde bağımlılık, kronoloji ve sorumluluk** · v08 · `AWAITING_ZENODO_HANDOFF`
+28. [ ] **VARLIK-TARIHI-01 — Varlık tarihinde bağımlılık, kronoloji ve sorumluluk** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25405433) · `READY_FOR_SHOWCASE_UPDATE` · [Zenodo kaydı](https://zenodo.org/records/25405433)
 29. [ ] **JEOLOJI-01 — Jeolojik hazırlık, biyolojik işlev ve sıfırlama açıklamalarının sınırları** · v09 · `AWAITING_ZENODO_HANDOFF`
 30. [ ] **INSAN-TARIHI-01 — İnsan tarihi: kanıt, iradî faillik ve kurumsal sorumluluk** · v08 · `AWAITING_ZENODO_HANDOFF`
 31. [ ] **L2-K02 — Jeolojik daralma, rakip öngörüler ve örnekleme** · v08 · `AWAITING_ZENODO_HANDOFF`

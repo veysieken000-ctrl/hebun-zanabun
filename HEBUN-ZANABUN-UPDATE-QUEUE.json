@@ -838,6 +838,106 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "VARLIK-TARIHI-01@v09-r01",
+      "queue_position": 28,
+      "execution_order": 28,
+      "article_id": "VARLIK-TARIHI-01",
+      "code": "ZS-HIST-14",
+      "scientific_version": "v09-r01",
+      "target_version": "v09-r01",
+      "title": "Dependence, Chronology, and Responsibility in a History of Being",
+      "title_tr": "Varlık tarihinde bağımlılık, kronoloji ve sorumluluk",
+      "current_showcase_version": "v08",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25405433",
+      "zenodo_url": "https://zenodo.org/records/25405433",
+      "concept_doi": "10.5281/zenodo.24833497",
+      "previous_version_doi": "10.5281/zenodo.24833498",
+      "license": "CC-BY-4.0",
+      "existing_article_route": "makaleler/VARLIK-TARIHI-01.html",
+      "current_reading_route": "publications/VARLIK-TARIHI-01/v08/index.html",
+      "target_reading_route": "publications/VARLIK-TARIHI-01/v09-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "VARLIK-TARIHI-01-EN-v09-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 21325,
+          "sha256": "3af99716bc6ef710c056ff5100106e9e91e7f5ef4eb16b7dbc1304ec8d4088bd",
+          "md5": "4ab8b0a3adfebed3ecf1474202bf775c",
+          "url": "https://zenodo.org/records/25405433/files/VARLIK-TARIHI-01-EN-v09-r01.md?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "VARLIK-TARIHI-01-EN-v09-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 20918,
+          "sha256": "c5b98ecf942cfa3cb219285d3ca1372715e1e37801e3316036f04901a4240369",
+          "md5": "7de862bf79010e1292dbc27109fb13c8",
+          "url": "https://zenodo.org/records/25405433/files/VARLIK-TARIHI-01-EN-v09-r01.docx?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "VARLIK-TARIHI-01-EN-v09-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 161649,
+          "sha256": "1c9a3162f3a91e87298e6a0233f8731eaf5610d22a72b02be40f3678927d0cbc",
+          "md5": "5f99947d39d1fc355bf381f53b4e0a0c",
+          "url": "https://zenodo.org/records/25405433/files/VARLIK-TARIHI-01-EN-v09-r01.pdf?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "VARLIK-TARIHI-01-EN-v09-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 36140,
+          "sha256": "4762f33e9d137fb01aad9103ad7d1b1172c569abccb6c354708610863dc0e2c0",
+          "md5": "2fc190b199bbcd5d7ed87875211db781",
+          "url": "https://zenodo.org/records/25405433/files/VARLIK-TARIHI-01-EN-v09-r01.html?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "VARLIK-TARIHI-01-EN-v09-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 22896,
+          "sha256": "6259e2fed74f90c85ff9bac6439a1692dce4ac6e3fd1ee9a7cfa94e170dfe2a7",
+          "md5": "f20b3a0f3856b3a9222b3dc81727b0e2",
+          "url": "https://zenodo.org/records/25405433/files/VARLIK-TARIHI-01-EN-v09-r01.fulltext.json?download=1",
+          "downloaded_byte_verified": true
+        },
+        {
+          "filename": "VARLIK-TARIHI-01-v09-r01-cases.py",
+          "language": "zxx",
+          "format": "py",
+          "bytes": 7073,
+          "sha256": "71880fb64b186e338f4dcc5e12163424a496ebd738223874cc91ec1aae3ffd5e",
+          "md5": "93e43c02ac725a149b07c5c5b889f4c1",
+          "url": "https://zenodo.org/records/25405433/files/VARLIK-TARIHI-01-v09-r01-cases.py?download=1",
+          "downloaded_byte_verified": true
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25405433",
+        "record_url": "https://zenodo.org/records/25405433",
+        "verified_file_count": 6,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1728,7 +1828,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 8,
+    "pending": 9,
     "completed": 19,
     "total": 72,
     "ZS": 36,
@@ -8867,23 +8967,23 @@
       "legacy_number": 14,
       "phase": "ZS",
       "title": "Varlık tarihinde bağımlılık, kronoloji ve sorumluluk",
-      "scientific_version": "v08",
-      "queue_key": "VARLIK-TARIHI-01@v08",
+      "scientific_version": "v09-r01",
+      "queue_key": "VARLIK-TARIHI-01@v09-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
       "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v08",
       "article_route": "makaleler/VARLIK-TARIHI-01.html",
       "current_reading_route": "publications/VARLIK-TARIHI-01/v08/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25405433",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true
     },
     {
       "queue_position": 29,
