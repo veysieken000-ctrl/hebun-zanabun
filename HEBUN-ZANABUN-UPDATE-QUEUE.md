@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
+**38. Rabûn Yönetim Modeli v11-r03 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25454975).
+
 **37. Newroza Kawa Uygarlığı v02-r03 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25454869).
 **36. Y03-KANIT-KABUL-01 v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424465).
 
@@ -129,7 +131,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 38. [ ] **A11 — Rabûn’da temsil ve itiraza açık karara giden yol** · v08 · `AWAITING_ZENODO_HANDOFF`
 39. [ ] **A22 — Toplumsal roller ve belirli bir işlem için sorumluluk** · v09 · `AWAITING_ZENODO_HANDOFF`
 40. [ ] **Y03-RABUN-HOLDING-01 — Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları** · v02 · `AWAITING_ZENODO_HANDOFF`
-41. [ ] **A10 — Rabûn Yönetim Modeli** · v10 · `AWAITING_ZENODO_HANDOFF`
+41. [ ] **A10 — Rabûn Yönetim Modeli** · Katalog 38 · v11-r03 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25454975)
 42. [ ] **Y03-MABUN-FIN-01 — Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık** · v02 · `AWAITING_ZENODO_HANDOFF`
 43. [ ] **A25 — Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması** · v04 · `AWAITING_ZENODO_HANDOFF`
 44. [ ] **A26 — Tahsisattan zamanında kullanılabilir desteğe** · v03 · `AWAITING_ZENODO_HANDOFF`

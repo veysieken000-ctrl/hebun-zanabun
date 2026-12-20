@@ -78,6 +78,75 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "A10@v11-r03",
+      "queue_position": 41,
+      "execution_order": 38,
+      "article_id": "A10",
+      "code": "NK-RAB-49",
+      "scientific_version": "v11-r03",
+      "target_version": "v11-r03",
+      "title": "Rabûn Governance Model",
+      "title_tr": "Rabûn Yönetim Modeli",
+      "title_kmr": "Modela Rêveberiyê ya Rabûnê",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25454975",
+      "zenodo_url": "https://zenodo.org/records/25454975",
+      "concept_doi": "10.5281/zenodo.25454974",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-20",
+      "existing_article_route": "makaleler/A10.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/A10/v11-r03/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A10-EN-v11-r03.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 40368,
+          "sha256": "87c14d873be4bbb60a49b7e35df3a6d19d33f7240b73f6d7d3a951fd5d5b087d",
+          "zenodo_md5": "75e54f86c28e2416d5a119c20f9611d0",
+          "download_url": "https://zenodo.org/records/25454975/files/A10-EN-v11-r03.md?download=1"
+        },
+        {
+          "filename": "A10-EN-v11-r03.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 63261,
+          "sha256": "7c92813bbea03c4cde72bc3f1a5ccedb1b53b5925c7f6bb3559fa5c7bac789b3",
+          "zenodo_md5": "bd0d0b91891627b8f3322f795dc9af92",
+          "download_url": "https://zenodo.org/records/25454975/files/A10-EN-v11-r03.docx?download=1"
+        },
+        {
+          "filename": "A10-EN-v11-r03.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 254871,
+          "sha256": "a795ada96d70a4a568e9f9e2d3b4251f745bf75df73ae730726101f2d07d4bf2",
+          "zenodo_md5": "c628ebd7b928b883873c091b41f58d79",
+          "download_url": "https://zenodo.org/records/25454975/files/A10-EN-v11-r03.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25454975",
+        "record_url": "https://zenodo.org/records/25454975",
+        "verified_file_count": 3,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1581,7 +1650,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 1,
+    "pending": 2,
     "completed": 36,
     "total": 72,
     "ZS": 36,
@@ -13550,29 +13619,56 @@
     },
     {
       "queue_position": 41,
-      "execution_order": null,
+      "execution_order": 38,
       "article_id": "A10",
       "code": "NK-RAB-49",
       "legacy_number": 49,
       "phase": "NK",
       "title": "Rabûn Yönetim Modeli",
-      "scientific_version": "v10",
-      "queue_key": "A10@v10",
+      "scientific_version": "v11-r03",
+      "queue_key": "A10@v11-r03",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 41,
+          "execution_order": null,
+          "article_id": "A10",
+          "code": "NK-RAB-49",
+          "legacy_number": 49,
+          "phase": "NK",
+          "title": "Rabûn Yönetim Modeli",
+          "scientific_version": "v10",
+          "queue_key": "A10@v10",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/A10.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/A10.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25454975",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/A10/v11-r03/index.html"
     },
     {
       "queue_position": 42,
