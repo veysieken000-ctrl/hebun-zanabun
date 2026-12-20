@@ -147,6 +147,75 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "Y03-EMEK-EMANET-01@v03-r01",
+      "queue_position": 48,
+      "execution_order": 47,
+      "article_id": "Y03-EMEK-EMANET-01",
+      "code": "NK-MAB-58",
+      "scientific_version": "v03-r01",
+      "target_version": "v03-r01",
+      "title": "Labour, Stewardship and the Right to Basic Needs in Mabûn",
+      "title_tr": "Mabûn’da Emek, Emanet ve Temel İhtiyaç Hakkı",
+      "title_kmr": "Ked, emanet û mafê pêdiviyên bingehîn di Mabûnê de",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25460622",
+      "zenodo_url": "https://zenodo.org/records/25460622",
+      "concept_doi": "10.5281/zenodo.25460621",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-20",
+      "existing_article_route": "makaleler/Y03-EMEK-EMANET-01.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/Y03-EMEK-EMANET-01/v03-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "Y03-EMEK-EMANET-01-EN-v03-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 42625,
+          "sha256": "5563815fa7a3a8bc3fdbf55aeff360dcdc605442b707155c03ac39d46226bba9",
+          "zenodo_md5": "fc9c454fa2513cf198822f30d22b9487",
+          "download_url": "https://zenodo.org/records/25460622/files/Y03-EMEK-EMANET-01-EN-v03-r01.md?download=1"
+        },
+        {
+          "filename": "Y03-EMEK-EMANET-01-EN-v03-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 32156,
+          "sha256": "42a922e46556aec4723d073c83d3ef9a0534041673eb4ddf406be38b12854828",
+          "zenodo_md5": "d50ad6079d5d6df726d4a17d2ce1e455",
+          "download_url": "https://zenodo.org/records/25460622/files/Y03-EMEK-EMANET-01-EN-v03-r01.docx?download=1"
+        },
+        {
+          "filename": "Y03-EMEK-EMANET-01-EN-v03-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 275215,
+          "sha256": "0a585c9dfea1651b49c07791093242e093131b2f3eb3878080856ad27f40f596",
+          "zenodo_md5": "4470dcb416ebe0971e68925ac4e3fa79",
+          "download_url": "https://zenodo.org/records/25460622/files/Y03-EMEK-EMANET-01-EN-v03-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25460622",
+        "record_url": "https://zenodo.org/records/25460622",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1930,7 +1999,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 2,
+    "pending": 3,
     "completed": 44,
     "total": 73,
     "ZS": 36,
@@ -15124,29 +15193,56 @@
     },
     {
       "queue_position": 48,
-      "execution_order": null,
+      "execution_order": 47,
       "article_id": "Y03-EMEK-EMANET-01",
       "code": "NK-MAB-58",
       "legacy_number": 58,
       "phase": "NK",
       "title": "Mabûn’da emek, emanet ve temel ihtiyaç hakkı",
-      "scientific_version": "v02",
-      "queue_key": "Y03-EMEK-EMANET-01@v02",
+      "scientific_version": "v03-r01",
+      "queue_key": "Y03-EMEK-EMANET-01@v03-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 48,
+          "execution_order": null,
+          "article_id": "Y03-EMEK-EMANET-01",
+          "code": "NK-MAB-58",
+          "legacy_number": 58,
+          "phase": "NK",
+          "title": "Mabûn’da emek, emanet ve temel ihtiyaç hakkı",
+          "scientific_version": "v02",
+          "queue_key": "Y03-EMEK-EMANET-01@v02",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/Y03-EMEK-EMANET-01.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/Y03-EMEK-EMANET-01.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25460622",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/Y03-EMEK-EMANET-01/v03-r01/index.html"
     },
     {
       "queue_position": 49,

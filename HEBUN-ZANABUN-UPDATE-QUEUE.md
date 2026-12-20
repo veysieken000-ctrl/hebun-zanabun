@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**47. Mabûn’da Emek, Emanet ve Temel İhtiyaç Hakkı v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25460622).
+
 **46. İhtiyaçlar ve Kişiyle Toplumun Karşılıklı Gelişimi v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25460620).
 
 **45. Mabûn Ekonomi Modeli: Zaman, Mekân, Kurumsal Gelişim ve Bireysel Kapasitenin Korunması v05-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25460554).
@@ -154,7 +156,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 45. [ ] **A21 — İhtiyaçlar ve Kişiyle Toplumun Karşılıklı Gelişimi** · Katalog 46 · v09-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25460620)
 46. [ ] **Y03-OPTIMALLIK-01 — Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih** · v02 · `AWAITING_ZENODO_HANDOFF`
 47. [ ] **A27 — Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk** · v03 · `AWAITING_ZENODO_HANDOFF`
-48. [ ] **Y03-EMEK-EMANET-01 — Mabûn’da emek, emanet ve temel ihtiyaç hakkı** · v02 · `AWAITING_ZENODO_HANDOFF`
+48. [ ] **Y03-EMEK-EMANET-01 — Mabûn’da Emek, Emanet ve Temel İhtiyaç Hakkı** · Katalog 47 · v03-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25460622)
 49. [ ] **Y03-KOTULUK-01 — Kötülük, faillik ve varlığın daralması** · v02 · `AWAITING_ZENODO_HANDOFF`
 50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler arası değer değerlendirmesi** · v03 · `AWAITING_ZENODO_HANDOFF`
 51. [ ] **A07 — Fıtrî düzen ve iradî etik** · v09 · `AWAITING_ZENODO_HANDOFF`
