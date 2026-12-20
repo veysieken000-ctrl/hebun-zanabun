@@ -285,6 +285,75 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "A18@v08-r01",
+      "queue_position": 62,
+      "execution_order": 41,
+      "article_id": "A18",
+      "code": "NK-LAW-51",
+      "scientific_version": "v08-r01",
+      "target_version": "v08-r01",
+      "title": "Legal Validity, Authority and Legitimacy in Zanistarast",
+      "title_tr": "Zanistarast’ta Hukuki Geçerlilik, Yetki ve Meşruiyet",
+      "title_kmr": "Derbasdariya hiqûqî, desthilat û rewayî di Zanistarastê de",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25455077",
+      "zenodo_url": "https://zenodo.org/records/25455077",
+      "concept_doi": "10.5281/zenodo.25455076",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-20",
+      "existing_article_route": "makaleler/A18.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/A18/v08-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A18-EN-v08-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 44886,
+          "sha256": "8947092f8a848e4d2e48ca0e7024cc5e456eab8dffa19f458a3bd28f36fec6ab",
+          "zenodo_md5": "d8dc396ec7c63db928ffb6b96f37a6f1",
+          "download_url": "https://zenodo.org/records/25455077/files/A18-EN-v08-r01.md?download=1"
+        },
+        {
+          "filename": "A18-EN-v08-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 30371,
+          "sha256": "d89ad8b0ca7088f7373ff22b792e7f6ffcb107e111b585862e47fb7645e0aab2",
+          "zenodo_md5": "05515e78b391856f107afa9866ed108a",
+          "download_url": "https://zenodo.org/records/25455077/files/A18-EN-v08-r01.docx?download=1"
+        },
+        {
+          "filename": "A18-EN-v08-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 239156,
+          "sha256": "bf7dfcee7550b1745c8f50936c7517696474e837ed0f3701ee934e43db9534a9",
+          "zenodo_md5": "397115f05edaf5133d5aa4c6c744ef04",
+          "download_url": "https://zenodo.org/records/25455077/files/A18-EN-v08-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25455077",
+        "record_url": "https://zenodo.org/records/25455077",
+        "verified_file_count": 3,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1788,7 +1857,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 4,
+    "pending": 5,
     "completed": 36,
     "total": 72,
     "ZS": 36,
@@ -14384,29 +14453,56 @@
     },
     {
       "queue_position": 62,
-      "execution_order": null,
+      "execution_order": 41,
       "article_id": "A18",
       "code": "NK-LAW-51",
       "legacy_number": 51,
       "phase": "NK",
       "title": "Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet",
-      "scientific_version": "v07",
-      "queue_key": "A18@v07",
+      "scientific_version": "v08-r01",
+      "queue_key": "A18@v08-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 62,
+          "execution_order": null,
+          "article_id": "A18",
+          "code": "NK-LAW-51",
+          "legacy_number": 51,
+          "phase": "NK",
+          "title": "Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet",
+          "scientific_version": "v07",
+          "queue_key": "A18@v07",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/A18.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/A18.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25455077",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/A18/v08-r01/index.html"
     },
     {
       "queue_position": 63,
