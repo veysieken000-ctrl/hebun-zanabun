@@ -2,7 +2,7 @@
 
 Corpus → Zenodo → Hebûn–Zanabûn → .org araştırma sitesi.
 
-Her rolün 1–72 numaralı ayrı listesi vardır. Aynı numara her listede aynı makaleyi gösterir. “sıradaki işe başla” veya “geç” komutu o sohbetin kendi listesindeki ilk tamamlanmamış işi başlatır.
+Her rol kendi yayın listesini kullanır. 1–72 numaralı sabit konumlar korunur. Katalog 44 olan NK-RAB-C14, Hebûn–Zanabûn listesinin 73. satırında izlenir. Devirler sabit konum, makale kimliği ve sürümle eşleştirilir. “sıradaki işe başla” veya “geç” komutu o sohbetin kendi listesindeki ilk tamamlanmamış işi başlatır.
 
 İşi bitiren sohbet gerçek sonucunu kendi listesinde işaretler ve sürüm, dosya/SHA-256, DOI, canlı adres ve alındıyı sonraki listenin aynı numaralı kaydına aktarır. Sonraki aşamanın işaretini sonraki sohbet koyar. Eksik devir açık durumuyla kalır. Ayrıntılı seçim, idempotans, sürüm ve eşzamanlı yazma düzeni [PUBLICATION-PIPELINE.json](PUBLICATION-PIPELINE.json) içindedir.
 

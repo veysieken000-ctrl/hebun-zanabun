@@ -1,4 +1,4 @@
-# Hebûn–Zanabûn güncelleme listesi · 72 makale
+# Hebûn–Zanabûn güncelleme listesi · 73 makale
 
 **43. Zanistarast’ta Sorumluluk Sonrasında Orantılılık v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455081).
 
@@ -21,7 +21,7 @@
 
 **33. Y03-FORMAL-01 v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424330).
 
-Güncelleme: 2026-12-20 · Europe/Istanbul. Tamamlanan: **36/72**.
+Güncelleme: 2026-12-20 · Europe/Istanbul. Tamamlanan: **36/73**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -173,3 +173,4 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 70. [ ] **NK-ECO-C11 — Ekoloji ve Uygarlık** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 71. [ ] **NK-HEALTH-C12 — Sağlık ve İnsan Bütünlüğü** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 72. [ ] **NK-HIST-C13 — Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
+73. [ ] **NK-RAB-C14 — Barış, Diplomasi ve Ortak Kaynakların Yönetimi** · Katalog 44 · v01-r02 · `AWAITING_ZENODO_HANDOFF`

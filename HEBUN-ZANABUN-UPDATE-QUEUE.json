@@ -1993,14 +1993,14 @@
     }
   ],
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
-  "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
+  "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
     "pending": 7,
     "completed": 36,
-    "total": 72,
+    "total": 73,
     "ZS": 36,
-    "NK": 36,
-    "unchecked": 36
+    "NK": 37,
+    "unchecked": 37
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -14955,6 +14955,32 @@
         "kmr"
       ],
       "upstream_checked": false
+    },
+    {
+      "queue_position": 73,
+      "execution_order": 44,
+      "article_id": "NK-RAB-C14",
+      "code": "NK-RAB-C14",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Barış, Diplomasi ve Ortak Kaynakların Yönetimi",
+      "scientific_version": "v01-r02",
+      "queue_key": "NK-RAB-C14@v01-r02",
+      "checked": false,
+      "status": "AWAITING_ZENODO_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/NK-RAB-C14.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "upstream_checked": false
     }
   ],
   "authoritative_rows": "ordered_items",
@@ -14964,7 +14990,7 @@
   ],
   "next_queue_key": "NEWROZA-KAWA-01@v02-r03",
   "next_ready_queue_key": "NEWROZA-KAWA-01@v02-r03",
-  "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
+  "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–72 numaralı satırların konumları korunur. Katalog 44 olan NK-RAB-C14 için sabit kuyruk konumu 73’tür.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
     "branch": "main",
