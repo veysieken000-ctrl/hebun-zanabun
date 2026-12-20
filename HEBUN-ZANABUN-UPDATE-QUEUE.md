@@ -1,16 +1,16 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
-**52. Tahsisattan zamanında kullanılabilir desteğe v04-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A26/v04-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**52. Tahsisattan zamanında kullanılabilir desteğe v04-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A26/v04-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/bbae47689c84e47bd6195ab6f21daf8be99c1d96/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**51. Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**51. Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/bbae47689c84e47bd6195ab6f21daf8be99c1d96/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**50. Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**50. Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/bbae47689c84e47bd6195ab6f21daf8be99c1d96/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**47. Mabûn’da emek, emanet ve temel ihtiyaç hakkı v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**47. Mabûn’da emek, emanet ve temel ihtiyaç hakkı v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/bbae47689c84e47bd6195ab6f21daf8be99c1d96/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**46. İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**46. İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/bbae47689c84e47bd6195ab6f21daf8be99c1d96/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**45. Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması v05-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A25/v05-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**45. Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması v05-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A25/v05-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/bbae47689c84e47bd6195ab6f21daf8be99c1d96/RESEARCH-SITE-UPDATE-QUEUE.md).
 
 **44. Barış, Diplomasi ve Ortak Kaynakların Yönetimi v01-r02 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAB-C14/v01-r02/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c549168da5d10eceefbc64f3205510f91ba90c7e/RESEARCH-SITE-UPDATE-QUEUE.md).
 
