@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**46. İhtiyaçlar ve Kişiyle Toplumun Karşılıklı Gelişimi v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25460620).
+
 **45. Mabûn Ekonomi Modeli: Zaman, Mekân, Kurumsal Gelişim ve Bireysel Kapasitenin Korunması v05-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25460554).
 
 **44. Barış, Diplomasi ve Ortak Kaynakların Yönetimi v01-r02 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAB-C14/v01-r02/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c549168da5d10eceefbc64f3205510f91ba90c7e/RESEARCH-SITE-UPDATE-QUEUE.md).
@@ -149,7 +151,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 42. [ ] **Y03-MABUN-FIN-01 — Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık** · v02 · `AWAITING_ZENODO_HANDOFF`
 43. [ ] **A25 — Mabûn Ekonomi Modeli: Zaman, Mekân, Kurumsal Gelişim ve Bireysel Kapasitenin Korunması** · Katalog 45 · v05-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25460554)
 44. [ ] **A26 — Tahsisattan zamanında kullanılabilir desteğe** · v03 · `AWAITING_ZENODO_HANDOFF`
-45. [ ] **A21 — İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi** · v08 · `AWAITING_ZENODO_HANDOFF`
+45. [ ] **A21 — İhtiyaçlar ve Kişiyle Toplumun Karşılıklı Gelişimi** · Katalog 46 · v09-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25460620)
 46. [ ] **Y03-OPTIMALLIK-01 — Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih** · v02 · `AWAITING_ZENODO_HANDOFF`
 47. [ ] **A27 — Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk** · v03 · `AWAITING_ZENODO_HANDOFF`
 48. [ ] **Y03-EMEK-EMANET-01 — Mabûn’da emek, emanet ve temel ihtiyaç hakkı** · v02 · `AWAITING_ZENODO_HANDOFF`
