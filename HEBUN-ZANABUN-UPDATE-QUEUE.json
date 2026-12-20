@@ -149,6 +149,75 @@
       "upstream_checked": true
     },
     {
+      "queue_key": "A22@v10-r02",
+      "queue_position": 39,
+      "execution_order": 40,
+      "article_id": "A22",
+      "code": "NK-RAB-15",
+      "scientific_version": "v10-r02",
+      "target_version": "v10-r02",
+      "title": "Social Roles and Responsibility for a Specified Operation",
+      "title_tr": "Toplumsal Roller ve Belirli Bir İşlem İçin Sorumluluk",
+      "title_kmr": "Rolên civakî û berpirsiyariya ji bo kiryareke diyarkirî",
+      "current_showcase_version": "v09",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25455020",
+      "zenodo_url": "https://zenodo.org/records/25455020",
+      "concept_doi": "10.5281/zenodo.24846756",
+      "previous_version_doi": "10.5281/zenodo.24846757",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-20",
+      "existing_article_route": "makaleler/A22.html",
+      "current_reading_route": "publications/A22/v09/index.html",
+      "target_reading_route": "publications/A22/v10-r02/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A22-EN-v10-r02.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 30609,
+          "sha256": "72212be391ae33865e045868ac795e019f41c5f2df02f01a613012dd7f50bab9",
+          "zenodo_md5": "08259db76f64629c90f868a0df0c8c61",
+          "download_url": "https://zenodo.org/records/25455020/files/A22-EN-v10-r02.md?download=1"
+        },
+        {
+          "filename": "A22-EN-v10-r02.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 23643,
+          "sha256": "6a8bcf8a87cff3d0d01bf0c6419a014739366fb5423a4b9b59eef143ab549403",
+          "zenodo_md5": "693e6954e69b431a0f0af0ff24f68b10",
+          "download_url": "https://zenodo.org/records/25455020/files/A22-EN-v10-r02.docx?download=1"
+        },
+        {
+          "filename": "A22-EN-v10-r02.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 163638,
+          "sha256": "6fe4314ddc4e8d53961f6ac6def1b6fa2cb7e7ae524f2bda2b1f80b9ef9ab6e1",
+          "zenodo_md5": "f8bc98e79f0f7761ae025077cdbad416",
+          "download_url": "https://zenodo.org/records/25455020/files/A22-EN-v10-r02.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25455020",
+        "record_url": "https://zenodo.org/records/25455020",
+        "verified_file_count": 3,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
       "queue_key": "A10@v11-r03",
       "queue_position": 41,
       "execution_order": 38,
@@ -1719,7 +1788,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 3,
+    "pending": 4,
     "completed": 36,
     "total": 72,
     "ZS": 36,
@@ -13663,29 +13732,56 @@
     },
     {
       "queue_position": 39,
-      "execution_order": null,
+      "execution_order": 40,
       "article_id": "A22",
       "code": "NK-RAB-15",
       "legacy_number": 15,
       "phase": "NK",
       "title": "Toplumsal roller ve belirli bir işlem için sorumluluk",
-      "scientific_version": "v09",
-      "queue_key": "A22@v09",
+      "scientific_version": "v10-r02",
+      "queue_key": "A22@v10-r02",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 39,
+          "execution_order": null,
+          "article_id": "A22",
+          "code": "NK-RAB-15",
+          "legacy_number": 15,
+          "phase": "NK",
+          "title": "Toplumsal roller ve belirli bir işlem için sorumluluk",
+          "scientific_version": "v09",
+          "queue_key": "A22@v09",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": "v09",
+          "article_route": "makaleler/A22.html",
+          "current_reading_route": "publications/A22/v09/index.html",
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v09",
       "article_route": "makaleler/A22.html",
       "current_reading_route": "publications/A22/v09/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25455020",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/A22/v10-r02/index.html"
     },
     {
       "queue_position": 40,
