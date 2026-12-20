@@ -1,20 +1,20 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
-**44. Barış, Diplomasi ve Ortak Kaynakların Yönetimi v01-r02 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAB-C14/v01-r02/index.html). Araştırma sitesi listesine devir bekliyor.
+**44. Barış, Diplomasi ve Ortak Kaynakların Yönetimi v01-r02 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAB-C14/v01-r02/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c549168da5d10eceefbc64f3205510f91ba90c7e/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**43. Zanistarast’ta sorumluluk sonrasında orantılılık v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A19/v09-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**43. Zanistarast’ta sorumluluk sonrasında orantılılık v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A19/v09-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c549168da5d10eceefbc64f3205510f91ba90c7e/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**42. Zanistarast’ta ahlaki ve hukuki talepler çatıştığında v08-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A20/v08-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**42. Zanistarast’ta ahlaki ve hukuki talepler çatıştığında v08-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A20/v08-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c549168da5d10eceefbc64f3205510f91ba90c7e/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**41. Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet v08-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A18/v08-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**41. Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet v08-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A18/v08-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c549168da5d10eceefbc64f3205510f91ba90c7e/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**40. Toplumsal roller ve belirli bir işlem için sorumluluk v10-r02 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A22/v10-r02/index.html). Araştırma sitesi listesine devir bekliyor.
+**40. Toplumsal roller ve belirli bir işlem için sorumluluk v10-r02 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A22/v10-r02/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c549168da5d10eceefbc64f3205510f91ba90c7e/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**39. Rabûn’da temsil ve itiraza açık karara giden yol v09-r02 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A11/v09-r02/index.html). Araştırma sitesi listesine devir bekliyor.
+**39. Rabûn’da temsil ve itiraza açık karara giden yol v09-r02 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A11/v09-r02/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c549168da5d10eceefbc64f3205510f91ba90c7e/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**38. Rabûn Yönetim Modeli v11-r03 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A10/v11-r03/index.html). Araştırma sitesi listesine devir bekliyor.
+**38. Rabûn Yönetim Modeli v11-r03 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A10/v11-r03/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c549168da5d10eceefbc64f3205510f91ba90c7e/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**37. Newroza Kawa Uygarlığı v02-r03 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/index.html). Araştırma sitesi listesine devir bekliyor.
+**37. Newroza Kawa Uygarlığı v02-r03 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c549168da5d10eceefbc64f3205510f91ba90c7e/RESEARCH-SITE-UPDATE-QUEUE.md).
 **36. Y03-KANIT-KABUL-01 v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424465).
 
 **35. L2-ENF v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424429).
