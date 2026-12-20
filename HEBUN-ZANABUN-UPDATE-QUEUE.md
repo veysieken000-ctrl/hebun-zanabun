@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**52. Tahsisattan Zamanında Kullanılabilir Desteğe: Mabûn’da İhtiyaç ve Süreklilik v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25460626).
+
 **51. Vergisiz Hizmet Finansmanında Çok Dönemli Yükümlülükler ve Dayanıklılık v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25460555).
 
 **50. Meclis Holdinglerinde Mülkiyet, Gözetim ve Çıkar Çatışmaları v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25460624).
@@ -156,7 +158,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 41. [x] **A10 — Rabûn Yönetim Modeli** · Katalog 38 · v11-r03 · [DOI](https://doi.org/10.5281/zenodo.25454975) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A10/v11-r03/index.html)
 42. [ ] **Y03-MABUN-FIN-01 — Vergisiz Hizmet Finansmanında Çok Dönemli Yükümlülükler ve Dayanıklılık** · Katalog 51 · v03-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25460555)
 43. [ ] **A25 — Mabûn Ekonomi Modeli: Zaman, Mekân, Kurumsal Gelişim ve Bireysel Kapasitenin Korunması** · Katalog 45 · v05-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25460554)
-44. [ ] **A26 — Tahsisattan zamanında kullanılabilir desteğe** · v03 · `AWAITING_ZENODO_HANDOFF`
+44. [ ] **A26 — Tahsisattan Zamanında Kullanılabilir Desteğe: Mabûn’da İhtiyaç ve Süreklilik** · Katalog 52 · v04-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25460626)
 45. [ ] **A21 — İhtiyaçlar ve Kişiyle Toplumun Karşılıklı Gelişimi** · Katalog 46 · v09-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25460620)
 46. [ ] **Y03-OPTIMALLIK-01 — Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih** · v02 · `AWAITING_ZENODO_HANDOFF`
 47. [ ] **A27 — Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk** · v03 · `AWAITING_ZENODO_HANDOFF`

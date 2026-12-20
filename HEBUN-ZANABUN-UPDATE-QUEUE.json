@@ -218,6 +218,75 @@
       "upstream_checked": true
     },
     {
+      "queue_key": "A26@v04-r01",
+      "queue_position": 44,
+      "execution_order": 52,
+      "article_id": "A26",
+      "code": "NK-MAB-28",
+      "scientific_version": "v04-r01",
+      "target_version": "v04-r01",
+      "title": "From Allocation to Timely Usable Support: Needs and Continuity in Mabûn",
+      "title_tr": "Tahsisattan Zamanında Kullanılabilir Desteğe: Mabûn’da İhtiyaç ve Süreklilik",
+      "title_kmr": "Ji veqetandinê ber bi piştgiriya di dema xwe de bikaranînbar: Pêdivî û berdewambûn di Mabûnê de",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25460626",
+      "zenodo_url": "https://zenodo.org/records/25460626",
+      "concept_doi": "10.5281/zenodo.25460625",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-20",
+      "existing_article_route": "makaleler/A26.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/A26/v04-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A26-EN-v04-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 42852,
+          "sha256": "4ed4ef3eafd0355ecc4d658f36279f111d284e40443b765ad7e4fb6cdd546f11",
+          "zenodo_md5": "98e6a3aa3433ad687ea0eb1763772935",
+          "download_url": "https://zenodo.org/records/25460626/files/A26-EN-v04-r01.md?download=1"
+        },
+        {
+          "filename": "A26-EN-v04-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 32634,
+          "sha256": "43d08cd31dbf17df095fe9e0fa4bddb04a15e987b5d7c1aaa5b368d90833473d",
+          "zenodo_md5": "d5eb6707c705649f39c5502514cb3963",
+          "download_url": "https://zenodo.org/records/25460626/files/A26-EN-v04-r01.docx?download=1"
+        },
+        {
+          "filename": "A26-EN-v04-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 264362,
+          "sha256": "ddfd26cdca975e48b6ece3efc4e3150536c84e457ff179d335fdbac2612022ba",
+          "zenodo_md5": "c4f7d62ccf037bd2944a8b988eed42e9",
+          "download_url": "https://zenodo.org/records/25460626/files/A26-EN-v04-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25460626",
+        "record_url": "https://zenodo.org/records/25460626",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
       "queue_key": "A21@v09-r01",
       "queue_position": 45,
       "execution_order": 46,
@@ -2137,7 +2206,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 5,
+    "pending": 6,
     "completed": 44,
     "total": 73,
     "ZS": 36,
@@ -15254,29 +15323,56 @@
     },
     {
       "queue_position": 44,
-      "execution_order": null,
+      "execution_order": 52,
       "article_id": "A26",
       "code": "NK-MAB-28",
       "legacy_number": 28,
       "phase": "NK",
       "title": "Tahsisattan zamanında kullanılabilir desteğe",
-      "scientific_version": "v03",
-      "queue_key": "A26@v03",
+      "scientific_version": "v04-r01",
+      "queue_key": "A26@v04-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 44,
+          "execution_order": null,
+          "article_id": "A26",
+          "code": "NK-MAB-28",
+          "legacy_number": 28,
+          "phase": "NK",
+          "title": "Tahsisattan zamanında kullanılabilir desteğe",
+          "scientific_version": "v03",
+          "queue_key": "A26@v03",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/A26.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/A26.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25460626",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/A26/v04-r01/index.html"
     },
     {
       "queue_position": 45,
