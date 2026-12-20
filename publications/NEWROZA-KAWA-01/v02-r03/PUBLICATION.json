@@ -1,0 +1,187 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "NEWROZA-KAWA-01",
+  "code": "NK-C07",
+  "execution_order": 37,
+  "queue_position": 37,
+  "version": "v02-r03",
+  "scientific_version": "v02-r03",
+  "title": "Newroza Kawa Civilization",
+  "titles": {
+    "en": "Newroza Kawa Civilization",
+    "tr": "Newroza Kawa Uygarlığı",
+    "kmr": "Şaristaniya Newroza Kawa"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-20",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25454869",
+  "doi_url": "https://doi.org/10.5281/zenodo.25454869",
+  "zenodo_record_url": "https://zenodo.org/records/25454869",
+  "concept_doi": "10.5281/zenodo.25454868",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/NEWROZA-KAWA-01/v02-r03/index.html",
+  "english": "publications/NEWROZA-KAWA-01/v02-r03/en.html",
+  "kurmanci": "publications/NEWROZA-KAWA-01/v02-r03/ku.html",
+  "machine_readable": "publications/NEWROZA-KAWA-01/v02-r03/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v02-r03",
+      "source_doi": "10.5281/zenodo.25454869",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "Newroza Kawa brings Zanistarast’s account of being and knowledge into a civilization people can live in, guided by the Qur’an’s commitment to right and moral conduct. Hebûn and Zanabûn carry the banner of science, Rabûn the banner of governance, and Mabûn the banner of economy. Axiology applies rights, justice, stewardship, and proportion across all three. This article asks under what conditions the separate achievements of institutions support conclusions about access, burdens, and continuity in the same person’s shared life. A constructed comparison of school, transport, and care shows that identical resource and processing indicators can correspond to different outcomes. An appeal scenario interprets Kawa’s refusal to certify Dehak as just through the right of a family to challenge an inaccurate record of institutional success. Under Rabûn, the competent authority gives a reasoned decision on the appeal. Mabûn establishes the labor and resource conditions for a feasible correction. Rasterast assesses whether the correction reached the person in the relevant period. The result is a normative design principle and a conditional analysis. Comparative observation can test the institutional effect.",
+    "kmr": "Newroza Kawa têgihîştina Zanistarastê ya hebûn û zanînê, di arasteya Qur’ana Kerîm ya maf û exlaqê de, digihîne rêzeke şaristaniyê ku mirov dikare tê de bijî. Hebûn û Zanabûn sancaqa zanistê, Rabûn sancaqa rêveberiyê, Mabûn jî sancaqa aboriyê hildigirin. Aksiyolojî di her sê qadan de maf, edalet, emanet û pîvanê bi hev re li ber çavan digire. Lêkolîn dipirse ka di kîjan mercan de dikare ji serkeftinên cuda yên saziyan di derbarê gihîştin, bar û berdewamiyê de ji bo jiyana hevpar a heman kesî encam bê derxistin. Berawirdiya ku li ser dibistan, veguhastin û lênerînê hatiye avakirin nîşan dide ku heman nîşaneyên çavkanî û pêvajoyê dikarin bi encamên cuda re hevber bin. Mînaka îtirazê redkirina Kawa ya îmzekirina belgeya ku Dehak wek kesekî adil dide nasîn bi mafê malbata ku li dijî tomareke şaş a serkeftinê îtiraz dike re şîrove dike. Di Rabûnê de mercê desthilatdar îtirazê bi biryareke bi gerekçe bi encam dike. Mabûn mercên ked û çavkaniyên ji bo sererastkirineke pêkan saz dike. Rasterast dinirxîne ka sererastkirin di heyama têkildar de gihîştiye kesê bandorlêkirî an na. Encam prensîbeke normatîf a sêwiranê û analîzeke şertî ye. Bandora sazî bi çavdêriya berawirdî dikare bê ceribandin."
+  },
+  "files": [
+    {
+      "file": "article/NEWROZA-KAWA-01-EN-v02-r03.docx",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.docx",
+      "bytes": 58253,
+      "sha256": "b222e6d37e062adb7e7c31d1e21d62c3ede29347ad48b8d79714d6dbbd338575",
+      "git_blob": "d4fdeec9384cfbf19d4e557be7e706541a00cd9b",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.docx",
+      "zenodo_url": "https://zenodo.org/records/25454869/files/NEWROZA-KAWA-01-EN-v02-r03.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-EN-v02-r03.md",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.md",
+      "bytes": 32772,
+      "sha256": "724334573038d46a611c8fddd7b3a1f7605392ddfd6d6783dae9e4318f93b918",
+      "git_blob": "003d874c542de42586bf5db0b2e0d02781a7aa39",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.md",
+      "zenodo_url": "https://zenodo.org/records/25454869/files/NEWROZA-KAWA-01-EN-v02-r03.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-EN-v02-r03.pdf",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.pdf",
+      "bytes": 208681,
+      "sha256": "d77abfefbf409139bcdc9f2c9af268c37e9050bd4c3655ae32204dc23584b628",
+      "git_blob": "083b746ea4dd9a0646d5bf593f64fb381343e8d9",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.pdf",
+      "zenodo_url": "https://zenodo.org/records/25454869/files/NEWROZA-KAWA-01-EN-v02-r03.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-KU-v02-r03.docx",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.docx",
+      "bytes": 58123,
+      "sha256": "709c3c7cc9faeaab63626e91dff7013384d10766717417032e15a16324bf12ac",
+      "git_blob": "753fd9bc6dea9b966ee2004edae4dd8604a1a140",
+      "language": "kmr",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.docx"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-KU-v02-r03.md",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.md",
+      "bytes": 33154,
+      "sha256": "1984eaa4c94bb2885d17095af8e34e28c6828a01dfbc58a639de9f2db9ac8e14",
+      "git_blob": "cbd9f3066d4cf4a1f50f49e9fc5c1c942f298cf8",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.md"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-KU-v02-r03.pdf",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.pdf",
+      "bytes": 222496,
+      "sha256": "66ea352807e0c5416c039a344052ce515c617ca643de0b3b655e2b2fee75d5c4",
+      "git_blob": "87762e4bee80ac812b1ca2bbd3430ac9ecc500e4",
+      "language": "kmr",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.pdf"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/en.html",
+      "bytes": 38897,
+      "sha256": "31855e9c1003ad1311bd37e7e4011059a8ba5ff388b763f96e32b1faac116f82",
+      "git_blob": "571ef880ac7dde634d258f4b83e63be361ac592b",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/en.html"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/ku.html",
+      "bytes": 39421,
+      "sha256": "2587f4bb69eda89c957bc35eeb3d3edbbd275c25e747cda8e2bca9d7c198cdb3",
+      "git_blob": "a873b90eadb791abb2279bb16894c242e762b3bf",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/ku.html"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/CITATION.bib",
+      "bytes": 207,
+      "sha256": "a24992c09b6a94d2d680855612dc86ba1735634dc821f0bbfbfae8ae78ddde93",
+      "git_blob": "4608bfa435351cf8740471735f531e27befbbe62",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/index.html",
+      "bytes": 5107,
+      "sha256": "3a5b1115fc38656e913780393ddd4b592f6b7dfd063961aeb4b0e8968a4f5514",
+      "git_blob": "a3212c38c1ad92800a00f4fa72713a514d53aa55",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/index.html"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-EN-v02-r03.fulltext.json",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.fulltext.json",
+      "bytes": 34520,
+      "sha256": "8d244009cbed4b896e96a7109def8e7bfc1341beee3a8c926fce1eb4060c56b5",
+      "git_blob": "ee755082cb17866b1f00921ab3728554c2b6f373",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-EN-v02-r03.fulltext.json"
+    },
+    {
+      "file": "article/NEWROZA-KAWA-01-KU-v02-r03.fulltext.json",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.fulltext.json",
+      "bytes": 34982,
+      "sha256": "eddae5dcc56842cb61577dd120392dfa9a93b7065da148ee3be8b825cefa4c5a",
+      "git_blob": "df2f47fd3d27a0614e6dd17aa05235b57c56c993",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/article/NEWROZA-KAWA-01-KU-v02-r03.fulltext.json"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/NEWROZA-KAWA-01/v02-r03/MACHINE-READABLE.json",
+      "bytes": 7555,
+      "sha256": "bf518b607bcc38a32139240c1fe49f4b3a0ff21228cc2451c940de8804525f78",
+      "git_blob": "59c4eea4949ef591494cdcd802a15c5dcc24321e",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/MACHINE-READABLE.json"
+    }
+  ]
+}

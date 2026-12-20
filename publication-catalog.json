@@ -1,12 +1,12 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
   "version": "publication-navigation-2026-12-13-v2",
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-20",
   "author": "Veysi yê MALA SAF",
   "counts": {
-    "total": 72,
+    "total": 73,
     "ZS": 36,
-    "NK": 36
+    "NK": 37
   },
   "ordering_note": "Founder-authorized insertion of Universe Expansion at ZS order 16 on 13 December 2026. ZS orders 16–35 shift to 17–36; permanent IDs, legacy numbers and NK records are preserved.",
   "homepage_topics": [
@@ -1746,18 +1746,28 @@
       "title_en": "Newroza Kawa Civilization",
       "question": "Tek tek başarılı kurumlar aynı kişinin yaşamında birlikte başarısız olabilir mi?",
       "route": "makaleler/NEWROZA-KAWA-01.html",
-      "reading_status": "research_core",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v02-r03",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NEWROZA-KAWA-01/v02-r03/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NEWROZA-KAWA-01/v02-r03/ku.html"
+        }
+      ],
+      "files_path": "publications/NEWROZA-KAWA-01/v02-r03/index.html",
+      "machine_path": "publications/NEWROZA-KAWA-01/v02-r03/MACHINE-READABLE.json",
       "related_articles": [
         "A10",
         "A25",
         "A26",
         "A27",
         "ANA-SENTEZ-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25454869"
     },
     {
       "key": "A11",
@@ -1771,28 +1781,29 @@
       ],
       "science_order": null,
       "science_section": null,
-      "title": "Rabûn’da temsil ve itiraza açık karara giden yol",
+      "title": "Rabûn’da Temsil ve İtiraza Açık Karara Giden Yol",
       "title_en": "Representation in Rabûn and the Route to a Contestable Decision",
       "question": "Katkı hangi aşamalarda karara etki edebilir?",
       "route": "makaleler/A11.html",
       "reading_status": "public_full_text",
-      "public_version": "v08",
+      "public_version": "v09-r02",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A11/v08/en.html"
+          "path": "publications/A11/v09-r02/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/A11/v08/ku.html"
+          "path": "publications/A11/v09-r02/ku.html"
         }
       ],
-      "files_path": "publications/A11/v08/index.html",
-      "machine_path": "publications/A11/v08/MACHINE-READABLE.json",
+      "files_path": "publications/A11/v09-r02/index.html",
+      "machine_path": "publications/A11/v09-r02/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25455015"
     },
     {
       "key": "A22",
@@ -1804,28 +1815,29 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Toplumsal roller ve belirli bir işlem için sorumluluk",
+      "title": "Toplumsal Roller ve Belirli Bir İşlem İçin Sorumluluk",
       "title_en": "Social Roles and Responsibility for a Specified Operation",
       "question": "Rol, belirli bir işlemden sorumluluğu ne zaman destekler?",
       "route": "makaleler/A22.html",
       "reading_status": "public_full_text",
-      "public_version": "v09",
+      "public_version": "v10-r02",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A22/v09/en.html"
+          "path": "publications/A22/v10-r02/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/A22/v09/ku.html"
+          "path": "publications/A22/v10-r02/ku.html"
         }
       ],
-      "files_path": "publications/A22/v09/index.html",
-      "machine_path": "publications/A22/v09/MACHINE-READABLE.json",
+      "files_path": "publications/A22/v10-r02/index.html",
+      "machine_path": "publications/A22/v10-r02/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25455020"
     },
     {
       "key": "Y03-RABUN-HOLDING-01",
@@ -1865,14 +1877,59 @@
       "title_en": "Rabûn Governance Model",
       "question": "Üç meclisin görevleri gerekçeli karar ve düzeltmeye nasıl bağlanır?",
       "route": "makaleler/A10.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v11-r03",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A10/v11-r03/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A10/v11-r03/ku.html"
+        }
+      ],
+      "files_path": "publications/A10/v11-r03/index.html",
+      "machine_path": "publications/A10/v11-r03/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25454975"
+    },
+    {
+      "key": "NK-RAB-C14",
+      "code": "NK-RAB-C14",
+      "legacy_number": null,
+      "phase": "NK",
+      "component": "NK-RAB",
+      "primary_topic": "rabun",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "question": "Barışçı uyuşmazlık çözümü, su, göç ve ticarete ilişkin ortak anlaşmalarla nasıl işler?",
+      "route": "makaleler/NK-RAB-C14.html",
+      "related_articles": [
+        "NEWROZA-KAWA-01",
+        "A10",
+        "A11"
+      ],
+      "title": "Barış, Diplomasi ve Ortak Kaynakların Yönetimi",
+      "title_en": "Peace, Diplomacy and the Governance of Shared Resources",
+      "reading_status": "public_full_text",
+      "public_version": "v01-r02",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-RAB-C14/v01-r02/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-RAB-C14/v01-r02/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-RAB-C14/v01-r02/index.html",
+      "machine_path": "publications/NK-RAB-C14/v01-r02/MACHINE-READABLE.json",
+      "doi": "10.5281/zenodo.25455293"
     },
     {
       "key": "Y03-MABUN-FIN-01",
@@ -2405,19 +2462,29 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Zanistarast’ta ahlaki ve hukuki talepler çatıştığında",
+      "title": "Zanistarast’ta Ahlaki ve Hukuki Talepler Çatıştığında",
       "title_en": "When Moral and Legal Demands Conflict in Zanistarast",
       "question": "Çatışan hukuki ve ahlaki talepler nasıl değerlendirilir?",
       "route": "makaleler/A20.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v08-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A20/v08-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A20/v08-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A20/v08-r01/index.html",
+      "machine_path": "publications/A20/v08-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25455079"
     },
     {
       "key": "A18",
@@ -2429,19 +2496,29 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet",
+      "title": "Zanistarast’ta Hukuki Geçerlilik, Yetki ve Meşruiyet",
       "title_en": "Legal Validity, Authority and Legitimacy in Zanistarast",
       "question": "Geçerlilik, yetki ve meşruiyet nasıl ayrılır?",
       "route": "makaleler/A18.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v08-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A18/v08-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A18/v08-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A18/v08-r01/index.html",
+      "machine_path": "publications/A18/v08-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25455077"
     },
     {
       "key": "A19",
@@ -2453,19 +2530,29 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Zanistarast’ta sorumluluk sonrasında orantılılık",
+      "title": "Zanistarast’ta Sorumluluk Sonrasında Orantılılık",
       "title_en": "Proportionality after Responsibility in Zanistarast",
       "question": "Sorumluluk belirlendikten sonra orantılı tepki nasıl seçilir?",
       "route": "makaleler/A19.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v09-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A19/v09-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A19/v09-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A19/v09-r01/index.html",
+      "machine_path": "publications/A19/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25455081"
     },
     {
       "key": "A24",

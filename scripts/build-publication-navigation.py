@@ -28,10 +28,11 @@ def load(root):
 
 def validate_data(d):
     rows=d['articles']; topics={t['key']:t for t in d['topics']}
-    assert len(rows)==72, 'The catalogue must contain exactly 72 records'
-    assert Counter(r['phase'] for r in rows)=={'ZS':36,'NK':36}, 'Phase counts changed'
-    ids=[r['key'] for r in rows]
-    assert len(set(ids))==72, 'Duplicate article identity'
+    counts = d['counts']
+    assert len(rows) == counts['total'], 'Catalogue total does not match declared count'
+    assert Counter(r['phase'] for r in rows) == {phase: counts[phase] for phase in ('ZS', 'NK')}, 'Phase counts do not match declared counts'
+    ids = [r['key'] for r in rows]
+    assert len(set(ids)) == len(ids), 'Duplicate article identity'
     assert sorted(r['science_order'] for r in rows if r['phase']=='ZS')==list(range(1,37)), 'Science sequence changed'
     assert next(r for r in rows if r['key']=='H03')['phase']=='ZS', 'H03 is counted once in ZS'
     for r in rows:
@@ -51,10 +52,15 @@ def render(root):
     outputs={'css/publication-catalog.css':CSS+'\n'}
     phase_route={'ZS':'zanistarast.html','NK':'newroza-kawa.html'}
     phase_label={'ZS':'Zanistarast','NK':'Newroza Kawa'}
+    counts = d['counts']
+    total_label = f"{counts['total']} çalışma"
+    all_works_label = f"Tüm çalışmalar · {counts['total']}"
+    zs_label = f"Zanistarast · {counts['ZS']}"
+    nk_label = f"Newroza Kawa · {counts['NK']}"
 
     def page(path,title,body,crumbs=(),items=()):
         p=pref(path)
-        bread=anchor(p+'index.html','Ana sayfa')+' / '+anchor(p+'makaleler.html','72 çalışma')
+        bread=anchor(p+'index.html','Ana sayfa')+' / '+anchor(p+'makaleler.html',total_label)
         for url,label in crumbs: bread+=' / '+anchor(p+url,label)
         ld={'@context':'https://schema.org','@type':'CollectionPage' if items else 'WebPage','name':title,'url':AI+path,'inLanguage':'tr','author':{'@type':'Person','name':d['author']}}
         entry=next((r for r in rows if r['route']==path),None)
@@ -63,8 +69,8 @@ def render(root):
         if items: ld['mainEntity']={'@type':'ItemList','numberOfItems':len(items),'itemListElement':[{'@type':'ListItem','position':i+1,'name':r['title'],'url':AI+r['route']} for i,r in enumerate(items)]}
         js=json.dumps(ld,ensure_ascii=False).replace('</','<\\/')
         return f'''<!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} · Zanistarast</title><meta name="description" content="{esc(title)}: konu dizini, makale girişleri ve yayımlanmış tam metinler."><link rel="canonical" href="{AI+path}"><link rel="stylesheet" href="{p}css/publication-catalog.css"><link rel="alternate" type="application/json" href="{p}publication-catalog.json" title="72 çalışma kataloğu"><script type="application/ld+json">{js}</script></head>
-<body><a class="catalog-back" href="#okuma">İçeriğe geç</a><header><nav aria-label="Ana gezinme">{anchor(p+'index.html','Zanistarast','brand')}{anchor(p+'makaleler.html','Tüm çalışmalar · 72')}{anchor(p+'zanistarast.html','Zanistarast · 36')}{anchor(p+'newroza-kawa.html','Newroza Kawa · 36')}</nav></header><main id="okuma"><nav class="catalog-breadcrumb" aria-label="Konum">{bread}</nav>{body}</main><footer>{esc(d['author'])} · {anchor('https://orcid.org/0009-0000-8560-6826','ORCID')} · {anchor(p+'publication-catalog.json','Makinece okunabilir katalog')} · {anchor(p+'docs/YAYIN-YERLESIM-KURALI.md','Yerleşim kuralı')}</footer></body></html>\n'''
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} · Zanistarast</title><meta name="description" content="{esc(title)}: konu dizini, makale girişleri ve yayımlanmış tam metinler."><link rel="canonical" href="{AI+path}"><link rel="stylesheet" href="{p}css/publication-catalog.css"><link rel="alternate" type="application/json" href="{p}publication-catalog.json" title="{total_label} kataloğu"><script type="application/ld+json">{js}</script></head>
+<body><a class="catalog-back" href="#okuma">İçeriğe geç</a><header><nav aria-label="Ana gezinme">{anchor(p+'index.html','Zanistarast','brand')}{anchor(p+'makaleler.html',all_works_label)}{anchor(p+'zanistarast.html',zs_label)}{anchor(p+'newroza-kawa.html',nk_label)}</nav></header><main id="okuma"><nav class="catalog-breadcrumb" aria-label="Konum">{bread}</nav>{body}</main><footer>{esc(d['author'])} · {anchor('https://orcid.org/0009-0000-8560-6826','ORCID')} · {anchor(p+'publication-catalog.json','Makinece okunabilir katalog')} · {anchor(p+'docs/YAYIN-YERLESIM-KURALI.md','Yerleşim kuralı')}</footer></body></html>\n'''
 
     def state(r):
         return {'public_full_text':'Tam metin açık','not_yet_published':'Tam metin henüz yayımlanmadı','candidate':'Geliştirme başlığı · tam metin henüz yayımlanmadı','research_core':'Araştırma çekirdeği · tam metin henüz yayımlanmadı','research_outline':'Araştırma konusu ve 18 açık soru · tam makale henüz hazırlanmadı'}[r['reading_status']]
@@ -158,13 +164,19 @@ def render(root):
             body+=f'<section class="catalog-section"><h2>Ortak bilimsel temel</h2><p>Rasterast’ın bilimdeki doğrulama filtresi ile toplumdaki yaklaşımı birbirine bağlanır. H03, Zanistarast dizisinde bir kez sayılır.</p><p>{anchor(p+byid["H03"]["route"],"H03 · Rasterast ana makalesi")}</p></section>'
         outputs[path]=page(path,phase_label[phase],body,items=selected)
 
-    body='<section class="catalog-hero"><p class="catalog-kicker">Kalıcı konu ve makale dizini</p><h1>72 çalışma</h1><p>36 Zanistarast ve 36 Newroza Kawa çalışması. Makaleler ilgili konu bağlantısının altında bulunur; yayımlanmış tam metinlere dil seçenekleriyle erişilir.</p><div class="catalog-actions">'+anchor('zanistarast.html','Zanistarast · 36','catalog-pill')+anchor('newroza-kawa.html','Newroza Kawa · 36','catalog-pill')+'</div></section>'
+    body=(
+        f'<section class="catalog-hero"><p class="catalog-kicker">Kalıcı konu ve makale dizini</p><h1>{total_label}</h1>'
+        f'<p>{counts["ZS"]} Zanistarast ve {counts["NK"]} Newroza Kawa çalışması. Makaleler ilgili konu bağlantısının altında bulunur; '
+        'yayımlanmış tam metinlere dil seçenekleriyle erişilir.</p><div class="catalog-actions">'
+        + anchor('zanistarast.html', zs_label, 'catalog-pill') + anchor('newroza-kawa.html', nk_label, 'catalog-pill')
+        + '</div></section>'
+    )
     body+='<p>'+anchor('research/physics-chemistry-biology/index.html','12–16 · Araştırma kaynakları ve yeni genişleme konusu','catalog-pill')+'</p>'
     body+='<section class="catalog-section"><h2>Konular</h2>'+topic_links(d['homepage_topics'],'')+'</section>'
     for phase in ('ZS','NK'):
         selected=[r for r in rows if r['phase']==phase]
         body+=f'<section class="catalog-section"><h2>{anchor(phase_route[phase],phase_label[phase])} · {len(selected)}</h2>'+cards(selected,'')+'</section>'
-    outputs['makaleler.html']=page('makaleler.html','72 çalışma · konu ve makale dizini',body,items=rows)
+    outputs['makaleler.html']=page('makaleler.html',f'{total_label} · konu ve makale dizini',body,items=rows)
 
     for old,target in d['aliases'].items():
         p=pref(old)
@@ -201,7 +213,9 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument('--root',type=Path,default=Path('.'));ap.add_argument('--check',action='store_true');a=ap.parse_args()
     outputs=render(a.root)
     if a.check:
-        check(a.root,outputs,set(json.loads((a.root/'REMOTE-INVENTORY.json').read_text())) if (a.root/'REMOTE-INVENTORY.json').exists() else None);print(f'PASS: 72 unique articles; ZS 36 / NK 36; {len(outputs)} generated files; all reading and topic links resolve.')
+        check(a.root,outputs,set(json.loads((a.root/'REMOTE-INVENTORY.json').read_text())) if (a.root/'REMOTE-INVENTORY.json').exists() else None)
+        counts = load(a.root)['counts']
+        print(f"PASS: {counts['total']} unique articles; ZS {counts['ZS']} / NK {counts['NK']}; {len(outputs)} generated files; all reading and topic links resolve.")
     else:
         for path,value in outputs.items():
             dest=a.root/path;dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(value)
