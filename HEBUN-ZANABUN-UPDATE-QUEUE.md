@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**44. Barış, Diplomasi ve Ortak Kaynakların Yönetimi v01-r02 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455293).
+
 **43. Zanistarast’ta Sorumluluk Sonrasında Orantılılık v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455081).
 
 **42. Zanistarast’ta Ahlaki ve Hukuki Talepler Çatıştığında v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455079).
@@ -173,4 +175,4 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 70. [ ] **NK-ECO-C11 — Ekoloji ve Uygarlık** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 71. [ ] **NK-HEALTH-C12 — Sağlık ve İnsan Bütünlüğü** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 72. [ ] **NK-HIST-C13 — Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
-73. [ ] **NK-RAB-C14 — Barış, Diplomasi ve Ortak Kaynakların Yönetimi** · Katalog 44 · v01-r02 · `AWAITING_ZENODO_HANDOFF`
+73. [ ] **NK-RAB-C14 — Barış, Diplomasi ve Ortak Kaynakların Yönetimi** · Katalog 44 · v01-r02 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455293)

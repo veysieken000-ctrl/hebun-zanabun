@@ -492,6 +492,75 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "NK-RAB-C14@v01-r02",
+      "queue_position": 73,
+      "execution_order": 44,
+      "article_id": "NK-RAB-C14",
+      "code": "NK-RAB-C14",
+      "scientific_version": "v01-r02",
+      "target_version": "v01-r02",
+      "title": "Peace, Diplomacy and the Governance of Shared Resources",
+      "title_tr": "Barış, Diplomasi ve Ortak Kaynakların Yönetimi",
+      "title_kmr": "Aştî, dîplomasî û rêvebirina çavkaniyên hevpar",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25455293",
+      "zenodo_url": "https://zenodo.org/records/25455293",
+      "concept_doi": "10.5281/zenodo.25455292",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-20",
+      "existing_article_route": "makaleler/NK-RAB-C14.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/NK-RAB-C14/v01-r02/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "NK-RAB-C14-EN-v01-r02.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 27553,
+          "sha256": "b26d145e0389798a0f833fc9773558721230e5f6634d8c76a30639370a0bd202",
+          "zenodo_md5": "077b669a345523a941a54dc74c3fa0f9",
+          "download_url": "https://zenodo.org/records/25455293/files/NK-RAB-C14-EN-v01-r02.md?download=1"
+        },
+        {
+          "filename": "NK-RAB-C14-EN-v01-r02.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 23514,
+          "sha256": "4ca991d2dee5b3468301e879d587b898d4b3848fa562c5f874d2036e740a90fa",
+          "zenodo_md5": "5c0002df4245a3bda59a9eb08cd1d869",
+          "download_url": "https://zenodo.org/records/25455293/files/NK-RAB-C14-EN-v01-r02.docx?download=1"
+        },
+        {
+          "filename": "NK-RAB-C14-EN-v01-r02.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 166639,
+          "sha256": "53935f35f71be60d6b449a7253f3184ecee94979421b9c85837bf7264255cab6",
+          "zenodo_md5": "31ba19f3436983111af827001150cc07",
+          "download_url": "https://zenodo.org/records/25455293/files/NK-RAB-C14-EN-v01-r02.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25455293",
+        "record_url": "https://zenodo.org/records/25455293",
+        "verified_file_count": 3,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -1995,7 +2064,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 7,
+    "pending": 8,
     "completed": 36,
     "total": 73,
     "ZS": 36,
@@ -14967,20 +15036,21 @@
       "scientific_version": "v01-r02",
       "queue_key": "NK-RAB-C14@v01-r02",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
       "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/NK-RAB-C14.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25455293",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/NK-RAB-C14/v01-r02/index.html"
     }
   ],
   "authoritative_rows": "ordered_items",
