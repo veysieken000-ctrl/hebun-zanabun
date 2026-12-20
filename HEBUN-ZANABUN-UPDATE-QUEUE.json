@@ -9,7 +9,77 @@
     "kmr"
   ],
   "next_item": "Y03-RABUN-HOLDING-01@v02",
-  "pending_items": [],
+  "pending_items": [
+    {
+      "queue_key": "A25@v05-r01",
+      "queue_position": 43,
+      "execution_order": 45,
+      "article_id": "A25",
+      "code": "NK-MAB-18",
+      "scientific_version": "v05-r01",
+      "target_version": "v05-r01",
+      "title": "The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity",
+      "title_tr": "Mabûn Ekonomi Modeli: Zaman, Mekân, Kurumsal Gelişim ve Bireysel Kapasitenin Korunması",
+      "title_kmr": "Modela Aboriyê ya Mabûnê: Dem, cih, pêşveçûna saziyan û parastina şiyana takekesî",
+      "current_showcase_version": "v04",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25460554",
+      "zenodo_url": "https://zenodo.org/records/25460554",
+      "concept_doi": "10.5281/zenodo.24898843",
+      "previous_version_doi": "10.5281/zenodo.25025838",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-20",
+      "existing_article_route": "makaleler/A25.html",
+      "current_reading_route": "publications/A25/v04/index.html",
+      "target_reading_route": "publications/A25/v05-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A25-EN-v05-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 30309,
+          "sha256": "eabdc77284fc0228df7b0ae62e5f894dcd07ac0f6e0c20288a2cc709202650e7",
+          "zenodo_md5": "3bc5086685427d7bbf5aa2696156a717",
+          "download_url": "https://zenodo.org/records/25460554/files/A25-EN-v05-r01.md?download=1"
+        },
+        {
+          "filename": "A25-EN-v05-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 26150,
+          "sha256": "db13f36ea6c7c01e6b2fe8b12ff4d183e77b60c9d852a9b5043355c1c00a7e19",
+          "zenodo_md5": "7fe0740a33cd6484231bb66da563b1cf",
+          "download_url": "https://zenodo.org/records/25460554/files/A25-EN-v05-r01.docx?download=1"
+        },
+        {
+          "filename": "A25-EN-v05-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 211529,
+          "sha256": "3aba21d6c2578511190e6929f08088f2384a4040447fa2fe3702a1f99c3c6aab",
+          "zenodo_md5": "982ef5d02bd0c3d9f7a3fc1ae87ae032",
+          "download_url": "https://zenodo.org/records/25460554/files/A25-EN-v05-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25460554",
+        "record_url": "https://zenodo.org/records/25460554",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 1,
@@ -1791,7 +1861,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 0,
+    "pending": 1,
     "completed": 44,
     "total": 73,
     "ZS": 36,
@@ -14801,29 +14871,56 @@
     },
     {
       "queue_position": 43,
-      "execution_order": null,
+      "execution_order": 45,
       "article_id": "A25",
       "code": "NK-MAB-18",
       "legacy_number": 18,
       "phase": "NK",
       "title": "Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması",
-      "scientific_version": "v04",
-      "queue_key": "A25@v04",
+      "scientific_version": "v05-r01",
+      "queue_key": "A25@v05-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 43,
+          "execution_order": null,
+          "article_id": "A25",
+          "code": "NK-MAB-18",
+          "legacy_number": 18,
+          "phase": "NK",
+          "title": "Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması",
+          "scientific_version": "v04",
+          "queue_key": "A25@v04",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": "v04",
+          "article_route": "makaleler/A25.html",
+          "current_reading_route": "publications/A25/v04/index.html",
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v04",
       "article_route": "makaleler/A25.html",
       "current_reading_route": "publications/A25/v04/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25460554",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/A25/v05-r01/index.html"
     },
     {
       "queue_position": 44,
@@ -16558,7 +16655,7 @@
     "scientific_version"
   ],
   "next_queue_key": "Y03-RABUN-HOLDING-01@v02",
-  "next_ready_queue_key": null,
+  "next_ready_queue_key": "A25@v05-r01",
   "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–72 numaralı satırların konumları korunur. Katalog 44 olan NK-RAB-C14 için sabit kuyruk konumu 73’tür.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
