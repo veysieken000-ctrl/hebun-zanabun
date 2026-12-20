@@ -1,20 +1,20 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
-**44. Barış, Diplomasi ve Ortak Kaynakların Yönetimi v01-r02 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455293).
+**44. Barış, Diplomasi ve Ortak Kaynakların Yönetimi v01-r02 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAB-C14/v01-r02/index.html). Araştırma sitesi listesine devir bekliyor.
 
-**43. Zanistarast’ta Sorumluluk Sonrasında Orantılılık v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455081).
+**43. Zanistarast’ta sorumluluk sonrasında orantılılık v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A19/v09-r01/index.html). Araştırma sitesi listesine devir bekliyor.
 
-**42. Zanistarast’ta Ahlaki ve Hukuki Talepler Çatıştığında v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455079).
+**42. Zanistarast’ta ahlaki ve hukuki talepler çatıştığında v08-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A20/v08-r01/index.html). Araştırma sitesi listesine devir bekliyor.
 
-**41. Zanistarast’ta Hukuki Geçerlilik, Yetki ve Meşruiyet v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455077).
+**41. Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet v08-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A18/v08-r01/index.html). Araştırma sitesi listesine devir bekliyor.
 
-**40. Toplumsal Roller ve Belirli Bir İşlem İçin Sorumluluk v10-r02 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455020).
+**40. Toplumsal roller ve belirli bir işlem için sorumluluk v10-r02 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A22/v10-r02/index.html). Araştırma sitesi listesine devir bekliyor.
 
-**39. Rabûn’da Temsil ve İtiraza Açık Karara Giden Yol v09-r02 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455015).
+**39. Rabûn’da temsil ve itiraza açık karara giden yol v09-r02 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A11/v09-r02/index.html). Araştırma sitesi listesine devir bekliyor.
 
-**38. Rabûn Yönetim Modeli v11-r03 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25454975).
+**38. Rabûn Yönetim Modeli v11-r03 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A10/v11-r03/index.html). Araştırma sitesi listesine devir bekliyor.
 
-**37. Newroza Kawa Uygarlığı v02-r03 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25454869).
+**37. Newroza Kawa Uygarlığı v02-r03 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/index.html). Araştırma sitesi listesine devir bekliyor.
 **36. Y03-KANIT-KABUL-01 v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424465).
 
 **35. L2-ENF v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424429).
@@ -23,13 +23,13 @@
 
 **33. Y03-FORMAL-01 v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424330).
 
-Güncelleme: 2026-12-20 · Europe/Istanbul. Tamamlanan: **36/73**.
+Güncelleme: 2026-12-20 · Europe/Istanbul. Tamamlanan: **44/73**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** NEWROZA-KAWA-01@v02-r03.
+**Sıradaki açık kayıt:** Y03-RABUN-HOLDING-01@v02.
 
 5. VAROLMA-DUZEN-SISTEM-01 v02-r01: İngilizce/Kurmancî tam metinler, okuma ve indirme dosyaları, dört şekil, DOI ve katalog bağlantıları vitrinde tamamlandı. 32 dosya sabit depo kaydından ve canlı yayından birebir doğrulandı. Aynı sürüm araştırma sitesi listesine devredilip iki liste dosyası geri okundu. Önceki onay engeli yazarın açık onayıyla kapandı. Site satırı yeni sürüm için işaretsizdir; Türkçe kaynak doğrulaması ve site yayını site sohbetinin görevidir. Sıradaki vitrin işi 8. Y03-GECIS-01 v03-r01.
 
@@ -139,11 +139,11 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 34. [x] **Y03-BILIM-DIN-01 — Bilim ve Din: Açıklama Alanları, Yorum Köprüleri ve Karşılıklı Sınama** · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25424393) · `LIVE_PUBLICATION_VERIFIED`
 35. [x] **L2-ENF — Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları** · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25424429) · `LIVE_PUBLICATION_VERIFIED`
 36. [x] **Y03-KANIT-KABUL-01 — Bilimsel Kanıttan Sorumlu Kabule** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25424465) · `LIVE_PUBLICATION_VERIFIED`
-37. [ ] **NEWROZA-KAWA-01 — Newroza Kawa Uygarlığı** · Katalog 37 · v02-r03 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25454869)
-38. [ ] **A11 — Rabûn’da Temsil ve İtiraza Açık Karara Giden Yol** · Katalog 39 · v09-r02 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455015)
-39. [ ] **A22 — Toplumsal Roller ve Belirli Bir İşlem İçin Sorumluluk** · Katalog 40 · v10-r02 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455020)
+37. [x] **NEWROZA-KAWA-01 — Newroza Kawa Uygarlığı** · Katalog 37 · v02-r03 · [DOI](https://doi.org/10.5281/zenodo.25454869) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NEWROZA-KAWA-01/v02-r03/index.html)
+38. [x] **A11 — Rabûn’da temsil ve itiraza açık karara giden yol** · Katalog 39 · v09-r02 · [DOI](https://doi.org/10.5281/zenodo.25455015) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A11/v09-r02/index.html)
+39. [x] **A22 — Toplumsal roller ve belirli bir işlem için sorumluluk** · Katalog 40 · v10-r02 · [DOI](https://doi.org/10.5281/zenodo.25455020) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A22/v10-r02/index.html)
 40. [ ] **Y03-RABUN-HOLDING-01 — Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları** · v02 · `AWAITING_ZENODO_HANDOFF`
-41. [ ] **A10 — Rabûn Yönetim Modeli** · Katalog 38 · v11-r03 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25454975)
+41. [x] **A10 — Rabûn Yönetim Modeli** · Katalog 38 · v11-r03 · [DOI](https://doi.org/10.5281/zenodo.25454975) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A10/v11-r03/index.html)
 42. [ ] **Y03-MABUN-FIN-01 — Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık** · v02 · `AWAITING_ZENODO_HANDOFF`
 43. [ ] **A25 — Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması** · v04 · `AWAITING_ZENODO_HANDOFF`
 44. [ ] **A26 — Tahsisattan zamanında kullanılabilir desteğe** · v03 · `AWAITING_ZENODO_HANDOFF`
@@ -163,9 +163,9 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 58. [ ] **L2-K01 — Kayıtlı uyarıdan uygulanmış düzeltmeye** · v08 · `AWAITING_ZENODO_HANDOFF`
 59. [ ] **L3-01 — Düzeltilmiş kanıttan kurumsal telafiye** · v08 · `AWAITING_ZENODO_HANDOFF`
 60. [ ] **NK-RAS-C09 — Rasterast Toplumsal Yaklaşımı** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
-61. [ ] **A20 — Zanistarast’ta Ahlaki ve Hukuki Talepler Çatıştığında** · Katalog 42 · v08-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455079)
-62. [ ] **A18 — Zanistarast’ta Hukuki Geçerlilik, Yetki ve Meşruiyet** · Katalog 41 · v08-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455077)
-63. [ ] **A19 — Zanistarast’ta Sorumluluk Sonrasında Orantılılık** · Katalog 43 · v09-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455081)
+61. [x] **A20 — Zanistarast’ta ahlaki ve hukuki talepler çatıştığında** · Katalog 42 · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25455079) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A20/v08-r01/index.html)
+62. [x] **A18 — Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet** · Katalog 41 · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25455077) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A18/v08-r01/index.html)
+63. [x] **A19 — Zanistarast’ta sorumluluk sonrasında orantılılık** · Katalog 43 · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25455081) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A19/v09-r01/index.html)
 64. [ ] **A24 — Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı** · v08-r01 · `AWAITING_ZENODO_HANDOFF`
 65. [ ] **A23 — Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı** · v07 · `AWAITING_ZENODO_HANDOFF`
 66. [ ] **A17 — İkinci estetik değerlendirme ne ekler?** · v08 · `AWAITING_ZENODO_HANDOFF`
@@ -175,4 +175,4 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 70. [ ] **NK-ECO-C11 — Ekoloji ve Uygarlık** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 71. [ ] **NK-HEALTH-C12 — Sağlık ve İnsan Bütünlüğü** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 72. [ ] **NK-HIST-C13 — Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
-73. [ ] **NK-RAB-C14 — Barış, Diplomasi ve Ortak Kaynakların Yönetimi** · Katalog 44 · v01-r02 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455293)
+73. [x] **NK-RAB-C14 — Barış, Diplomasi ve Ortak Kaynakların Yönetimi** · Katalog 44 · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25455293) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAB-C14/v01-r02/index.html)
