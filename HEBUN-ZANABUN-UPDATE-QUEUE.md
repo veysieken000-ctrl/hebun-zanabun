@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
+**42. Zanistarast’ta Ahlaki ve Hukuki Talepler Çatıştığında v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455079).
+
 **41. Zanistarast’ta Hukuki Geçerlilik, Yetki ve Meşruiyet v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455077).
 
 **40. Toplumsal Roller ve Belirli Bir İşlem İçin Sorumluluk v10-r02 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455020).
@@ -157,7 +159,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 58. [ ] **L2-K01 — Kayıtlı uyarıdan uygulanmış düzeltmeye** · v08 · `AWAITING_ZENODO_HANDOFF`
 59. [ ] **L3-01 — Düzeltilmiş kanıttan kurumsal telafiye** · v08 · `AWAITING_ZENODO_HANDOFF`
 60. [ ] **NK-RAS-C09 — Rasterast Toplumsal Yaklaşımı** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
-61. [ ] **A20 — Zanistarast’ta ahlaki ve hukuki talepler çatıştığında** · v07 · `AWAITING_ZENODO_HANDOFF`
+61. [ ] **A20 — Zanistarast’ta Ahlaki ve Hukuki Talepler Çatıştığında** · Katalog 42 · v08-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455079)
 62. [ ] **A18 — Zanistarast’ta Hukuki Geçerlilik, Yetki ve Meşruiyet** · Katalog 41 · v08-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455077)
 63. [ ] **A19 — Zanistarast’ta sorumluluk sonrasında orantılılık** · v08 · `AWAITING_ZENODO_HANDOFF`
 64. [ ] **A24 — Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı** · v08-r01 · `AWAITING_ZENODO_HANDOFF`

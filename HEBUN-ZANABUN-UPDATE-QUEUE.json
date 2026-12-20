@@ -287,6 +287,75 @@
       "upstream_checked": true
     },
     {
+      "queue_key": "A20@v08-r01",
+      "queue_position": 61,
+      "execution_order": 42,
+      "article_id": "A20",
+      "code": "NK-LAW-50",
+      "scientific_version": "v08-r01",
+      "target_version": "v08-r01",
+      "title": "When Moral and Legal Demands Conflict in Zanistarast",
+      "title_tr": "Zanistarast’ta Ahlaki ve Hukuki Talepler Çatıştığında",
+      "title_kmr": "Dema daxwazên exlaqî û hiqûqî di Zanistarastê de li hev dikevin",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25455079",
+      "zenodo_url": "https://zenodo.org/records/25455079",
+      "concept_doi": "10.5281/zenodo.25455078",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-20",
+      "existing_article_route": "makaleler/A20.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/A20/v08-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A20-EN-v08-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 51370,
+          "sha256": "02081b4fee083bde08953e4d2d186d916f700e0c2aaa5e51b79ab9155ee63bde",
+          "zenodo_md5": "a256d2707a73c2b71f1630a44213e7f6",
+          "download_url": "https://zenodo.org/records/25455079/files/A20-EN-v08-r01.md?download=1"
+        },
+        {
+          "filename": "A20-EN-v08-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 31555,
+          "sha256": "d296a1e59ea909655ee9828837b335fa0a30d4c2cb36dbe52d19e2cca7eeb233",
+          "zenodo_md5": "c83ed0161453f5670ff0b4d957df10f8",
+          "download_url": "https://zenodo.org/records/25455079/files/A20-EN-v08-r01.docx?download=1"
+        },
+        {
+          "filename": "A20-EN-v08-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 232445,
+          "sha256": "e86cc87be662755599163e4a3e666961d3a43bfe6d6a86fe0973632683ed7080",
+          "zenodo_md5": "1a8bcfd1ff786ab6973d98cc89e28391",
+          "download_url": "https://zenodo.org/records/25455079/files/A20-EN-v08-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25455079",
+        "record_url": "https://zenodo.org/records/25455079",
+        "verified_file_count": 3,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
       "queue_key": "A18@v08-r01",
       "queue_position": 62,
       "execution_order": 41,
@@ -1857,7 +1926,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 5,
+    "pending": 6,
     "completed": 36,
     "total": 72,
     "ZS": 36,
@@ -14427,29 +14496,56 @@
     },
     {
       "queue_position": 61,
-      "execution_order": null,
+      "execution_order": 42,
       "article_id": "A20",
       "code": "NK-LAW-50",
       "legacy_number": 50,
       "phase": "NK",
       "title": "Zanistarast’ta ahlaki ve hukuki talepler çatıştığında",
-      "scientific_version": "v07",
-      "queue_key": "A20@v07",
+      "scientific_version": "v08-r01",
+      "queue_key": "A20@v08-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 61,
+          "execution_order": null,
+          "article_id": "A20",
+          "code": "NK-LAW-50",
+          "legacy_number": 50,
+          "phase": "NK",
+          "title": "Zanistarast’ta ahlaki ve hukuki talepler çatıştığında",
+          "scientific_version": "v07",
+          "queue_key": "A20@v07",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/A20.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/A20.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25455079",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/A20/v08-r01/index.html"
     },
     {
       "queue_position": 62,
