@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
+**43. Zanistarast’ta Sorumluluk Sonrasında Orantılılık v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455081).
+
 **42. Zanistarast’ta Ahlaki ve Hukuki Talepler Çatıştığında v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455079).
 
 **41. Zanistarast’ta Hukuki Geçerlilik, Yetki ve Meşruiyet v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455077).
@@ -161,7 +163,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 60. [ ] **NK-RAS-C09 — Rasterast Toplumsal Yaklaşımı** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 61. [ ] **A20 — Zanistarast’ta Ahlaki ve Hukuki Talepler Çatıştığında** · Katalog 42 · v08-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455079)
 62. [ ] **A18 — Zanistarast’ta Hukuki Geçerlilik, Yetki ve Meşruiyet** · Katalog 41 · v08-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455077)
-63. [ ] **A19 — Zanistarast’ta sorumluluk sonrasında orantılılık** · v08 · `AWAITING_ZENODO_HANDOFF`
+63. [ ] **A19 — Zanistarast’ta Sorumluluk Sonrasında Orantılılık** · Katalog 43 · v09-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455081)
 64. [ ] **A24 — Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı** · v08-r01 · `AWAITING_ZENODO_HANDOFF`
 65. [ ] **A23 — Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı** · v07 · `AWAITING_ZENODO_HANDOFF`
 66. [ ] **A17 — İkinci estetik değerlendirme ne ekler?** · v08 · `AWAITING_ZENODO_HANDOFF`
