@@ -1,0 +1,167 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "A21",
+  "code": "NK-MAB-45",
+  "execution_order": 46,
+  "queue_position": 45,
+  "version": "v09-r01",
+  "scientific_version": "v09-r01",
+  "title": "Needs and the Reciprocal Development of Person and Society",
+  "titles": {
+    "en": "Needs and the Reciprocal Development of Person and Society",
+    "tr": "İhtiyaçlar ve Kişiyle Toplumun Karşılıklı Gelişimi",
+    "kmr": "Pêdivî û pêşveçûna du alî ya kes û civakê"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-20",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25460620",
+  "doi_url": "https://doi.org/10.5281/zenodo.25460620",
+  "zenodo_record_url": "https://zenodo.org/records/25460620",
+  "concept_doi": "10.5281/zenodo.25460619",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/A21/v09-r01/index.html",
+  "english": "publications/A21/v09-r01/en.html",
+  "kurmanci": "publications/A21/v09-r01/ku.html",
+  "machine_readable": "publications/A21/v09-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v09-r01",
+      "source_doi": "10.5281/zenodo.25460620",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "How can an institution meet a person's needs, preserve their agency and establish whether a correction reached the people previously affected by a barrier? The account relates bodily, biological, mental and spiritual needs to the person as a whole. It distinguishes allocation, delivery, usable opportunity, choice, outcome and responsibility. Constructed comparisons examine accessibility, shared briefing and review capacity, and control over an assisted filing. A two-period comparison holds the originally eligible group and the opportunity criterion fixed. Full coverage of a different displayed group can coexist with a confirmed or unresolved barrier for a member of the original group. Confirmed removal of that barrier can coexist with a free decision to decline participation. The institution can verify access through independently authorized evidence while respecting the person's limits on the use of attributed feedback. Basic support follows need. Voluntary contributions, including objections, can return knowledge to social relationships without becoming a condition of support. Finite deductions and independent enumerations delimit these claims within the stated models.",
+    "kmr": "Civak çawa dikare pêdiviyên kesekî dabîn bike, îradeya wî biparêze û ji bersiva wî ji bo saziyên hevpar fêr bibe? Gotar pêdiviyên bedenî, biyolojîk, derûnî û manewî bi kesê yekbûyî ve girêdide. Veqetandin, radestkirin, derfeta bikaranînbar, hilbijartin, encam û berpirsiyarî cuda tên lêkolîn. Şeş berawirdên çêkirî nîşan didin ku heman piştgirî an heman tomara nebûna beşdariyê dikare bi derfet û sedemên cuda re li hev were. Di şêwirmendiyeke du kesan de gihîştina agahiyê, kapasîteya hevpar û dema girtina biryarê şertên derfetê diyar dikin. Belgeyek bi heman naverokê dikare li gor destûr, zanîn û kontrolê bingehên cuda ji bo berpirsiyariyê hebe. Berawirda du heyaman nîşan dide ku tomara nû ya serkeftî kifş nake gelo astenga kesên destpêkê hatiye rakirin. Sazî dikare agahiyeke bi dilxwazî ji bo lêkolîna nepenî wergire û sererastkirina rê bi delîleke serbixwe piştrast bike. Mafê piştgiriya bingehîn li pêdiviyê girêdayî ye. Pêşveçûna xêzî mezinkirina îmkanên kesane û pêşveçûna dorhêl vegera wan di nav têkiliyên ku derfetên nû vedikin de nîşan dide. Encama hesabên demê û danîna rêjeyan di bin şertên mînakên çêkirî de derbasdar e."
+  },
+  "files": [
+    {
+      "file": "article/A21-EN-v09-r01.docx",
+      "path": "publications/A21/v09-r01/article/A21-EN-v09-r01.docx",
+      "bytes": 34782,
+      "sha256": "41ddbb2f10b38c492901864a4259cb3d2360320b29478ef5419451c9489e1157",
+      "git_blob": "690681d6a79e60bed919d4fdf56a5cc9fbedd51f",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/article/A21-EN-v09-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25460620/files/A21-EN-v09-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A21-EN-v09-r01.md",
+      "path": "publications/A21/v09-r01/article/A21-EN-v09-r01.md",
+      "bytes": 53436,
+      "sha256": "574a6c9e79487b48eb0a30f3778fd22f6ecb067615130443fe5da4e0f5029e32",
+      "git_blob": "f908f7bd8563db4a9d40b6a15fdc8f2174a5fafb",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/article/A21-EN-v09-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25460620/files/A21-EN-v09-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A21-EN-v09-r01.pdf",
+      "path": "publications/A21/v09-r01/article/A21-EN-v09-r01.pdf",
+      "bytes": 273772,
+      "sha256": "0947620626548367c84a073c7f18b5118b64f8e36acff75053c1bf8122a9e5a6",
+      "git_blob": "403f01220eeeacc83e62a808efe0d4b8acaf3b43",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/article/A21-EN-v09-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25460620/files/A21-EN-v09-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A21-KU-v09-r01.md",
+      "path": "publications/A21/v09-r01/article/A21-KU-v09-r01.md",
+      "bytes": 51664,
+      "sha256": "9a5bf44ee2664241121eae9410da86cb902d06c455b1c1d4de1d3089545559a9",
+      "git_blob": "f6433817d5d8a0d9116a44cb12f9eb47f8922425",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/article/A21-KU-v09-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/A21/v09-r01/en.html",
+      "bytes": 71791,
+      "sha256": "9ae070cec5ceaba7400fd6a22274a5b1bd87a53ce65f0ffc86edbe360f99d1d4",
+      "git_blob": "c163f5a1af3ede97d5b00eb7676b9c208a01204a",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/en.html"
+    },
+    {
+      "file": "article/A21-EN-v09-r01.fulltext.json",
+      "path": "publications/A21/v09-r01/article/A21-EN-v09-r01.fulltext.json",
+      "bytes": 55328,
+      "sha256": "8d1237eabd74ff7fb466b2a4032e9f2670316f565d6636582375ea72ba9c633a",
+      "git_blob": "bafa422bb90685046c6d341f82ecbceef7515344",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/article/A21-EN-v09-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/A21/v09-r01/ku.html",
+      "bytes": 69836,
+      "sha256": "0c8dcbf17b444c25a7ea6249335bc89b698fcecb221edc4e4713a8310d1454fa",
+      "git_blob": "8875abb46807832315060031afa5290bca42ee39",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/ku.html"
+    },
+    {
+      "file": "article/A21-KU-v09-r01.fulltext.json",
+      "path": "publications/A21/v09-r01/article/A21-KU-v09-r01.fulltext.json",
+      "bytes": 53614,
+      "sha256": "01eb6c890a86ec8ed3c504b4568535f7e746c461892e485a39710cb2447d4d12",
+      "git_blob": "549aa0bb591676ed984b6f51e2d30e9d1bec4f15",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/article/A21-KU-v09-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/A21/v09-r01/CITATION.bib",
+      "bytes": 228,
+      "sha256": "05c0398e129a1b67fed8e3014349ba26bfcf333605545164c3d38a0da8f8bbc1",
+      "git_blob": "1eb3a48bb9be4b9e4544cc2191db9bb1da3cc165",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/A21/v09-r01/index.html",
+      "bytes": 4906,
+      "sha256": "09f8fedee8ac60612e3c559cd02277892fe3a1ff5ab8ac4245e3cefced2a766e",
+      "git_blob": "4d9fb9f73baeeaf5dfcd48f2e386e3b924d985e5",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/A21/v09-r01/MACHINE-READABLE.json",
+      "bytes": 5960,
+      "sha256": "7acb6a7c54d7edc6939fe60fe058041fe368622942598263943a947c961e4b96",
+      "git_blob": "28804a346df6c49208ef5e247452698683e86efa",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

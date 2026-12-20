@@ -1,0 +1,167 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "Y03-EMEK-EMANET-01",
+  "code": "NK-MAB-58",
+  "execution_order": 47,
+  "queue_position": 48,
+  "version": "v03-r01",
+  "scientific_version": "v03-r01",
+  "title": "Labour, Stewardship and the Right to Basic Needs in Mabûn",
+  "titles": {
+    "en": "Labour, Stewardship and the Right to Basic Needs in Mabûn",
+    "tr": "Mabûn’da Emek, Emanet ve Temel İhtiyaç Hakkı",
+    "kmr": "Ked, emanet û mafê pêdiviyên bingehîn di Mabûnê de"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-20",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25460622",
+  "doi_url": "https://doi.org/10.5281/zenodo.25460622",
+  "zenodo_record_url": "https://zenodo.org/records/25460622",
+  "concept_doi": "10.5281/zenodo.25460621",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/Y03-EMEK-EMANET-01/v03-r01/index.html",
+  "english": "publications/Y03-EMEK-EMANET-01/v03-r01/en.html",
+  "kurmanci": "publications/Y03-EMEK-EMANET-01/v03-r01/ku.html",
+  "machine_readable": "publications/Y03-EMEK-EMANET-01/v03-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v03-r01",
+      "source_doi": "10.5281/zenodo.25460622",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "How can the right to basic needs, the remuneration of labour and the stewardship of assets be upheld when the claims draw on restricted resources? I distinguish the ground of a claim, the party responsible for it, the authority to transfer resources, usable receipt and discharge of an obligation. The rights-and-duties matrix gives separate places to need, capacity-sensitive contribution, pay, stewardship and voluntary sharing. In the model, an authorised wage payment can reduce an outstanding wage and help meet a need. An independent gift can meet the need with the wage debt outstanding. For a stipulated common pool, the sum of each person's greater claim gives the exact minimum required to meet both grounds. When usable resources have different permissions, a flow test assigns each wage quota to an eligible route and the rest of the required receipt to any eligible route. The test exposes a joint shortfall even where all needs and all wages can each be met in separate plans. Five additional cases compare payer authority, earmarking and later evidence of receipt. The mathematical results concern specified claims and permissions in a single period. A feasible plan leaves questions of priority, implementation and accountability open for further judgment.",
+    "kmr": "Mafê pêdiviyên bingehîn, beşdariya gorî kapasîteyê, heqê kedê û berpirsiyariya emanetê di dema pevçûna daxwazan de çawa dikarin bi hev re bên parastin? Ev gotar bingehên normatîf ên Mabûnê ji nû ve ava dike û sedema daxwazê, pêkanîna wê, destûra kiryarê û bidawîhatina deynê ji hev vediqetîne. Matriksa maf û erkê pêdivî, beşdarî, heqê kedê, emanet û parvekirina bi dilxwazî bi sedemên wan ên cuda tomar dike. Dayîna destûrdar a deyndar dikare bi veguheztineke tenê pêdiviyê dabîn bike û deynê mûçeyê bide dawî. Beşa serbixwe ya bexşînê dikare pêdiviyê dabîn bike, deyn jî vekirî bimîne. Di hewzeke hevpar a destûrdar de, bi yekeyên heman cureyê yên bikaranînbar ku deynê mûçeyê didin dawî, kombûna mezintir a her kesî ji du daxwazên vekirî sînorê pêwîst û têrker ê budceyê ye. Dema riyên dayînê bi destûra çavkaniyê hatine sînorkirin, şertê giştî wê yekê misoger nake. Gotar bi tora herikînê û şertê birînê nîşan dide ka belgeya destûra çavkaniyê, tevahî pêdivî û mûçeyê kengî bi hev re pêkan dike. Pênc rewşên bingehîn û pênc rewşên rêyên dayînê encamên lênêrînê, bêkariyê ji ber kêmbûna kapasîteyê, kêmasiyê, bexşînê û belgeya gihîştinê nîşan didin. Encam şêwaza hesabkirineke şertdar û prosedureke vekirî ya nîqaşê dide. Rêjeyên mûçeyê û encamên pratîk ên aboriyê nirxandinên cuda dixwazin."
+  },
+  "files": [
+    {
+      "file": "article/Y03-EMEK-EMANET-01-EN-v03-r01.docx",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.docx",
+      "bytes": 32156,
+      "sha256": "42a922e46556aec4723d073c83d3ef9a0534041673eb4ddf406be38b12854828",
+      "git_blob": "270e184351d9b3f66b98c72eed4f6ab8791e2689",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25460622/files/Y03-EMEK-EMANET-01-EN-v03-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-EN-v03-r01.md",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.md",
+      "bytes": 42625,
+      "sha256": "5563815fa7a3a8bc3fdbf55aeff360dcdc605442b707155c03ac39d46226bba9",
+      "git_blob": "b11aca8168de8b2ca490bed108a9fe1ecc663b93",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25460622/files/Y03-EMEK-EMANET-01-EN-v03-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.pdf",
+      "bytes": 275215,
+      "sha256": "0a585c9dfea1651b49c07791093242e093131b2f3eb3878080856ad27f40f596",
+      "git_blob": "1a1c638a7eee0ca0212d2cab9e6211aa55c63ac2",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25460622/files/Y03-EMEK-EMANET-01-EN-v03-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-KU-v03-r01.md",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.md",
+      "bytes": 41711,
+      "sha256": "d931b5d3f587b28dab34476fceea9f59e33068ccf90110c1657858243fb06ac1",
+      "git_blob": "5fb0220a95d6928608b84c2679573628df830cf9",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/en.html",
+      "bytes": 80698,
+      "sha256": "8fe19fb309fefbe526b449e5fe649bbcf83a7a2a40e039941ce15438794e79e3",
+      "git_blob": "7e518e219588d48d31a6ff459a8a580ca61a0b4d",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/en.html"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.fulltext.json",
+      "bytes": 44598,
+      "sha256": "c49a09b97db877d09cc693dcf7d96c5155a554cf19998daac4a8f1a3d70b3d76",
+      "git_blob": "7344ca3d129caaaabdd23f906afc8bb5790f1d2e",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-EN-v03-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/ku.html",
+      "bytes": 49901,
+      "sha256": "c219202b3428489bda7c12152c7740249e3fa8ba61803ed9ffcee93d9c129def",
+      "git_blob": "c9008da110f3d2f175aa9dfaf61cd882c92e6121",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/ku.html"
+    },
+    {
+      "file": "article/Y03-EMEK-EMANET-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.fulltext.json",
+      "bytes": 43846,
+      "sha256": "8cee8de3b1a9a5c3e83c65235b845c461f1903b3ead73d9b9ae4038a1f9fbbe6",
+      "git_blob": "eee481ff45927e7e070cfb682219477e3c127bf6",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/article/Y03-EMEK-EMANET-01-KU-v03-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/CITATION.bib",
+      "bytes": 243,
+      "sha256": "fedfaa156d6b2df18c2fa3bbe347311ef90b14830cb326b4414b47c0d191a59d",
+      "git_blob": "0039b62f86b4284c1d3723e8d1683ae46e5be944",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/index.html",
+      "bytes": 5177,
+      "sha256": "ab3a29df4754663fc017cf3b4b6f14d99d31f7f8a4a3320d8c112129715ce4c1",
+      "git_blob": "7ddd8aa3f256a1db0c0f2d37b16d273fdff958fa",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/Y03-EMEK-EMANET-01/v03-r01/MACHINE-READABLE.json",
+      "bytes": 6650,
+      "sha256": "4a227cf7eb79cb63e8490d08dad8ad0b3c3aeaee8b5e758d4458d52844a2e432",
+      "git_blob": "43b078d866d61b26a1a416aaec237600c1c103a0",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

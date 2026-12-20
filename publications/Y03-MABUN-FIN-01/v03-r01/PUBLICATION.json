@@ -1,0 +1,168 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "Y03-MABUN-FIN-01",
+  "code": "NK-MAB-08",
+  "execution_order": 51,
+  "queue_position": 42,
+  "version": "v03-r01",
+  "scientific_version": "v03-r01",
+  "title": "Multiperiod Obligations and Resilience in Tax-Free Service Financing",
+  "titles": {
+    "en": "Multiperiod Obligations and Resilience in Tax-Free Service Financing",
+    "tr": "Vergisiz Hizmet Finansmanında Çok Dönemli Yükümlülükler ve Dayanıklılık",
+    "kmr": "Erkên çenddemî û berxwedêrî di dabînkirina darayî ya xizmetên bê bac de"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-20",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25460555",
+  "doi_url": "https://doi.org/10.5281/zenodo.25460555",
+  "zenodo_record_url": "https://zenodo.org/records/25460555",
+  "concept_doi": "10.5281/zenodo.24729958",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/Y03-MABUN-FIN-01/v03-r01/index.html",
+  "english": "publications/Y03-MABUN-FIN-01/v03-r01/en.html",
+  "kurmanci": "publications/Y03-MABUN-FIN-01/v03-r01/ku.html",
+  "machine_readable": "publications/Y03-MABUN-FIN-01/v03-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v03-r01",
+      "source_doi": "10.5281/zenodo.25460555",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "previous_version_doi": "10.5281/zenodo.24729959",
+  "abstracts": {
+    "en": "A service-financing institution must have usable cash and operable capacity when each obligation falls due. I study the Mabûn Economic Model's tax-free service objective in a finite system where current maintenance changes later capacity and income. An institution selects maintenance and service from observed information, pays before the period's production receipts and meets dated obligations under all declared disturbances. Backward feasibility yields an exact opening reserve for a coupled single-service model. In the base calendar, permitted period losses of 0, 1, 2 and 3 require reserves of 3, 4, 5 and 7 fictional units. Two implementations agree on 326,592 opening states. With loss size 2, a legally usable transfer of 2 lowers the required reserve from 5 to 3 when it settles before the middle payment. Settlement after that payment or a restriction barring every modeled expense leaves the reserve at 5. With two donors, complementary realizations sustain the lower reserve, while histories with a common failure keep the requirement at 5, even when each donor has the same individual possibilities. These comparisons identify when a transfer changes a feasible maintenance and service policy, given its timing, authority and joint availability.",
+    "kmr": "Saziyek dikare hebûnên dahatê hilberînin hebe, lê gava berdêla xizmetê tê dayîn pereyê wê hê neamade be. Ez şertên ku xizmetên bê bac dikarin di dema erkên xwe de bidominîn di modela Mabûnê ya bi hejmareke bisînor a dem, biryar û guherînên gengaz de dinirxînim. Pereyê bikaranînbar, kapasîteya ku dikare bixebite û erkên bi rojeke diyarkirî cuda tên tomarkirin. Lênêrîn kapasîte û dahata demên piştî xwe diguherîne. Biryar li gor agahiya ku di wê kêliyê de hatiye dîtin tê dayîn. Bo armanca dawî ya diyarkirî, rêbaza hesabkirinê ji dawiyê ber bi destpêkê ve şertê gengaziya berxwedêr diyar dike. Di mînaka xizmeteke yekane de rezerva destpêkê ji bo qasên windabûna dahatê 0, 1, 2 û 3 bi rêzê 3, 4, 5 û 7 yekeyên pereyê ferazî ye. Di mînaka piştgiriyê de 2 yekeyên destûrdar ku berî dayîna dema duyem digihîjin rezervê ji 5 dakêşînin 3. Heman mîqdar piştî dayîna wê demê vê bandorê nake. Ji bo du dayîneran, şertê ku her yek bi serê xwe dikare 2 bide bes nake. Encama rezervê li gor awayê ku her du dayîn di heman rewşê de tên pêk anîn diguhere. Hesab şertên bingeha xizmetê û cihê ku veguhastina pere wê biparêze bi awayekî ceribandinbar nîşan dide."
+  },
+  "files": [
+    {
+      "file": "article/Y03-MABUN-FIN-01-EN-v03-r01.docx",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.docx",
+      "bytes": 29254,
+      "sha256": "1af9edd9855c36b2d8e876a551352c7df0d82f6ac7a4876475264fb6f97f361f",
+      "git_blob": "cbd40b1e9a30b695b2db801d96e6147d5e924a9a",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25460555/files/Y03-MABUN-FIN-01-EN-v03-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-EN-v03-r01.md",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.md",
+      "bytes": 37543,
+      "sha256": "c1cc8adbf75e140da7402387bd8406d3992b2bae0074ebc91bd1006066894274",
+      "git_blob": "eb6f67d8f457f1e3f99f365065edb52c8361c582",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25460555/files/Y03-MABUN-FIN-01-EN-v03-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.pdf",
+      "bytes": 227641,
+      "sha256": "78c028dc8ac8cde8648c2b9b8a0d064ab8ef8993f1162e6e2bd0d667042832ae",
+      "git_blob": "c06d2134722a70c92c8c02c0aaee5deda72e70dc",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25460555/files/Y03-MABUN-FIN-01-EN-v03-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-KU-v03-r01.md",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.md",
+      "bytes": 33645,
+      "sha256": "31f79c3845519334c3bf43498c014fddb9eb3dc60636f0eae3fba27c22a79a63",
+      "git_blob": "32dab7234c4d4eed84f34bd7096e749fe603bd14",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/en.html",
+      "bytes": 47212,
+      "sha256": "3692390e9deca98d66f8cd4ee136491966d75aa4bb99aa9272d7cedc6608c77c",
+      "git_blob": "d9172e533ef418d0e3a0d091434e1420ecf86d4d",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/en.html"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.fulltext.json",
+      "bytes": 39479,
+      "sha256": "ea95bd328e5f8b12cafbce880fbe4d7086ad0d48e477b284177aedf0dae0860d",
+      "git_blob": "4c5b0723fbc2259efc291804a1b7e6f83a18837c",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-EN-v03-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/ku.html",
+      "bytes": 70033,
+      "sha256": "1a9bd490670d75ec5332d4ccc5d5d8abf7d91777a5bd9bcd60de591563261123",
+      "git_blob": "659e57f6e16076edc8aca7888f23c9a83c04f87c",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/ku.html"
+    },
+    {
+      "file": "article/Y03-MABUN-FIN-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.fulltext.json",
+      "bytes": 35620,
+      "sha256": "e80052ce9ae7d0591b0f5ed86b869c5f80dc9775918d5fc407c5fe3444d67312",
+      "git_blob": "5bc1115dfd7c0e693d905659a852617b84c2be96",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/article/Y03-MABUN-FIN-01-KU-v03-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/CITATION.bib",
+      "bytes": 251,
+      "sha256": "bb4b267a6e79be008d13f1692cb5046db58851a17f0c113c738b4baf0df2e4bb",
+      "git_blob": "b169e7ecb349981fedae003d85052a00810dbe89",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/index.html",
+      "bytes": 5241,
+      "sha256": "a59168f1cd6da417a151fd974b5190806454295ec6cc9b2b115bad76261ff403",
+      "git_blob": "b7468c7fa3b6cff333a2550646cea993d4220a14",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/Y03-MABUN-FIN-01/v03-r01/MACHINE-READABLE.json",
+      "bytes": 6558,
+      "sha256": "da11389df1b7e21174d95167133c3a1f5856f9a611ebc322fb137dcffa652d68",
+      "git_blob": "439471efc6f0dc5f3bfcda412473acb943dcbf8b",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-MABUN-FIN-01/v03-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "Y03-RABUN-HOLDING-01",
+  "version": "v03-r01",
+  "scientific_version": "v03-r01",
+  "doi": "10.5281/zenodo.25460624",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "author": "Veysi yê MALA SAF",
+  "files": [
+    {
+      "file": "article/Y03-RABUN-HOLDING-01-EN-v03-r01.docx",
+      "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/article/Y03-RABUN-HOLDING-01-EN-v03-r01.docx",
+      "bytes": 23593,
+      "sha256": "a7a13dc038e582bfee33f343978de49fc8416df09f147e517a0ce5b06b6cf5d5",
+      "git_blob": "a2491ade17e829abf514e8d9d5486d22ba5d1cf4",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/article/Y03-RABUN-HOLDING-01-EN-v03-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25460624/files/Y03-RABUN-HOLDING-01-EN-v03-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-RABUN-HOLDING-01-EN-v03-r01.md",
+      "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/article/Y03-RABUN-HOLDING-01-EN-v03-r01.md",
+      "bytes": 23724,
+      "sha256": "6401a15332095a1082d94c935d69575d712efab7296364eb64ee8014d8688567",
+      "git_blob": "e0eb8e806cb691c37e3226fb136054d09ec8143c",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/article/Y03-RABUN-HOLDING-01-EN-v03-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25460624/files/Y03-RABUN-HOLDING-01-EN-v03-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-RABUN-HOLDING-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/article/Y03-RABUN-HOLDING-01-EN-v03-r01.pdf",
+      "bytes": 209996,
+      "sha256": "f0d0652c06d18ba054c3b715d08a1933a89cde81b3fd3fd7752a51f05a35c33e",
+      "git_blob": "5fb49f3fa1eb318a1299c1ea350020eff50710ad",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/article/Y03-RABUN-HOLDING-01-EN-v03-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25460624/files/Y03-RABUN-HOLDING-01-EN-v03-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-RABUN-HOLDING-01-KU-v03-r01.md",
+      "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/article/Y03-RABUN-HOLDING-01-KU-v03-r01.md",
+      "bytes": 26191,
+      "sha256": "8ce828f953a7087f31c2029fb8056df84475cb38e3b4b256a5697367a1bcb854",
+      "git_blob": "a529ea083cc917a90174748673971fbb01fad276",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/article/Y03-RABUN-HOLDING-01-KU-v03-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/en.html",
+      "bytes": 46313,
+      "sha256": "39062cbcb10a38d6e362b6a479cccee246c592801e9a057a60e939819918264f",
+      "git_blob": "b1ef2e24c5653950366ca43b671ae8ad41872df4",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/en.html"
+    },
+    {
+      "file": "article/Y03-RABUN-HOLDING-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/article/Y03-RABUN-HOLDING-01-EN-v03-r01.fulltext.json",
+      "bytes": 25676,
+      "sha256": "dba38cd74c567ce91a6e7befe012125a34971eb74469ffb830ad80005c4bc8bb",
+      "git_blob": "72f7e6014d96c0393de86a784a0b7877b888cd6c",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/article/Y03-RABUN-HOLDING-01-EN-v03-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/ku.html",
+      "bytes": 49923,
+      "sha256": "c6398ad084e1173bd2713cc5e97390db9ba600f9bb8b6e7cc84531f30544a5be",
+      "git_blob": "86a5560e8f19425487539858944387b16137ace4",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/ku.html"
+    },
+    {
+      "file": "article/Y03-RABUN-HOLDING-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/article/Y03-RABUN-HOLDING-01-KU-v03-r01.fulltext.json",
+      "bytes": 28090,
+      "sha256": "6e7f8574ac2dafa94876c3527bc6e5404e0cb1263ddaccc9c93396def8dbfc3e",
+      "git_blob": "f2e891fb5e6fc16b923db0bb0e48278d90a662dc",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/article/Y03-RABUN-HOLDING-01-KU-v03-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/CITATION.bib",
+      "bytes": 253,
+      "sha256": "aeda3bff70455afc46c84dd3507ed60dc000681ec5fde5f68c1ed8f8a2c76695",
+      "git_blob": "01f49f96b0f248aa97c69e860fddf29d6039a9e5",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/index.html",
+      "bytes": 5299,
+      "sha256": "ea45bbd02115048f91e76cc353c4f29304b22da08effe8a81e660e00cb3c8fa8",
+      "git_blob": "f6a843c4d404bf142beaae4da90416e4482dd1aa",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-RABUN-HOLDING-01/v03-r01/index.html"
+    }
+  ],
+  "texts": [
+    {
+      "language": "en",
+      "html": "en.html",
+      "markdown": "article/Y03-RABUN-HOLDING-01-EN-v03-r01.md",
+      "role": "DOI_BEARING_ENGLISH_PUBLICATION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "full_text_json": "article/Y03-RABUN-HOLDING-01-EN-v03-r01.fulltext.json",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT"
+    },
+    {
+      "language": "kmr",
+      "html": "ku.html",
+      "markdown": "article/Y03-RABUN-HOLDING-01-KU-v03-r01.md",
+      "role": "KURMANJI_TRANSLATION_OF_THE_SAME_ENGLISH_VERSION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "full_text_json": "article/Y03-RABUN-HOLDING-01-KU-v03-r01.fulltext.json",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT",
+      "source_doi": "10.5281/zenodo.25460624",
+      "separate_doi": null
+    }
+  ],
+  "publication_record": "PUBLICATION.json"
+}

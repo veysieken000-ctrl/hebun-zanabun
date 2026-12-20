@@ -1849,19 +1849,29 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları",
+      "title": "Meclis Holdinglerinde Mülkiyet, Gözetim ve Çıkar Çatışmaları",
       "title_en": "Ownership, Oversight and Conflicts of Interest in Council Holdings",
       "question": "Meclis holdinginde mülkiyet ve gözetim çatışması nasıl saptanır?",
       "route": "makaleler/Y03-RABUN-HOLDING-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-RABUN-HOLDING-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-RABUN-HOLDING-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-RABUN-HOLDING-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A10"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25460624"
     },
     {
       "key": "A10",
@@ -1941,28 +1951,29 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık",
+      "title": "Vergisiz Hizmet Finansmanında Çok Dönemli Yükümlülükler ve Dayanıklılık",
       "title_en": "Multiperiod Obligations and Resilience in Tax-Free Service Financing",
       "question": "Gelir üreten varlıklar uzun vadeli hizmet yükünü ne zaman karşılar?",
       "route": "makaleler/Y03-MABUN-FIN-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v02",
+      "public_version": "v03-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/Y03-MABUN-FIN-01/v02/en.html"
+          "path": "publications/Y03-MABUN-FIN-01/v03-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/Y03-MABUN-FIN-01/v02/ku.html"
+          "path": "publications/Y03-MABUN-FIN-01/v03-r01/ku.html"
         }
       ],
-      "files_path": "publications/Y03-MABUN-FIN-01/v02/index.html",
-      "machine_path": "publications/Y03-MABUN-FIN-01/v02/MACHINE-READABLE.json",
+      "files_path": "publications/Y03-MABUN-FIN-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-MABUN-FIN-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25460555"
     },
     {
       "key": "A25",
@@ -1974,27 +1985,28 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Mabûn Ekonomi Modeli: zaman, mekân, kurumsal gelişim ve bireysel kapasitenin korunması",
+      "title": "Mabûn Ekonomi Modeli: Zaman, Mekân, Kurumsal Gelişim ve Bireysel Kapasitenin Korunması",
       "title_en": "The Mabûn Economic Model: Time, Place, Institutional Development, and the Protection of Individual Capacity",
       "question": "Ekonomik kurumlar bireysel kapasiteyi hangi koşullarda korur?",
       "route": "makaleler/A25.html",
       "reading_status": "public_full_text",
-      "public_version": "v04",
+      "public_version": "v05-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A25/v04/en.html"
+          "path": "publications/A25/v05-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/A25/v04/ku.html"
+          "path": "publications/A25/v05-r01/ku.html"
         }
       ],
-      "files_path": "publications/A25/v04/index.html",
-      "machine_path": "publications/A25/v04/MACHINE-READABLE.json",
+      "files_path": "publications/A25/v05-r01/index.html",
+      "machine_path": "publications/A25/v05-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25460554"
     },
     {
       "key": "A26",
@@ -2006,19 +2018,29 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Tahsisattan zamanında kullanılabilir desteğe",
+      "title": "Tahsisattan Zamanında Kullanılabilir Desteğe: Mabûn’da İhtiyaç ve Süreklilik",
       "title_en": "From Allocation to Timely Usable Support: Needs and Continuity in Mabûn",
       "question": "Tahsis ne zaman zamanında kullanılabilir desteğe dönüşür?",
       "route": "makaleler/A26.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v04-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A26/v04-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A26/v04-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A26/v04-r01/index.html",
+      "machine_path": "publications/A26/v04-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25460626"
     },
     {
       "key": "A21",
@@ -2032,19 +2054,29 @@
       ],
       "science_order": null,
       "science_section": null,
-      "title": "İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi",
+      "title": "İhtiyaçlar ve Kişiyle Toplumun Karşılıklı Gelişimi",
       "title_en": "Needs and the Reciprocal Development of Person and Society",
       "question": "İhtiyaçlar kişi ve toplumun karşılıklı gelişimini nasıl etkiler?",
       "route": "makaleler/A21.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v09-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A21/v09-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A21/v09-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A21/v09-r01/index.html",
+      "machine_path": "publications/A21/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25460620"
     },
     {
       "key": "Y03-OPTIMALLIK-01",
@@ -2104,19 +2136,29 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Mabûn’da emek, emanet ve temel ihtiyaç hakkı",
+      "title": "Mabûn’da Emek, Emanet ve Temel İhtiyaç Hakkı",
       "title_en": "Labour, Stewardship and the Right to Basic Needs in Mabûn",
       "question": "Temel ihtiyaç hakkı emek ve emanetle nasıl bağlanır?",
       "route": "makaleler/Y03-EMEK-EMANET-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-EMEK-EMANET-01/v03-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-EMEK-EMANET-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-EMEK-EMANET-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-EMEK-EMANET-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25460622"
     },
     {
       "key": "Y03-KOTULUK-01",
