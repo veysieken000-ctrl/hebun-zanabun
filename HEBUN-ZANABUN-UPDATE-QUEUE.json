@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.showcase-update-queue.v1",
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-20",
   "repository": "veysieken000-ctrl/hebun-zanabun",
   "owner_role": "HEBUN_ZANABUN_CONVERSATION",
   "default_start_command": "sıradaki işe başla",
@@ -8,8 +8,78 @@
     "en",
     "kmr"
   ],
-  "next_item": "NEWROZA-KAWA-01@UNVERSIONED",
-  "pending_items": [],
+  "next_item": "NEWROZA-KAWA-01@v02-r03",
+  "pending_items": [
+    {
+      "queue_key": "NEWROZA-KAWA-01@v02-r03",
+      "queue_position": 37,
+      "execution_order": 37,
+      "article_id": "NEWROZA-KAWA-01",
+      "code": "NK-C07",
+      "scientific_version": "v02-r03",
+      "target_version": "v02-r03",
+      "title": "Newroza Kawa Civilization",
+      "title_tr": "Newroza Kawa Uygarlığı",
+      "title_kmr": "Şaristaniya Newroza Kawa",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25454869",
+      "zenodo_url": "https://zenodo.org/records/25454869",
+      "concept_doi": "10.5281/zenodo.25454868",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-20",
+      "existing_article_route": "makaleler/NEWROZA-KAWA-01.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/NEWROZA-KAWA-01/v02-r03/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "NEWROZA-KAWA-01-EN-v02-r03.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 32772,
+          "sha256": "724334573038d46a611c8fddd7b3a1f7605392ddfd6d6783dae9e4318f93b918",
+          "zenodo_md5": "39abc20b50da9fffb1e50f5f3beceb5c",
+          "download_url": "https://zenodo.org/records/25454869/files/NEWROZA-KAWA-01-EN-v02-r03.md?download=1"
+        },
+        {
+          "filename": "NEWROZA-KAWA-01-EN-v02-r03.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 58253,
+          "sha256": "b222e6d37e062adb7e7c31d1e21d62c3ede29347ad48b8d79714d6dbbd338575",
+          "zenodo_md5": "0ed21e3f51e31aaaa2772eae402256ae",
+          "download_url": "https://zenodo.org/records/25454869/files/NEWROZA-KAWA-01-EN-v02-r03.docx?download=1"
+        },
+        {
+          "filename": "NEWROZA-KAWA-01-EN-v02-r03.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 208681,
+          "sha256": "d77abfefbf409139bcdc9f2c9af268c37e9050bd4c3655ae32204dc23584b628",
+          "zenodo_md5": "ed3617c6b520f081bb4bf1f7decea565",
+          "download_url": "https://zenodo.org/records/25454869/files/NEWROZA-KAWA-01-EN-v02-r03.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25454869",
+        "record_url": "https://zenodo.org/records/25454869",
+        "verified_file_count": 3,
+        "all_live_download_sha256_match": true,
+        "all_live_md5_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 1,
@@ -1511,7 +1581,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "72-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 0,
+    "pending": 1,
     "completed": 36,
     "total": 72,
     "ZS": 36,
@@ -13375,29 +13445,30 @@
     },
     {
       "queue_position": 37,
-      "execution_order": null,
+      "execution_order": 37,
       "article_id": "NEWROZA-KAWA-01",
       "code": "NK-C07",
       "legacy_number": null,
       "phase": "NK",
       "title": "Newroza Kawa Uygarlığı",
-      "scientific_version": null,
-      "queue_key": "NEWROZA-KAWA-01@UNVERSIONED",
+      "scientific_version": "v02-r03",
+      "queue_key": "NEWROZA-KAWA-01@v02-r03",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
       "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/NEWROZA-KAWA-01.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25454869",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/NEWROZA-KAWA-01/v02-r03/index.html"
     },
     {
       "queue_position": 38,
@@ -14315,8 +14386,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "NEWROZA-KAWA-01@UNVERSIONED",
-  "next_ready_queue_key": null,
+  "next_queue_key": "NEWROZA-KAWA-01@v02-r03",
+  "next_ready_queue_key": "NEWROZA-KAWA-01@v02-r03",
   "position_rule": "Aynı makale dört listede aynı queue_position değerini taşır. 1–36 mevcut ZS sırası, 37–72 mevcut NK katalog sırasıdır; eski katalog numaraları ve bilimsel sıra değiştirilmez.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
