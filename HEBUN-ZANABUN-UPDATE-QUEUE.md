@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**51. Vergisiz Hizmet Finansmanında Çok Dönemli Yükümlülükler ve Dayanıklılık v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25460555).
+
 **50. Meclis Holdinglerinde Mülkiyet, Gözetim ve Çıkar Çatışmaları v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25460624).
 
 **47. Mabûn’da Emek, Emanet ve Temel İhtiyaç Hakkı v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25460622).
@@ -152,7 +154,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 39. [x] **A22 — Toplumsal roller ve belirli bir işlem için sorumluluk** · Katalog 40 · v10-r02 · [DOI](https://doi.org/10.5281/zenodo.25455020) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A22/v10-r02/index.html)
 40. [ ] **Y03-RABUN-HOLDING-01 — Meclis Holdinglerinde Mülkiyet, Gözetim ve Çıkar Çatışmaları** · Katalog 50 · v03-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25460624)
 41. [x] **A10 — Rabûn Yönetim Modeli** · Katalog 38 · v11-r03 · [DOI](https://doi.org/10.5281/zenodo.25454975) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A10/v11-r03/index.html)
-42. [ ] **Y03-MABUN-FIN-01 — Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık** · v02 · `AWAITING_ZENODO_HANDOFF`
+42. [ ] **Y03-MABUN-FIN-01 — Vergisiz Hizmet Finansmanında Çok Dönemli Yükümlülükler ve Dayanıklılık** · Katalog 51 · v03-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25460555)
 43. [ ] **A25 — Mabûn Ekonomi Modeli: Zaman, Mekân, Kurumsal Gelişim ve Bireysel Kapasitenin Korunması** · Katalog 45 · v05-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25460554)
 44. [ ] **A26 — Tahsisattan zamanında kullanılabilir desteğe** · v03 · `AWAITING_ZENODO_HANDOFF`
 45. [ ] **A21 — İhtiyaçlar ve Kişiyle Toplumun Karşılıklı Gelişimi** · Katalog 46 · v09-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25460620)

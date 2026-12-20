@@ -80,6 +80,75 @@
       "upstream_checked": true
     },
     {
+      "queue_key": "Y03-MABUN-FIN-01@v03-r01",
+      "queue_position": 42,
+      "execution_order": 51,
+      "article_id": "Y03-MABUN-FIN-01",
+      "code": "NK-MAB-08",
+      "scientific_version": "v03-r01",
+      "target_version": "v03-r01",
+      "title": "Multiperiod Obligations and Resilience in Tax-Free Service Financing",
+      "title_tr": "Vergisiz Hizmet Finansmanında Çok Dönemli Yükümlülükler ve Dayanıklılık",
+      "title_kmr": "Erkên çenddemî û berxwedêrî di dabînkirina darayî ya xizmetên bê bac de",
+      "current_showcase_version": "v02",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25460555",
+      "zenodo_url": "https://zenodo.org/records/25460555",
+      "concept_doi": "10.5281/zenodo.24729958",
+      "previous_version_doi": "10.5281/zenodo.24729959",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-20",
+      "existing_article_route": "makaleler/Y03-MABUN-FIN-01.html",
+      "current_reading_route": "publications/Y03-MABUN-FIN-01/v02/index.html",
+      "target_reading_route": "publications/Y03-MABUN-FIN-01/v03-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "Y03-MABUN-FIN-01-EN-v03-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 37543,
+          "sha256": "c1cc8adbf75e140da7402387bd8406d3992b2bae0074ebc91bd1006066894274",
+          "zenodo_md5": "e6ba26ef25c841f07f6377806b5c4124",
+          "download_url": "https://zenodo.org/records/25460555/files/Y03-MABUN-FIN-01-EN-v03-r01.md?download=1"
+        },
+        {
+          "filename": "Y03-MABUN-FIN-01-EN-v03-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 29254,
+          "sha256": "1af9edd9855c36b2d8e876a551352c7df0d82f6ac7a4876475264fb6f97f361f",
+          "zenodo_md5": "cd16e64b0ad4014ebaf3995737ceb90e",
+          "download_url": "https://zenodo.org/records/25460555/files/Y03-MABUN-FIN-01-EN-v03-r01.docx?download=1"
+        },
+        {
+          "filename": "Y03-MABUN-FIN-01-EN-v03-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 227641,
+          "sha256": "78c028dc8ac8cde8648c2b9b8a0d064ab8ef8993f1162e6e2bd0d667042832ae",
+          "zenodo_md5": "e0de2a773af82420b777a9c950ffffdd",
+          "download_url": "https://zenodo.org/records/25460555/files/Y03-MABUN-FIN-01-EN-v03-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25460555",
+        "record_url": "https://zenodo.org/records/25460555",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
       "queue_key": "A25@v05-r01",
       "queue_position": 43,
       "execution_order": 45,
@@ -2068,7 +2137,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 4,
+    "pending": 5,
     "completed": 44,
     "total": 73,
     "ZS": 36,
@@ -15079,29 +15148,56 @@
     },
     {
       "queue_position": 42,
-      "execution_order": null,
+      "execution_order": 51,
       "article_id": "Y03-MABUN-FIN-01",
       "code": "NK-MAB-08",
       "legacy_number": 8,
       "phase": "NK",
       "title": "Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık",
-      "scientific_version": "v02",
-      "queue_key": "Y03-MABUN-FIN-01@v02",
+      "scientific_version": "v03-r01",
+      "queue_key": "Y03-MABUN-FIN-01@v03-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 42,
+          "execution_order": null,
+          "article_id": "Y03-MABUN-FIN-01",
+          "code": "NK-MAB-08",
+          "legacy_number": 8,
+          "phase": "NK",
+          "title": "Vergisiz hizmet finansmanında çok dönemli yükümlülükler ve dayanıklılık",
+          "scientific_version": "v02",
+          "queue_key": "Y03-MABUN-FIN-01@v02",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": "v02",
+          "article_route": "makaleler/Y03-MABUN-FIN-01.html",
+          "current_reading_route": "publications/Y03-MABUN-FIN-01/v02/index.html",
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v02",
       "article_route": "makaleler/Y03-MABUN-FIN-01.html",
       "current_reading_route": "publications/Y03-MABUN-FIN-01/v02/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25460555",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/Y03-MABUN-FIN-01/v03-r01/index.html"
     },
     {
       "queue_position": 43,
