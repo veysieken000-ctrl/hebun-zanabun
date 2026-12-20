@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 72 makale
 
+**39. Rabûn’da Temsil ve İtiraza Açık Karara Giden Yol v09-r02 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25455015).
+
 **38. Rabûn Yönetim Modeli v11-r03 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25454975).
 
 **37. Newroza Kawa Uygarlığı v02-r03 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25454869).
@@ -128,7 +130,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 35. [x] **L2-ENF — Savın ve Aktarım Yolunun Kabulü: Kaynak, Kayıt ve Kod Hataları** · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25424429) · `LIVE_PUBLICATION_VERIFIED`
 36. [x] **Y03-KANIT-KABUL-01 — Bilimsel Kanıttan Sorumlu Kabule** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25424465) · `LIVE_PUBLICATION_VERIFIED`
 37. [ ] **NEWROZA-KAWA-01 — Newroza Kawa Uygarlığı** · Katalog 37 · v02-r03 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25454869)
-38. [ ] **A11 — Rabûn’da temsil ve itiraza açık karara giden yol** · v08 · `AWAITING_ZENODO_HANDOFF`
+38. [ ] **A11 — Rabûn’da Temsil ve İtiraza Açık Karara Giden Yol** · Katalog 39 · v09-r02 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25455015)
 39. [ ] **A22 — Toplumsal roller ve belirli bir işlem için sorumluluk** · v09 · `AWAITING_ZENODO_HANDOFF`
 40. [ ] **Y03-RABUN-HOLDING-01 — Meclis holdinglerinde mülkiyet, gözetim ve çıkar çatışmaları** · v02 · `AWAITING_ZENODO_HANDOFF`
 41. [ ] **A10 — Rabûn Yönetim Modeli** · Katalog 38 · v11-r03 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25454975)
