@@ -218,6 +218,75 @@
       "upstream_checked": true
     },
     {
+      "queue_key": "Y03-AHLAKI-DIKKAT-01@v03-r01",
+      "queue_position": 54,
+      "execution_order": 57,
+      "article_id": "Y03-AHLAKI-DIKKAT-01",
+      "code": "NK-AXIO-33",
+      "scientific_version": "v03-r01",
+      "target_version": "v03-r01",
+      "title": "Moral Blindness and Normalization",
+      "title_tr": "Ahlaki Körlük ve Normalleştirme",
+      "title_kmr": "Korbûna Exlaqî û Asayîkirin",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25498176",
+      "zenodo_url": "https://zenodo.org/records/25498176",
+      "concept_doi": "10.5281/zenodo.25498175",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-21",
+      "existing_article_route": "makaleler/Y03-AHLAKI-DIKKAT-01.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "Y03-AHLAKI-DIKKAT-01-EN-v03-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 20591,
+          "sha256": "c14c26832a31c34338fb2b74f947c47ffdc40df7965e1750b4d2dfbcd94414c7",
+          "zenodo_md5": "04fe45cd89b3fcfbdb0c9ff78bbdb8f1",
+          "download_url": "https://zenodo.org/records/25498176/files/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.md?download=1"
+        },
+        {
+          "filename": "Y03-AHLAKI-DIKKAT-01-EN-v03-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 19524,
+          "sha256": "a20c365610a95ccec233e6e7c2b85aed7eb949c2be700c27fde2db659f69e5a2",
+          "zenodo_md5": "bca0f2ee51f4e218022ad101ccc81cb2",
+          "download_url": "https://zenodo.org/records/25498176/files/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.docx?download=1"
+        },
+        {
+          "filename": "Y03-AHLAKI-DIKKAT-01-EN-v03-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 137392,
+          "sha256": "a39b3aedeae368fb2e268c6f2d43232f4c12a9a8088525a7b21baf4ccfbf5a24",
+          "zenodo_md5": "50b57cc5c8deb6781793385f7ed0a2fc",
+          "download_url": "https://zenodo.org/records/25498176/files/Y03-AHLAKI-DIKKAT-01-EN-v03-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25498176",
+        "record_url": "https://zenodo.org/records/25498176",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
       "queue_key": "NK-AXIO-C08@v01-r01",
       "queue_position": 57,
       "execution_order": 53,
@@ -2348,7 +2417,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 4,
+    "pending": 5,
     "completed": 52,
     "total": 73,
     "ZS": 36,
@@ -17669,29 +17738,56 @@
     },
     {
       "queue_position": 54,
-      "execution_order": null,
+      "execution_order": 57,
       "article_id": "Y03-AHLAKI-DIKKAT-01",
       "code": "NK-AXIO-33",
       "legacy_number": 33,
       "phase": "NK",
       "title": "Ahlaki körlük ve normalleştirme",
-      "scientific_version": "v02",
-      "queue_key": "Y03-AHLAKI-DIKKAT-01@v02",
+      "scientific_version": "v03-r01",
+      "queue_key": "Y03-AHLAKI-DIKKAT-01@v03-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 54,
+          "execution_order": null,
+          "article_id": "Y03-AHLAKI-DIKKAT-01",
+          "code": "NK-AXIO-33",
+          "legacy_number": 33,
+          "phase": "NK",
+          "title": "Ahlaki körlük ve normalleştirme",
+          "scientific_version": "v02",
+          "queue_key": "Y03-AHLAKI-DIKKAT-01@v02",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/Y03-AHLAKI-DIKKAT-01.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/Y03-AHLAKI-DIKKAT-01.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25498176",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html"
     },
     {
       "queue_position": 55,
