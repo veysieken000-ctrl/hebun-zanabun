@@ -9,7 +9,77 @@
     "kmr"
   ],
   "next_item": "Y03-KOTULUK-01@v02",
-  "pending_items": [],
+  "pending_items": [
+    {
+      "queue_key": "NK-AXIO-C08@v01-r01",
+      "queue_position": 57,
+      "execution_order": 53,
+      "article_id": "NK-AXIO-C08",
+      "code": "NK-AXIO-C08",
+      "scientific_version": "v01-r01",
+      "target_version": "v01-r01",
+      "title": "The Axiology of Newroza Kawa: Conflicting Values in Public Decisions",
+      "title_tr": "Newroza Kawa Aksiyolojisi: Çatışan Değerler ve Kamusal Karar",
+      "title_kmr": "Aksiyolojiya Newroza Kawayê: Nirxên ku li hev dikevin û biryara giştî",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25497933",
+      "zenodo_url": "https://zenodo.org/records/25497933",
+      "concept_doi": "10.5281/zenodo.25497932",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-21",
+      "existing_article_route": "makaleler/NK-AXIO-C08.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/NK-AXIO-C08/v01-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "NK-AXIO-C08-EN-v01-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 24313,
+          "sha256": "61acb4e4435c413c99c7b48319eefada01ea6c9265a1b23b3499d77f7bfa6eb9",
+          "zenodo_md5": "89da36486197d1964666ca64d8b28832",
+          "download_url": "https://zenodo.org/records/25497933/files/NK-AXIO-C08-EN-v01-r01.md?download=1"
+        },
+        {
+          "filename": "NK-AXIO-C08-EN-v01-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 22868,
+          "sha256": "1690c2fbf98c21cf286eaf16cff140c6b3201ceb66c53ece57ff02a108a98e0e",
+          "zenodo_md5": "ae065316655b21ca7dabf7fe4411c123",
+          "download_url": "https://zenodo.org/records/25497933/files/NK-AXIO-C08-EN-v01-r01.docx?download=1"
+        },
+        {
+          "filename": "NK-AXIO-C08-EN-v01-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 179676,
+          "sha256": "507cd40b740a1da403c51dff185757f855a793170452830e607aa919a3d614cf",
+          "zenodo_md5": "529a137ac72273d5a7343fe7aceb3a8d",
+          "download_url": "https://zenodo.org/records/25497933/files/NK-AXIO-C08-EN-v01-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25497933",
+        "record_url": "https://zenodo.org/records/25497933",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 1,
@@ -2071,7 +2141,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 0,
+    "pending": 1,
     "completed": 52,
     "total": 73,
     "ZS": 36,
@@ -17389,29 +17459,30 @@
     },
     {
       "queue_position": 57,
-      "execution_order": null,
+      "execution_order": 53,
       "article_id": "NK-AXIO-C08",
       "code": "NK-AXIO-C08",
       "legacy_number": null,
       "phase": "NK",
       "title": "Newroza Kawa Aksiyolojisi",
-      "scientific_version": null,
-      "queue_key": "NK-AXIO-C08@UNVERSIONED",
+      "scientific_version": "v01-r01",
+      "queue_key": "NK-AXIO-C08@v01-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
       "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/NK-AXIO-C08.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25497933",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/NK-AXIO-C08/v01-r01/index.html"
     },
     {
       "queue_position": 58,
@@ -18782,7 +18853,7 @@
     "scientific_version"
   ],
   "next_queue_key": "Y03-KOTULUK-01@v02",
-  "next_ready_queue_key": null,
+  "next_ready_queue_key": "NK-AXIO-C08@v01-r01",
   "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–72 numaralı satırların konumları korunur. Katalog 44 olan NK-RAB-C14 için sabit kuyruk konumu 73’tür.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",

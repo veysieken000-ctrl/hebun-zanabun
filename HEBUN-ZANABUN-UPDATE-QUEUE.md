@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**53. Newroza Kawa Aksiyolojisi: Çatışan Değerler ve Kamusal Karar v01-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25497933).
+
 **48. Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk v04-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A27/v04-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/133aa354142a6cb43ed42ee5939f1cffb8b112b6/RESEARCH-SITE-UPDATE-QUEUE.md).
 
 **49. Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/133aa354142a6cb43ed42ee5939f1cffb8b112b6/RESEARCH-SITE-UPDATE-QUEUE.md).
@@ -175,7 +177,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 54. [ ] **Y03-AHLAKI-DIKKAT-01 — Ahlaki körlük ve normalleştirme** · v02 · `AWAITING_ZENODO_HANDOFF`
 55. [ ] **Y03-TASIYICI-OZERKLIK-01 — Destekleyici düzenlemeler, bağımlılık ve özerklik** · v02 · `AWAITING_ZENODO_HANDOFF`
 56. [ ] **Y03-ORNEKLIK-01 — Kurucu örneklikten kurumsal ölçütlere** · v02 · `AWAITING_ZENODO_HANDOFF`
-57. [ ] **NK-AXIO-C08 — Newroza Kawa Aksiyolojisi** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
+57. [ ] **NK-AXIO-C08 — Newroza Kawa Aksiyolojisi: Çatışan Değerler ve Kamusal Karar** · Katalog 53 · v01-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25497933)
 58. [ ] **L2-K01 — Kayıtlı uyarıdan uygulanmış düzeltmeye** · v08 · `AWAITING_ZENODO_HANDOFF`
 59. [ ] **L3-01 — Düzeltilmiş kanıttan kurumsal telafiye** · v08 · `AWAITING_ZENODO_HANDOFF`
 60. [ ] **NK-RAS-C09 — Rasterast Toplumsal Yaklaşımı** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
