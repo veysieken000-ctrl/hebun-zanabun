@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**61. Bütünleşik Eğitim: Etik Amaçlar, Erişilebilir Etkinlikler ve Öğrenme Kanıtı v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498203).
+
 **60. Zanistarast’ta Hüküm, Etik ve Nihai Hesap Verme v10-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498186).
 
 **59. Kurucu Örneklikten Kurumsal Ölçütlere v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498201).
@@ -199,7 +201,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 62. [x] **A18 — Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet** · Katalog 41 · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25455077) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A18/v08-r01/index.html)
 63. [x] **A19 — Zanistarast’ta sorumluluk sonrasında orantılılık** · Katalog 43 · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25455081) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A19/v09-r01/index.html)
 64. [ ] **A24 — Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı** · v08-r01 · `AWAITING_ZENODO_HANDOFF`
-65. [ ] **A23 — Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı** · v07 · `AWAITING_ZENODO_HANDOFF`
+65. [ ] **A23 — Bütünleşik Eğitim: Etik Amaçlar, Erişilebilir Etkinlikler ve Öğrenme Kanıtı** · Katalog 61 · v08-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498203)
 66. [ ] **A17 — İkinci estetik değerlendirme ne ekler?** · v08 · `AWAITING_ZENODO_HANDOFF`
 67. [ ] **A16 — Estetik deneyim, sanatsal üretim ve güzellik** · v07 · `AWAITING_ZENODO_HANDOFF`
 68. [ ] **ANADOLU-MILLET-01 — Anadolu Milleti: tarihsel çoğulluk, dil hakları ve kurumsal meşruiyet** · v03 · `AWAITING_ZENODO_HANDOFF`
