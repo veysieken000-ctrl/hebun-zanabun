@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**55. Niyet, Eylem, Sonuç ve Sorumluluk v10-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498002).
+
 **53. Newroza Kawa Aksiyolojisi: Çatışan Değerler ve Kamusal Karar v01-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25497933).
 
 **48. Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk v04-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A27/v04-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/133aa354142a6cb43ed42ee5939f1cffb8b112b6/RESEARCH-SITE-UPDATE-QUEUE.md).
@@ -172,7 +174,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 49. [ ] **Y03-KOTULUK-01 — Kötülük, faillik ve varlığın daralması** · v02 · `AWAITING_ZENODO_HANDOFF`
 50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler arası değer değerlendirmesi** · v03 · `AWAITING_ZENODO_HANDOFF`
 51. [ ] **A07 — Fıtrî düzen ve iradî etik** · v09 · `AWAITING_ZENODO_HANDOFF`
-52. [ ] **A08 — Niyet, eylem, sonuç ve sorumluluk** · v09 · `AWAITING_ZENODO_HANDOFF`
+52. [ ] **A08 — Niyet, Eylem, Sonuç ve Sorumluluk** · Katalog 55 · v10-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498002)
 53. [ ] **A09 — Zanistarast’ta hüküm, etik ve nihai hesap verme** · v09 · `AWAITING_ZENODO_HANDOFF`
 54. [ ] **Y03-AHLAKI-DIKKAT-01 — Ahlaki körlük ve normalleştirme** · v02 · `AWAITING_ZENODO_HANDOFF`
 55. [ ] **Y03-TASIYICI-OZERKLIK-01 — Destekleyici düzenlemeler, bağımlılık ve özerklik** · v02 · `AWAITING_ZENODO_HANDOFF`

@@ -11,6 +11,75 @@
   "next_item": "Y03-KOTULUK-01@v02",
   "pending_items": [
     {
+      "queue_key": "A08@v10-r01",
+      "queue_position": 52,
+      "execution_order": 55,
+      "article_id": "A08",
+      "code": "NK-AXIO-25",
+      "scientific_version": "v10-r01",
+      "target_version": "v10-r01",
+      "title": "Intention, Action, Outcome and Responsibility",
+      "title_tr": "Niyet, Eylem, Sonuç ve Sorumluluk",
+      "title_kmr": "Niyet, Kirin, Encam û Berpirsiyarî",
+      "current_showcase_version": "v09",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25498002",
+      "zenodo_url": "https://zenodo.org/records/25498002",
+      "concept_doi": "10.5281/zenodo.25026878",
+      "previous_version_doi": "10.5281/zenodo.25026879",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-21",
+      "existing_article_route": "makaleler/A08.html",
+      "current_reading_route": "publications/A08/v09/index.html",
+      "target_reading_route": "publications/A08/v10-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A08-EN-v10-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 50523,
+          "sha256": "0288a7f761505ba4170a2cc4f6cbf1cd3be05582db85decb76107d3143fbfdf7",
+          "zenodo_md5": "9ce3bac3db9ef8bdfc08e1c4a040859b",
+          "download_url": "https://zenodo.org/records/25498002/files/A08-EN-v10-r01.md?download=1"
+        },
+        {
+          "filename": "A08-EN-v10-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 30713,
+          "sha256": "24709118dca1282eec8594d7cbc7f3ce0f9bc9fe5d1fa3566c05bd197ded3909",
+          "zenodo_md5": "27d523a8201370cc27b858749fac735d",
+          "download_url": "https://zenodo.org/records/25498002/files/A08-EN-v10-r01.docx?download=1"
+        },
+        {
+          "filename": "A08-EN-v10-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 214448,
+          "sha256": "a116dfe5f042cf04a4a3f206dbb2fd7706b551a2ecf5de45ccc7863589c20c73",
+          "zenodo_md5": "d4b85cba256a33ea8eb2fcb4daa87536",
+          "download_url": "https://zenodo.org/records/25498002/files/A08-EN-v10-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25498002",
+        "record_url": "https://zenodo.org/records/25498002",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
       "queue_key": "NK-AXIO-C08@v01-r01",
       "queue_position": 57,
       "execution_order": 53,
@@ -2141,7 +2210,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 1,
+    "pending": 2,
     "completed": 52,
     "total": 73,
     "ZS": 36,
@@ -17329,29 +17398,56 @@
     },
     {
       "queue_position": 52,
-      "execution_order": null,
+      "execution_order": 55,
       "article_id": "A08",
       "code": "NK-AXIO-25",
       "legacy_number": 25,
       "phase": "NK",
       "title": "Niyet, eylem, sonuç ve sorumluluk",
-      "scientific_version": "v09",
-      "queue_key": "A08@v09",
+      "scientific_version": "v10-r01",
+      "queue_key": "A08@v10-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 52,
+          "execution_order": null,
+          "article_id": "A08",
+          "code": "NK-AXIO-25",
+          "legacy_number": 25,
+          "phase": "NK",
+          "title": "Niyet, eylem, sonuç ve sorumluluk",
+          "scientific_version": "v09",
+          "queue_key": "A08@v09",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": "v09",
+          "article_route": "makaleler/A08.html",
+          "current_reading_route": "publications/A08/v09/index.html",
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v09",
       "article_route": "makaleler/A08.html",
       "current_reading_route": "publications/A08/v09/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25498002",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/A08/v10-r01/index.html"
     },
     {
       "queue_position": 53,
@@ -18853,7 +18949,7 @@
     "scientific_version"
   ],
   "next_queue_key": "Y03-KOTULUK-01@v02",
-  "next_ready_queue_key": "NK-AXIO-C08@v01-r01",
+  "next_ready_queue_key": "A08@v10-r01",
   "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–72 numaralı satırların konumları korunur. Katalog 44 olan NK-RAB-C14 için sabit kuyruk konumu 73’tür.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
