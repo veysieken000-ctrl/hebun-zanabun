@@ -287,6 +287,75 @@
       "upstream_checked": true
     },
     {
+      "queue_key": "A09@v10-r01",
+      "queue_position": 53,
+      "execution_order": 60,
+      "article_id": "A09",
+      "code": "NK-AXIO-31",
+      "scientific_version": "v10-r01",
+      "target_version": "v10-r01",
+      "title": "Judgment, Ethics and Final Accountability in Zanistarast",
+      "title_tr": "Zanistarast’ta Hüküm, Etik ve Nihai Hesap Verme",
+      "title_kmr": "Hukum, Exlaq û Hesabdayîna Dawî di Zanistarastê de",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25498186",
+      "zenodo_url": "https://zenodo.org/records/25498186",
+      "concept_doi": "10.5281/zenodo.25498185",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-21",
+      "existing_article_route": "makaleler/A09.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/A09/v10-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A09-EN-v10-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 21147,
+          "sha256": "f2dd7a63205a85b75d53336f4d1660a6c204e4e4a6ac5c7aacdf0608c1d4e102",
+          "zenodo_md5": "ac9f98b96d4716ba746aa1e17f535cf8",
+          "download_url": "https://zenodo.org/records/25498186/files/A09-EN-v10-r01.md?download=1"
+        },
+        {
+          "filename": "A09-EN-v10-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 19802,
+          "sha256": "0564c206d8f0aec8d8980a40d3d06814899bea9a74db73568fded31a0b9fe30b",
+          "zenodo_md5": "209a7cb5d2a6ad527a240dcc250cff29",
+          "download_url": "https://zenodo.org/records/25498186/files/A09-EN-v10-r01.docx?download=1"
+        },
+        {
+          "filename": "A09-EN-v10-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 156910,
+          "sha256": "f117bf588ed490225aaef40e880a82df2a01f296abef05cf891cd094aeb4efa3",
+          "zenodo_md5": "0ecd379fabff935740c0719a0f2ab9f7",
+          "download_url": "https://zenodo.org/records/25498186/files/A09-EN-v10-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25498186",
+        "record_url": "https://zenodo.org/records/25498186",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
       "queue_key": "Y03-AHLAKI-DIKKAT-01@v03-r01",
       "queue_position": 54,
       "execution_order": 57,
@@ -2555,7 +2624,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 7,
+    "pending": 8,
     "completed": 52,
     "total": 73,
     "ZS": 36,
@@ -17877,29 +17946,56 @@
     },
     {
       "queue_position": 53,
-      "execution_order": null,
+      "execution_order": 60,
       "article_id": "A09",
       "code": "NK-AXIO-31",
       "legacy_number": 31,
       "phase": "NK",
       "title": "Zanistarast’ta hüküm, etik ve nihai hesap verme",
-      "scientific_version": "v09",
-      "queue_key": "A09@v09",
+      "scientific_version": "v10-r01",
+      "queue_key": "A09@v10-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 53,
+          "execution_order": null,
+          "article_id": "A09",
+          "code": "NK-AXIO-31",
+          "legacy_number": 31,
+          "phase": "NK",
+          "title": "Zanistarast’ta hüküm, etik ve nihai hesap verme",
+          "scientific_version": "v09",
+          "queue_key": "A09@v09",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/A09.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/A09.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25498186",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/A09/v10-r01/index.html"
     },
     {
       "queue_position": 54,

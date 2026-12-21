@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**60. Zanistarast’ta Hüküm, Etik ve Nihai Hesap Verme v10-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498186).
+
 **59. Kurucu Örneklikten Kurumsal Ölçütlere v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498201).
 
 **58. Kültürler Arası Değer Değerlendirmesi v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498117).
@@ -185,7 +187,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler Arası Değer Değerlendirmesi** · Katalog 58 · v04-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498117)
 51. [ ] **A07 — Fıtrî Düzen ve İradeli Ahlak: Hüküm, Hayatın Devamı ve Gerekçeli Yükümlülük** · Katalog 54 · v10-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25497921)
 52. [ ] **A08 — Niyet, Eylem, Sonuç ve Sorumluluk** · Katalog 55 · v10-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498002)
-53. [ ] **A09 — Zanistarast’ta hüküm, etik ve nihai hesap verme** · v09 · `AWAITING_ZENODO_HANDOFF`
+53. [ ] **A09 — Zanistarast’ta Hüküm, Etik ve Nihai Hesap Verme** · Katalog 60 · v10-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498186)
 54. [ ] **Y03-AHLAKI-DIKKAT-01 — Ahlaki Körlük ve Normalleştirme** · Katalog 57 · v03-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498176)
 55. [ ] **Y03-TASIYICI-OZERKLIK-01 — Destekleyici düzenlemeler, bağımlılık ve özerklik** · v02 · `AWAITING_ZENODO_HANDOFF`
 56. [ ] **Y03-ORNEKLIK-01 — Kurucu Örneklikten Kurumsal Ölçütlere** · Katalog 59 · v03-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498201)
