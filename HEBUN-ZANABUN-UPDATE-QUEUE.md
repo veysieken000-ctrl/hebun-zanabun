@@ -1,24 +1,24 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
-**62. Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**62. Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/f009449c4da241f536e642b782fcd55aaed2e433/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**61. Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı v08-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**61. Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı v08-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/f009449c4da241f536e642b782fcd55aaed2e433/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**60. Zanistarast’ta hüküm, etik ve nihai hesap verme v10-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**60. Zanistarast’ta hüküm, etik ve nihai hesap verme v10-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/f009449c4da241f536e642b782fcd55aaed2e433/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**59. Kurucu örneklikten kurumsal ölçütlere v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**59. Kurucu örneklikten kurumsal ölçütlere v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/f009449c4da241f536e642b782fcd55aaed2e433/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**58. Kültürler arası değer değerlendirmesi v04-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**58. Kültürler arası değer değerlendirmesi v04-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/f009449c4da241f536e642b782fcd55aaed2e433/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**57. Ahlaki körlük ve normalleştirme v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**57. Ahlaki körlük ve normalleştirme v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/f009449c4da241f536e642b782fcd55aaed2e433/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**56. Kötülük, faillik ve varlığın daralması v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**56. Kötülük, faillik ve varlığın daralması v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/f009449c4da241f536e642b782fcd55aaed2e433/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**54. Fıtrî düzen ve iradî etik v10-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**54. Fıtrî düzen ve iradî etik v10-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/f009449c4da241f536e642b782fcd55aaed2e433/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**55. Niyet, eylem, sonuç ve sorumluluk v10-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A08/v10-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**55. Niyet, eylem, sonuç ve sorumluluk v10-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A08/v10-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/f009449c4da241f536e642b782fcd55aaed2e433/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**53. Newroza Kawa Aksiyolojisi v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**53. Newroza Kawa Aksiyolojisi v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/f009449c4da241f536e642b782fcd55aaed2e433/RESEARCH-SITE-UPDATE-QUEUE.md).
 
 **48. Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk v04-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A27/v04-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/133aa354142a6cb43ed42ee5939f1cffb8b112b6/RESEARCH-SITE-UPDATE-QUEUE.md).
 
