@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**48. Mabûn Ekonomi Meclisi: Uzmanlık, Katılım ve Sorumluluk v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25471268).
+
 **49. Mabûn’da Kabul Edilebilirlik, Pareto Etkinliği ve Adil Tercih v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25471270).
 
 **52. Tahsisattan zamanında kullanılabilir desteğe v04-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A26/v04-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/bbae47689c84e47bd6195ab6f21daf8be99c1d96/RESEARCH-SITE-UPDATE-QUEUE.md).
@@ -163,7 +165,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 44. [x] **A26 — Tahsisattan zamanında kullanılabilir desteğe** · Katalog 52 · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25460626) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A26/v04-r01/index.html)
 45. [x] **A21 — İhtiyaçlar ve kişiyle toplumun karşılıklı gelişimi** · Katalog 46 · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25460620) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A21/v09-r01/index.html)
 46. [ ] **Y03-OPTIMALLIK-01 — Mabûn’da Kabul Edilebilirlik, Pareto Etkinliği ve Adil Tercih** · Katalog 49 · v03-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25471270)
-47. [ ] **A27 — Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk** · v03 · `AWAITING_ZENODO_HANDOFF`
+47. [ ] **A27 — Mabûn Ekonomi Meclisi: Uzmanlık, Katılım ve Sorumluluk** · Katalog 48 · v04-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25471268)
 48. [x] **Y03-EMEK-EMANET-01 — Mabûn’da emek, emanet ve temel ihtiyaç hakkı** · Katalog 47 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25460622) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/index.html)
 49. [ ] **Y03-KOTULUK-01 — Kötülük, faillik ve varlığın daralması** · v02 · `AWAITING_ZENODO_HANDOFF`
 50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler arası değer değerlendirmesi** · v03 · `AWAITING_ZENODO_HANDOFF`
