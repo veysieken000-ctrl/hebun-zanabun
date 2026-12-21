@@ -1,0 +1,144 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "Y03-KOTULUK-01",
+  "version": "v03-r01",
+  "scientific_version": "v03-r01",
+  "doi": "10.5281/zenodo.25498039",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "author": "Veysi yê MALA SAF",
+  "files": [
+    {
+      "file": "article/Y03-KOTULUK-01-EN-v03-r01.docx",
+      "path": "publications/Y03-KOTULUK-01/v03-r01/article/Y03-KOTULUK-01-EN-v03-r01.docx",
+      "bytes": 28188,
+      "sha256": "d301228bf17436a363969def98ccfd63889431c0922b451d78e814ceacb9980d",
+      "git_blob": "fcb733ee3421e32d52331371ac96660fb03f4a15",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/article/Y03-KOTULUK-01-EN-v03-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25498039/files/Y03-KOTULUK-01-EN-v03-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-KOTULUK-01-EN-v03-r01.md",
+      "path": "publications/Y03-KOTULUK-01/v03-r01/article/Y03-KOTULUK-01-EN-v03-r01.md",
+      "bytes": 37636,
+      "sha256": "00266080a0b877089a55a4d12b45bcd0699c128319cfb85bbf5f55f74c21c967",
+      "git_blob": "179810118d8f497b4e686b2ec5ac8c06cadbf447",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/article/Y03-KOTULUK-01-EN-v03-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25498039/files/Y03-KOTULUK-01-EN-v03-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-KOTULUK-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-KOTULUK-01/v03-r01/article/Y03-KOTULUK-01-EN-v03-r01.pdf",
+      "bytes": 214328,
+      "sha256": "332cd6f702a6fd6be91e00b9f848d9b45cb61ae3c30a8d381c295d14f14e7a4a",
+      "git_blob": "0a4adacad083164761df80577e2b44ede6b5376c",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/article/Y03-KOTULUK-01-EN-v03-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25498039/files/Y03-KOTULUK-01-EN-v03-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-KOTULUK-01-KU-v03-r01.md",
+      "path": "publications/Y03-KOTULUK-01/v03-r01/article/Y03-KOTULUK-01-KU-v03-r01.md",
+      "bytes": 39441,
+      "sha256": "e95c8367afb4fd507771aa1e6a923fd6275738a2f01989ed8403656f7fce13ec",
+      "git_blob": "25cf0c316974125aedbe8298575ddcf662e1e103",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/article/Y03-KOTULUK-01-KU-v03-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/Y03-KOTULUK-01/v03-r01/en.html",
+      "bytes": 46739,
+      "sha256": "8ab1d3ca3d5bce4ecdbd0f429fb536a562bb73cc3669c7d62c31796b5f79c325",
+      "git_blob": "922a6d29519f635c25285fb2688b5a97ebf99ed3",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/en.html"
+    },
+    {
+      "file": "article/Y03-KOTULUK-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-KOTULUK-01/v03-r01/article/Y03-KOTULUK-01-EN-v03-r01.fulltext.json",
+      "bytes": 39447,
+      "sha256": "0db3c7d8b267b10658bdaf095ead56500560db7c1ec78c379dab87378e5f7a59",
+      "git_blob": "101e43db8d5e7c3cdb3b22555f25b905c03907bf",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/article/Y03-KOTULUK-01-EN-v03-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/Y03-KOTULUK-01/v03-r01/ku.html",
+      "bytes": 48334,
+      "sha256": "7e63fd07ca285682700d6a132f4cff4d7e58f41abccdaf5a53172b3f44ab3eab",
+      "git_blob": "a055e3cd91ab84362c86348a7381b81486e63e63",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/ku.html"
+    },
+    {
+      "file": "article/Y03-KOTULUK-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-KOTULUK-01/v03-r01/article/Y03-KOTULUK-01-KU-v03-r01.fulltext.json",
+      "bytes": 41362,
+      "sha256": "9e5bdd602a3d8106e724fde5e29ea48330468c94881ce8dc4bcc7580b5caec58",
+      "git_blob": "b3fd5a81d8143cf355c3d64fcf7ee2200db9a122",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/article/Y03-KOTULUK-01-KU-v03-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/Y03-KOTULUK-01/v03-r01/CITATION.bib",
+      "bytes": 222,
+      "sha256": "abf5cdaabab6d2a76ea4f9cee1d8c61ff119ad6d1f533698f079d24dbe852905",
+      "git_blob": "7d24680cbfdd2e8405d1eb6199169a4e6eb2069a",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/Y03-KOTULUK-01/v03-r01/index.html",
+      "bytes": 5076,
+      "sha256": "4bac9d6196fc74b0e99e32b7c5de5cb4ae5589db7f3678551a950cadc798f647",
+      "git_blob": "438c099a39daf147a902fe7ece74db6aa1c41be1",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KOTULUK-01/v03-r01/index.html"
+    }
+  ],
+  "texts": [
+    {
+      "language": "en",
+      "html": "en.html",
+      "markdown": "article/Y03-KOTULUK-01-EN-v03-r01.md",
+      "role": "DOI_BEARING_ENGLISH_PUBLICATION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "full_text_json": "article/Y03-KOTULUK-01-EN-v03-r01.fulltext.json",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT"
+    },
+    {
+      "language": "kmr",
+      "html": "ku.html",
+      "markdown": "article/Y03-KOTULUK-01-KU-v03-r01.md",
+      "role": "KURMANJI_TRANSLATION_OF_THE_SAME_ENGLISH_VERSION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "full_text_json": "article/Y03-KOTULUK-01-KU-v03-r01.fulltext.json",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT",
+      "source_doi": "10.5281/zenodo.25498039",
+      "separate_doi": null
+    }
+  ],
+  "publication_record": "PUBLICATION.json"
+}

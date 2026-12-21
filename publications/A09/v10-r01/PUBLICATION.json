@@ -1,0 +1,167 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "A09",
+  "code": "NK-AXIO-31",
+  "execution_order": 60,
+  "queue_position": 53,
+  "version": "v10-r01",
+  "scientific_version": "v10-r01",
+  "title": "Judgment, Ethics and Final Accountability in Zanistarast",
+  "titles": {
+    "en": "Judgment, Ethics and Final Accountability in Zanistarast",
+    "tr": "Zanistarast’ta Hüküm, Etik ve Nihai Hesap Verme",
+    "kmr": "Hukum, Exlaq û Hesabdayîna Dawî di Zanistarastê de"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-21",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25498186",
+  "doi_url": "https://doi.org/10.5281/zenodo.25498186",
+  "zenodo_record_url": "https://zenodo.org/records/25498186",
+  "concept_doi": "10.5281/zenodo.25498185",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/A09/v10-r01/index.html",
+  "english": "publications/A09/v10-r01/en.html",
+  "kurmanci": "publications/A09/v10-r01/ku.html",
+  "machine_readable": "publications/A09/v10-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v10-r01",
+      "source_doi": "10.5281/zenodo.25498186",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "An aid office may hold enough stock for two depots while lacking grounds to commit to either of its usual dispatch plans. This study compares dated records under a protected minimum of four usable units at each depot. An authenticated comparison of the depots’ interface classes can establish a common eligible plan while leaving the same number of possible states open as a record of one interface alone. A later or inadequately grounded comparison changes what the office can certify. A separate test asks when timely interim protection remains available with its own verified capacity and authority. The arguments distinguish entitlement, operational eligibility, justified commitment, and actual access. In Zanistarast, correction and repair remain duties of human institutions within the horizon of final accountability to Ehad. The constructed cases identify what each judgment requires and how a revision of its grounds should be traced.",
+    "kmr": "Dema ku saziyek di wexteke diyarkirî de divê plana alîkariyê hilbijêre, delîla wê dibe ku ji bo her rewşeke gengaz tenê planeke cuda bihêle. Ez şertên hilbijartineke ku di hemû rewşên li hev bi qeyda heyî de guncaw e, di mînaka du depoyan de vedikolim. Çar mînakên yekem heman hejmara rewşan dihêlin vekirî. Qeyda rast û di wextê de ku têkiliya her du depoyan diyar dike, dikare planê piştrast bike. Tenê agahiya depoyekê bi heman qasî rewşên gengaz dihêle, lê ji bo planeke hevpar têr nake. Vekolîn nîşan dide ka dema ku kurteya berawirdê tune ye, ji wextê xwe derbas bûye an bingehê wê nezelal e, çi dikare li ser hilbijartinê were gotin. Tedbîra demkî bi şertên xwe tê nirxandin. Di çarçoveya Zanistarastê de hukmê mirovî, encama rastîn a alîkariyê û hesabdayîna dawî her yek bingeha xwe diparêze."
+  },
+  "files": [
+    {
+      "file": "article/A09-EN-v10-r01.docx",
+      "path": "publications/A09/v10-r01/article/A09-EN-v10-r01.docx",
+      "bytes": 19802,
+      "sha256": "0564c206d8f0aec8d8980a40d3d06814899bea9a74db73568fded31a0b9fe30b",
+      "git_blob": "0aa9e212c0c8bad9adbd94477caccb30ac415029",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/article/A09-EN-v10-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25498186/files/A09-EN-v10-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A09-EN-v10-r01.md",
+      "path": "publications/A09/v10-r01/article/A09-EN-v10-r01.md",
+      "bytes": 21147,
+      "sha256": "f2dd7a63205a85b75d53336f4d1660a6c204e4e4a6ac5c7aacdf0608c1d4e102",
+      "git_blob": "e8f5b59c99c9b6f4a9405445aa8fb63418551121",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/article/A09-EN-v10-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25498186/files/A09-EN-v10-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A09-EN-v10-r01.pdf",
+      "path": "publications/A09/v10-r01/article/A09-EN-v10-r01.pdf",
+      "bytes": 156910,
+      "sha256": "f117bf588ed490225aaef40e880a82df2a01f296abef05cf891cd094aeb4efa3",
+      "git_blob": "dbde2c9f8169dceb7623a13a5ed28801e7e4dc19",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/article/A09-EN-v10-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25498186/files/A09-EN-v10-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A09-KU-v10-r01.md",
+      "path": "publications/A09/v10-r01/article/A09-KU-v10-r01.md",
+      "bytes": 20896,
+      "sha256": "78f803f119b124d07e6998b2e83e6d11d9af9421af586aafab70a809a8a3b3e9",
+      "git_blob": "9ac679097a619ea4ab73646d9fd10d86bbfaa077",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/article/A09-KU-v10-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/A09/v10-r01/en.html",
+      "bytes": 26935,
+      "sha256": "60c3c87af4425db013dfe8740720592d6ccfcaebf5429d99573e2136f855a819",
+      "git_blob": "5d16f38eda8f896ac790032bf037bb2a2b388e7e",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/en.html"
+    },
+    {
+      "file": "article/A09-EN-v10-r01.fulltext.json",
+      "path": "publications/A09/v10-r01/article/A09-EN-v10-r01.fulltext.json",
+      "bytes": 22599,
+      "sha256": "70f4afe638478278de385d51ef5cd77ad1411914196ba75be2eb3f9e99033956",
+      "git_blob": "93f5661cdaf3a3ad167143998c320ae1f540d788",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/article/A09-EN-v10-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/A09/v10-r01/ku.html",
+      "bytes": 26352,
+      "sha256": "7e25e395883e1720af8262ed7a432757c93d16e381da02c145ef23ed3fdcc2eb",
+      "git_blob": "dde8e0e4d53059963e50d52b98294d13a99a3433",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/ku.html"
+    },
+    {
+      "file": "article/A09-KU-v10-r01.fulltext.json",
+      "path": "publications/A09/v10-r01/article/A09-KU-v10-r01.fulltext.json",
+      "bytes": 22265,
+      "sha256": "7c7a083612215c2bbf55eb6ff54b5026b396226bbec5d4307e09225ff1918d1b",
+      "git_blob": "2cfb6e3abffae378ead7f20145d6c266070ac02b",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/article/A09-KU-v10-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/A09/v10-r01/CITATION.bib",
+      "bytes": 226,
+      "sha256": "0e1521a4ca0cb203735408412599599f61cb91ab0b4b1a8b08f86722a91c83fc",
+      "git_blob": "e9b34a0dcde06fe3dfa2eba4c1bfa338f43be9f1",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/A09/v10-r01/index.html",
+      "bytes": 4781,
+      "sha256": "ab7fea301b4afb8754f98168009b1ddd53d9e636955706093ebf50c3ef94bfaa",
+      "git_blob": "80742b3efa8a3e95398f394872bf2a05928d377d",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/A09/v10-r01/MACHINE-READABLE.json",
+      "bytes": 5960,
+      "sha256": "146317ee04b3073416e6455aff23cd7e917a975eb53592dea0e5d101aeb481d6",
+      "git_blob": "92f5f00d15e9d639ca403a92ae9d920dc14d67d6",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A09/v10-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

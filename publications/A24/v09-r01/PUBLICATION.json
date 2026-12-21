@@ -1,0 +1,168 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "A24",
+  "code": "NK-EDU-26",
+  "execution_order": 62,
+  "queue_position": 64,
+  "version": "v09-r01",
+  "scientific_version": "v09-r01",
+  "title": "After the Answer: Assistance History and the Next Teaching Decision",
+  "titles": {
+    "en": "After the Answer: Assistance History and the Next Teaching Decision",
+    "tr": "Cevaptan Sonra: Yardım Geçmişi ve Sonraki Öğretim Kararı",
+    "kmr": "Piştî Bersivê: Dîroka Alîkariyê û Biryara Hînkirinê ya Paşîn"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-21",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25498140",
+  "doi_url": "https://doi.org/10.5281/zenodo.25498140",
+  "zenodo_record_url": "https://zenodo.org/records/25498140",
+  "concept_doi": "10.5281/zenodo.25060866",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/A24/v09-r01/index.html",
+  "english": "publications/A24/v09-r01/en.html",
+  "kurmanci": "publications/A24/v09-r01/ku.html",
+  "machine_readable": "publications/A24/v09-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v09-r01",
+      "source_doi": "10.5281/zenodo.25498140",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "previous_version_doi": "10.5281/zenodo.25060867",
+  "abstracts": {
+    "en": "What should a teacher do after a correct response produced with help? This study relates the next teaching decision to the objective, usable access, the help actually delivered and the reasoning the learner contributed. A constructed packing sequence distinguishes access, reminders, supplied methods and later independent performance. Its four response rules show when a probe supports a decision while several explanations remain possible. A time-indexed model distinguishes learning more about an episode from a change in the learner after instruction. The same result can follow from different combinations of a response rule and supplied help. In a worked example, a reliable record of the step provided resolves which earlier action the learner supplied under a declared stability premise. A record of what a tool could provide leaves that attribution open. The decision concerns a particular episode and criterion. The teacher’s choice of what to explain or check next also depends on current evidence, the burden of further assessment and the learner’s ability to take part and challenge the interpretation.",
+    "kmr": "Piştî bersiveke rast a bi alîkarî, mamoste divê çi bike? Ev lêkolîn biryara hînkirinê ya paşîn bi armancê, gihîştina bikaranînbar, alîkariya ku bi rastî hatiye dayîn û beşa encamderxistinê ya ku xwendekar bi xwe peyda kiriye ve girê dide. Rêzeke mînakî ya pakkirina pirtûkan gihîştin, bibîrxistin, rêbaza peydakirî û performansa serbixwe ya paşê ji hev vediqetîne. Çar rêgezên bersivê nîşan didin ku dema çend rave hîn gengaz in, ceribandin di kîjan şertan de dikare biryarê piştgirî bike. Modela li gorî demê zêdebûna delîlê li ser bûyerekê ji guherîna xwendekar piştî hînkirinê vediqetîne. Heman encam dikare ji berhevkirinên cuda yên rêgeza bersivê û alîkariya dayî derkeve. Di mînakekê de, tomareke pêbawer a gavê ku hatiye dayîn, di bin pêşgotina sabîtbûnê ya diyarkirî de, destnîşan dike ku di bersiva berê de xwendekar kîjan gav dabû. Zanîna ku amûr dikare çi alîkarî bide dikare vê pirsa derbarê çavkaniya gavê de vekirî bihêle. Hukum bi bûyer û pîvaneke taybet ve girêdayî ye. Ji bo biryara ku paşê çi bê ravekirin an ceribandin, delîla niha, barê nirxandina zêde û derfeta xwendekar a beşdarbûn û îtirazkirina li şiroveyê jî girîng in."
+  },
+  "files": [
+    {
+      "file": "article/A24-EN-v09-r01.docx",
+      "path": "publications/A24/v09-r01/article/A24-EN-v09-r01.docx",
+      "bytes": 37107,
+      "sha256": "e46746f5e08812eb0f0f41786fdbb6789c37e70cf9d17ba0847cd272fdf4f7c4",
+      "git_blob": "226be0ac7dc19d182d65044fa4c6840651abb196",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/article/A24-EN-v09-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25498140/files/A24-EN-v09-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A24-EN-v09-r01.md",
+      "path": "publications/A24/v09-r01/article/A24-EN-v09-r01.md",
+      "bytes": 63089,
+      "sha256": "0e750ad4308c492b877967083a7941c17ddbeaf7adb34c5ae81878e59a771a5d",
+      "git_blob": "91a248af1909525dd6bb5f871fa8bd572c3ad70e",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/article/A24-EN-v09-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25498140/files/A24-EN-v09-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A24-EN-v09-r01.pdf",
+      "path": "publications/A24/v09-r01/article/A24-EN-v09-r01.pdf",
+      "bytes": 278349,
+      "sha256": "cbb2f7614e6bd43c9bf1c24c0074b373afdcc93601dec82a3123802b572f91b0",
+      "git_blob": "e3582a7150ecfd623a8034effbcd2acdd2d104c4",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/article/A24-EN-v09-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25498140/files/A24-EN-v09-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A24-KU-v09-r01.md",
+      "path": "publications/A24/v09-r01/article/A24-KU-v09-r01.md",
+      "bytes": 67336,
+      "sha256": "95021a534f797cba8e09abb266ec5772a62f933b9c7dce1c54bdd7d794befc66",
+      "git_blob": "1aff3899c4734d14f63c320958c077587de651d5",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/article/A24-KU-v09-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/A24/v09-r01/en.html",
+      "bytes": 73234,
+      "sha256": "9ab7c447247fbaabe6dd9af12918ba19d8d190f96012cd4a6fa8fc28594a072e",
+      "git_blob": "622149e636862ca6200b540bbd185a14a3d88003",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/en.html"
+    },
+    {
+      "file": "article/A24-EN-v09-r01.fulltext.json",
+      "path": "publications/A24/v09-r01/article/A24-EN-v09-r01.fulltext.json",
+      "bytes": 64965,
+      "sha256": "8a0e5ca840c2112229c45ef5666d6035b5867111900550e71b97f21f75c6303e",
+      "git_blob": "825e4944448bef602d4ef26b02e37d597c32e6da",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/article/A24-EN-v09-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/A24/v09-r01/ku.html",
+      "bytes": 77578,
+      "sha256": "1fabe7c19d89928afebb0d6de39ee9cbdae4823545cf5b5f7562b86edec71251",
+      "git_blob": "80df79da40b56bdd3a2933cd0984d5b577dc8649",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/ku.html"
+    },
+    {
+      "file": "article/A24-KU-v09-r01.fulltext.json",
+      "path": "publications/A24/v09-r01/article/A24-KU-v09-r01.fulltext.json",
+      "bytes": 69360,
+      "sha256": "63cb80e187a9085aa747e0641c7c4d289abecf485cdb696959b5e10f737e49fd",
+      "git_blob": "a4d87fc8b5b80c7b12c32cba001dadeb16a5604c",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/article/A24-KU-v09-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/A24/v09-r01/CITATION.bib",
+      "bytes": 237,
+      "sha256": "6d6ef76222208b35f55ac6b9e8e299578dbea5806582617f73db5a234d198f33",
+      "git_blob": "c538bd963d3b796a23fb872ce768ecdcc455f216",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/A24/v09-r01/index.html",
+      "bytes": 5026,
+      "sha256": "b10d87ed4b65c1a9bb2bfacb43e1a388c60c2087e104561d64f7ed5b219ef7f6",
+      "git_blob": "85b69e85d7e5dee22c6074e11189ecb60347ceb0",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/A24/v09-r01/MACHINE-READABLE.json",
+      "bytes": 5960,
+      "sha256": "5c890f0146088c3686bd3e74e6344f3ee76aed9eb3e9b5b378bc6461aef13256",
+      "git_blob": "423c161cb45f65063d0ec983981f44678d58470c",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

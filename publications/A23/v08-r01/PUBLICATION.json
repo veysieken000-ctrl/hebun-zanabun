@@ -1,0 +1,167 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "A23",
+  "code": "NK-EDU-55",
+  "execution_order": 61,
+  "queue_position": 65,
+  "version": "v08-r01",
+  "scientific_version": "v08-r01",
+  "title": "Integrated Education: Ethical Aims, Accessible Activities and Evidence of Learning",
+  "titles": {
+    "en": "Integrated Education: Ethical Aims, Accessible Activities and Evidence of Learning",
+    "tr": "Bütünleşik Eğitim: Etik Amaçlar, Erişilebilir Etkinlikler ve Öğrenme Kanıtı",
+    "kmr": "Perwerdehiya Yekgirtî: Armancên Exlaqî, Çalakiyên Gihîştbar û Delîla Fêrbûnê"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-21",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25498203",
+  "doi_url": "https://doi.org/10.5281/zenodo.25498203",
+  "zenodo_record_url": "https://zenodo.org/records/25498203",
+  "concept_doi": "10.5281/zenodo.25498202",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/A23/v08-r01/index.html",
+  "english": "publications/A23/v08-r01/en.html",
+  "kurmanci": "publications/A23/v08-r01/ku.html",
+  "machine_readable": "publications/A23/v08-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v08-r01",
+      "source_doi": "10.5281/zenodo.25498203",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "Ethical purpose, usable participation and demonstrated learning pose distinct questions about an educational activity. This study relates Zanistarast’s account of education and instruction to a specified learner, objective, activity and assessment occasion. Six constructed contrasts, four accounts of missed and restored opportunities, and a six-pupil comparison identify what can be inferred from provision, performance, conduct and feedback. The method distinguishes access supports from help that performs the operation being assessed. In a delayed water-measurement example, an accessible presentation can preserve independent method selection. A prompt that selects the method supports application under guidance and leaves independent transfer unresolved, even when the final answer is identical. Conditional finite bounds show what totals can be established when qualifying observations are missing. Independent combinations attain the additive bounds, and a justified joint constraint can narrow them. Enumeration checks 3,615 independent profiles and 65,535 two-pupil relations. These results concern specified assessment conditions and possible records. The ethical aim guides how the institution enables participation, evaluates evidence and corrects its decisions.",
+    "kmr": "Armanca exlaqî, beşdariya bikaranînbar û fêrbûna ku hatiye nîşandan li ser çalakiyeke perwerdehiyê pirsên cuda derdixin holê. Ev lêkolîn cudahiya perwerdehî û hînkirinê di Zanistarastê de bi xwendekar, armanc, çalakî û demeke nirxandinê ya diyarkirî ve girê dide. Şeş berawirdên mînakî, çar mînakên derfetên ji dest çûyî û dîsa hatine dayîn, û berawirdeke şeş xwendekaran nîşan didin ku ji peydakirina çalakiyê, performansê, tevgerê û agahdariya vegerê çi tê derxistin. Rêbaz piştgiriya gihîştinê ji alîkariya ku kiryara tê pîvandin li şûna xwendekar dike vediqetîne. Di mînaka pîvandina avê ya dereng de, pêşkêşkirina gihîştbar dikare hilbijartina serbixwe ya rêbazê biparêze. Nîşana ku rêbazê dibêje bikaranîna bi rêberî nîşan dide û guhastina serbixwe vekirî dihêle, her çend bersiva dawî yek be. Sînorên dawî yên bi şert nîşan didin ku dema çavdêriyên li gorî pîvanê kêm in, kîjan hejmarên giştî dikarin bên destnîşankirin. Berhevkirinên serbixwe digihîjin sînorên ku bi komkirinê tên hesabkirin û şertê hevpar ê bi hincet dikare wan tengtir bike. Bi jimarandina dawî 3.615 profîlên serbixwe û 65.535 têkiliyên du xwendekaran tên kontrolkirin. Encaman şertên diyarkirî yên nirxandinê û tomarên gengaz ên li hevhatî vedigirin. Armanca exlaqî rê nîşanî sazî dide ku beşdariyê gengaz bike, delîlan binirxîne û biryarên xwe sererast bike."
+  },
+  "files": [
+    {
+      "file": "article/A23-EN-v08-r01.docx",
+      "path": "publications/A23/v08-r01/article/A23-EN-v08-r01.docx",
+      "bytes": 34010,
+      "sha256": "c7bc616554d26e70ff5c401cec2dc92d6ac5bd62a143bafbecdf4759aeb479d2",
+      "git_blob": "43569d46a45d290ba7e975162bd3b37f30b1447e",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/article/A23-EN-v08-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25498203/files/A23-EN-v08-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A23-EN-v08-r01.md",
+      "path": "publications/A23/v08-r01/article/A23-EN-v08-r01.md",
+      "bytes": 54958,
+      "sha256": "c266adbfd25f4c51a3ef793efccb4cd824788800728caab7b31ab46d047f0bc1",
+      "git_blob": "afa5d3dd8b62fe4abe413732e7d010a397309039",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/article/A23-EN-v08-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25498203/files/A23-EN-v08-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A23-EN-v08-r01.pdf",
+      "path": "publications/A23/v08-r01/article/A23-EN-v08-r01.pdf",
+      "bytes": 261984,
+      "sha256": "9651b933a9bfbaba4a3c2814213d3615ba7eab81612c289fa9449a0ee59925f9",
+      "git_blob": "d31eb15bfd64af1b6c7740b126b252f2fd6a5b00",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/article/A23-EN-v08-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25498203/files/A23-EN-v08-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A23-KU-v08-r01.md",
+      "path": "publications/A23/v08-r01/article/A23-KU-v08-r01.md",
+      "bytes": 62009,
+      "sha256": "07b1da2ae663b879ec2c2ca70ac519099c3c9818146bd21ac551c9fee63599b7",
+      "git_blob": "d616c4db25ce7e1d8923ea34737e3e631c501a23",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/article/A23-KU-v08-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/A23/v08-r01/en.html",
+      "bytes": 64073,
+      "sha256": "3f7466be41e41ac94501a8a28f0c78dcad0324d3b47a9d9963ffe70c0c050215",
+      "git_blob": "da9ffa37af6a5dd324442933666f935c444948fa",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/en.html"
+    },
+    {
+      "file": "article/A23-EN-v08-r01.fulltext.json",
+      "path": "publications/A23/v08-r01/article/A23-EN-v08-r01.fulltext.json",
+      "bytes": 56959,
+      "sha256": "a016cf49d673c54b123593aae65e8fef824cacfedf6b5e5786d6572d6e1f093c",
+      "git_blob": "01630c286df9f1e910792cc56c6dc4382829a18b",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/article/A23-EN-v08-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/A23/v08-r01/ku.html",
+      "bytes": 71358,
+      "sha256": "244c8229fe747bdd558ddb62ac26ed2b998a3e8c21b842710077f9e9ddd979d5",
+      "git_blob": "be51252b17f137126fff4b28c78b146e64da88b4",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/ku.html"
+    },
+    {
+      "file": "article/A23-KU-v08-r01.fulltext.json",
+      "path": "publications/A23/v08-r01/article/A23-KU-v08-r01.fulltext.json",
+      "bytes": 64226,
+      "sha256": "2559a4e9090035f79fd74af73a3d9fdd33d886878342a5feabc071e534c4cdd1",
+      "git_blob": "12485fcbb3c5d1612f66fbfaa9498c573c67a5ad",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/article/A23-KU-v08-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/A23/v08-r01/CITATION.bib",
+      "bytes": 252,
+      "sha256": "c02d17d13cb1b08a1d65e283620a76177547361c40c1da2460c9f2057092c4bd",
+      "git_blob": "211120eb367f0599710afc4c8274c1de12066ad4",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/A23/v08-r01/index.html",
+      "bytes": 5286,
+      "sha256": "5ea04271136b2f8a5217d890cf053d037409047fecfb23ee47410cd3356e1aa2",
+      "git_blob": "e588b3f52f80a227e644b4c84af0ea8bd40680c3",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/A23/v08-r01/MACHINE-READABLE.json",
+      "bytes": 5960,
+      "sha256": "d66ad0e5d118bb519de5e06a057dd218e8c265124f745b8d2452b4f332513c5b",
+      "git_blob": "3258531caaaaecab73a9a9624fc6d9ea10cd1db4",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

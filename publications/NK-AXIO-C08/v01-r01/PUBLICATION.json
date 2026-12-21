@@ -1,0 +1,167 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "NK-AXIO-C08",
+  "code": "NK-AXIO-C08",
+  "execution_order": 53,
+  "queue_position": 57,
+  "version": "v01-r01",
+  "scientific_version": "v01-r01",
+  "title": "The Axiology of Newroza Kawa: Conflicting Values in Public Decisions",
+  "titles": {
+    "en": "The Axiology of Newroza Kawa: Conflicting Values in Public Decisions",
+    "tr": "Newroza Kawa Aksiyolojisi: Çatışan Değerler ve Kamusal Karar",
+    "kmr": "Aksiyolojiya Newroza Kawayê: Nirxên ku li hev dikevin û biryara giştî"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-21",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25497933",
+  "doi_url": "https://doi.org/10.5281/zenodo.25497933",
+  "zenodo_record_url": "https://zenodo.org/records/25497933",
+  "concept_doi": "10.5281/zenodo.25497932",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/NK-AXIO-C08/v01-r01/index.html",
+  "english": "publications/NK-AXIO-C08/v01-r01/en.html",
+  "kurmanci": "publications/NK-AXIO-C08/v01-r01/ku.html",
+  "machine_readable": "publications/NK-AXIO-C08/v01-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v01-r01",
+      "source_doi": "10.5281/zenodo.25497933",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "Public institutions can owe the people they serve a protected minimum while facing choices among valuable opportunities that the same resources cannot provide together. I ask when choosing one of those opportunities can make a deferred opportunity practicable again, and how that possibility changes the justification for the choice. The method first checks protected claims by person and due period, then compares admissible plans on separate value dimensions across the same jointly admissible histories. It also tests whether an authorized restoration can make the relevant opportunity usable by its own deadline. In a fictional community learning centre, prioritizing accessible study retains a defensible advantage over a language-and-memory programme when a complete and timely second opportunity is supported in every history. The plans remain incomparable when access to the second venue is uncertain or falls outside the relevant horizon. If two cultural opportunities were already protected for the original period, postponing them makes the study-first plan inadmissible even when its terminal totals match. Four constructed comparisons and 16 plan–history evaluations show which changes warrant revision of the public reason. Uptake, experienced effect and responsibility for the missed opportunity require their own records.",
+    "kmr": "Saziyek carinan di nav du armancên bi sedem de yekê pêş dixe. Ez dipirsim biryara pêşîn di kîjan şertan de dikare ji bo armanca ku hatiye paşxistin derfeteke rast vebike. Berî berawirdê ez mafên parastî, kesên ku ew maf bi wan ve girêdayî ne, dema erkê, desthilat û kapasîteyê diyar dikim. Her nirx bi yekeya taybet a xwe tê şopandin. Du plan li gorî encamên wan di heman rewşên gengaz de tên berawirdkirin. Di mînaka xeyalî ya navendeke şaredariyê de du bernameyên zêde, hînbûn û beşdariya çandî-zimanî, çavkaniyên hevpar dixwazin. Planê ku hînbûnê pêş dixe dema ku derfeta çandî ya paşxistî di heman heyama guncaw de bi desthilat û kapasîteya rast ji bo heman kesan vedike, dikare ji plana din re berter be. Heke ew derfet tenê di yek rewşê de pêk were an piştî sînorê demê vebe, dibe ku plan bi hev re neyên rêzkirin. Heke mafeke taybet li dema pêşîn were binpêkirin, plana ku ew maf binpê dike ji koma planên guncaw tê derxistin. Çar berawird û 16 nirxandinên plan–rewş nîşan didin ka kîjan guhertin sedema biryarê diguherîne. Sedema biryarê, îtiraz, plana vekirinê û encama dîtî her yek delîla xwe dixwazin."
+  },
+  "files": [
+    {
+      "file": "article/NK-AXIO-C08-EN-v01-r01.docx",
+      "path": "publications/NK-AXIO-C08/v01-r01/article/NK-AXIO-C08-EN-v01-r01.docx",
+      "bytes": 22868,
+      "sha256": "1690c2fbf98c21cf286eaf16cff140c6b3201ceb66c53ece57ff02a108a98e0e",
+      "git_blob": "9252fbb46be920001f4840f57be94c663c216875",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/article/NK-AXIO-C08-EN-v01-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25497933/files/NK-AXIO-C08-EN-v01-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-AXIO-C08-EN-v01-r01.md",
+      "path": "publications/NK-AXIO-C08/v01-r01/article/NK-AXIO-C08-EN-v01-r01.md",
+      "bytes": 24313,
+      "sha256": "61acb4e4435c413c99c7b48319eefada01ea6c9265a1b23b3499d77f7bfa6eb9",
+      "git_blob": "91bb80072660b9443ceca8e85d920f908e4f260e",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/article/NK-AXIO-C08-EN-v01-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25497933/files/NK-AXIO-C08-EN-v01-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-AXIO-C08-EN-v01-r01.pdf",
+      "path": "publications/NK-AXIO-C08/v01-r01/article/NK-AXIO-C08-EN-v01-r01.pdf",
+      "bytes": 179676,
+      "sha256": "507cd40b740a1da403c51dff185757f855a793170452830e607aa919a3d614cf",
+      "git_blob": "07e452b8d483a79d34644e12b4abfb158c3c73e6",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/article/NK-AXIO-C08-EN-v01-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25497933/files/NK-AXIO-C08-EN-v01-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-AXIO-C08-KU-v01-r01.md",
+      "path": "publications/NK-AXIO-C08/v01-r01/article/NK-AXIO-C08-KU-v01-r01.md",
+      "bytes": 21833,
+      "sha256": "da102e9ce1c9b3afa546ae099da32fa15682c1c1402096d9e6e59031c0fa7235",
+      "git_blob": "b0b14489406ee630b0248de9282c891eeeedc413",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/article/NK-AXIO-C08-KU-v01-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/NK-AXIO-C08/v01-r01/en.html",
+      "bytes": 31791,
+      "sha256": "292948a454752e220a0c50978f8f113878d942304c0a82d5d259227cdf2fe35d",
+      "git_blob": "0acdfdb7467bd872592160195b867fd4867abb92",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/en.html"
+    },
+    {
+      "file": "article/NK-AXIO-C08-EN-v01-r01.fulltext.json",
+      "path": "publications/NK-AXIO-C08/v01-r01/article/NK-AXIO-C08-EN-v01-r01.fulltext.json",
+      "bytes": 26205,
+      "sha256": "bef7bc5b0433e5f25d126ee7df0295b01eb90d2fc3438a66e9cda637c508acf8",
+      "git_blob": "7e3097073a77b7a177dab2898ffb9a0bf390b15f",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/article/NK-AXIO-C08-EN-v01-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/NK-AXIO-C08/v01-r01/ku.html",
+      "bytes": 28230,
+      "sha256": "ece97a439ebc1e5f4c9a1ed6e3ad68c5334a63dbf79ac2bcb4c2b54c14904dab",
+      "git_blob": "4bc332ad701f138e26e6cddc7cf6cb52138cbaa4",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/ku.html"
+    },
+    {
+      "file": "article/NK-AXIO-C08-KU-v01-r01.fulltext.json",
+      "path": "publications/NK-AXIO-C08/v01-r01/article/NK-AXIO-C08-KU-v01-r01.fulltext.json",
+      "bytes": 23588,
+      "sha256": "98f025647cdd938a9dfb906ce892704076f497b39232aa43fe692c05a4c3d215",
+      "git_blob": "d838077efa1edb4b5228d3132e67609dcf11241c",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/article/NK-AXIO-C08-KU-v01-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/NK-AXIO-C08/v01-r01/CITATION.bib",
+      "bytes": 246,
+      "sha256": "7add65698ba63c659615abea2082288cd5d8b527aa716837ea51f2fe4243859f",
+      "git_blob": "0374871037d3f382606d988fdf0f9ce8ce315f25",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/NK-AXIO-C08/v01-r01/index.html",
+      "bytes": 5375,
+      "sha256": "cb19d91ae086cf295879fcb5eb0e64685ffbe7181dc610deb9e0aa3c9c1652a2",
+      "git_blob": "39f78745e0381ec3d136dfeac0dadfcf49cb3b55",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/NK-AXIO-C08/v01-r01/MACHINE-READABLE.json",
+      "bytes": 6328,
+      "sha256": "6caa1d7013fc61a57a0b45616843e70e1b5657c3035eef5fb9f03e9853e03c9d",
+      "git_blob": "c4dadf997af90bf90d682b1e023985d2faa9c6d7",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

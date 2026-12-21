@@ -1,0 +1,168 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "A07",
+  "code": "NK-AXIO-21",
+  "execution_order": 54,
+  "queue_position": 51,
+  "version": "v10-r01",
+  "scientific_version": "v10-r01",
+  "title": "Fıtrî Order and Voluntary Ethics: Judgment, the Continuity of Life and Justified Obligation",
+  "titles": {
+    "en": "Fıtrî Order and Voluntary Ethics: Judgment, the Continuity of Life and Justified Obligation",
+    "tr": "Fıtrî Düzen ve İradeli Ahlak: Hüküm, Hayatın Devamı ve Gerekçeli Yükümlülük",
+    "kmr": "Rêza Fıtrî û Etîka Îradî: Hukum, Berdewamiya Jiyanê û Erka Bi Sedem"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-21",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25497921",
+  "doi_url": "https://doi.org/10.5281/zenodo.25497921",
+  "zenodo_record_url": "https://zenodo.org/records/25497921",
+  "concept_doi": "10.5281/zenodo.24938920",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/A07/v10-r01/index.html",
+  "english": "publications/A07/v10-r01/en.html",
+  "kurmanci": "publications/A07/v10-r01/ku.html",
+  "machine_readable": "publications/A07/v10-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v10-r01",
+      "source_doi": "10.5281/zenodo.25497921",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "previous_version_doi": "10.5281/zenodo.24938921",
+  "abstracts": {
+    "en": "What warrants a particular obligation when fıtrî order makes human action possible? In Zanistarast, Ehad’s constitutive judgment grounds created order, while human judgment through knowledge and choice remains answerable to final divine judgment. This article distinguishes that ontological grounding from the grounds of a particular human duty. It combines conceptual argument, comparisons with primary texts, constructed cases and finite mathematical checks. The argument connects a description to a practical conclusion through an explicit evaluative premise and its conditions of application. An institutional duty to provide meaningful access may continue when a member of staff cannot provide or refer support in time. In five cases, verified notice, an authorized path, an applicable task duty and recorded performance determine whether there is a candidate omission concerning a specific task. Only one case presents a candidate, and personal blame requires further grounds. Allocation distinguishes feasible delivery from the protection of usable minima. Stock accounting separates one-period sufficiency from replenishment. A counting proof gives necessary and sufficient conditions for joint access to shared service windows for two recipients. The results delimit what an institution may ask of a person and what it still owes a participant within an account of justice, compassion and the continuity of life.",
+    "kmr": "Zanîna rêza fıtrî li ser kîjan bingehan dikare diyar bike ku mirov divê çi bike? Gotar di çarçoveya Zanistarast de avabûn, exlaqê fıtrî û etîka îradî bi hev ve girê dide. Ew arasteya ji hukuma avaker a Ehad ber bi xebitîna afirandî ve, û ji hukuma îradî ya mirov ber bi berpirsiyariya dawî ve diyar dike. Avabûna fıtrî îmkâna berpirsiyariya îradî bingeh dike. Erkeke taybet pêşgotineke nirxî ya eşkere û delîla şertên sepandinê dixwaze. Rêbaz analîza têgihiştî, berawirda metnên bingehîn, mînakên ferazî û hesabên bisînor li hev tîne. Mînakên gihîştin û dabeşkirinê erka piştgiriya saziyê, kapasîteya fizîkî, kêmtirîna gihîştina parastî û bikaranîna guncaw vediqetînin. Hesabê nûkirina stokê û îspata pencereyên xizmeta hevpar şertên piştgiriya dubare diyar dikin. Di pênc rewşên ferazî de, nirxandina erka karmend bi agahiya piştrastkirî, rêya bi destûr, dema pêkanînê û qeyda kiryarê ve girêdayî ye. Erk, gengaziya di wextê xwe de, gihîştina rastîn û sûcdarkirina kesî her yek delîla xwe dixwazin. Ev cudahî dad û dilovaniyê bi parastina berdewamiya jiyanê ve girê dide û her hukimî ji bo rexneyê vekirî dihêle."
+  },
+  "files": [
+    {
+      "file": "article/A07-EN-v10-r01.docx",
+      "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.docx",
+      "bytes": 32602,
+      "sha256": "90220476c42b01eb1bb3235f7ca8ba3d20ab07b8a0555da98278c9cc53487dfb",
+      "git_blob": "111830d42fa8546c04bfb742db71a38c2bb82b94",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/article/A07-EN-v10-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25497921/files/A07-EN-v10-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A07-EN-v10-r01.md",
+      "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.md",
+      "bytes": 47525,
+      "sha256": "6c2100a3c7bea35dedcc8f182e8bb70ba08bb8be6c78dba64f049c4e2a423296",
+      "git_blob": "42b07aaad4baab928e24b039cb9707e441232d25",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/article/A07-EN-v10-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25497921/files/A07-EN-v10-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A07-EN-v10-r01.pdf",
+      "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.pdf",
+      "bytes": 255020,
+      "sha256": "9d52007f3ea7f86ba68468aea82cabee704509cfc3d8f1ce1d1a61ea1e1a520e",
+      "git_blob": "9e45bf404253a4eac28b233279710b599c1b1b75",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/article/A07-EN-v10-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25497921/files/A07-EN-v10-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/A07-KU-v10-r01.md",
+      "path": "publications/A07/v10-r01/article/A07-KU-v10-r01.md",
+      "bytes": 52371,
+      "sha256": "25be57b068a691aa680b93dcd424bf93c4134c9c3d5af6294849b78165268442",
+      "git_blob": "54b0c32f8405f8dba2d3586137393289e0429c35",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/article/A07-KU-v10-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/A07/v10-r01/en.html",
+      "bytes": 56893,
+      "sha256": "5c553773e00a878296a09c2ebc6dce7d812f53331cee71cb67c20395b065beb5",
+      "git_blob": "fd8e360a0447ac64a0ae06e493acee6c570c3072",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/en.html"
+    },
+    {
+      "file": "article/A07-EN-v10-r01.fulltext.json",
+      "path": "publications/A07/v10-r01/article/A07-EN-v10-r01.fulltext.json",
+      "bytes": 49693,
+      "sha256": "fe27df4d39cf5a810779c2c8c6d4c881892534f1b2cb6a5bfbca42d556fed273",
+      "git_blob": "a6e0f63480288ca3be4f550458eba1d89f6451b0",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/article/A07-EN-v10-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/A07/v10-r01/ku.html",
+      "bytes": 61483,
+      "sha256": "03125dff62b3d9f3cbbe8114485557301825bfebca805d5f5d5a5873d3166fc5",
+      "git_blob": "1f96f3b270c6c4f0110027ac6950a478759362f0",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/ku.html"
+    },
+    {
+      "file": "article/A07-KU-v10-r01.fulltext.json",
+      "path": "publications/A07/v10-r01/article/A07-KU-v10-r01.fulltext.json",
+      "bytes": 54352,
+      "sha256": "e6cef7d5a1f18be26caf6f2c8839c024c454c4522270eb0cbb22c82ec8421f1b",
+      "git_blob": "4a6ca5b27d0847cddd8bb51b0cb0cc26c2666c0d",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/article/A07-KU-v10-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/A07/v10-r01/CITATION.bib",
+      "bytes": 263,
+      "sha256": "90caab4077e064dcec9245a6ce8cfd1ebf1d23d4495522553ba13ac1162b8f6c",
+      "git_blob": "9d06a20bda621b85c02de85c65aae42d3b35156b",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/A07/v10-r01/index.html",
+      "bytes": 5467,
+      "sha256": "78a6378e3dec05ed04ba2145c689d202879bbbfdd276862147efbf474a2565fe",
+      "git_blob": "9888408161d440526cc38b0296ea346105df2738",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/A07/v10-r01/MACHINE-READABLE.json",
+      "bytes": 5960,
+      "sha256": "df6b355c535ae000f92041ef4869985f379b18886f9c344b29d7476bd1fb2626",
+      "git_blob": "5c5f90b25b2d64edf65ca80ea51e127b44c11bc4",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A07/v10-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

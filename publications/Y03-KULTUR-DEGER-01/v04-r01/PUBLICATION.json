@@ -1,0 +1,168 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "Y03-KULTUR-DEGER-01",
+  "code": "NK-AXIO-11",
+  "execution_order": 58,
+  "queue_position": 50,
+  "version": "v04-r01",
+  "scientific_version": "v04-r01",
+  "title": "Cross-Cultural Value Assessment",
+  "titles": {
+    "en": "Cross-Cultural Value Assessment",
+    "tr": "Kültürler Arası Değer Değerlendirmesi",
+    "kmr": "Nirxandina Nirxan di Navbera Çandan de"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-21",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25498117",
+  "doi_url": "https://doi.org/10.5281/zenodo.25498117",
+  "zenodo_record_url": "https://zenodo.org/records/25498117",
+  "concept_doi": "10.5281/zenodo.24764049",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/Y03-KULTUR-DEGER-01/v04-r01/index.html",
+  "english": "publications/Y03-KULTUR-DEGER-01/v04-r01/en.html",
+  "kurmanci": "publications/Y03-KULTUR-DEGER-01/v04-r01/ku.html",
+  "machine_readable": "publications/Y03-KULTUR-DEGER-01/v04-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v04-r01",
+      "source_doi": "10.5281/zenodo.25498117",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "previous_version_doi": "10.5281/zenodo.24764050",
+  "abstracts": {
+    "en": "Two communities can assign different meanings to customary greetings while the people in both communities need a practical way to participate without performing the customary gesture. This study examines what can be inferred when the possible assessments of two arrangements are the same in separate records. A common minimum protects participation without loss of standing. An ordinal criterion then distinguishes a basically usable alternative from one that is readily usable. Constructed cases hold the separate ranges fixed and vary the combinations that the evidence permits together. The resulting assessments include equality on the criterion, support in one direction without a uniformly strict advantage, and a lack of support in both directions. A second comparison distinguishes the removal of possibilities under fixed premises from a change in the evidence model. The method specifies what an evaluator must establish about the norm, local meaning, practical opportunities and shared conditions. The results bear on a defined comparison. They provide no overall ranking of cultures and grant no authority to adopt or impose a practice.",
+    "kmr": "Di du kombûnên ku silava wan ji hev cuda ye de, kes dikare awayê adetî yê silavdanê red bike û beşdar bimîne. Ez dipirsim ka li gorî pîvaneke hevpar, hêsaniya bikaranîna rêya din di van du kombûnan de kengî bi hev re tê berawirdkirin. Dema ku nirxên gengaz ên her kombûnekê bi serê xwe heman in, encam hîn bi cotên ku delîl destûrê dide wan ve girêdayî ye. Çar mînakên çêkirî şertê herî kêm ê beşdariya bi dilê xwe sabît dihêlin û cotên gengaz diguherînin. Ji wan mînakan derdikeve ku yekbûna nirxên gengaz ên cuda dikare bi wekhevî, bi piştgiriya aliyekî an bi nezelaliya her du aliyan re li hev bê. Xebat nîşan dide ka delîleke nû kengî tenê cotekî gengaz ji holê radike û kengî wateya pîvanê diguherîne. Encam li ser pîvan û şertên diyarkirî ye. Ji bo wateya herêmî, bandora rastîn li ser beşdaran û destûra bikaranîna pratîkê delîlên cuda tên xwestin."
+  },
+  "files": [
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-EN-v04-r01.docx",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.docx",
+      "bytes": 20257,
+      "sha256": "a9017aa57effe2b54e9a5611479af0151b47d8d20ba5c9824bfa6762c95d4e2b",
+      "git_blob": "29420a5905dc6ffdb82f7956d5d5f26dc626ee97",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25498117/files/Y03-KULTUR-DEGER-01-EN-v04-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-EN-v04-r01.md",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.md",
+      "bytes": 22159,
+      "sha256": "f173afa174f8b26c0a68515889307ad3522ec6357831dc07ccfca951739342b5",
+      "git_blob": "e2a96cc32e3ce8d720156a465bec50b23bb3ada9",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25498117/files/Y03-KULTUR-DEGER-01-EN-v04-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-EN-v04-r01.pdf",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.pdf",
+      "bytes": 138296,
+      "sha256": "3cd50624a4580654310795c3a6b04cc07ac3870970afcb8fb327cde7e362534a",
+      "git_blob": "a1040b3bba3529618149ae614fd513a39815658f",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25498117/files/Y03-KULTUR-DEGER-01-EN-v04-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-KU-v04-r01.md",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.md",
+      "bytes": 20049,
+      "sha256": "a7590ee243a0efacac1d83ac919897d74378d53c7bd6e54bdfb6fdafe05a2f14",
+      "git_blob": "ff30db01dfe745d4fad3f5096c151d4b52810ae6",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/en.html",
+      "bytes": 27972,
+      "sha256": "d560e6dd406808d91a8edb1aef444c40cf87648eb956494cd4b6d436b4b9bb10",
+      "git_blob": "40cb99fb957f6f60a70ae924199f585ebf6e9bf0",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/en.html"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-EN-v04-r01.fulltext.json",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.fulltext.json",
+      "bytes": 23806,
+      "sha256": "619f09203d157ba9942d95a37f725e62dea562349f9249bd4d4f032b31f2d5b1",
+      "git_blob": "7dec80c43790d5aa5f1251961b0d71b5fb19f067",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-EN-v04-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/ku.html",
+      "bytes": 25397,
+      "sha256": "192c75c1e3bdd450d5168dd1f627ff2483960ce531c18e2ed16fc9d850395326",
+      "git_blob": "4cf5ddfdce1748c153ae5d148ce61d0ef041bda5",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/ku.html"
+    },
+    {
+      "file": "article/Y03-KULTUR-DEGER-01-KU-v04-r01.fulltext.json",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.fulltext.json",
+      "bytes": 21489,
+      "sha256": "e9db2e9fa60b2943141ee299984f0700d58a11d1c85ebf3b1e258cf3bbc43671",
+      "git_blob": "255207de010289d5ba299905133c41cd07fdc3e1",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/article/Y03-KULTUR-DEGER-01-KU-v04-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/CITATION.bib",
+      "bytes": 217,
+      "sha256": "44ff2217d37bdc48ec7dcd8d6f19f8b4e45b20a8f2e039ba9677b0391659ace8",
+      "git_blob": "5863ecb739a9a4423c5b60b177e307852e04fc45",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/index.html",
+      "bytes": 5099,
+      "sha256": "dc4cea530f9a1101d0b213101b7ec52ffd2dea7d591185867af29c095074c36f",
+      "git_blob": "d57af92eef57c63795896059956f4edc574fa319",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/MACHINE-READABLE.json",
+      "bytes": 6696,
+      "sha256": "2d9b0e24b99262e101ffaed7dd227ae96fd2b4c2cce808c5560430a1fb62e2b9",
+      "git_blob": "570109a486d73549e33f9703834e821565e9b52e",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KULTUR-DEGER-01/v04-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

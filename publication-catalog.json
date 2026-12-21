@@ -2190,27 +2190,28 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Kötülük, faillik ve varlığın daralması",
-      "title_en": "Evil, Agency and the Contraction of Being: Distinguishing Moral Agents from Natural Harm",
+      "title": "Kötülük, Faillik ve Varlığın Daralması",
+      "title_en": "Evil, Agency and the Contraction of Being",
       "question": "Kötülük açıklaması faillik ve daralmayı nasıl birlikte ele alır?",
       "route": "makaleler/Y03-KOTULUK-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v02",
+      "public_version": "v03-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/Y03-KOTULUK-01/v02/en.html"
+          "path": "publications/Y03-KOTULUK-01/v03-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/Y03-KOTULUK-01/v02/ku.html"
+          "path": "publications/Y03-KOTULUK-01/v03-r01/ku.html"
         }
       ],
-      "files_path": "publications/Y03-KOTULUK-01/v02/index.html",
-      "machine_path": "publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json",
+      "files_path": "publications/Y03-KOTULUK-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-KOTULUK-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25498039"
     },
     {
       "key": "Y03-KULTUR-DEGER-01",
@@ -2222,27 +2223,28 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Kültürler arası değer değerlendirmesi",
-      "title_en": "Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement",
+      "title": "Kültürler Arası Değer Değerlendirmesi",
+      "title_en": "Cross-Cultural Value Assessment",
       "question": "Farklı kültürlerin değerleri nasıl gerekçeli karşılaştırılır?",
       "route": "makaleler/Y03-KULTUR-DEGER-01.html",
       "reading_status": "public_full_text",
-      "public_version": "v03",
+      "public_version": "v04-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/Y03-KULTUR-DEGER-01/v03/en.html"
+          "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/Y03-KULTUR-DEGER-01/v03/ku.html"
+          "path": "publications/Y03-KULTUR-DEGER-01/v04-r01/ku.html"
         }
       ],
-      "files_path": "publications/Y03-KULTUR-DEGER-01/v03/index.html",
-      "machine_path": "publications/Y03-KULTUR-DEGER-01/v03/MACHINE-READABLE.json",
+      "files_path": "publications/Y03-KULTUR-DEGER-01/v04-r01/index.html",
+      "machine_path": "publications/Y03-KULTUR-DEGER-01/v04-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25498117"
     },
     {
       "key": "A07",
@@ -2256,27 +2258,28 @@
       ],
       "science_order": null,
       "science_section": null,
-      "title": "Fıtrî düzen ve iradî etik",
+      "title": "Fıtrî Düzen ve İradeli Ahlak: Hüküm, Hayatın Devamı ve Gerekçeli Yükümlülük",
       "title_en": "Fıtrî Order and Voluntary Ethics: Judgment, the Continuity of Life and Justified Obligation",
       "question": "Fıtrî düzenden iradî etiğe nasıl geçilir?",
       "route": "makaleler/A07.html",
       "reading_status": "public_full_text",
-      "public_version": "v09",
+      "public_version": "v10-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A07/v09/en.html"
+          "path": "publications/A07/v10-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/A07/v09/ku.html"
+          "path": "publications/A07/v10-r01/ku.html"
         }
       ],
-      "files_path": "publications/A07/v09/index.html",
-      "machine_path": "publications/A07/v09/MACHINE-READABLE.json",
+      "files_path": "publications/A07/v10-r01/index.html",
+      "machine_path": "publications/A07/v10-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25497921"
     },
     {
       "key": "A08",
@@ -2288,27 +2291,28 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Niyet, eylem, sonuç ve sorumluluk",
+      "title": "Niyet, Eylem, Sonuç ve Sorumluluk",
       "title_en": "Intention, Action, Outcome and Responsibility",
       "question": "Gözlenen sonuçtan niyet ve sorumluluk hakkında ne çıkarılabilir?",
       "route": "makaleler/A08.html",
       "reading_status": "public_full_text",
-      "public_version": "v09",
+      "public_version": "v10-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A08/v09/en.html"
+          "path": "publications/A08/v10-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/A08/v09/ku.html"
+          "path": "publications/A08/v10-r01/ku.html"
         }
       ],
-      "files_path": "publications/A08/v09/index.html",
-      "machine_path": "publications/A08/v09/MACHINE-READABLE.json",
+      "files_path": "publications/A08/v10-r01/index.html",
+      "machine_path": "publications/A08/v10-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25498002"
     },
     {
       "key": "A09",
@@ -2320,18 +2324,28 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Zanistarast’ta hüküm, etik ve nihai hesap verme",
+      "title": "Zanistarast’ta Hüküm, Etik ve Nihai Hesap Verme",
       "title_en": "Judgment, Ethics and Final Accountability in Zanistarast",
       "question": "Nihai hesap verme etik hükmü nasıl etkiler?",
       "route": "makaleler/A09.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v10-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A09/v10-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A09/v10-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A09/v10-r01/index.html",
+      "machine_path": "publications/A09/v10-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25498186"
     },
     {
       "key": "Y03-AHLAKI-DIKKAT-01",
@@ -2343,18 +2357,28 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Ahlaki körlük ve normalleştirme",
-      "title_en": "Moral Blindness and Normalization: Knowing, Caring and Reorienting",
+      "title": "Ahlaki Körlük ve Normalleştirme",
+      "title_en": "Moral Blindness and Normalization",
       "question": "Normalleşme ahlaki dikkati nasıl etkiler?",
       "route": "makaleler/Y03-AHLAKI-DIKKAT-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-AHLAKI-DIKKAT-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25498176"
     },
     {
       "key": "Y03-TASIYICI-OZERKLIK-01",
@@ -2391,18 +2415,28 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Kurucu örneklikten kurumsal ölçütlere",
-      "title_en": "From Foundational Exemplarity to Institutional Criteria: Sīra, Principle, and Context of Application",
+      "title": "Kurucu Örneklikten Kurumsal Ölçütlere",
+      "title_en": "From Foundational Exemplarity to Institutional Criteria",
       "question": "Kurucu örneklik kurumsal ölçüte nasıl çevrilir?",
       "route": "makaleler/Y03-ORNEKLIK-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-ORNEKLIK-01/v03-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-ORNEKLIK-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-ORNEKLIK-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-ORNEKLIK-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25498201"
     },
     {
       "key": "NK-AXIO-C08",
@@ -2414,22 +2448,32 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Newroza Kawa Aksiyolojisi",
-      "title_en": "The Axiology of Newroza Kawa",
+      "title": "Newroza Kawa Aksiyolojisi: Çatışan Değerler ve Kamusal Karar",
+      "title_en": "The Axiology of Newroza Kawa: Conflicting Values in Public Decisions",
       "question": "Kurumlar çatışan değerleri hangi gerekçeyle sıralayabilir?",
       "route": "makaleler/NK-AXIO-C08.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-AXIO-C08/v01-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-AXIO-C08/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-AXIO-C08/v01-r01/index.html",
+      "machine_path": "publications/NK-AXIO-C08/v01-r01/MACHINE-READABLE.json",
       "related_articles": [
         "Y03-KULTUR-DEGER-01",
         "A07",
         "A08",
         "A20",
         "Y03-OPTIMALLIK-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25497933"
     },
     {
       "key": "L2-K01",
@@ -2626,27 +2670,28 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı",
+      "title": "Cevaptan Sonra: Yardım Geçmişi ve Sonraki Öğretim Kararı",
       "title_en": "After the Answer: Assistance History and the Next Teaching Decision",
       "question": "Önceki yardım sonraki öğretim kararını nasıl değiştirir?",
       "route": "makaleler/A24.html",
       "reading_status": "public_full_text",
-      "public_version": "v08-r01",
+      "public_version": "v09-r01",
       "full_text": [
         {
           "language": "en",
-          "path": "publications/A24/v08-r01/en.html"
+          "path": "publications/A24/v09-r01/en.html"
         },
         {
           "language": "ku",
-          "path": "publications/A24/v08-r01/ku.html"
+          "path": "publications/A24/v09-r01/ku.html"
         }
       ],
-      "files_path": "publications/A24/v08-r01/index.html",
-      "machine_path": "publications/A24/v08-r01/MACHINE-READABLE.json",
+      "files_path": "publications/A24/v09-r01/index.html",
+      "machine_path": "publications/A24/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25498140"
     },
     {
       "key": "A23",
@@ -2658,18 +2703,28 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı",
+      "title": "Bütünleşik Eğitim: Etik Amaçlar, Erişilebilir Etkinlikler ve Öğrenme Kanıtı",
       "title_en": "Integrated Education: Ethical Aims, Accessible Activities and Evidence of Learning",
       "question": "Etik eğitim amacı ile öğrenme kanıtı nasıl ilişkilidir?",
       "route": "makaleler/A23.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v08-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A23/v08-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A23/v08-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A23/v08-r01/index.html",
+      "machine_path": "publications/A23/v08-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25498203"
     },
     {
       "key": "A17",

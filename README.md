@@ -47,6 +47,8 @@ The full author preprint includes four tables, three maps and six equations. Sub
 
 # After the Answer: Assistance History and the Next Teaching Decision
 
+[Güncel sürüm v09-r01](makaleler/A24.html) · [DOI](https://doi.org/10.5281/zenodo.25498140).
+
 Piştî Bersivê: Dîroka Alîkariyê û Biryara Hînkirinê ya Paşîn
 
 Veysi yê MALA SAF · https://orcid.org/0009-0000-8560-6826
@@ -58,6 +60,8 @@ Original DOI: https://doi.org/10.5281/zenodo.25060867 · CC BY 4.0
 Complete original English author preprint and separately labelled AI-assisted Kurmancî translation. Six tables, seven equations and seven references are retained. Independent human translation review is not recorded. The translation cites the original DOI and receives no DOI of its own. See TRANSLATION.json. The cases and checks are conditional analyses. ChatGPT/Codex assisted conceptual organisation, source and corpus comparison, drafting, translation, selected literature checks, code-assisted finite checks and publication formatting. AI assistance is not authorship, independent external peer review or new participant evidence. The sole human author takes responsibility for the content.
 
 # A08 v09 - Intention, Action, Outcome and Responsibility
+
+[Güncel sürüm v10-r01](makaleler/A08.html) · [DOI](https://doi.org/10.5281/zenodo.25498002).
 
 Niyet, Kirin, Encam û Berpirsiyarî
 
@@ -74,6 +78,8 @@ Niyet, Kirin, Encam û Berpirsiyarî
 # hebun-zanabun
 
 ## A07 v09 — Fıtrî Order and Voluntary Ethics: Judgment, the Continuity of Life and Justified Obligation
+
+[Güncel sürüm v10-r01](makaleler/A07.html) · [DOI](https://doi.org/10.5281/zenodo.25497921).
 
 [Original DOI](https://doi.org/10.5281/zenodo.24938921) · [English](publications/A07/v09/en.html) · [Kurmancî](publications/A07/v09/ku.html) · [All files](publications/A07/v09/index.html) · [Complete machine-readable texts](publications/A07/v09/MACHINE-READABLE.json). CC BY 4.0 Author preprint. Complete AI-assisted Kurmancî v09-ku-t01 and Source Cj translation; final human translation acceptance not recorded; no translation DOI or Zenodo translation. Three tables, five equations and references retained. Medium distribution excluded by the author.
 
@@ -116,6 +122,8 @@ Niyet, Kirin, Encam û Berpirsiyarî
 **Transitions Between Dimensions: Identity, Carriers, and Threshold Conditions** · [DOI](https://doi.org/10.5281/zenodo.24787001) · [English](publications/Y03-GECIS-01/v02/en.html) · [Kurmancî](publications/Y03-GECIS-01/v02/ku.html) · [Machine-readable text](publications/Y03-GECIS-01/v02/MACHINE-READABLE.json). CC BY 4.0; AI assistance disclosed; final human translation acceptance not recorded.
 
 ## Y03-KULTUR-DEGER-01 v03 — original preprint and Kurmancî
+
+[Güncel sürüm v04-r01](makaleler/Y03-KULTUR-DEGER-01.html) · [DOI](https://doi.org/10.5281/zenodo.25498117).
 
 **Cross-Cultural Value Assessment: Common Standards, Local Meaning, and Reasoned Disagreement** · [DOI](https://doi.org/10.5281/zenodo.24764050) · [English](publications/Y03-KULTUR-DEGER-01/v03/en.html) · [Kurmancî](publications/Y03-KULTUR-DEGER-01/v03/ku.html) · [Machine-readable text](publications/Y03-KULTUR-DEGER-01/v03/MACHINE-READABLE.json). CC BY 4.0; AI assistance disclosed; final human translation acceptance not recorded.
 
@@ -163,6 +171,8 @@ Author preprint; kabul veya bağımsız dış hakemlik sonucu değildir. AI dest
 
 
 **Y03-KOTULUK-01 v02 — Evil, Agency and the Contraction of Being: Distinguishing Moral Agents from Natural Harm** [açık preprint olarak yayımlandı](https://zenodo.org/records/24725810).
+
+[Güncel sürüm v03-r01](makaleler/Y03-KOTULUK-01.html) · [DOI](https://doi.org/10.5281/zenodo.25498039).
 
 - [İngilizce tam metin](publications/Y03-KOTULUK-01/v02/en.html) · [Kurmancî tam çeviri v02-ku-t01](publications/Y03-KOTULUK-01/v02/ku.html)
 - [Tam metin JSON](publications/Y03-KOTULUK-01/v02/MACHINE-READABLE.json) · [JSON-LD](publications/Y03-KOTULUK-01/v02/scholarly-article.jsonld) · [Özgün PDF](publications/Y03-KOTULUK-01/v02/Y03-KOTULUK-01-v02-EN.pdf)

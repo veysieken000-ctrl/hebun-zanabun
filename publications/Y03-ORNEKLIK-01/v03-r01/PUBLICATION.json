@@ -1,0 +1,167 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "Y03-ORNEKLIK-01",
+  "code": "NK-AXIO-46",
+  "execution_order": 59,
+  "queue_position": 56,
+  "version": "v03-r01",
+  "scientific_version": "v03-r01",
+  "title": "From Foundational Exemplarity to Institutional Criteria",
+  "titles": {
+    "en": "From Foundational Exemplarity to Institutional Criteria",
+    "tr": "Kurucu Örneklikten Kurumsal Ölçütlere",
+    "kmr": "Ji Mînakbûna Damezrîner Ber bi Pîvanên Sazî ve"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-21",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25498201",
+  "doi_url": "https://doi.org/10.5281/zenodo.25498201",
+  "zenodo_record_url": "https://zenodo.org/records/25498201",
+  "concept_doi": "10.5281/zenodo.25498200",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/Y03-ORNEKLIK-01/v03-r01/index.html",
+  "english": "publications/Y03-ORNEKLIK-01/v03-r01/en.html",
+  "kurmanci": "publications/Y03-ORNEKLIK-01/v03-r01/ku.html",
+  "machine_readable": "publications/Y03-ORNEKLIK-01/v03-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v03-r01",
+      "source_doi": "10.5281/zenodo.25498201",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "A committee can record an objection to an aid priority criterion hours before its first binding decision while the person empowered to review it receives the relevant material too late. This study asks how the commitment to consultation in Newroza Kawa’s adoption of the Prophet Muhammad as its foundational exemplar can support an institutional criterion for timely challenge. The analysis separates textual and historical grounds for a principle from the grounds for adopting a present institutional means. Four constructed cases hold the filing time fixed and vary delivery for review and competence over the objection. A second comparison traces how uncertainty and changes in the evidence affect the assessment. The results distinguish a usable pre-decision opportunity from an actual review, a changed decision, and a remedy that reaches the affected person. The review period belongs to the constructed procedure and gives a conditional result for that procedure.",
+    "kmr": "Di Newroza Kawayê de mînakbûna Pêxember Mihemed ji bo edalet, dilovanî û parastina emanetê bingeheke dînî û normatîf e. Ev gotar dipirse ka ev bingeh di biryareke dabeşkirina alîkariyê de bi şertên çi dibe garantiyeke sazî ya îtirazê. Ji heman saeta tomarê dest pê dikim û dema ku dosye digihîje vekolîner ji desthilata wî ya ku dikare li ser sedema îtirazê kar bike vediqetînim. Di mînakên çêkirî de tomara wergirtinê, derfeta vekolîna berî biryarê, biryara sererastkirinê û bandora wê delîlên cuda dixwazin. Encama alîkariyê di heman pêvajoyê de dikare paş biryara girêdayî ve were sererastkirin û berî dema pêdiviyê bigihîje kesî. Her wiha, diyar dibe ka delîleke nû mercê ku berê nezelal bû zelal dike an mercê ku bingehê encama berê bû diguherîne. Analîz mercên mînakan dide ber hev û bandora saziyên rastîn pîvan nake."
+  },
+  "files": [
+    {
+      "file": "article/Y03-ORNEKLIK-01-EN-v03-r01.docx",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.docx",
+      "bytes": 19566,
+      "sha256": "97993e46b624f7e3b69a6a7e842ccd11ad21559f717878100c39e7f2b31f464c",
+      "git_blob": "e6a18f159d50db8128748deba1ef3b69740defb1",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25498201/files/Y03-ORNEKLIK-01-EN-v03-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-EN-v03-r01.md",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.md",
+      "bytes": 21566,
+      "sha256": "8395a9b68b13bdb7f9713119360e21bd024117b9ef45a8b9028329599726dbf0",
+      "git_blob": "06c0d99f135680a96ee3c14c27dadc5ce92a59af",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25498201/files/Y03-ORNEKLIK-01-EN-v03-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.pdf",
+      "bytes": 141303,
+      "sha256": "f22c3866068d9b9f1e0b6ed79dfcebe29ed8577320222b9524ec7612647ce499",
+      "git_blob": "749ccc73e75ff6400373f4c29fbc91e6b1a500bb",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25498201/files/Y03-ORNEKLIK-01-EN-v03-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-KU-v03-r01.md",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.md",
+      "bytes": 20484,
+      "sha256": "3f069da6e40d0a0effaa65eb72c782dd26bb581f4f292124ed38696d5964c0d5",
+      "git_blob": "05a6083025c16f4364e1d354c29cbcc25c8d6af8",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/en.html",
+      "bytes": 27469,
+      "sha256": "eb354a1a67bf6195cd83497d5a237ed8e8d22036b16db5d91da6fd545421b2f6",
+      "git_blob": "84cf9ff249a66b7b101a3a7b8f75a95560c80ac4",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/en.html"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.fulltext.json",
+      "bytes": 23053,
+      "sha256": "ccb641f5e707712f8122d25b62175fa23dfd186427507a1b353bf06b2996da25",
+      "git_blob": "108267106511a2e43710dc0f1de319a10739b373",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-EN-v03-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/ku.html",
+      "bytes": 25968,
+      "sha256": "9c4c8d0c9c106c0a59fd15274986453002bbfd014e228e3d6516e91797d335f0",
+      "git_blob": "b7ddc111207829c82ba4a93570aaeacd5b830370",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/ku.html"
+    },
+    {
+      "file": "article/Y03-ORNEKLIK-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.fulltext.json",
+      "bytes": 21894,
+      "sha256": "5ef19905b32e16967490ec64be743a869bdff9c046745d61e26e85751806a64e",
+      "git_blob": "f07b9b88284a296461cf8ee960e7edf0fa178681",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/article/Y03-ORNEKLIK-01-KU-v03-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/CITATION.bib",
+      "bytes": 237,
+      "sha256": "dcb14959e87685451abe2d23d39592d5d3736565daa176176d35f53e44f1694e",
+      "git_blob": "a178648caede787228b200314d084640ba8f5c36",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/index.html",
+      "bytes": 4971,
+      "sha256": "e5201facd561790e841e6b9dcdacf1a093284ac504ad42baa70388fe02b05861",
+      "git_blob": "2c553ec786391225c4cb74f9b77b042342c591ef",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/Y03-ORNEKLIK-01/v03-r01/MACHINE-READABLE.json",
+      "bytes": 6512,
+      "sha256": "64694aa7d1200ebdf3db60454eeafed71845544556d35bf9626663ea5f5c16ec",
+      "git_blob": "fa3d9f2f5adde5fcc55edfe593ac5da0407d9d1d",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/MACHINE-READABLE.json"
+    }
+  ]
+}
