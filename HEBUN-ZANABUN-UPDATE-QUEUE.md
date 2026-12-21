@@ -1,8 +1,8 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
-**48. Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk v04-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A27/v04-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**48. Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk v04-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A27/v04-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/133aa354142a6cb43ed42ee5939f1cffb8b112b6/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**49. Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/index.html). Araştırma sitesi listesine devir bekliyor.
+**49. Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/133aa354142a6cb43ed42ee5939f1cffb8b112b6/RESEARCH-SITE-UPDATE-QUEUE.md).
 
 **52. Tahsisattan zamanında kullanılabilir desteğe v04-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A26/v04-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/bbae47689c84e47bd6195ab6f21daf8be99c1d96/RESEARCH-SITE-UPDATE-QUEUE.md).
 
