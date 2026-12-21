@@ -1,0 +1,144 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "Y03-OPTIMALLIK-01",
+  "version": "v03-r01",
+  "scientific_version": "v03-r01",
+  "doi": "10.5281/zenodo.25471270",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "author": "Veysi yê MALA SAF",
+  "files": [
+    {
+      "file": "article/Y03-OPTIMALLIK-01-EN-v03-r01.docx",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.docx",
+      "bytes": 25429,
+      "sha256": "e921b26cced7c3227d140dfbbd6d14c0245c4d41cd281237690025ad04398821",
+      "git_blob": "4800cf5cf1a8f7243a70f6c7d78f0190ad1a4c64",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25471270/files/Y03-OPTIMALLIK-01-EN-v03-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-EN-v03-r01.md",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.md",
+      "bytes": 31253,
+      "sha256": "4fd40c827a7393ca24272fa8fb6d7bc4ef40ea580f360ff1cb7834be44f0c206",
+      "git_blob": "049575c62215fc303eadbf3679eea5bb80effe5c",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25471270/files/Y03-OPTIMALLIK-01-EN-v03-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.pdf",
+      "bytes": 192659,
+      "sha256": "c94982ccd22088ca6f55178873f905ee1d5bfc2549e2ae73f806342516a9ce01",
+      "git_blob": "110cc6392eeb28f481fbbac8ce0962e20b63e721",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25471270/files/Y03-OPTIMALLIK-01-EN-v03-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-KU-v03-r01.md",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.md",
+      "bytes": 37333,
+      "sha256": "50c7a80c6400463a1e5183082332d3d987985ae5713eb16430b2609844234cfa",
+      "git_blob": "285ed50fe24591e031dff81e87f0cb356032598c",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/en.html",
+      "bytes": 39000,
+      "sha256": "44cdee34273ed89301eec3826a0d7b4e430c261c50bba1d31ab401fc4fa156f1",
+      "git_blob": "8116a4c171ffd085a6b73fd5cbf7bd97f9268d06",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/en.html"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.fulltext.json",
+      "bytes": 33106,
+      "sha256": "241bad046b73f217674c4d2b1afdabdd5ba6fb6ed83670bcc5d3a9387c9e312b",
+      "git_blob": "fdd5563c5b4945913682bf2f91ae2580fb0cdcc8",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-EN-v03-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/ku.html",
+      "bytes": 45292,
+      "sha256": "b8124138d93b71ca8df22d6ae738b867bd017dc8c9a9f7381126d43fdcd3fccb",
+      "git_blob": "a9beeb5741d86b7630181a92a81331ed9efb988d",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/ku.html"
+    },
+    {
+      "file": "article/Y03-OPTIMALLIK-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.fulltext.json",
+      "bytes": 39397,
+      "sha256": "975110bbe5d7708405b01b917f76c11d3528f6ab390f50e8ee82b1e1b90cdf8d",
+      "git_blob": "393fc7a55891a7cf9093e5c05459ba1e2d13dc27",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/article/Y03-OPTIMALLIK-01-KU-v03-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/CITATION.bib",
+      "bytes": 242,
+      "sha256": "b70dbab56b9a9ab8c2b760b0850b1fa00292e69defc0e4dcb2701643f7e11149",
+      "git_blob": "a1008fd749f8be63620574d879de8271b92bb1a7",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/Y03-OPTIMALLIK-01/v03-r01/index.html",
+      "bytes": 5197,
+      "sha256": "f4d8a29b9f72422a9aff6e9feb9a318afc7c8b58510a0498356f9aadaab26643",
+      "git_blob": "d7b15c1bb4553a23e9e13bced2bb451ca79015c1",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/index.html"
+    }
+  ],
+  "texts": [
+    {
+      "language": "en",
+      "html": "en.html",
+      "markdown": "article/Y03-OPTIMALLIK-01-EN-v03-r01.md",
+      "role": "DOI_BEARING_ENGLISH_PUBLICATION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "full_text_json": "article/Y03-OPTIMALLIK-01-EN-v03-r01.fulltext.json",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT"
+    },
+    {
+      "language": "kmr",
+      "html": "ku.html",
+      "markdown": "article/Y03-OPTIMALLIK-01-KU-v03-r01.md",
+      "role": "KURMANJI_TRANSLATION_OF_THE_SAME_ENGLISH_VERSION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "full_text_json": "article/Y03-OPTIMALLIK-01-KU-v03-r01.fulltext.json",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT",
+      "source_doi": "10.5281/zenodo.25471270",
+      "separate_doi": null
+    }
+  ],
+  "publication_record": "PUBLICATION.json"
+}

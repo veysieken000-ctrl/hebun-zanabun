@@ -1,7 +1,7 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
   "version": "publication-navigation-2026-12-13-v2",
-  "updated_on": "2026-12-20",
+  "updated_on": "2026-12-21",
   "author": "Veysi yê MALA SAF",
   "counts": {
     "total": 73,
@@ -2088,19 +2088,29 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih",
+      "title": "Mabûn’da Kabul Edilebilirlik, Pareto Etkinliği ve Adil Tercih",
       "title_en": "Admissibility, Pareto Efficiency and Fair Choice in Mabûn",
       "question": "Pareto etkinliği adil tercih için ne sağlar?",
       "route": "makaleler/Y03-OPTIMALLIK-01.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v03-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/Y03-OPTIMALLIK-01/v03-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/Y03-OPTIMALLIK-01/v03-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/Y03-OPTIMALLIK-01/v03-r01/index.html",
+      "machine_path": "publications/Y03-OPTIMALLIK-01/v03-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25471270"
     },
     {
       "key": "A27",
@@ -2112,19 +2122,29 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk",
+      "title": "Mabûn Ekonomi Meclisi: Uzmanlık, Katılım ve Sorumluluk",
       "title_en": "The Mabûn Economy Council: Expertise, Participation and Responsibility",
       "question": "Ekonomi Meclisinde uzmanlık ve katılım nasıl bağlanır?",
       "route": "makaleler/A27.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v04-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A27/v04-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A27/v04-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A27/v04-r01/index.html",
+      "machine_path": "publications/A27/v04-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01",
         "A25"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25471268"
     },
     {
       "key": "Y03-EMEK-EMANET-01",
