@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**58. Kültürler Arası Değer Değerlendirmesi v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498117).
+
 **57. Ahlaki Körlük ve Normalleştirme v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498176).
 
 **56. Kötülük, Faillik ve Varlığın Daralması v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498039).
@@ -178,7 +180,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 47. [x] **A27 — Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk** · Katalog 48 · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25471268) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A27/v04-r01/index.html)
 48. [x] **Y03-EMEK-EMANET-01 — Mabûn’da emek, emanet ve temel ihtiyaç hakkı** · Katalog 47 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25460622) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/index.html)
 49. [ ] **Y03-KOTULUK-01 — Kötülük, Faillik ve Varlığın Daralması** · Katalog 56 · v03-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498039)
-50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler arası değer değerlendirmesi** · v03 · `AWAITING_ZENODO_HANDOFF`
+50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler Arası Değer Değerlendirmesi** · Katalog 58 · v04-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498117)
 51. [ ] **A07 — Fıtrî Düzen ve İradeli Ahlak: Hüküm, Hayatın Devamı ve Gerekçeli Yükümlülük** · Katalog 54 · v10-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25497921)
 52. [ ] **A08 — Niyet, Eylem, Sonuç ve Sorumluluk** · Katalog 55 · v10-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498002)
 53. [ ] **A09 — Zanistarast’ta hüküm, etik ve nihai hesap verme** · v09 · `AWAITING_ZENODO_HANDOFF`

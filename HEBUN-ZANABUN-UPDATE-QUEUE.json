@@ -80,6 +80,75 @@
       "upstream_checked": true
     },
     {
+      "queue_key": "Y03-KULTUR-DEGER-01@v04-r01",
+      "queue_position": 50,
+      "execution_order": 58,
+      "article_id": "Y03-KULTUR-DEGER-01",
+      "code": "NK-AXIO-11",
+      "scientific_version": "v04-r01",
+      "target_version": "v04-r01",
+      "title": "Cross-Cultural Value Assessment",
+      "title_tr": "Kültürler Arası Değer Değerlendirmesi",
+      "title_kmr": "Nirxandina Nirxan di Navbera Çandan de",
+      "current_showcase_version": "v03",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25498117",
+      "zenodo_url": "https://zenodo.org/records/25498117",
+      "concept_doi": "10.5281/zenodo.24764049",
+      "previous_version_doi": "10.5281/zenodo.24764050",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-21",
+      "existing_article_route": "makaleler/Y03-KULTUR-DEGER-01.html",
+      "current_reading_route": "publications/Y03-KULTUR-DEGER-01/v03/index.html",
+      "target_reading_route": "publications/Y03-KULTUR-DEGER-01/v04-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "Y03-KULTUR-DEGER-01-EN-v04-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 22159,
+          "sha256": "f173afa174f8b26c0a68515889307ad3522ec6357831dc07ccfca951739342b5",
+          "zenodo_md5": "0e66f4617e1581d4a5e9450283280826",
+          "download_url": "https://zenodo.org/records/25498117/files/Y03-KULTUR-DEGER-01-EN-v04-r01.md?download=1"
+        },
+        {
+          "filename": "Y03-KULTUR-DEGER-01-EN-v04-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 20257,
+          "sha256": "a9017aa57effe2b54e9a5611479af0151b47d8d20ba5c9824bfa6762c95d4e2b",
+          "zenodo_md5": "440855f5e99d7a57ba5fda3d0b6f5ece",
+          "download_url": "https://zenodo.org/records/25498117/files/Y03-KULTUR-DEGER-01-EN-v04-r01.docx?download=1"
+        },
+        {
+          "filename": "Y03-KULTUR-DEGER-01-EN-v04-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 138296,
+          "sha256": "3cd50624a4580654310795c3a6b04cc07ac3870970afcb8fb327cde7e362534a",
+          "zenodo_md5": "7c080cbc80855a4330facf949767f3ce",
+          "download_url": "https://zenodo.org/records/25498117/files/Y03-KULTUR-DEGER-01-EN-v04-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25498117",
+        "record_url": "https://zenodo.org/records/25498117",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
       "queue_key": "A07@v10-r01",
       "queue_position": 51,
       "execution_order": 54,
@@ -2417,7 +2486,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 5,
+    "pending": 6,
     "completed": 52,
     "total": 73,
     "ZS": 36,
@@ -17580,29 +17649,56 @@
     },
     {
       "queue_position": 50,
-      "execution_order": null,
+      "execution_order": 58,
       "article_id": "Y03-KULTUR-DEGER-01",
       "code": "NK-AXIO-11",
       "legacy_number": 11,
       "phase": "NK",
       "title": "Kültürler arası değer değerlendirmesi",
-      "scientific_version": "v03",
-      "queue_key": "Y03-KULTUR-DEGER-01@v03",
+      "scientific_version": "v04-r01",
+      "queue_key": "Y03-KULTUR-DEGER-01@v04-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 50,
+          "execution_order": null,
+          "article_id": "Y03-KULTUR-DEGER-01",
+          "code": "NK-AXIO-11",
+          "legacy_number": 11,
+          "phase": "NK",
+          "title": "Kültürler arası değer değerlendirmesi",
+          "scientific_version": "v03",
+          "queue_key": "Y03-KULTUR-DEGER-01@v03",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": "v03",
+          "article_route": "makaleler/Y03-KULTUR-DEGER-01.html",
+          "current_reading_route": "publications/Y03-KULTUR-DEGER-01/v03/index.html",
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v03",
       "article_route": "makaleler/Y03-KULTUR-DEGER-01.html",
       "current_reading_route": "publications/Y03-KULTUR-DEGER-01/v03/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25498117",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/Y03-KULTUR-DEGER-01/v04-r01/index.html"
     },
     {
       "queue_position": 51,
