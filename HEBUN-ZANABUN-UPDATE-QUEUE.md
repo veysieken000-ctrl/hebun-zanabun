@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**56. Kötülük, Faillik ve Varlığın Daralması v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498039).
+
 **54. Fıtrî Düzen ve İradeli Ahlak: Hüküm, Hayatın Devamı ve Gerekçeli Yükümlülük v10-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25497921).
 
 **55. Niyet, Eylem, Sonuç ve Sorumluluk v10-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498002).
@@ -51,7 +53,7 @@ Güncelleme: 2026-12-21 · Europe/Istanbul. Tamamlanan: **52/73**.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** Y03-KOTULUK-01@v02.
+**Sıradaki açık kayıt:** Y03-KOTULUK-01@v03-r01.
 
 5. VAROLMA-DUZEN-SISTEM-01 v02-r01: İngilizce/Kurmancî tam metinler, okuma ve indirme dosyaları, dört şekil, DOI ve katalog bağlantıları vitrinde tamamlandı. 32 dosya sabit depo kaydından ve canlı yayından birebir doğrulandı. Aynı sürüm araştırma sitesi listesine devredilip iki liste dosyası geri okundu. Önceki onay engeli yazarın açık onayıyla kapandı. Site satırı yeni sürüm için işaretsizdir; Türkçe kaynak doğrulaması ve site yayını site sohbetinin görevidir. Sıradaki vitrin işi 8. Y03-GECIS-01 v03-r01.
 
@@ -173,7 +175,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 46. [x] **Y03-OPTIMALLIK-01 — Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih** · Katalog 49 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25471270) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-OPTIMALLIK-01/v03-r01/index.html)
 47. [x] **A27 — Mabûn Ekonomi Meclisi: uzmanlık, katılım ve sorumluluk** · Katalog 48 · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25471268) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A27/v04-r01/index.html)
 48. [x] **Y03-EMEK-EMANET-01 — Mabûn’da emek, emanet ve temel ihtiyaç hakkı** · Katalog 47 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25460622) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/index.html)
-49. [ ] **Y03-KOTULUK-01 — Kötülük, faillik ve varlığın daralması** · v02 · `AWAITING_ZENODO_HANDOFF`
+49. [ ] **Y03-KOTULUK-01 — Kötülük, Faillik ve Varlığın Daralması** · Katalog 56 · v03-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498039)
 50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler arası değer değerlendirmesi** · v03 · `AWAITING_ZENODO_HANDOFF`
 51. [ ] **A07 — Fıtrî Düzen ve İradeli Ahlak: Hüküm, Hayatın Devamı ve Gerekçeli Yükümlülük** · Katalog 54 · v10-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25497921)
 52. [ ] **A08 — Niyet, Eylem, Sonuç ve Sorumluluk** · Katalog 55 · v10-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498002)
