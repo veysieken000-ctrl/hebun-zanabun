@@ -356,6 +356,75 @@
       "upstream_checked": true
     },
     {
+      "queue_key": "Y03-ORNEKLIK-01@v03-r01",
+      "queue_position": 56,
+      "execution_order": 59,
+      "article_id": "Y03-ORNEKLIK-01",
+      "code": "NK-AXIO-46",
+      "scientific_version": "v03-r01",
+      "target_version": "v03-r01",
+      "title": "From Foundational Exemplarity to Institutional Criteria",
+      "title_tr": "Kurucu Örneklikten Kurumsal Ölçütlere",
+      "title_kmr": "Ji Mînakbûna Damezrîner Ber bi Pîvanên Sazî ve",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25498201",
+      "zenodo_url": "https://zenodo.org/records/25498201",
+      "concept_doi": "10.5281/zenodo.25498200",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-21",
+      "existing_article_route": "makaleler/Y03-ORNEKLIK-01.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/Y03-ORNEKLIK-01/v03-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "Y03-ORNEKLIK-01-EN-v03-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 21566,
+          "sha256": "8395a9b68b13bdb7f9713119360e21bd024117b9ef45a8b9028329599726dbf0",
+          "zenodo_md5": "5c7a779af6cfbc5e14d9da72f22366f6",
+          "download_url": "https://zenodo.org/records/25498201/files/Y03-ORNEKLIK-01-EN-v03-r01.md?download=1"
+        },
+        {
+          "filename": "Y03-ORNEKLIK-01-EN-v03-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 19566,
+          "sha256": "97993e46b624f7e3b69a6a7e842ccd11ad21559f717878100c39e7f2b31f464c",
+          "zenodo_md5": "8e83be278a43f206248897452c279e4b",
+          "download_url": "https://zenodo.org/records/25498201/files/Y03-ORNEKLIK-01-EN-v03-r01.docx?download=1"
+        },
+        {
+          "filename": "Y03-ORNEKLIK-01-EN-v03-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 141303,
+          "sha256": "f22c3866068d9b9f1e0b6ed79dfcebe29ed8577320222b9524ec7612647ce499",
+          "zenodo_md5": "6203ded94ecfbb5dcb2018e515d27343",
+          "download_url": "https://zenodo.org/records/25498201/files/Y03-ORNEKLIK-01-EN-v03-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25498201",
+        "record_url": "https://zenodo.org/records/25498201",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
       "queue_key": "NK-AXIO-C08@v01-r01",
       "queue_position": 57,
       "execution_order": 53,
@@ -2486,7 +2555,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 6,
+    "pending": 7,
     "completed": 52,
     "total": 73,
     "ZS": 36,
@@ -17913,29 +17982,56 @@
     },
     {
       "queue_position": 56,
-      "execution_order": null,
+      "execution_order": 59,
       "article_id": "Y03-ORNEKLIK-01",
       "code": "NK-AXIO-46",
       "legacy_number": 46,
       "phase": "NK",
       "title": "Kurucu örneklikten kurumsal ölçütlere",
-      "scientific_version": "v02",
-      "queue_key": "Y03-ORNEKLIK-01@v02",
+      "scientific_version": "v03-r01",
+      "queue_key": "Y03-ORNEKLIK-01@v03-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 56,
+          "execution_order": null,
+          "article_id": "Y03-ORNEKLIK-01",
+          "code": "NK-AXIO-46",
+          "legacy_number": 46,
+          "phase": "NK",
+          "title": "Kurucu örneklikten kurumsal ölçütlere",
+          "scientific_version": "v02",
+          "queue_key": "Y03-ORNEKLIK-01@v02",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/Y03-ORNEKLIK-01.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/Y03-ORNEKLIK-01.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25498201",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/Y03-ORNEKLIK-01/v03-r01/index.html"
     },
     {
       "queue_position": 57,

@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**59. Kurucu Örneklikten Kurumsal Ölçütlere v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498201).
+
 **58. Kültürler Arası Değer Değerlendirmesi v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498117).
 
 **57. Ahlaki Körlük ve Normalleştirme v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498176).
@@ -186,7 +188,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 53. [ ] **A09 — Zanistarast’ta hüküm, etik ve nihai hesap verme** · v09 · `AWAITING_ZENODO_HANDOFF`
 54. [ ] **Y03-AHLAKI-DIKKAT-01 — Ahlaki Körlük ve Normalleştirme** · Katalog 57 · v03-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498176)
 55. [ ] **Y03-TASIYICI-OZERKLIK-01 — Destekleyici düzenlemeler, bağımlılık ve özerklik** · v02 · `AWAITING_ZENODO_HANDOFF`
-56. [ ] **Y03-ORNEKLIK-01 — Kurucu örneklikten kurumsal ölçütlere** · v02 · `AWAITING_ZENODO_HANDOFF`
+56. [ ] **Y03-ORNEKLIK-01 — Kurucu Örneklikten Kurumsal Ölçütlere** · Katalog 59 · v03-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498201)
 57. [ ] **NK-AXIO-C08 — Newroza Kawa Aksiyolojisi: Çatışan Değerler ve Kamusal Karar** · Katalog 53 · v01-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25497933)
 58. [ ] **L2-K01 — Kayıtlı uyarıdan uygulanmış düzeltmeye** · v08 · `AWAITING_ZENODO_HANDOFF`
 59. [ ] **L3-01 — Düzeltilmiş kanıttan kurumsal telafiye** · v08 · `AWAITING_ZENODO_HANDOFF`
