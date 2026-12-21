@@ -8,8 +8,78 @@
     "en",
     "kmr"
   ],
-  "next_item": "Y03-OPTIMALLIK-01@v02",
-  "pending_items": [],
+  "next_item": "Y03-OPTIMALLIK-01@v03-r01",
+  "pending_items": [
+    {
+      "queue_key": "Y03-OPTIMALLIK-01@v03-r01",
+      "queue_position": 46,
+      "execution_order": 49,
+      "article_id": "Y03-OPTIMALLIK-01",
+      "code": "NK-MAB-48",
+      "scientific_version": "v03-r01",
+      "target_version": "v03-r01",
+      "title": "Admissibility, Pareto Efficiency and Fair Choice in Mabûn",
+      "title_tr": "Mabûn’da Kabul Edilebilirlik, Pareto Etkinliği ve Adil Tercih",
+      "title_kmr": "Di Mabûnê de pejirandinbarî, karîgeriya Pareto û hilbijartina adil",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25471270",
+      "zenodo_url": "https://zenodo.org/records/25471270",
+      "concept_doi": "10.5281/zenodo.25471269",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-21",
+      "existing_article_route": "makaleler/Y03-OPTIMALLIK-01.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/Y03-OPTIMALLIK-01/v03-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "Y03-OPTIMALLIK-01-EN-v03-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 31253,
+          "sha256": "4fd40c827a7393ca24272fa8fb6d7bc4ef40ea580f360ff1cb7834be44f0c206",
+          "zenodo_md5": "025fb76b5b2431ef8dd75359674478eb",
+          "download_url": "https://zenodo.org/records/25471270/files/Y03-OPTIMALLIK-01-EN-v03-r01.md?download=1"
+        },
+        {
+          "filename": "Y03-OPTIMALLIK-01-EN-v03-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 25429,
+          "sha256": "e921b26cced7c3227d140dfbbd6d14c0245c4d41cd281237690025ad04398821",
+          "zenodo_md5": "e2df8d0f69993976fb07c5d7db810f20",
+          "download_url": "https://zenodo.org/records/25471270/files/Y03-OPTIMALLIK-01-EN-v03-r01.docx?download=1"
+        },
+        {
+          "filename": "Y03-OPTIMALLIK-01-EN-v03-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 192659,
+          "sha256": "c94982ccd22088ca6f55178873f905ee1d5bfc2549e2ae73f806342516a9ce01",
+          "zenodo_md5": "345ff372f32f07ed5a2e33c57a5fef10",
+          "download_url": "https://zenodo.org/records/25471270/files/Y03-OPTIMALLIK-01-EN-v03-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25471270",
+        "record_url": "https://zenodo.org/records/25471270",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 1,
@@ -2001,7 +2071,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 0,
+    "pending": 1,
     "completed": 50,
     "total": 73,
     "ZS": 36,
@@ -16304,29 +16374,56 @@
     },
     {
       "queue_position": 46,
-      "execution_order": null,
+      "execution_order": 49,
       "article_id": "Y03-OPTIMALLIK-01",
       "code": "NK-MAB-48",
       "legacy_number": 48,
       "phase": "NK",
       "title": "Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih",
-      "scientific_version": "v02",
-      "queue_key": "Y03-OPTIMALLIK-01@v02",
+      "scientific_version": "v03-r01",
+      "queue_key": "Y03-OPTIMALLIK-01@v03-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 46,
+          "execution_order": null,
+          "article_id": "Y03-OPTIMALLIK-01",
+          "code": "NK-MAB-48",
+          "legacy_number": 48,
+          "phase": "NK",
+          "title": "Mabûn’da kabul edilebilirlik, Pareto etkinliği ve adil tercih",
+          "scientific_version": "v02",
+          "queue_key": "Y03-OPTIMALLIK-01@v02",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/Y03-OPTIMALLIK-01.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/Y03-OPTIMALLIK-01.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25471270",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/Y03-OPTIMALLIK-01/v03-r01/index.html"
     },
     {
       "queue_position": 47,
@@ -18225,8 +18322,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "Y03-OPTIMALLIK-01@v02",
-  "next_ready_queue_key": null,
+  "next_queue_key": "Y03-OPTIMALLIK-01@v03-r01",
+  "next_ready_queue_key": "Y03-OPTIMALLIK-01@v03-r01",
   "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–72 numaralı satırların konumları korunur. Katalog 44 olan NK-RAB-C14 için sabit kuyruk konumu 73’tür.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
