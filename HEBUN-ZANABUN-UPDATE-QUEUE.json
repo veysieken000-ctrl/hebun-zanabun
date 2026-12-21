@@ -11,6 +11,75 @@
   "next_item": "Y03-KOTULUK-01@v02",
   "pending_items": [
     {
+      "queue_key": "A07@v10-r01",
+      "queue_position": 51,
+      "execution_order": 54,
+      "article_id": "A07",
+      "code": "NK-AXIO-21",
+      "scientific_version": "v10-r01",
+      "target_version": "v10-r01",
+      "title": "Fıtrî Order and Voluntary Ethics: Judgment, the Continuity of Life and Justified Obligation",
+      "title_tr": "Fıtrî Düzen ve İradeli Ahlak: Hüküm, Hayatın Devamı ve Gerekçeli Yükümlülük",
+      "title_kmr": "Rêza Fıtrî û Etîka Îradî: Hukum, Berdewamiya Jiyanê û Erka Bi Sedem",
+      "current_showcase_version": "v09",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25497921",
+      "zenodo_url": "https://zenodo.org/records/25497921",
+      "concept_doi": "10.5281/zenodo.24938920",
+      "previous_version_doi": "10.5281/zenodo.24938921",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-21",
+      "existing_article_route": "makaleler/A07.html",
+      "current_reading_route": "publications/A07/v09/index.html",
+      "target_reading_route": "publications/A07/v10-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A07-EN-v10-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 47525,
+          "sha256": "6c2100a3c7bea35dedcc8f182e8bb70ba08bb8be6c78dba64f049c4e2a423296",
+          "zenodo_md5": "b69fb9a3832fa73d49ce97840c076447",
+          "download_url": "https://zenodo.org/records/25497921/files/A07-EN-v10-r01.md?download=1"
+        },
+        {
+          "filename": "A07-EN-v10-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 32602,
+          "sha256": "90220476c42b01eb1bb3235f7ca8ba3d20ab07b8a0555da98278c9cc53487dfb",
+          "zenodo_md5": "00cfff4d0447f70a17333fd6f37516eb",
+          "download_url": "https://zenodo.org/records/25497921/files/A07-EN-v10-r01.docx?download=1"
+        },
+        {
+          "filename": "A07-EN-v10-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 255020,
+          "sha256": "9d52007f3ea7f86ba68468aea82cabee704509cfc3d8f1ce1d1a61ea1e1a520e",
+          "zenodo_md5": "5fce465503f05d054a9842f07a7e409a",
+          "download_url": "https://zenodo.org/records/25497921/files/A07-EN-v10-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25497921",
+        "record_url": "https://zenodo.org/records/25497921",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
       "queue_key": "A08@v10-r01",
       "queue_position": 52,
       "execution_order": 55,
@@ -2210,7 +2279,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 2,
+    "pending": 3,
     "completed": 52,
     "total": 73,
     "ZS": 36,
@@ -17372,29 +17441,56 @@
     },
     {
       "queue_position": 51,
-      "execution_order": null,
+      "execution_order": 54,
       "article_id": "A07",
       "code": "NK-AXIO-21",
       "legacy_number": 21,
       "phase": "NK",
       "title": "Fıtrî düzen ve iradî etik",
-      "scientific_version": "v09",
-      "queue_key": "A07@v09",
+      "scientific_version": "v10-r01",
+      "queue_key": "A07@v10-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 51,
+          "execution_order": null,
+          "article_id": "A07",
+          "code": "NK-AXIO-21",
+          "legacy_number": 21,
+          "phase": "NK",
+          "title": "Fıtrî düzen ve iradî etik",
+          "scientific_version": "v09",
+          "queue_key": "A07@v09",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": "v09",
+          "article_route": "makaleler/A07.html",
+          "current_reading_route": "publications/A07/v09/index.html",
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v09",
       "article_route": "makaleler/A07.html",
       "current_reading_route": "publications/A07/v09/index.html",
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25497921",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/A07/v10-r01/index.html"
     },
     {
       "queue_position": 52,
@@ -18949,7 +19045,7 @@
     "scientific_version"
   ],
   "next_queue_key": "Y03-KOTULUK-01@v02",
-  "next_ready_queue_key": "A08@v10-r01",
+  "next_ready_queue_key": "A07@v10-r01",
   "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–72 numaralı satırların konumları korunur. Katalog 44 olan NK-RAB-C14 için sabit kuyruk konumu 73’tür.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",

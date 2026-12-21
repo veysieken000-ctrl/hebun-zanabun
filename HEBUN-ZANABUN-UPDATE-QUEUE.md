@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**54. Fıtrî Düzen ve İradeli Ahlak: Hüküm, Hayatın Devamı ve Gerekçeli Yükümlülük v10-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25497921).
+
 **55. Niyet, Eylem, Sonuç ve Sorumluluk v10-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25498002).
 
 **53. Newroza Kawa Aksiyolojisi: Çatışan Değerler ve Kamusal Karar v01-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25497933).
@@ -173,7 +175,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 48. [x] **Y03-EMEK-EMANET-01 — Mabûn’da emek, emanet ve temel ihtiyaç hakkı** · Katalog 47 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25460622) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-EMEK-EMANET-01/v03-r01/index.html)
 49. [ ] **Y03-KOTULUK-01 — Kötülük, faillik ve varlığın daralması** · v02 · `AWAITING_ZENODO_HANDOFF`
 50. [ ] **Y03-KULTUR-DEGER-01 — Kültürler arası değer değerlendirmesi** · v03 · `AWAITING_ZENODO_HANDOFF`
-51. [ ] **A07 — Fıtrî düzen ve iradî etik** · v09 · `AWAITING_ZENODO_HANDOFF`
+51. [ ] **A07 — Fıtrî Düzen ve İradeli Ahlak: Hüküm, Hayatın Devamı ve Gerekçeli Yükümlülük** · Katalog 54 · v10-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25497921)
 52. [ ] **A08 — Niyet, Eylem, Sonuç ve Sorumluluk** · Katalog 55 · v10-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25498002)
 53. [ ] **A09 — Zanistarast’ta hüküm, etik ve nihai hesap verme** · v09 · `AWAITING_ZENODO_HANDOFF`
 54. [ ] **Y03-AHLAKI-DIKKAT-01 — Ahlaki körlük ve normalleştirme** · v02 · `AWAITING_ZENODO_HANDOFF`
