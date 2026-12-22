@@ -9,7 +9,77 @@
     "kmr"
   ],
   "next_item": "Y03-TASIYICI-OZERKLIK-01@v02",
-  "pending_items": [],
+  "pending_items": [
+    {
+      "queue_key": "A17@v09-r01",
+      "queue_position": 66,
+      "execution_order": 67,
+      "article_id": "A17",
+      "code": "A17",
+      "scientific_version": "v09-r01",
+      "target_version": "v09-r01",
+      "title": "What a Second Aesthetic Assessment Adds",
+      "title_tr": "İkinci Estetik Değerlendirme Ne Ekler?",
+      "title_kmr": "Nirxandina Duyem a Estetîk Çi Zêde Dike?",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25522010",
+      "zenodo_url": "https://zenodo.org/records/25522010",
+      "concept_doi": "10.5281/zenodo.25522009",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-22",
+      "existing_article_route": "makaleler/A17.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/A17/v09-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A17-EN-v09-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 46558,
+          "sha256": "8d9fe50b55d890475e3474a5f3f921ab6dc348f181940d764076bfa8741a4892",
+          "zenodo_md5": "c143d8454904f1dbb2b6b1100d2d4c2c",
+          "download_url": "https://zenodo.org/records/25522010/files/A17-EN-v09-r01.md?download=1"
+        },
+        {
+          "filename": "A17-EN-v09-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 30611,
+          "sha256": "a01f511c5970da479e6bdf0ecfa7b30cc9be0512d63d89a2877bdd2e36bb8169",
+          "zenodo_md5": "88af0fa9884a53ddb66eda2a434c32dd",
+          "download_url": "https://zenodo.org/records/25522010/files/A17-EN-v09-r01.docx?download=1"
+        },
+        {
+          "filename": "A17-EN-v09-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 246459,
+          "sha256": "0c486a7bd138665ee006a91b35e43fd4b8145784291ebc9dd83ab6fa0a255ae6",
+          "zenodo_md5": "51093425895bc5f9eb48aa479e63c0dc",
+          "download_url": "https://zenodo.org/records/25522010/files/A17-EN-v09-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25522010",
+        "record_url": "https://zenodo.org/records/25522010",
+        "verified_file_count": 3,
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": true
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 1,
@@ -2456,7 +2526,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 0,
+    "pending": 1,
     "completed": 63,
     "total": 73,
     "ZS": 36,
@@ -21141,29 +21211,56 @@
     },
     {
       "queue_position": 66,
-      "execution_order": null,
+      "execution_order": 67,
       "article_id": "A17",
       "code": "NK-ART-37",
       "legacy_number": 37,
       "phase": "NK",
       "title": "İkinci estetik değerlendirme ne ekler?",
-      "scientific_version": "v08",
-      "queue_key": "A17@v08",
+      "scientific_version": "v09-r01",
+      "queue_key": "A17@v09-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 66,
+          "execution_order": null,
+          "article_id": "A17",
+          "code": "NK-ART-37",
+          "legacy_number": 37,
+          "phase": "NK",
+          "title": "İkinci estetik değerlendirme ne ekler?",
+          "scientific_version": "v08",
+          "queue_key": "A17@v08",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/A17.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/A17.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25522010",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/A17/v09-r01/index.html"
     },
     {
       "queue_position": 67,
@@ -21788,7 +21885,7 @@
     "scientific_version"
   ],
   "next_queue_key": "Y03-TASIYICI-OZERKLIK-01@v02",
-  "next_ready_queue_key": null,
+  "next_ready_queue_key": "A17@v09-r01",
   "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–72 numaralı satırların konumları korunur. Katalog 44 olan NK-RAB-C14 için sabit kuyruk konumu 73’tür.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
