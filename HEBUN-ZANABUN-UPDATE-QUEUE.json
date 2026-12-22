@@ -2460,13 +2460,31 @@
       "checked": true,
       "status": "LIVE_PUBLICATION_VERIFIED",
       "article_route": "makaleler/A17.html",
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "version": "v09-r01",
       "doi": "10.5281/zenodo.25522010",
       "completion_evidence_reference": {
         "commit": "30d907b8b72c0230a0b4aabfb7881f938f16e5a9",
         "queue_key": "A17@v09-r01",
         "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A17/v09-r01/index.html"
+      },
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "c97159bd4bd65c1f1a98bfb56230944c0dfa8396",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c97159bd4bd65c1f1a98bfb56230944c0dfa8396",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "698367e211b1d7b8bc1182407e2744a5f24b9ca9",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "fb9283e99fa7affb4676fd4d087034b519654236",
+        "queue_position": 66,
+        "queue_key": "A17@v09-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "ENQUEUED_READBACK_VERIFIED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "30d907b8b72c0230a0b4aabfb7881f938f16e5a9"
       }
     },
     {
@@ -2477,13 +2495,31 @@
       "checked": true,
       "status": "LIVE_PUBLICATION_VERIFIED",
       "article_route": "makaleler/NK-SOC-C10.html",
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "version": "v01-r01",
       "doi": "10.5281/zenodo.25522082",
       "completion_evidence_reference": {
         "commit": "30d907b8b72c0230a0b4aabfb7881f938f16e5a9",
         "queue_key": "NK-SOC-C10@v01-r01",
         "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/index.html"
+      },
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "c97159bd4bd65c1f1a98bfb56230944c0dfa8396",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c97159bd4bd65c1f1a98bfb56230944c0dfa8396",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "698367e211b1d7b8bc1182407e2744a5f24b9ca9",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "fb9283e99fa7affb4676fd4d087034b519654236",
+        "queue_position": 69,
+        "queue_key": "NK-SOC-C10@v01-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "ENQUEUED_READBACK_VERIFIED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "30d907b8b72c0230a0b4aabfb7881f938f16e5a9"
       }
     }
   ],
@@ -21410,7 +21446,7 @@
           "upstream_checked": false
         }
       ],
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v09-r01",
       "article_route": "makaleler/A17.html",
       "current_reading_route": "publications/A17/v09-r01/index.html",
@@ -21422,7 +21458,25 @@
       "upstream_checked": true,
       "target_reading_route": "publications/A17/v09-r01/index.html",
       "showcase_publication_commit": "30d907b8b72c0230a0b4aabfb7881f938f16e5a9",
-      "current_showcase_version": "v09-r01"
+      "current_showcase_version": "v09-r01",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "c97159bd4bd65c1f1a98bfb56230944c0dfa8396",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c97159bd4bd65c1f1a98bfb56230944c0dfa8396",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "698367e211b1d7b8bc1182407e2744a5f24b9ca9",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "fb9283e99fa7affb4676fd4d087034b519654236",
+        "queue_position": 66,
+        "queue_key": "A17@v09-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "ENQUEUED_READBACK_VERIFIED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "30d907b8b72c0230a0b4aabfb7881f938f16e5a9"
+      }
     },
     {
       "queue_position": 67,
@@ -21687,7 +21741,7 @@
         "pages_workflow_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/51084579086"
       },
       "history": [],
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v01-r01",
       "article_route": "makaleler/NK-SOC-C10.html",
       "current_reading_route": "publications/NK-SOC-C10/v01-r01/index.html",
@@ -21699,7 +21753,25 @@
       "upstream_checked": true,
       "target_reading_route": "publications/NK-SOC-C10/v01-r01/index.html",
       "showcase_publication_commit": "30d907b8b72c0230a0b4aabfb7881f938f16e5a9",
-      "current_showcase_version": "v01-r01"
+      "current_showcase_version": "v01-r01",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "c97159bd4bd65c1f1a98bfb56230944c0dfa8396",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c97159bd4bd65c1f1a98bfb56230944c0dfa8396",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "698367e211b1d7b8bc1182407e2744a5f24b9ca9",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "fb9283e99fa7affb4676fd4d087034b519654236",
+        "queue_position": 69,
+        "queue_key": "NK-SOC-C10@v01-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "ENQUEUED_READBACK_VERIFIED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "30d907b8b72c0230a0b4aabfb7881f938f16e5a9"
+      }
     },
     {
       "queue_position": 70,
@@ -22289,7 +22361,25 @@
     "scientific_version": "v01-r01",
     "queue_key": "NK-SOC-C10@v01-r01",
     "showcase_publication_commit": "30d907b8b72c0230a0b4aabfb7881f938f16e5a9",
-    "handoff_state": "HANDOFF_PENDING",
-    "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/index.html"
+    "handoff_state": "ENQUEUED",
+    "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/index.html",
+    "downstream_handoff": {
+      "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+      "branch": "main",
+      "commit": "c97159bd4bd65c1f1a98bfb56230944c0dfa8396",
+      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/c97159bd4bd65c1f1a98bfb56230944c0dfa8396",
+      "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+      "queue_blob": "698367e211b1d7b8bc1182407e2744a5f24b9ca9",
+      "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+      "checklist_blob": "fb9283e99fa7affb4676fd4d087034b519654236",
+      "queue_position": 69,
+      "queue_key": "NK-SOC-C10@v01-r01",
+      "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "target_readback_exact": true,
+      "target_checked": false,
+      "disposition": "ENQUEUED_READBACK_VERIFIED",
+      "target_queue_write_performed_by_this_task": true,
+      "showcase_publication_commit": "30d907b8b72c0230a0b4aabfb7881f938f16e5a9"
+    }
   }
 }

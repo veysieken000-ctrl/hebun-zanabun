@@ -1,8 +1,8 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
-**64. Aile ve Toplumsal Gelişim v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/index.html).
+**64. Aile ve Toplumsal Gelişim v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c97159bd4bd65c1f1a98bfb56230944c0dfa8396/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**67. İkinci Estetik Değerlendirme Ne Ekler? v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A17/v09-r01/index.html).
+**67. İkinci Estetik Değerlendirme Ne Ekler? v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A17/v09-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c97159bd4bd65c1f1a98bfb56230944c0dfa8396/RESEARCH-SITE-UPDATE-QUEUE.md).
 
 **63. Sağlık ve İnsan Bütünlüğü v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/9689f9c6c61d3761de96f0138fe63ac873599208/RESEARCH-SITE-UPDATE-QUEUE.md).
 
