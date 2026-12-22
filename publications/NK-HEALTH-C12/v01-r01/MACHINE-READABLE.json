@@ -1,0 +1,144 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "NK-HEALTH-C12",
+  "version": "v01-r01",
+  "scientific_version": "v01-r01",
+  "doi": "10.5281/zenodo.25522001",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "author": "Veysi yê MALA SAF",
+  "files": [
+    {
+      "file": "article/NK-HEALTH-C12-EN-v01-r01.docx",
+      "path": "publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.docx",
+      "bytes": 18256,
+      "sha256": "ea5004ca30885c07718e094868e110852b39cfee0a241f09621295f252f25f4f",
+      "git_blob": "832cae2cce4b5a389ffc8882fbc92bd0dbf036b6",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25522001/files/NK-HEALTH-C12-EN-v01-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-HEALTH-C12-EN-v01-r01.md",
+      "path": "publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.md",
+      "bytes": 17973,
+      "sha256": "8f1a47abbc65ffe22ae3a4fe24f1876b1864e8aef66f424170e7aa47609428d2",
+      "git_blob": "50d8b72f35d19f07eb7f58030361dcc8168ce8dd",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25522001/files/NK-HEALTH-C12-EN-v01-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-HEALTH-C12-EN-v01-r01.pdf",
+      "path": "publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.pdf",
+      "bytes": 132074,
+      "sha256": "af4b297a45dd2e6acb5e78eb27951fcea585e0d76f9068cca1c524070fb6791c",
+      "git_blob": "b65daaa5b69d500434d8f8905627cf8208f7460f",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25522001/files/NK-HEALTH-C12-EN-v01-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-HEALTH-C12-KU-v01-r01.md",
+      "path": "publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-KU-v01-r01.md",
+      "bytes": 19741,
+      "sha256": "310ed2679e1af2ec9072880457278bf6f8020f41a08261b2405f5bf7f768c406",
+      "git_blob": "b5d19b3958e8108eab2321b0a7011de87b7609e1",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-KU-v01-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/NK-HEALTH-C12/v01-r01/en.html",
+      "bytes": 23602,
+      "sha256": "7ca23c3028784d1396eb5f12116122bb5c0bd75ebca14bf4e98b375aecd36119",
+      "git_blob": "047dd0b507502cb75a375f1ef655ece1131e674e",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/en.html"
+    },
+    {
+      "file": "article/NK-HEALTH-C12-EN-v01-r01.fulltext.json",
+      "path": "publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.fulltext.json",
+      "bytes": 19682,
+      "sha256": "92a0dc17b64957b8d3e78b28878af9d94956ec20dd8774c509a437090986e3f9",
+      "git_blob": "dab547f634d82f541222144aafc583393e193885",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/NK-HEALTH-C12/v01-r01/ku.html",
+      "bytes": 25489,
+      "sha256": "c995e57516a88a1a22dc169d4cffa9d80a5e77ffd22f90335f40a8fd4260ee1f",
+      "git_blob": "416f4809102285560827eed4853b4b32a08a8dbc",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/ku.html"
+    },
+    {
+      "file": "article/NK-HEALTH-C12-KU-v01-r01.fulltext.json",
+      "path": "publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-KU-v01-r01.fulltext.json",
+      "bytes": 21662,
+      "sha256": "0285c0a6481f41a7645fce46a486f64b32dd445b170ea1e08ef3b2f1f72a8959",
+      "git_blob": "aa34b7014cd94b7f646fc3c6e966f8027e6f00ad",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-KU-v01-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/NK-HEALTH-C12/v01-r01/CITATION.bib",
+      "bytes": 206,
+      "sha256": "754c1a21961c356479804fc84899599823738559cd4521977ead0c27814dbb1f",
+      "git_blob": "c0f0a5e4a6524c911bac2a7c9ed48c0c7c7b9ee8",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/NK-HEALTH-C12/v01-r01/index.html",
+      "bytes": 5061,
+      "sha256": "e111141974e165c94f040e544460d1e2e0522a6898ff853330f5f526921c5b50",
+      "git_blob": "022b2abd9fda76eb582e83728e18e2fabf1a6693",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html"
+    }
+  ],
+  "texts": [
+    {
+      "language": "en",
+      "html": "en.html",
+      "markdown": "article/NK-HEALTH-C12-EN-v01-r01.md",
+      "full_text_json": "article/NK-HEALTH-C12-EN-v01-r01.fulltext.json",
+      "role": "DOI_BEARING_ENGLISH_PUBLICATION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT"
+    },
+    {
+      "language": "kmr",
+      "html": "ku.html",
+      "markdown": "article/NK-HEALTH-C12-KU-v01-r01.md",
+      "full_text_json": "article/NK-HEALTH-C12-KU-v01-r01.fulltext.json",
+      "role": "KURMANJI_TRANSLATION_OF_THE_SAME_ENGLISH_VERSION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT",
+      "source_doi": "10.5281/zenodo.25522001",
+      "separate_doi": null
+    }
+  ],
+  "publication_record": "PUBLICATION.json"
+}

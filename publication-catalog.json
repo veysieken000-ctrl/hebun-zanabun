@@ -1,7 +1,7 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
   "version": "publication-navigation-2026-12-13-v2",
-  "updated_on": "2026-12-21",
+  "updated_on": "2026-12-22",
   "author": "Veysi yê MALA SAF",
   "counts": {
     "total": 73,
@@ -2860,17 +2860,27 @@
       "title_en": "Health and Human Wholeness",
       "question": "Hizmete erişim ile bütüncül iyilik hali nasıl ayrılır?",
       "route": "makaleler/NK-HEALTH-C12.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-HEALTH-C12/v01-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-HEALTH-C12/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-HEALTH-C12/v01-r01/index.html",
+      "machine_path": "publications/NK-HEALTH-C12/v01-r01/MACHINE-READABLE.json",
       "related_articles": [
         "A13",
         "A12",
         "Y03-TASIYICI-OZERKLIK-01",
         "A26"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25522001"
     },
     {
       "key": "NK-HIST-C13",
