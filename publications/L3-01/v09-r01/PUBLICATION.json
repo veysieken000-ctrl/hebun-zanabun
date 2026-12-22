@@ -1,0 +1,171 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "L3-01",
+  "code": "NK-RAS-40",
+  "execution_order": 74,
+  "queue_position": 59,
+  "version": "v09-r01",
+  "scientific_version": "v09-r01",
+  "title": "From Revised Evidence to Institutional Remedy: A Versioned Decision Account",
+  "titles": {
+    "en": "From Revised Evidence to Institutional Remedy: A Versioned Decision Account",
+    "tr": "Düzeltilmiş Kanıttan Kurumsal Telafiye: Sürümlü Bir Karar Hesabı",
+    "kmr": "Ji Delîla Sererastkirî ber bi Telafiya Sazî ve: Daxuyaniya Biryarê bi Guhertoyan"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-22",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25522128",
+  "doi_url": "https://doi.org/10.5281/zenodo.25522128",
+  "zenodo_record_url": "https://zenodo.org/records/25522128",
+  "concept_doi": "10.5281/zenodo.25522127",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "previous_version_doi": null,
+  "reading_page": "publications/L3-01/v09-r01/index.html",
+  "english": "publications/L3-01/v09-r01/en.html",
+  "kurmanci": "publications/L3-01/v09-r01/ku.html",
+  "machine_readable": "publications/L3-01/v09-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v09-r01",
+      "source_doi": "10.5281/zenodo.25522128",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "When may an institution report that it has remedied the practical consequence of a decision made on defective evidence? This article develops a versioned account of the obligations between an evidence revision and a checked remedy. It reconstructs the roles of Zanabûn, Rasterast and Rabûn and tests their institutional application with a fictional learning room. The analysis traces the revised premise to the decisions that used it, then tests whether the applicable mandate, executed operation and completed check can be linked to the same target. Two sets of records can list the same decisions, deployments and check outcomes yet support different conclusions when the links between them differ. In the constructed comparison, the mandate-to-action link and the link from the passing check to the public display jointly establish the specified remedy. An adverse finding, missing linkage and mutually inconsistent records give different grounds for leaving or reopening an issue. Separate histories show how verified notice and staffing changes can coexist with unresolved participation, usable reasons or access. A joint completion claim must be evaluated over common compatible histories; separate possibilities cannot be assembled into an evidenced common outcome. The results concern the stipulated case and record scope. The effects of adopting the procedure in real institutions remain an empirical question.",
+    "kmr": "Saziyek kengî dikare bibêje ku wê encama pratîk a biryareke li ser delîleke biqasûr telafî kiriye? Ev gotar erkên di navbera sererastkirina delîlê û telafiya piştrastkirî de bi guhertoyan vedikole. Di odeyeke xwendinê ya xeyalî de bingehê sererastkirî heta biryarên ku wî bi kar anîne tê şopandin. Dû re tê pirsîn gelo desthilata derbasdar, çalakiya pêkanî û kontrola qediyayî bi heman hedefê ve tên girêdan. Du dosyeyên heman biryar, çalakî û encamên kontrolê rêz dikin dikarin bi girêdanên cuda encamên cuda bidin. Di mînakê de girêdana biryara desthilatdar bi çalakiyê re û girêdana kontrola serkeftî bi ekrana giştî re bi hev re telafiya diyarkirî piştrast dikin. Encamê neyînî, girêdana winda û tomarên nakok semedên cihê ne ji bo vekirî hiştina pirsgirêkê an vekolîna wê ji nû ve. Guhertina ragihandin û lîsteya karmendan dikare bi pirsên vekirî yên beşdarî, sedema bikaranînbar û gihîştinê re hebe. Îdiaya temamkirina hevpar divê di dîrokçeyên hevpar ên bi delîlê re li hevhatî de bê nirxandin. Bandora usulê li saziyên rastîn pirseke empirîk e."
+  },
+  "files": [
+    {
+      "file": "article/L3-01-EN-v09-r01.docx",
+      "path": "publications/L3-01/v09-r01/article/L3-01-EN-v09-r01.docx",
+      "bytes": 31922,
+      "sha256": "4ebc307fd6665d333694a821fdbd92934bc568297e8bb9d54453e5815ff8c982",
+      "git_blob": "18a10f6d1e50f4accb14b1645407569d17d6b81e",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/article/L3-01-EN-v09-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25522128/files/L3-01-EN-v09-r01.docx?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L3-01-EN-v09-r01.md",
+      "path": "publications/L3-01/v09-r01/article/L3-01-EN-v09-r01.md",
+      "bytes": 49777,
+      "sha256": "e79b6438bbc065455f7c4baf03d491dc0f2dae6d33c648d1eb58f393084b7794",
+      "git_blob": "4250b9e5b0d273fee6bfccfdfec0c80655ba494e",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/article/L3-01-EN-v09-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25522128/files/L3-01-EN-v09-r01.md?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L3-01-EN-v09-r01.pdf",
+      "path": "publications/L3-01/v09-r01/article/L3-01-EN-v09-r01.pdf",
+      "bytes": 264564,
+      "sha256": "2a92984212a7bc150763128aa337b1c0a5158cd2a463ef47760272b53853a1ed",
+      "git_blob": "ae4bffd21c911b54b5b0fd40149e5d5698d11096",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/article/L3-01-EN-v09-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25522128/files/L3-01-EN-v09-r01.pdf?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L3-01-KU-v09-r01.md",
+      "path": "publications/L3-01/v09-r01/article/L3-01-KU-v09-r01.md",
+      "bytes": 38580,
+      "sha256": "c360fabab7f5b2696c4fb83e4f3d4dbac592b1ff5727188fe8c6e8eb5a3cf8db",
+      "git_blob": "b81275d73f8a6a44edeab83862295c3ceb983f98",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/article/L3-01-KU-v09-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/L3-01/v09-r01/en.html",
+      "bytes": 74098,
+      "sha256": "3ac11f9b372ffe1fdc79e6ef0c50424dbf856d9574e8b89814580ea92855227a",
+      "git_blob": "9b7f5b9d6fbcc53ff143e34b4098d6fff2264365",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/en.html"
+    },
+    {
+      "file": "article/L3-01-EN-v09-r01.fulltext.json",
+      "path": "publications/L3-01/v09-r01/article/L3-01-EN-v09-r01.fulltext.json",
+      "bytes": 51895,
+      "sha256": "c9de47655818f5f03ba34552e3fdeb67a5badd08582ccb4c805e6e41674571d2",
+      "git_blob": "5c9bc885b46295718c60f411c3ed2ed8ab62b24e",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/article/L3-01-EN-v09-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/L3-01/v09-r01/ku.html",
+      "bytes": 67551,
+      "sha256": "d235b0ded622cb8a4c2fb10eb41697f9ca8e1a4c2d0036e1552a9718d1835c75",
+      "git_blob": "fa135f3cb023247dea1c2d9678d95d15720b337a",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/ku.html"
+    },
+    {
+      "file": "article/L3-01-KU-v09-r01.fulltext.json",
+      "path": "publications/L3-01/v09-r01/article/L3-01-KU-v09-r01.fulltext.json",
+      "bytes": 40410,
+      "sha256": "6f241f023f046d709fc966620d5d8856bc84351b20f1f8bb9353da94b4063893",
+      "git_blob": "706e4dfbe47a2d7ab5f67937f019ce8ac9d49be4",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/article/L3-01-KU-v09-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/L3-01/v09-r01/CITATION.bib",
+      "bytes": 247,
+      "sha256": "df0701a587eafaf3c21650e5c0efdcf48c42da393a3d270b10971854b8c00a8a",
+      "git_blob": "c1990beb0801e2d765c2d9d27175bfbc68e4c830",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/L3-01/v09-r01/index.html",
+      "bytes": 5412,
+      "sha256": "eb597de4ed902bfdc97b0b146089c412b6262243d879257a6839433cc7e831c3",
+      "git_blob": "37afd780f23ad49e2029ad83fdf81e27ff76bbb2",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/L3-01/v09-r01/MACHINE-READABLE.json",
+      "bytes": 6169,
+      "sha256": "023247864f5cff8926d5fb7d63c80f46158f9df96240430a16a4a02ad872b97a",
+      "git_blob": "8c73b327742ba4499dc6687c9f9a5b7e6fcc7372",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

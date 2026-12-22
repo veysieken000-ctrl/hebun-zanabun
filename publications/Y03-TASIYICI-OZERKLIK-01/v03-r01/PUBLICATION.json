@@ -1,0 +1,171 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "Y03-TASIYICI-OZERKLIK-01",
+  "code": "NK-AXIO-38",
+  "execution_order": 65,
+  "queue_position": 55,
+  "version": "v03-r01",
+  "scientific_version": "v03-r01",
+  "title": "Supportive Arrangements and Dependency: Support, Options and the Continuity of Autonomy",
+  "titles": {
+    "en": "Supportive Arrangements and Dependency: Support, Options and the Continuity of Autonomy",
+    "tr": "Taşıyıcı Düzen ve Bağımlılık: Destek, Seçenekler ve Özerkliğin Sürekliliği",
+    "kmr": "Rêzûmanên Piştgiriyê, Girêdayîbûn û Xweserî: Piştgirî, Vebijark û Berdewamiya Xweseriyê"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-22",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25522145",
+  "doi_url": "https://doi.org/10.5281/zenodo.25522145",
+  "zenodo_record_url": "https://zenodo.org/records/25522145",
+  "concept_doi": "10.5281/zenodo.25522144",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "previous_version_doi": null,
+  "reading_page": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/index.html",
+  "english": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/en.html",
+  "kurmanci": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/ku.html",
+  "machine_readable": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v03-r01",
+      "source_doi": "10.5281/zenodo.25522145",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "Two arrangements can meet the same need today while leaving the person with different opportunities to direct tomorrow's support. This study examines support continuity, usable alternatives, decision control and contestation. It combines conceptual argument, primary comparisons, matched fictional cases and finite models. An available route in every condition is insufficient when the person must choose before knowing which condition obtains. An interval calculation identifies when actual bridging assistance closes a gap during a provider change. A two-stage case then separates the provision of temporary assistance from the authority and timely information needed to revise a provisional decision. Where the bridge covers the transition, the person directs the revision and reliable information arrives by the last usable commitment time, a policy can select the appropriate route in both conditions. The method also preserves uncertainty in incomplete records. Its conclusions concern a specified person, support goal and period. Wider autonomy and institutional performance require independent evidence.",
+    "kmr": "Du rêzûman dikarin îro heman hewcedariyê pêk bînin û derfetên cuda ji bo ku kes sibê piştgiriya xwe bi rê ve bibe bihêlin. Ev lêkolîn berdewamiya piştgiriyê, vebijarkên bikaranînbar, desthilata li ser biryarê û derfeta îtîrazê vedikole. Gerekçeya têgehî, berawirdên destpêkî, mînakên avakirî yên bi şertên hevber û modelên sînordar bi hev re tên bikaranîn. Dema kes divê berî zanîna şertê ku pêk tê hilbijêre, hebûna rêyekê di her şertî de têr nake. Hesabeke navberên demî diyar dike kengî alîkariya ku bi rastî di dema derbasbûnê de tê dayîn, dema dabînker tê guhertin, valahiyê digire. Piştre mînakeke du gavî peydakirina alîkariya demkî ji desthilat û agahiya di dema xwe de ya ji bo guhertina biryareke demkî hewce cuda dike. Dema piştgiriya dema derbasbûnê navbera hewce digire, kes guhertina biryarê bi rê ve dibe û agahiya pêbawer heta dema dawî ya bikaranînbar ji bo pêkanîna biryarê digihîje, rêgezeke biryardanê dikare di her du şertan de rêya guncaw hilbijêre. Rêbaz nediyariya tomarên netemam jî diparêze. Encamên wê bi kes, armanca piştgiriyê û demeke diyarkirî ve girêdayî ne. Xweseriya berfirehtir û performansa sazî delîlên cuda dixwazin."
+  },
+  "files": [
+    {
+      "file": "article/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.docx",
+      "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/article/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.docx",
+      "bytes": 26749,
+      "sha256": "f7906a265148a41e97a9ef144bf81b4bd6e81115ff81c0819ac1e8eb3d0f2480",
+      "git_blob": "1c63bae765936e85ad0397b704fa3e1e396aeaa7",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/article/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25522145/files/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.docx?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.md",
+      "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/article/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.md",
+      "bytes": 35493,
+      "sha256": "08797e9bf998768f36400a0c788827d5c6861b52814ee308b95ae3a6de7cc34f",
+      "git_blob": "858b3e6734180e2aafcf716eeee1378240b205bd",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/article/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25522145/files/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.md?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.pdf",
+      "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/article/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.pdf",
+      "bytes": 216489,
+      "sha256": "78619e0ea3115b95ca4fa50608e21958a3a4f8ca6e7cd8bc1b71305a1825da13",
+      "git_blob": "39900b0caa992cbf08ec2242396247a7d70e2a6f",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/article/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25522145/files/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.pdf?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/Y03-TASIYICI-OZERKLIK-01-KU-v03-r01.md",
+      "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/article/Y03-TASIYICI-OZERKLIK-01-KU-v03-r01.md",
+      "bytes": 39288,
+      "sha256": "b6e498f7a0c464a24c3895362ca5eac4506fc554c78dbb90e39bcccb822d4e2c",
+      "git_blob": "335acab5fa08fdb352bed05800b4b1c4a1e81a9c",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/article/Y03-TASIYICI-OZERKLIK-01-KU-v03-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/en.html",
+      "bytes": 46406,
+      "sha256": "fc1d86446ddd5c892e6492454a7e80f25e44b11799c21be3940af89f27aee111",
+      "git_blob": "18f28964c663f206db54c084d8be5bb873d3c26a",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/en.html"
+    },
+    {
+      "file": "article/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.fulltext.json",
+      "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/article/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.fulltext.json",
+      "bytes": 37299,
+      "sha256": "f560d1eef73cb2787efe731a52829304c22c01e2b10dc95114a8d3a153757862",
+      "git_blob": "74fd184d97b3068a63ba9389740df5a1d39121fa",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/article/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/ku.html",
+      "bytes": 50380,
+      "sha256": "9f46f4b1f52280f666d0d2fbe55ff23f3e19ec2abb35c79fead626cd13dda0ba",
+      "git_blob": "835b0ce2e49e9ef825a8f032992bc95de4706d3b",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/ku.html"
+    },
+    {
+      "file": "article/Y03-TASIYICI-OZERKLIK-01-KU-v03-r01.fulltext.json",
+      "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/article/Y03-TASIYICI-OZERKLIK-01-KU-v03-r01.fulltext.json",
+      "bytes": 41259,
+      "sha256": "1bd81828cb6026453653f2247db162ad90c533b16d25835bd8e9e6a81fd8c630",
+      "git_blob": "65693e2549faa39719f8184fc5ebc46793acf472",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/article/Y03-TASIYICI-OZERKLIK-01-KU-v03-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/CITATION.bib",
+      "bytes": 278,
+      "sha256": "d83b76c7ac839de84572ca4ae3a19a6e4fe890278364bf51923dc76ebac9f9b7",
+      "git_blob": "7d44f4e25d52fcedc2bfe8578a0d8736a419be36",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/index.html",
+      "bytes": 5474,
+      "sha256": "f3eac2a986cff8cc27422d559dd3cf61a8c5553b611379266910d5c85440c827",
+      "git_blob": "4db81d6a55f89e2568375fa03b8df4579f3f5929",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/MACHINE-READABLE.json",
+      "bytes": 7043,
+      "sha256": "d2df3a2c799d4a8a4a77b578709cb0ee0897d40eb6e73b83f0f1b1b1e3df0d71",
+      "git_blob": "5d8c03a792c5fa031782da78d1f90f31f6e32725",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

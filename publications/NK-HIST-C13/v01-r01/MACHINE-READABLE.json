@@ -1,0 +1,147 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "NK-HIST-C13",
+  "version": "v01-r01",
+  "scientific_version": "v01-r01",
+  "doi": "10.5281/zenodo.25522089",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "author": "Veysi yê MALA SAF",
+  "files": [
+    {
+      "file": "article/NK-HIST-C13-EN-v01-r01.docx",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.docx",
+      "bytes": 16407,
+      "sha256": "b41fbae1926bb607c6ebab62643bd7d4361790c674f5904312616649ea18c1d3",
+      "git_blob": "c3b407743b2ac3268731e12f6def041ebb1a4dd1",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25522089/files/NK-HIST-C13-EN-v01-r01.docx?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-HIST-C13-EN-v01-r01.md",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.md",
+      "bytes": 12358,
+      "sha256": "4da3f2ac1926e6e2eb3f6b08371b81527b7accd59d2c8a0a66c85d7fb63d091d",
+      "git_blob": "02503fb8b6053f501171a21289e31bd856510c78",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25522089/files/NK-HIST-C13-EN-v01-r01.md?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-HIST-C13-EN-v01-r01.pdf",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.pdf",
+      "bytes": 113922,
+      "sha256": "ee02f1621050b74c26c263e219092d7f060622fb72ce3d15f67ad3d7fc605644",
+      "git_blob": "a13c293ec3105a03b5afd20b6607c0662f6a5081",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25522089/files/NK-HIST-C13-EN-v01-r01.pdf?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-HIST-C13-KU-v01-r01.md",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.md",
+      "bytes": 12760,
+      "sha256": "3de5b3ab76d9088348e7c903b522b8dc74b0b8acf690bddf2b114bd736437a03",
+      "git_blob": "cb3f382c738338720c3b32bc8ef14c0e61c81e56",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/NK-HIST-C13/v01-r01/en.html",
+      "bytes": 17315,
+      "sha256": "300541559781525f2045ed1a3d65ef4c7b52f4863bcc2351bd2f165b25d00bd5",
+      "git_blob": "e3c4b38c4510ae1e3113d5403a9c037786f7e196",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HIST-C13/v01-r01/en.html"
+    },
+    {
+      "file": "article/NK-HIST-C13-EN-v01-r01.fulltext.json",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.fulltext.json",
+      "bytes": 13801,
+      "sha256": "c8c9c6a2e5cb23fa955f1fb977f62efe8dcc3ef33fe179334da90deeeb8aa51b",
+      "git_blob": "d07b5124eb6684a3ae2f35933c1d69b1424bbd1b",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-EN-v01-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/NK-HIST-C13/v01-r01/ku.html",
+      "bytes": 17683,
+      "sha256": "3f6b347ff9ba8644dca962d696ea6143d487963df2f022a67e5f5f6aa465be81",
+      "git_blob": "829316cab987cd372c31ed71b81e422b78900c0c",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HIST-C13/v01-r01/ku.html"
+    },
+    {
+      "file": "article/NK-HIST-C13-KU-v01-r01.fulltext.json",
+      "path": "publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.fulltext.json",
+      "bytes": 14262,
+      "sha256": "a0072cd89add17f7f93afdb793053c66ec3100072c2cea6e451b2661c24ee785",
+      "git_blob": "183f15ee81466919c29065a34556fdb11cccead4",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HIST-C13/v01-r01/article/NK-HIST-C13-KU-v01-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/NK-HIST-C13/v01-r01/CITATION.bib",
+      "bytes": 265,
+      "sha256": "aeb8706afad3282b51aa1faf635d8291260b1b83fc745115f02267e39c63ccdd",
+      "git_blob": "a796901e700d5be5a0c0b73953f80b9f1c9af57e",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HIST-C13/v01-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/NK-HIST-C13/v01-r01/index.html",
+      "bytes": 5094,
+      "sha256": "eefe0eb5b8f327d39e092e855b4cb1804785272052d464729f68a1f47b54a2f8",
+      "git_blob": "fe0d17e3623234ea9afbdf07f5492699a719c297",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HIST-C13/v01-r01/index.html"
+    }
+  ],
+  "texts": [
+    {
+      "language": "en",
+      "html": "en.html",
+      "markdown": "article/NK-HIST-C13-EN-v01-r01.md",
+      "full_text_json": "article/NK-HIST-C13-EN-v01-r01.fulltext.json",
+      "role": "DOI_BEARING_ENGLISH_PUBLICATION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT"
+    },
+    {
+      "language": "kmr",
+      "html": "ku.html",
+      "markdown": "article/NK-HIST-C13-KU-v01-r01.md",
+      "full_text_json": "article/NK-HIST-C13-KU-v01-r01.fulltext.json",
+      "role": "KURMANJI_TRANSLATION_OF_THE_SAME_ENGLISH_VERSION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT",
+      "source_doi": "10.5281/zenodo.25522089",
+      "separate_doi": null
+    }
+  ],
+  "publication_record": "PUBLICATION.json"
+}

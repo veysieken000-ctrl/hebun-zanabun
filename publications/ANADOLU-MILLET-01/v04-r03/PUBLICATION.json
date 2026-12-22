@@ -1,0 +1,171 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "ANADOLU-MILLET-01",
+  "code": "NK-SOC-39",
+  "execution_order": 69,
+  "queue_position": 68,
+  "version": "v04-r03",
+  "scientific_version": "v04-r03",
+  "title": "The Anatolia Civic Nation: Conditions for Joining Newroza Kawa and a Plan for Institutional Transition",
+  "titles": {
+    "en": "The Anatolia Civic Nation: Conditions for Joining Newroza Kawa and a Plan for Institutional Transition",
+    "tr": "Anatolia Milleti: Newroza Kawa’ya Katılım Koşulları ve Kurumsal Geçiş Planı",
+    "kmr": "Miletê Anatolia: Mercên Beşdarbûna Newroza Kawa û Plana Derbasbûna Sazî"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-22",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25522041",
+  "doi_url": "https://doi.org/10.5281/zenodo.25522041",
+  "zenodo_record_url": "https://zenodo.org/records/25522041",
+  "concept_doi": "10.5281/zenodo.25522040",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "previous_version_doi": null,
+  "reading_page": "publications/ANADOLU-MILLET-01/v04-r03/index.html",
+  "english": "publications/ANADOLU-MILLET-01/v04-r03/en.html",
+  "kurmanci": "publications/ANADOLU-MILLET-01/v04-r03/ku.html",
+  "machine_readable": "publications/ANADOLU-MILLET-01/v04-r03/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v04-r03",
+      "source_doi": "10.5281/zenodo.25522041",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "This article proposes conditions under which Anatolia could join a Kurdistan-centred Middle Eastern union within the Newroza Kawa civilization project. Admission requires an institutional break with compulsory identity and denial of documented abuses, democratic authorization, usable language and remedy guarantees, accountable resources and continuity of existing rights. A historical comparison distinguishes Turkic settlement and state formation, local conversion, migration, dispossession, language shift and present self-identification. Claims about emotional intelligence, fertility after war or disaster, and intensified expressions of belonging are examined as separate hypotheses. The proposal uses Anatolia as a voluntary civic name, Turkish as a common official language alongside effective multilingual services, and a shared historical inheritance with named communities and distinct records. Admission requires public and verifiable adoption of Rabûn governance, the Mabûn economy, the Zanistarast scientific synthesis, and the Rasterast approach and Verification Filter. The proposed seat of the union’s three councils is Amed in the proposed State of Kurdistan. The founding rationale for Amed brings four cultural emphases together through fıtrat and the equal dignity of the children of Adam. A constructed comparison shows why equal service totals can conceal the loss of time to challenge a decision. The framework sets conditions for evaluating a proposed step. Actual membership, consent and outcomes require their own evidence and legally effective decisions.",
+    "kmr": "Ev gotar şertên ku Anatolia di nav projeya şaristaniya Newroza Kawa de dikare pê bibe endamê yekîtiyeke Rojhilata Navîn a bi navenda Kurdistanê pêşniyar dike. Ji bo pejirandina endamtiyê qutbûna sazî ji nasnameya mecbûrî û înkarkirina neheqiyên tomarkirî, destûra demokratîk, garantiyên bikaranînbar ên ziman û çareseriyê, çavkaniyên ku hesabê wan tê dayîn û berdewamiya mafên heyî hewce ne. Berawirdeke dîrokî bicihbûna komên ku bi zimanên malbata Tirkî diaxivîn û damezrandina dewletan, guhertina dîn a herêmî, koç, destdanîna li ser milk, guhertina ziman û xwenasandina niha ji hev cuda dike. Îdiayên li ser zekaya hestî, zayîn piştî şer an felaketê û bihêzbûna derbirîna aidiyetê wek hîpotezên cuda tên vekolîn. Pêşniyar Anatolia wek navekî dilxwazî yê civaka welatîtiyê û Tirkî wek zimanê fermî yê hevpar li gel xizmetên pirzimanî yên bi bandor bi kar tîne. Mîrateya dîrokî ya hevpar navên civakan û tomarên wan ên cuda diparêze. Endamtî pejirandin û pêkanîna eşkere û piştrastkirinbar a pergala Rabûnê, modela aborî ya Mabûnê, senteza zanistî ya Zanistarast û nêzîkatî û parzûna piştrastkirinê ya Rasterast dixwaze. Cihê her sê meclîsên yekîtiyê li Amedê, di nav Dewleta Kurdistanê ya pêşniyarkirî de ye. Hinceta damezrîner a Amedê çar temayên çandî li ser bingeha fitreta hevpar û rûmeta wekhev a zarokên Adem dicivîne. Berawirdeke avakirî nîşan dide ka hejmarên giştî yên wekhev ên xizmetê çawa dikarin windabûna dema îtirazkirina li biryarekê veşêrin. Çarçove şertên nirxandina gaveke pêşniyarkirî diyar dike. Endamtiya rastîn, razîbûn û encam delîlên xwe û biryarên bi bandora hiqûqî dixwazin."
+  },
+  "files": [
+    {
+      "file": "article/ANADOLU-MILLET-01-EN-v04-r03.docx",
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.docx",
+      "bytes": 32188,
+      "sha256": "b628d05c21f3205ba604b298b82de8a511a10ee6dc2da63b3573962b67b07a8c",
+      "git_blob": "c8dc8019846f8c2d167869304d70db168ee0cc1c",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.docx",
+      "zenodo_url": "https://zenodo.org/records/25522041/files/ANADOLU-MILLET-01-EN-v04-r03.docx?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/ANADOLU-MILLET-01-EN-v04-r03.md",
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.md",
+      "bytes": 45985,
+      "sha256": "77f72575e6a72c473c752b9bfb3f679ec9a16042afb4ac5d4aca6be9c2f830fd",
+      "git_blob": "02a2bd212b774600384b9d7ae4055d97b6e009f7",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.md",
+      "zenodo_url": "https://zenodo.org/records/25522041/files/ANADOLU-MILLET-01-EN-v04-r03.md?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/ANADOLU-MILLET-01-EN-v04-r03.pdf",
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.pdf",
+      "bytes": 235937,
+      "sha256": "2cc1e49d419bb79ccc2d9f61fc0b3fc8f9cef5e74081a6825b253a16c6d05adf",
+      "git_blob": "786c4c5effd71689693cf2465409dedb52195dde",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.pdf",
+      "zenodo_url": "https://zenodo.org/records/25522041/files/ANADOLU-MILLET-01-EN-v04-r03.pdf?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/ANADOLU-MILLET-01-KU-v04-r03.md",
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.md",
+      "bytes": 49571,
+      "sha256": "f08981ba6bf494813085bf2d7f91105f080d7ab268a1ee340318a553df4c4bb8",
+      "git_blob": "01b428a1280051fc9831d3811bdee16172bca3dd",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/en.html",
+      "bytes": 56307,
+      "sha256": "22c7ab5d5175e29dca471c7c89c2e4e26ccdebaa12de7d7b688d0d84cc55593c",
+      "git_blob": "171967ebe81f7cd266234a8d68f77cfedb90970f",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/en.html"
+    },
+    {
+      "file": "article/ANADOLU-MILLET-01-EN-v04-r03.fulltext.json",
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.fulltext.json",
+      "bytes": 48252,
+      "sha256": "45245fb46e7deb1c4c47a17b0b350ac8e7f2ab00a44486c23147d6bfbd5e1390",
+      "git_blob": "c3048782d1421da6400f31a0812c2e8df5fc892d",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-EN-v04-r03.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/ku.html",
+      "bytes": 59807,
+      "sha256": "0083b6af82b70fdfb523d96c255a6d81ef2632457f1d0effa31db1bc6e9be28e",
+      "git_blob": "c656a934ff47152e5cdd73088017b2dec19ec10b",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/ku.html"
+    },
+    {
+      "file": "article/ANADOLU-MILLET-01-KU-v04-r03.fulltext.json",
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.fulltext.json",
+      "bytes": 51994,
+      "sha256": "ff01c371d06216e729749c980826c86b21943dd3ace4bf9de68647b9bf4e7db6",
+      "git_blob": "c6363db11549c52d213636b74553ce7e58b52787",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/article/ANADOLU-MILLET-01-KU-v04-r03.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/CITATION.bib",
+      "bytes": 286,
+      "sha256": "59d5d0f36685a15252298672bd69243c6f9aeb43df179ac5b7f90d61305b4b11",
+      "git_blob": "8bcc61c9163b80eb7d7854991a3295b7bc8d5562",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/index.html",
+      "bytes": 5874,
+      "sha256": "5651c626b654021eed8091e576d46f4e6d7613b1b468632bb2468417c0bf12ea",
+      "git_blob": "820eca16bae68bab25f41c26a9a8c8e7a51cd616",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/ANADOLU-MILLET-01/v04-r03/MACHINE-READABLE.json",
+      "bytes": 6721,
+      "sha256": "e59a29b495d2d92c4bfb17371a6761f2832ce1772089835125ea2f2261cc25e1",
+      "git_blob": "cb914d0937876e95d41faa06b1fa5337acfb9d46",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/MACHINE-READABLE.json"
+    }
+  ]
+}

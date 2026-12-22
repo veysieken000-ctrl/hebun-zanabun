@@ -41,7 +41,7 @@ Original DOI: https://doi.org/10.5281/zenodo.25084837 · CC BY 4.0
 
 [English full text](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/en.html) · [Türkçe](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/tr.html) · [Kurmancî](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/ku.html) · [Files and citation](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/index.html) · [Complete machine-readable text](publications/VAROLMA-DUZEN-SISTEM-01/v01-r03/MACHINE-READABLE.json)
 
-The full author preprint includes four tables, three maps and six equations. Substantial ChatGPT/OpenAI assistance is disclosed. The complete Kurmancî translation v01-r03-ku-t01 has no separate DOI; final human translation acceptance is not recorded. Independent peer review is not claimed. The central synthesis remains ANA-SENTEZ-01 v07-r01.
+The full author preprint includes four tables, three maps and six equations. Substantial ChatGPT/OpenAI assistance is disclosed. The complete Kurmancî translation v01-r03-ku-t01 has no separate DOI; final human translation acceptance is not recorded. Independent peer review is not claimed. The [current central synthesis](makaleler/ANA-SENTEZ-01.html) has its own version history.
 
 ---
 
@@ -72,6 +72,8 @@ Niyet, Kirin, Encam û Berpirsiyarî
 [Original DOI](https://doi.org/10.5281/zenodo.24993821) · [English](publications/A12/v04/en.html) · [Kurmancî](publications/A12/v04/ku.html) · [All files](publications/A12/v04/index.html) · [Machine-readable complete texts](publications/A12/v04/MACHINE-READABLE.json). CC BY 4.0 Author preprint. Complete AI-assisted Kurmancî v04-ku-t01; final human translation acceptance not recorded; no translation DOI. All sections, seven tables, seven equations, nine references and both accessible supplements are available. Journal acceptance and independent external peer review are not claimed.
 
 # L2-K01 v08 — From a Recorded Warning to an Implemented Correction
+
+[Güncel sürüm v09-r01](makaleler/L2-K01.html) · [DOI](https://doi.org/10.5281/zenodo.25522017).
 
 [Original DOI](https://doi.org/10.5281/zenodo.24974586) · [English](publications/L2-K01/v08/en.html) · [Kurmancî](publications/L2-K01/v08/ku.html) · [All files](publications/L2-K01/v08/index.html) · [Complete machine-readable texts](publications/L2-K01/v08/MACHINE-READABLE.json). CC BY 4.0 Author preprint. Complete AI-assisted Kurmancî v08-ku-t01; final human translation acceptance not recorded; no translation DOI. Four tables, five equations and all references retained.
 
@@ -191,6 +193,8 @@ Author preprint; kabul veya bağımsız dış hakemlik sonucu değildir. AI dest
 - DOI: https://doi.org/10.5281/zenodo.24712241 · CC BY 4.0 · Veysi yê MALA SAF. Yazar ön baskısı. Çeviri AI destekli; son insan çeviri kabulü kayıtlı değil.
 
 **ANA-SENTEZ-01 v07-r01 — Zanistarast Sentezi, merkez makale**
+
+[Güncel sürüm v08-r01](makaleler/ANA-SENTEZ-01.html) · [DOI](https://doi.org/10.5281/zenodo.25538703).
 
 Öz merkezli Hebûn, Zanabûn ve insan dünyası haritaları. [English](publications/ANA-SENTEZ-01/v07-r01/en.html), [Türkçe](publications/ANA-SENTEZ-01/v07-r01/tr.html), [tam Kurmancî çeviri](publications/ANA-SENTEZ-01/v07-r01/ku.html), [PDF](publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.pdf). Özgün DOI: [10.5281/zenodo.25201252](https://doi.org/10.5281/zenodo.25201252). [Tam metin ve makine okuması](publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json). CC BY 4.0.
 

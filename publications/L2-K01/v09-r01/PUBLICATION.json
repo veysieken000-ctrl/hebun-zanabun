@@ -1,0 +1,171 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "L2-K01",
+  "code": "NK-RAS-23",
+  "execution_order": 73,
+  "queue_position": 58,
+  "version": "v09-r01",
+  "scientific_version": "v09-r01",
+  "title": "From a Recorded Warning to an Implemented Correction",
+  "titles": {
+    "en": "From a Recorded Warning to an Implemented Correction",
+    "tr": "Kayıtlı Uyarıdan Uygulanmış Düzeltmeye",
+    "kmr": "Ji Hişyariyeke Tomarkirî ber bi Rastkirineke Cîbicîkirî ve"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-22",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25522017",
+  "doi_url": "https://doi.org/10.5281/zenodo.25522017",
+  "zenodo_record_url": "https://zenodo.org/records/25522017",
+  "concept_doi": "10.5281/zenodo.24974585",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "previous_version_doi": "10.5281/zenodo.24974586",
+  "reading_page": "publications/L2-K01/v09-r01/index.html",
+  "english": "publications/L2-K01/v09-r01/en.html",
+  "kurmanci": "publications/L2-K01/v09-r01/ku.html",
+  "machine_readable": "publications/L2-K01/v09-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v09-r01",
+      "source_doi": "10.5281/zenodo.25522017",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "An institution can confirm an error while the affected service continues to display it. This article distinguishes warning, justified confirmation, authority, usable means, implementation and verification within one decision episode. In a fictional library case, the same confirmation and administrative closure coexist with different conditions for correction. An effective assignment and usable access must overlap long enough for the same actor to perform the remedy by its deadline. Separate records distinguish late authority, late access, an unused opportunity, an implemented remedy awaiting verification and incomplete observation. Additional cases also show how shared communication links can coexist with different correction times and how a fixed horizon distinguishes known outcomes from incomplete follow-up. The findings are conditional on stipulated events and illustrate what an institutional comparison would need to establish. The analysis uses stipulated event histories, an explicit interval criterion and a finite-grid check. It separates a modelled opportunity to act from evidence of actual implementation.",
+    "kmr": "Saziyek dikare xeletiyekê tesdîq bike dema ku xizmeta bandorlêbûyî hîn jî wê nîşan dide. Ev nivîsar ji bo bûyereke biryargirtinê hişyarî, tesdîqkirina bi sedem, desthilat, amrazên bikaranînbar, cîbicîkirin û piştrastkirinê ji hev cuda dike. Di rewşeke xeyalî ya pirtûkxaneyê de, heman tesdîqkirin û girtina îdarî ligel şertên cuda yên rastkirinê hene. Erkdayîneke karîger û gihîştina bikaranînbar divê bi qasî têr li hev werin da ku heman kirde heta dema dawî rastkirinê pêk bîne. Tomarên cuda desthilata dereng, gihîştina dereng, derfeteke bikarnenî, rastkirineke cîbicîkirî ya ku li benda piştrastkirinê ye û çavdêriya netemam ji hev cuda dikin. Rewşên zêde jî nîşan didin ku girêdanên hevpar ên ragihandinê dikarin ligel demên cuda yên rastkirinê hebin û çawa asoyeke sabît encamên zanînî ji şopandina netemam cuda dike. Dîtin bi bûyerên hatine şertkirin ve girêdayî ne û nîşan didin ku berawirdkirineke sazî divê çi saz bike. Analîz dîrokên bûyeran ên hatine şertkirin, pîvaneke eşkere ya navberê û kontroleke torê ya sînordar bi kar tîne. Derfeta kirinê ya di modelê de ji delîla cîbicîkirina rastîn cuda dike."
+  },
+  "files": [
+    {
+      "file": "article/L2-K01-EN-v09-r01.docx",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.docx",
+      "bytes": 22957,
+      "sha256": "be57a7c9725f2d100f3dc06bb225e9967dc4aeac3bffb2399484167f47d4efd1",
+      "git_blob": "2f4937233748dc72e519bde7ca3cc94154fc8c2f",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25522017/files/L2-K01-EN-v09-r01.docx?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-K01-EN-v09-r01.md",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.md",
+      "bytes": 29721,
+      "sha256": "82150b0914a245aa1e4ecf8c2e29ea995a6aa801815ccb2804b3ca8737498ea5",
+      "git_blob": "e713e06fa934c21c37d5c2d64bf479f214ca9103",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25522017/files/L2-K01-EN-v09-r01.md?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-K01-EN-v09-r01.pdf",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.pdf",
+      "bytes": 197061,
+      "sha256": "0835818e133f470cbf29af07ace2ed2ade09ab84f16782637e7f7231624bf11e",
+      "git_blob": "4f5c32bd985afec92d8d3091f97cd6ebfd160597",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25522017/files/L2-K01-EN-v09-r01.pdf?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/L2-K01-KU-v09-r01.md",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.md",
+      "bytes": 32077,
+      "sha256": "10b8e29066adef1892e51b3932f2cd99ef3539d962182c51ff7b427b851d5cae",
+      "git_blob": "b8fcb69054458c5f56e7a86e1f905a69eb5ee2a6",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/L2-K01/v09-r01/en.html",
+      "bytes": 37728,
+      "sha256": "5167d8a1d0b0f5d7aa1cc78d42836c82ce959680c146723d6917dac5e8002e39",
+      "git_blob": "1b1b489c1642d69548391f27b684473d597db6c3",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/en.html"
+    },
+    {
+      "file": "article/L2-K01-EN-v09-r01.fulltext.json",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.fulltext.json",
+      "bytes": 31430,
+      "sha256": "58e81fe3bb1fcfddf8016f35397236f8b03af818c4fb50a94c2cef4a04a78fcc",
+      "git_blob": "a1f758d727f88dffd166069726e5306372a2cc06",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/article/L2-K01-EN-v09-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/L2-K01/v09-r01/ku.html",
+      "bytes": 40194,
+      "sha256": "af7f4038d8e04b60612cdcd86d8053d90ff0eb25a456cfb326af5e1fa0bad960",
+      "git_blob": "29c241c5c1260c5b4256beb18b1c44e0797894fa",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/ku.html"
+    },
+    {
+      "file": "article/L2-K01-KU-v09-r01.fulltext.json",
+      "path": "publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.fulltext.json",
+      "bytes": 33895,
+      "sha256": "0447366770b53e42553d429c596ca0bad5143d8ef0e01971400c8fc8e64634c5",
+      "git_blob": "b4e9ecbdbc102fd38d1a8d563f4a533b174c8108",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/article/L2-K01-KU-v09-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/L2-K01/v09-r01/CITATION.bib",
+      "bytes": 225,
+      "sha256": "0d78c14ffa7773ab8202a47419b7140428436c9edb972d74e4d6e60296d036f7",
+      "git_blob": "5e22cb3809ab474a3e51e3539192e9db1584425c",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/L2-K01/v09-r01/index.html",
+      "bytes": 4995,
+      "sha256": "50cc44ebf56c3959ee1ea7a7dbd6c0c51280314f11502f7479d0e1b2c4338351",
+      "git_blob": "e6d7dfa7bf47ae65fb3ba503d8e79efe94caecd0",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/L2-K01/v09-r01/MACHINE-READABLE.json",
+      "bytes": 6215,
+      "sha256": "79d2fa926a282053f06e7cec2f70d0738feb15255979dec6398171fb67a67efa",
+      "git_blob": "d4f2c289eada7c4d21af12b0758f532e25cf2d24",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "NK-RAS-C09",
+  "code": "NK-RAS-C09",
+  "execution_order": 72,
+  "queue_position": 60,
+  "version": "v01-r01",
+  "scientific_version": "v01-r01",
+  "title": "The Rasterast Social Approach",
+  "titles": {
+    "en": "The Rasterast Social Approach",
+    "tr": "Rasterast Toplumsal Yaklaşımı",
+    "kmr": "Nêzîkatiya Civakî ya Rasterastê"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-22",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25522076",
+  "doi_url": "https://doi.org/10.5281/zenodo.25522076",
+  "zenodo_record_url": "https://zenodo.org/records/25522076",
+  "concept_doi": "10.5281/zenodo.25522075",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "previous_version_doi": null,
+  "reading_page": "publications/NK-RAS-C09/v01-r01/index.html",
+  "english": "publications/NK-RAS-C09/v01-r01/en.html",
+  "kurmanci": "publications/NK-RAS-C09/v01-r01/ku.html",
+  "machine_readable": "publications/NK-RAS-C09/v01-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v01-r01",
+      "source_doi": "10.5281/zenodo.25522076",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "A public body can correct a finding while other bodies continue to operate decisions that depended on it. This article asks how a materially revised finding reopens operations across institutions with separate mandates. It proposes a rule that distinguishes the practical dependence of an operation on the old finding from the authority to review or repair that operation. The sending body retains the duty to obtain a competent acceptance or to refer the unresolved assignment to a named forum. Each accepting body remains answerable for the operations and time limits within its mandate. A constructed home-insulation grant demonstrates that identical correction notices can leave distinct consequences open when a receiving body accepts review of new applications but lacks authority to restore the position of earlier applicants. A branch may close once it has a justified disposition and observable evidence appropriate to that disposition. Incomplete observations constrain any claim of full correction. The analysis establishes a conditional result for a declared scope and identifies observations for institutional comparison.",
+    "kmr": "Saziyeke giştî dikare tesbîteke sererast bike, lê saziyên din dikarin biryarên ku xwe dispêrin tesbîta berê di pratîkê de bidomînin. Ev xebat dipirse ka sererastkirina bingehîn a tesbîtekê kîjan karên saziyên xwedî desthilatên cuda dîsa vedike. Rêgeza pêşniyarkirî bi du pirsên cihê kar dike. Kar bi rastî çawa xwe dispêre tesbîta berê û kî desthilata vekolîn an telafîkirina wî karî heye? Saziya şandêr berpirsiyar e ku rola bi desthilat erkê qebûl bike an ku belavkirina erka neçareserkirî bigihîne mercê diyarkirî. Saziya ku erkê qebûl dike ji bo kar û demên di desthilata xwe de hesab dide. Mînaka xeyalî ya alîkariya îzolasyona xanî nîşan dide ku heman agahdarî dikare encamên cuda vekirî bihêle. Heke saziyek serlêdanên nû vedikole û desthilata vegerandina derfeta serlêderên berê tunebe, alîyek ji karî vekirî dimîne. Gava biryara bi sedem û delîla berbiçav a li gor wê hebin, ew kar dikare bê girtin. Çavdêriya neqediyayî îdiaya sererastkirina temam sînordar dike. Vekolîn ji bo qada diyarkirî encameke bi şert û ji bo berawirdkirina saziyan pîvanên ku dikarin bên çavdêrîkirin, datîne."
+  },
+  "files": [
+    {
+      "file": "article/NK-RAS-C09-EN-v01-r01.docx",
+      "path": "publications/NK-RAS-C09/v01-r01/article/NK-RAS-C09-EN-v01-r01.docx",
+      "bytes": 17933,
+      "sha256": "b568c58c7239744620de6a025f434d2352642451a284b7c471067e7ddea3e79e",
+      "git_blob": "c4f7582dc3bdb8e5f105d746c9fc78746e057405",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/article/NK-RAS-C09-EN-v01-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25522076/files/NK-RAS-C09-EN-v01-r01.docx?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-RAS-C09-EN-v01-r01.md",
+      "path": "publications/NK-RAS-C09/v01-r01/article/NK-RAS-C09-EN-v01-r01.md",
+      "bytes": 16773,
+      "sha256": "2fee0bca1ceaae263e78bda6d47e0feadfab65ac79339c26216663a55333ae2a",
+      "git_blob": "d0170315c6ab4d2ca856d979836a7e14aa13dff8",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/article/NK-RAS-C09-EN-v01-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25522076/files/NK-RAS-C09-EN-v01-r01.md?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-RAS-C09-EN-v01-r01.pdf",
+      "path": "publications/NK-RAS-C09/v01-r01/article/NK-RAS-C09-EN-v01-r01.pdf",
+      "bytes": 124473,
+      "sha256": "61a3d2b388efa5163aa0b2246c6272d2e0117bdafb544e808db8969a93a30d5d",
+      "git_blob": "7e9274b308c5310a6f833f1d9a5d86951e96015e",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/article/NK-RAS-C09-EN-v01-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25522076/files/NK-RAS-C09-EN-v01-r01.pdf?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-RAS-C09-KU-v01-r01.md",
+      "path": "publications/NK-RAS-C09/v01-r01/article/NK-RAS-C09-KU-v01-r01.md",
+      "bytes": 17371,
+      "sha256": "0cb935a8d41d04808e3da5cada0c747604f3233831ca75b34b8065db56d7363b",
+      "git_blob": "cc828ab3f07b3e7289fa2ac092d5f71cb1312187",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/article/NK-RAS-C09-KU-v01-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/NK-RAS-C09/v01-r01/en.html",
+      "bytes": 22293,
+      "sha256": "88daa9885a79ce74568d9ef8f4cb5c5abdc4aabb9e1f566ef0e8854680006fe1",
+      "git_blob": "77ca5193556ac1c1aa9ef8016f0c7ad94f5e9ae1",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/en.html"
+    },
+    {
+      "file": "article/NK-RAS-C09-EN-v01-r01.fulltext.json",
+      "path": "publications/NK-RAS-C09/v01-r01/article/NK-RAS-C09-EN-v01-r01.fulltext.json",
+      "bytes": 18360,
+      "sha256": "ba4e8e3b8125658204e730b1c067e61ecc0b309e6de61a49063e21bc9af48075",
+      "git_blob": "24e74bb3e71648862bc25a4b81a69a2822309b5d",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/article/NK-RAS-C09-EN-v01-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/NK-RAS-C09/v01-r01/ku.html",
+      "bytes": 22892,
+      "sha256": "5463e39463a42e673c9cb92670ffd6b2b559f6abd91a11cbc19740d9ab1c9045",
+      "git_blob": "4566bbd96995475bfa51cc0ca60a0f93eb338e97",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/ku.html"
+    },
+    {
+      "file": "article/NK-RAS-C09-KU-v01-r01.fulltext.json",
+      "path": "publications/NK-RAS-C09/v01-r01/article/NK-RAS-C09-KU-v01-r01.fulltext.json",
+      "bytes": 19019,
+      "sha256": "b0d3d5437d100c86ca5cad2bb896430360c48437051ff73f237832661295608f",
+      "git_blob": "988e5e03c904fac8511c02cdcb42c8448cc6355b",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/article/NK-RAS-C09-KU-v01-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/NK-RAS-C09/v01-r01/CITATION.bib",
+      "bytes": 206,
+      "sha256": "7d8999d9f68a59687950d46c850ca1fc6d076b21c4b3aecf8ce65af11ec5ef9f",
+      "git_blob": "d8280f6adcaa00642012958a62b7ae8d71118eb6",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/NK-RAS-C09/v01-r01/index.html",
+      "bytes": 4928,
+      "sha256": "e0cb76228f5efddcf42090450ffd51536921e431b6b0acad2ae1f9f328e85973",
+      "git_blob": "5043ff3ae8a5509a21fc15e1d3326581580058a4",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/NK-RAS-C09/v01-r01/MACHINE-READABLE.json",
+      "bytes": 6399,
+      "sha256": "f11f8c55246f8af0c79328820018debc239681d397c8297fa9910f47e7fb82ec",
+      "git_blob": "656df61a2819beab698883ad279bb4bfde1d1641",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/MACHINE-READABLE.json"
+    }
+  ]
+}

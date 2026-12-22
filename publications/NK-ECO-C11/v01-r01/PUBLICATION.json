@@ -1,0 +1,171 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "NK-ECO-C11",
+  "code": "NK-ECO-C11",
+  "execution_order": 70,
+  "queue_position": 70,
+  "version": "v01-r01",
+  "scientific_version": "v01-r01",
+  "title": "Ecology and Civilization",
+  "titles": {
+    "en": "Ecology and Civilization",
+    "tr": "Ekoloji ve Uygarlık",
+    "kmr": "Ekolojî û Şaristanî"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-22",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25522037",
+  "doi_url": "https://doi.org/10.5281/zenodo.25522037",
+  "zenodo_record_url": "https://zenodo.org/records/25522037",
+  "concept_doi": "10.5281/zenodo.25522036",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "previous_version_doi": null,
+  "reading_page": "publications/NK-ECO-C11/v01-r01/index.html",
+  "english": "publications/NK-ECO-C11/v01-r01/en.html",
+  "kurmanci": "publications/NK-ECO-C11/v01-r01/ku.html",
+  "machine_readable": "publications/NK-ECO-C11/v01-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v01-r01",
+      "source_doi": "10.5281/zenodo.25522037",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "A community can increase its welfare while sending part of the environmental burden of supplying it to another basin or a later generation. This article proposes a test for identifying a documented transfer and deciding whether a proposal meets ecological prerequisites. The test links demand and benefit to the institutions that commission and deliver a service. It gives each receiving place, affected group or ecosystem, time window and physical measure a separate entry. A threshold is assessed for that entry with its uncertainty and with the service and rights that must be maintained. Attribution accounts, receiving conditions and usable redress supply distinct evidence. Newroza Kawa provides the institutional setting. Mabûn keeps the service and stewardship accounts, Rabûn allocates decision and appeal authority, and Rasterast verifies, challenges and corrects the record. A constructed comparison finds different decisions for three plans with identical reported totals. An exhaustive test covers 81 evidence profiles and distinguishes a verified prerequisite, an open question and a verified failure. The resulting rule makes relocation and deferral visible before an authority makes a commitment.",
+    "kmr": "Dema ku saziyek xizmetekê baştir dike, dibe ku barê ekolojîk li herêma peydakirina çavkaniyan zêde bibe an derengtir ber bi nifşên pêşerojê ve biçe. Ev gotar rêbazeke ji bo tomarkirin, nîşandan û nirxandina veguhastina wî barî pêşniyar dike. Mabûn hewcedarî, xizmet û çavkaniyan bi rêça bandorê ve girê dide. Rabûn berpirsiyarî, beşdarî, parastina maf û îtirazê saz dike. Rasterast sînorê lêkolînê, rêça sedemê û nezelaliyê diceribîne. Rêbaz ji bo her qada bandorê, civak an ekosîstema bandorlêbûyî, heyama demê û pîvana fîzîkî sînorekî parastinê diyar dike. Mînakeke avakirî bi yekîneyeke fîzîkî ya hevpar nîşan dide ka çawa çar planên bi heman barê giştî dikarin di aliyê parastinê de encamên cuda bidin. Heman mînak cudahî dixe navbera derbaskirina sînor, nebûna delîlên bes û piştrastkirina şertê pîvanê. Destûra pêkanînê herwiha parastina xizmeta bingehîn, maf û pêvajoya dadperwer dixwaze."
+  },
+  "files": [
+    {
+      "file": "article/NK-ECO-C11-EN-v01-r01.docx",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.docx",
+      "bytes": 19947,
+      "sha256": "120d8332a684116f56b6933395220eff079024fff87acadfca7c19e3605e2091",
+      "git_blob": "68ff260717c4da15e505d64e09f39dc4769aa435",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25522037/files/NK-ECO-C11-EN-v01-r01.docx?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-ECO-C11-EN-v01-r01.md",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.md",
+      "bytes": 20213,
+      "sha256": "ed0befb7f8542a7dfc31f313f722d33de24d8c4643fbceca15cbf4fdef920934",
+      "git_blob": "c6203477172e8bc9f34f8013a930349f5a6b8d14",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25522037/files/NK-ECO-C11-EN-v01-r01.md?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-ECO-C11-EN-v01-r01.pdf",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.pdf",
+      "bytes": 159008,
+      "sha256": "e410a9191dd6428c92ac6c84845253e8e3a69246948bb87368123bf32cb7a46a",
+      "git_blob": "8565c01ec7c9aac6ef5e54865493dfe9d879df9b",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25522037/files/NK-ECO-C11-EN-v01-r01.pdf?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-ECO-C11-KU-v01-r01.md",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.md",
+      "bytes": 16736,
+      "sha256": "9b388fa99d51cfa9377b98eba162715575de1441231a1a74877b2e04930d721a",
+      "git_blob": "0ae85deb228691b7e1cf5ac604b7d4c114c9bcf5",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/NK-ECO-C11/v01-r01/en.html",
+      "bytes": 27656,
+      "sha256": "b140b6425a35c395f71d8ee54320367e3efb97234bf1f087509d3240a9c492ca",
+      "git_blob": "f88b35ca04dc5795a2a23809e184d2e0a9a5f93e",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/en.html"
+    },
+    {
+      "file": "article/NK-ECO-C11-EN-v01-r01.fulltext.json",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.fulltext.json",
+      "bytes": 21912,
+      "sha256": "e9ec8bcfda4037687a90fa4d7ed477dda747bd7b6953a394692345c3193a968b",
+      "git_blob": "63665da37c94725a384dabcfd44f2eb051112d30",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-EN-v01-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/NK-ECO-C11/v01-r01/ku.html",
+      "bytes": 24959,
+      "sha256": "03a41cc95dec79974315c8711646f0ce27361a00eddacd626ae1f597163f80e8",
+      "git_blob": "a6a2296f3e34270a6584644cf0dbc0823539db6a",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/ku.html"
+    },
+    {
+      "file": "article/NK-ECO-C11-KU-v01-r01.fulltext.json",
+      "path": "publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.fulltext.json",
+      "bytes": 18212,
+      "sha256": "7e83e18146eaa736c7644620f972ba79832e523f7ddce5126df1f75e41816525",
+      "git_blob": "76bbdbecb00aeb32e533cadfafff96c866157929",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/article/NK-ECO-C11-KU-v01-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/NK-ECO-C11/v01-r01/CITATION.bib",
+      "bytes": 201,
+      "sha256": "fef64a71c5df4d4d2c59273bc1ea8f69e25b54b8600721b4441589ff297564a5",
+      "git_blob": "ffedb6c163d8e129f8d529048792c8101ee5f0f2",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/NK-ECO-C11/v01-r01/index.html",
+      "bytes": 4964,
+      "sha256": "c73ef67a18419f5e6a54c0e7fe94b75bf73d657b3bf14e209f2a6d62c2a03eaf",
+      "git_blob": "8a308cfe8ccb92d6be715e0c22caa64dc9148869",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/NK-ECO-C11/v01-r01/MACHINE-READABLE.json",
+      "bytes": 6399,
+      "sha256": "0a37d18c857b4d56bc8b0a3eac0618137f72005fe3a089de783f60bbb2ba7092",
+      "git_blob": "36994442099072f2721c1df63748f3f0583c9fe3",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/MACHINE-READABLE.json"
+    }
+  ]
+}
