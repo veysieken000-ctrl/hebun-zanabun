@@ -2425,13 +2425,31 @@
       "checked": true,
       "status": "LIVE_PUBLICATION_VERIFIED",
       "article_route": "makaleler/NK-HEALTH-C12.html",
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "version": "v01-r01",
       "doi": "10.5281/zenodo.25522001",
       "completion_evidence_reference": {
         "commit": "7be9bb2e3c243870f42b4a82aa505dc1e9bf0ce5",
         "queue_key": "NK-HEALTH-C12@v01-r01",
         "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html"
+      },
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "9689f9c6c61d3761de96f0138fe63ac873599208",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/9689f9c6c61d3761de96f0138fe63ac873599208",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "176253afa2b8cb1a17c6db5008b48e27ec9f896e",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "1e4a8ba0ceedad65e095999c8b7abc385a4dd389",
+        "queue_position": 71,
+        "queue_key": "NK-HEALTH-C12@v01-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "ENQUEUED_READBACK_VERIFIED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "7be9bb2e3c243870f42b4a82aa505dc1e9bf0ce5"
       }
     }
   ],
@@ -21462,7 +21480,7 @@
         "pages_workflow_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/51067504906"
       },
       "history": [],
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "current_public_version": "v01-r01",
       "article_route": "makaleler/NK-HEALTH-C12.html",
       "current_reading_route": "publications/NK-HEALTH-C12/v01-r01/index.html",
@@ -21474,7 +21492,25 @@
       "upstream_checked": true,
       "target_reading_route": "publications/NK-HEALTH-C12/v01-r01/index.html",
       "showcase_publication_commit": "7be9bb2e3c243870f42b4a82aa505dc1e9bf0ce5",
-      "current_showcase_version": "v01-r01"
+      "current_showcase_version": "v01-r01",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "9689f9c6c61d3761de96f0138fe63ac873599208",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/9689f9c6c61d3761de96f0138fe63ac873599208",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "176253afa2b8cb1a17c6db5008b48e27ec9f896e",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "1e4a8ba0ceedad65e095999c8b7abc385a4dd389",
+        "queue_position": 71,
+        "queue_key": "NK-HEALTH-C12@v01-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "ENQUEUED_READBACK_VERIFIED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "7be9bb2e3c243870f42b4a82aa505dc1e9bf0ce5"
+      }
     },
     {
       "queue_position": 72,
@@ -21795,7 +21831,25 @@
     "scientific_version": "v01-r01",
     "queue_key": "NK-HEALTH-C12@v01-r01",
     "showcase_publication_commit": "7be9bb2e3c243870f42b4a82aa505dc1e9bf0ce5",
-    "handoff_state": "HANDOFF_PENDING",
-    "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html"
+    "handoff_state": "ENQUEUED",
+    "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html",
+    "downstream_handoff": {
+      "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+      "branch": "main",
+      "commit": "9689f9c6c61d3761de96f0138fe63ac873599208",
+      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/9689f9c6c61d3761de96f0138fe63ac873599208",
+      "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+      "queue_blob": "176253afa2b8cb1a17c6db5008b48e27ec9f896e",
+      "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+      "checklist_blob": "1e4a8ba0ceedad65e095999c8b7abc385a4dd389",
+      "queue_position": 71,
+      "queue_key": "NK-HEALTH-C12@v01-r01",
+      "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+      "target_readback_exact": true,
+      "target_checked": false,
+      "disposition": "ENQUEUED_READBACK_VERIFIED",
+      "target_queue_write_performed_by_this_task": true,
+      "showcase_publication_commit": "7be9bb2e3c243870f42b4a82aa505dc1e9bf0ce5"
+    }
   }
 }

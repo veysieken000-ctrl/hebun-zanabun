@@ -1,6 +1,6 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
-**63. Sağlık ve İnsan Bütünlüğü v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html).
+**63. Sağlık ve İnsan Bütünlüğü v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/9689f9c6c61d3761de96f0138fe63ac873599208/RESEARCH-SITE-UPDATE-QUEUE.md).
 
 **62. Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/f009449c4da241f536e642b782fcd55aaed2e433/RESEARCH-SITE-UPDATE-QUEUE.md).
 
