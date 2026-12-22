@@ -1,10 +1,10 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
-**74. undefined v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522128).
+**74. Düzeltilmiş Kanıttan Kurumsal Telafiye: Sürümlü Bir Karar Hesabı v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522128).
 
-**73. undefined v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522017).
+**73. Kayıtlı Uyarıdan Uygulanmış Düzeltmeye v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522017).
 
-**72. undefined v01-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522076).
+**72. Rasterast Toplumsal Yaklaşımı v01-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522076).
 
 **70. Ekoloji ve Uygarlık v01-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522037).
 
@@ -216,9 +216,9 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 55. [ ] **Y03-TASIYICI-OZERKLIK-01 — Taşıyıcı Düzen ve Bağımlılık: Destek, Seçenekler ve Özerkliğin Sürekliliği** · Katalog 65 · v03-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25522145)
 56. [x] **Y03-ORNEKLIK-01 — Kurucu örneklikten kurumsal ölçütlere** · Katalog 59 · v03-r01 · [DOI](https://doi.org/10.5281/zenodo.25498201) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-ORNEKLIK-01/v03-r01/index.html)
 57. [x] **NK-AXIO-C08 — Newroza Kawa Aksiyolojisi** · Katalog 53 · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25497933) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-AXIO-C08/v01-r01/index.html)
-58. [ ] **L2-K01 — undefined** · Katalog 73 · v09-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25522017)
-59. [ ] **L3-01 — undefined** · Katalog 74 · v09-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25522128)
-60. [ ] **NK-RAS-C09 — undefined** · Katalog 72 · v01-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25522076)
+58. [ ] **L2-K01 — Kayıtlı Uyarıdan Uygulanmış Düzeltmeye** · Katalog 73 · v09-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25522017)
+59. [ ] **L3-01 — Düzeltilmiş Kanıttan Kurumsal Telafiye: Sürümlü Bir Karar Hesabı** · Katalog 74 · v09-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25522128)
+60. [ ] **NK-RAS-C09 — Rasterast Toplumsal Yaklaşımı** · Katalog 72 · v01-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25522076)
 61. [x] **A20 — Zanistarast’ta ahlaki ve hukuki talepler çatıştığında** · Katalog 42 · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25455079) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A20/v08-r01/index.html)
 62. [x] **A18 — Zanistarast’ta hukuki geçerlilik, yetki ve meşruiyet** · Katalog 41 · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25455077) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A18/v08-r01/index.html)
 63. [x] **A19 — Zanistarast’ta sorumluluk sonrasında orantılılık** · Katalog 43 · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25455081) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A19/v09-r01/index.html)
