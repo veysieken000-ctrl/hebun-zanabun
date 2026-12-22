@@ -22820,6 +22820,28 @@
       ],
       "article_route": "makaleler/NK-ART-C15.html",
       "target_reading_route": "publications/NK-ART-C15/v01-r01/index.html"
+    },
+    {
+      "execution_order": 71,
+      "queue_position": null,
+      "article_id": "NK-ECO-C16",
+      "scientific_version": "v01-r01",
+      "queue_key": "NK-ECO-C16@v01-r01",
+      "code": "NK-ECO-C16",
+      "phase": "NK",
+      "title": "Temel Altyapı ve Afet Dayanıklılığı",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true,
+      "published_version_doi": "10.5281/zenodo.25531890",
+      "zenodo_record_url": "https://zenodo.org/records/25531890",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "article_route": "makaleler/NK-ECO-C16.html",
+      "target_reading_route": "publications/NK-ECO-C16/v01-r01/index.html"
     }
   ]
 }
