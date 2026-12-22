@@ -239,5 +239,5 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 
 ## Katalog numarasıyla yayın devirleri
 
-- [ ] Katalog 68 · **NK-ART-C15 — Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim** · v01-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25531905)
-- [ ] Katalog 71 · **NK-ECO-C16 — Temel Altyapı ve Afet Dayanıklılığı** · v01-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25531890)
+- [x] Katalog 68 · **NK-ART-C15 — Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim** · v01-r01 · `LIVE_PUBLICATION_VERIFIED` · [DOI](https://doi.org/10.5281/zenodo.25531905) · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ART-C15/v01-r01/index.html)
+- [x] Katalog 71 · **NK-ECO-C16 — Temel Altyapı ve Afet Dayanıklılığı** · v01-r01 · `LIVE_PUBLICATION_VERIFIED` · [DOI](https://doi.org/10.5281/zenodo.25531890) · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/index.html)
