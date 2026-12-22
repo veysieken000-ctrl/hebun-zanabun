@@ -1,0 +1,147 @@
+{
+  "schema": "zanistarast.machine-readable-publication.v2",
+  "article_id": "NK-ECO-C16",
+  "version": "v01-r01",
+  "scientific_version": "v01-r01",
+  "doi": "10.5281/zenodo.25531890",
+  "doi_bearing_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "author": "Veysi yê MALA SAF",
+  "files": [
+    {
+      "file": "article/NK-ECO-C16-EN-v01-r01.docx",
+      "path": "publications/NK-ECO-C16/v01-r01/article/NK-ECO-C16-EN-v01-r01.docx",
+      "bytes": 19631,
+      "sha256": "e0628ea29c15c77d2404f65efd88444a1c573fcc2b45716a895d3d32d400f363",
+      "git_blob": "f7a2fcae478044ac2f38ca6340affa14da12500d",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/article/NK-ECO-C16-EN-v01-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25531890/files/NK-ECO-C16-EN-v01-r01.docx?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-ECO-C16-EN-v01-r01.md",
+      "path": "publications/NK-ECO-C16/v01-r01/article/NK-ECO-C16-EN-v01-r01.md",
+      "bytes": 19103,
+      "sha256": "a126337e5210250a410bde944525a9ad802497d8f5c98077fdd8bbe0ec0df437",
+      "git_blob": "1634c79b732d80c69333b2ceea0ba18fb5d6f52e",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/article/NK-ECO-C16-EN-v01-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25531890/files/NK-ECO-C16-EN-v01-r01.md?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-ECO-C16-EN-v01-r01.pdf",
+      "path": "publications/NK-ECO-C16/v01-r01/article/NK-ECO-C16-EN-v01-r01.pdf",
+      "bytes": 156289,
+      "sha256": "8105ebb9310cc8d2ce3be781e7331825ec2776bae61c08100087120277bc26fa",
+      "git_blob": "68d34dac044634d27c642cd1a11715a336bd6d13",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/article/NK-ECO-C16-EN-v01-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25531890/files/NK-ECO-C16-EN-v01-r01.pdf?download=1",
+      "zenodo_record_md5_match": true,
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-ECO-C16-KU-v01-r01.md",
+      "path": "publications/NK-ECO-C16/v01-r01/article/NK-ECO-C16-KU-v01-r01.md",
+      "bytes": 15887,
+      "sha256": "26ded8338ea9d3fe4b163db2ad9ab27d07ff4dfe1cec2f0e144b9fba94838d6b",
+      "git_blob": "cadc2e3988a11b2a26d158f877b1850334d57ff4",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/article/NK-ECO-C16-KU-v01-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/NK-ECO-C16/v01-r01/en.html",
+      "bytes": 26556,
+      "sha256": "cf2e9fae74108622e041a0bd49aea5fee7c49861cbbc5d75267fd8f73263e239",
+      "git_blob": "bef6921a81ab3f53f8eeeb1290c2ffdf3ba861b2",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/en.html"
+    },
+    {
+      "file": "article/NK-ECO-C16-EN-v01-r01.fulltext.json",
+      "path": "publications/NK-ECO-C16/v01-r01/article/NK-ECO-C16-EN-v01-r01.fulltext.json",
+      "bytes": 20751,
+      "sha256": "2b8528e2e93fcc39435269421865e30ce9ffdf9a25bce93b4aaaafd9dbc25371",
+      "git_blob": "c77a104950e677f9af189ed37a3f74632ba11c7b",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/article/NK-ECO-C16-EN-v01-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/NK-ECO-C16/v01-r01/ku.html",
+      "bytes": 23823,
+      "sha256": "42c9c69e555412058030413c3ff8205089c85b60076c5971446f76df60ff83db",
+      "git_blob": "f0d654cd712a099aaec795d4b31171071b553ce1",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/ku.html"
+    },
+    {
+      "file": "article/NK-ECO-C16-KU-v01-r01.fulltext.json",
+      "path": "publications/NK-ECO-C16/v01-r01/article/NK-ECO-C16-KU-v01-r01.fulltext.json",
+      "bytes": 17370,
+      "sha256": "bf49e20a620aa9f75227e6e856e9b14122104538b2c22df53b0122f93a85489e",
+      "git_blob": "8076dfbd5ec868e134fd7ba549b7032c864fa0b7",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/article/NK-ECO-C16-KU-v01-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/NK-ECO-C16/v01-r01/CITATION.bib",
+      "bytes": 225,
+      "sha256": "deb7238436e83463a9ecc9f6ef3f29f1f866f673a3a8627e4296a4d5c53348de",
+      "git_blob": "77eda828b4760ba24418deab89bd7f926ec308c0",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/NK-ECO-C16/v01-r01/index.html",
+      "bytes": 5032,
+      "sha256": "9b457e71c428cbb5fd5d2b14decdc2ffb24a06960637b8ca6b3a1676c1735fe7",
+      "git_blob": "113d3822374caab90718492640dab9be4cb94bd1",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/index.html"
+    }
+  ],
+  "texts": [
+    {
+      "language": "en",
+      "html": "en.html",
+      "markdown": "article/NK-ECO-C16-EN-v01-r01.md",
+      "full_text_json": "article/NK-ECO-C16-EN-v01-r01.fulltext.json",
+      "role": "DOI_BEARING_ENGLISH_PUBLICATION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT"
+    },
+    {
+      "language": "kmr",
+      "html": "ku.html",
+      "markdown": "article/NK-ECO-C16-KU-v01-r01.md",
+      "full_text_json": "article/NK-ECO-C16-KU-v01-r01.fulltext.json",
+      "role": "KURMANJI_TRANSLATION_OF_THE_SAME_ENGLISH_VERSION",
+      "html_role": "SHOWCASE_READING_PRESENTATION",
+      "full_text_json_role": "VERSIONED_SOURCE_SNAPSHOT",
+      "source_doi": "10.5281/zenodo.25531890",
+      "separate_doi": null
+    }
+  ],
+  "publication_record": "PUBLICATION.json"
+}

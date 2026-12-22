@@ -4,9 +4,9 @@
   "updated_on": "2026-12-22",
   "author": "Veysi yê MALA SAF",
   "counts": {
-    "total": 73,
+    "total": 75,
     "ZS": 36,
-    "NK": 37
+    "NK": 39
   },
   "ordering_note": "Founder-authorized insertion of Universe Expansion at ZS order 16 on 13 December 2026. ZS orders 16–35 shift to 17–36; permanent IDs, legacy numbers and NK records are preserved.",
   "homepage_topics": [
@@ -2783,6 +2783,38 @@
       ]
     },
     {
+      "key": "NK-ART-C15",
+      "code": "NK-ART-C15",
+      "legacy_number": null,
+      "execution_order": 68,
+      "phase": "NK",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim",
+      "route": "makaleler/NK-ART-C15.html",
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-ART-C15/v01-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-ART-C15/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-ART-C15/v01-r01/index.html",
+      "machine_path": "publications/NK-ART-C15/v01-r01/MACHINE-READABLE.json",
+      "doi": "10.5281/zenodo.25531905",
+      "component": "NK-ART",
+      "primary_topic": "sanat",
+      "title_en": "Artistic Freedom, Cultural Production and Public Access",
+      "question": "Hangi kurumsal koşullar, sanatçıların özgürce üretmesini, bağımsız ölçütlerle değerlendirilen kamu desteği almasını ve izinli eseri farklı dil koşullarındaki insanlara ulaştırmasını sağlar?",
+      "related_articles": []
+    },
+    {
       "key": "ANADOLU-MILLET-01",
       "code": "NK-SOC-39",
       "legacy_number": 39,
@@ -2864,6 +2896,43 @@
         "Y03-OPTIMALLIK-01",
         "Y03-EMEK-EMANET-01",
         "JEOLOJI-01"
+      ]
+    },
+    {
+      "key": "NK-ECO-C16",
+      "code": "NK-ECO-C16",
+      "legacy_number": null,
+      "execution_order": 71,
+      "phase": "NK",
+      "related_topics": [],
+      "science_order": null,
+      "science_section": null,
+      "title": "Temel Altyapı ve Afet Dayanıklılığı",
+      "route": "makaleler/NK-ECO-C16.html",
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-ECO-C16/v01-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-ECO-C16/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-ECO-C16/v01-r01/index.html",
+      "machine_path": "publications/NK-ECO-C16/v01-r01/MACHINE-READABLE.json",
+      "doi": "10.5281/zenodo.25531890",
+      "component": "NK-ECO",
+      "primary_topic": "ekoloji",
+      "title_en": "Essential Infrastructure and Disaster Resilience",
+      "question": "Kritik altyapı kesintilerinde sağlık ve eğitim gibi temel hizmetler hangi kaynaklarla ve hangi kurumların sorumluluğunda sürdürülür?",
+      "related_articles": [
+        "A10",
+        "A26",
+        "Y03-MABUN-FIN-01",
+        "NK-ECO-C11"
       ]
     },
     {
