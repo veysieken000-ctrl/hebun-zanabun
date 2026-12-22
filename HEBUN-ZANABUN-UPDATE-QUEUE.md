@@ -1,22 +1,22 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
-**1. Zanistarast Sentezi v08-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v08-r01/index.html).
+**1. Zanistarast Sentezi v08-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v08-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/9abca691bdcd2889dc36dd50f505d04296d00102/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**75. Uygarlık Tarihi: Pylos ve Tiryns’te Kurumsal Çözülme ve Yeniden Örgütlenme v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HIST-C13/v01-r01/index.html).
+**75. Uygarlık Tarihi: Pylos ve Tiryns’te Kurumsal Çözülme ve Yeniden Örgütlenme v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HIST-C13/v01-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/9abca691bdcd2889dc36dd50f505d04296d00102/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**74. Düzeltilmiş Kanıttan Kurumsal Telafiye: Sürümlü Bir Karar Hesabı v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/index.html).
+**74. Düzeltilmiş Kanıttan Kurumsal Telafiye: Sürümlü Bir Karar Hesabı v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L3-01/v09-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/9abca691bdcd2889dc36dd50f505d04296d00102/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**73. Kayıtlı Uyarıdan Uygulanmış Düzeltmeye v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/index.html).
+**73. Kayıtlı Uyarıdan Uygulanmış Düzeltmeye v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/L2-K01/v09-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/9abca691bdcd2889dc36dd50f505d04296d00102/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**72. Rasterast Toplumsal Yaklaşımı v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/index.html).
+**72. Rasterast Toplumsal Yaklaşımı v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAS-C09/v01-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/9abca691bdcd2889dc36dd50f505d04296d00102/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**70. Ekoloji ve Uygarlık v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/index.html).
+**70. Ekoloji ve Uygarlık v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C11/v01-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/9abca691bdcd2889dc36dd50f505d04296d00102/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**69. Anatolia Milleti: Newroza Kawa’ya Katılım Koşulları ve Kurumsal Geçiş Planı v04-r03 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/index.html).
+**69. Anatolia Milleti: Newroza Kawa’ya Katılım Koşulları ve Kurumsal Geçiş Planı v04-r03 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANADOLU-MILLET-01/v04-r03/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/9abca691bdcd2889dc36dd50f505d04296d00102/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**66. Zanistarast’ta Estetik Deneyim, Sanatsal Üretim ve Güzellik v08-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A16/v08-r01/index.html).
+**66. Zanistarast’ta Estetik Deneyim, Sanatsal Üretim ve Güzellik v08-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A16/v08-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/9abca691bdcd2889dc36dd50f505d04296d00102/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-**65. Taşıyıcı Düzen ve Bağımlılık: Destek, Seçenekler ve Özerkliğin Sürekliliği v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/index.html).
+**65. Taşıyıcı Düzen ve Bağımlılık: Destek, Seçenekler ve Özerkliğin Sürekliliği v03-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/9abca691bdcd2889dc36dd50f505d04296d00102/RESEARCH-SITE-UPDATE-QUEUE.md).
 
 **64. Aile ve Toplumsal Gelişim v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c97159bd4bd65c1f1a98bfb56230944c0dfa8396/RESEARCH-SITE-UPDATE-QUEUE.md).
 
