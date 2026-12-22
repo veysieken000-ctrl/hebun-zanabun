@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.showcase-update-queue.v1",
-  "updated_on": "2026-12-21",
+  "updated_on": "2026-12-22",
   "repository": "veysieken000-ctrl/hebun-zanabun",
   "owner_role": "HEBUN_ZANABUN_CONVERSATION",
   "default_start_command": "sıradaki işe başla",
@@ -2419,14 +2419,14 @@
     }
   ],
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
-  "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
+  "scope": "75-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
     "pending": 0,
     "completed": 62,
-    "total": 73,
+    "total": 75,
     "ZS": 36,
-    "NK": 37,
-    "unchecked": 11
+    "NK": 39,
+    "unchecked": 13
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -21528,6 +21528,58 @@
         "target_queue_write_performed_by_this_task": true,
         "showcase_publication_commit": "56c3fabb80b41cfb238dd22ad5090fc28014a8b2"
       }
+    },
+    {
+      "queue_position": 74,
+      "execution_order": 68,
+      "article_id": "NK-ART-C15",
+      "code": "NK-ART-C15",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim",
+      "scientific_version": "v01-r01",
+      "queue_key": "NK-ART-C15@v01-r01",
+      "checked": false,
+      "status": "AWAITING_ZENODO_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/NK-ART-C15.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "upstream_checked": false
+    },
+    {
+      "queue_position": 75,
+      "execution_order": 71,
+      "article_id": "NK-ECO-C16",
+      "code": "NK-ECO-C16",
+      "legacy_number": null,
+      "phase": "NK",
+      "title": "Temel Altyapı ve Afet Dayanıklılığı",
+      "scientific_version": "v01-r01",
+      "queue_key": "NK-ECO-C16@v01-r01",
+      "checked": false,
+      "status": "AWAITING_ZENODO_HANDOFF",
+      "claim": null,
+      "completion_evidence": null,
+      "history": [],
+      "handoff_state": "AWAITING_COMPLETION",
+      "current_public_version": null,
+      "article_route": "makaleler/NK-ECO-C16.html",
+      "current_reading_route": null,
+      "published_version_doi": null,
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "upstream_checked": false
     }
   ],
   "authoritative_rows": "ordered_items",
@@ -21537,7 +21589,7 @@
   ],
   "next_queue_key": "Y03-TASIYICI-OZERKLIK-01@v02",
   "next_ready_queue_key": null,
-  "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–72 numaralı satırların konumları korunur. Katalog 44 olan NK-RAB-C14 için sabit kuyruk konumu 73’tür.",
+  "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–73 numaralı satırların konumları korunur. Katalog 44 (NK-RAB-C14) 73., katalog 68 (NK-ART-C15) 74. ve katalog 71 (NK-ECO-C16) 75. sabit konumdadır.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
     "branch": "main",
