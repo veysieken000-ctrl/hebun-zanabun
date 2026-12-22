@@ -8,8 +8,85 @@
     "en",
     "kmr"
   ],
-  "next_item": "Y03-TASIYICI-OZERKLIK-01@v02",
-  "pending_items": [],
+  "next_item": "Y03-TASIYICI-OZERKLIK-01@v03-r01",
+  "pending_items": [
+    {
+      "queue_key": "Y03-TASIYICI-OZERKLIK-01@v03-r01",
+      "queue_position": 55,
+      "execution_order": 65,
+      "article_id": "Y03-TASIYICI-OZERKLIK-01",
+      "code": "NK-AXIO-38",
+      "scientific_version": "v03-r01",
+      "target_version": "v03-r01",
+      "title": "Supportive Arrangements and Dependency: Support, Options and the Continuity of Autonomy",
+      "title_tr": "Taşıyıcı Düzen ve Bağımlılık: Destek, Seçenekler ve Özerkliğin Sürekliliği",
+      "title_kmr": "Rêzûmanên Piştgiriyê, Girêdayîbûn û Xweserî: Piştgirî, Vebijark û Berdewamiya Xweseriyê",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25522145",
+      "zenodo_url": "https://zenodo.org/records/25522145",
+      "concept_doi": "10.5281/zenodo.25522144",
+      "previous_version_doi": null,
+      "publication_date": "2026-12-22",
+      "existing_article_route": "makaleler/Y03-TASIYICI-OZERKLIK-01.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 35493,
+          "sha256": "08797e9bf998768f36400a0c788827d5c6861b52814ee308b95ae3a6de7cc34f",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "bed28c64b4dcd0c0ef225eb7f6aabaf3",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25522145/files/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.md?download=1"
+        },
+        {
+          "filename": "Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 26749,
+          "sha256": "f7906a265148a41e97a9ef144bf81b4bd6e81115ff81c0819ac1e8eb3d0f2480",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "04377f4e0bd5b9cc8029b7c5d88a685c",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25522145/files/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.docx?download=1"
+        },
+        {
+          "filename": "Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 216489,
+          "sha256": "78619e0ea3115b95ca4fa50608e21958a3a4f8ca6e7cd8bc1b71305a1825da13",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "85b5261a72570bd9f6af548853e70fc9",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25522145/files/Y03-TASIYICI-OZERKLIK-01-EN-v03-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25522145",
+        "record_url": "https://zenodo.org/records/25522145",
+        "verified_file_count": 3,
+        "verification_level": "PUBLIC_RECORD_AND_APPROVED_MD5",
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": false,
+        "download_sha256_verified": false
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    }
+  ],
   "completed_items": [
     {
       "queue_position": 1,
@@ -2526,7 +2603,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 0,
+    "pending": 1,
     "completed": 65,
     "total": 73,
     "ZS": 36,
@@ -19250,29 +19327,56 @@
     },
     {
       "queue_position": 55,
-      "execution_order": null,
+      "execution_order": 65,
       "article_id": "Y03-TASIYICI-OZERKLIK-01",
       "code": "NK-AXIO-38",
       "legacy_number": 38,
       "phase": "NK",
       "title": "Destekleyici düzenlemeler, bağımlılık ve özerklik",
-      "scientific_version": "v02",
-      "queue_key": "Y03-TASIYICI-OZERKLIK-01@v02",
+      "scientific_version": "v03-r01",
+      "queue_key": "Y03-TASIYICI-OZERKLIK-01@v03-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 55,
+          "execution_order": null,
+          "article_id": "Y03-TASIYICI-OZERKLIK-01",
+          "code": "NK-AXIO-38",
+          "legacy_number": 38,
+          "phase": "NK",
+          "title": "Destekleyici düzenlemeler, bağımlılık ve özerklik",
+          "scientific_version": "v02",
+          "queue_key": "Y03-TASIYICI-OZERKLIK-01@v02",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/Y03-TASIYICI-OZERKLIK-01.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/Y03-TASIYICI-OZERKLIK-01.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25522145",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/Y03-TASIYICI-OZERKLIK-01/v03-r01/index.html"
     },
     {
       "queue_position": 56,
@@ -22317,8 +22421,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "Y03-TASIYICI-OZERKLIK-01@v02",
-  "next_ready_queue_key": null,
+  "next_queue_key": "Y03-TASIYICI-OZERKLIK-01@v03-r01",
+  "next_ready_queue_key": "Y03-TASIYICI-OZERKLIK-01@v03-r01",
   "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–72 numaralı satırların konumları korunur. Katalog 44 olan NK-RAB-C14 için sabit kuyruk konumu 73’tür.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
