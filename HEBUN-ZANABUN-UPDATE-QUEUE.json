@@ -9,77 +9,7 @@
     "kmr"
   ],
   "next_item": "Y03-TASIYICI-OZERKLIK-01@v02",
-  "pending_items": [
-    {
-      "queue_key": "NK-HEALTH-C12@v01-r01",
-      "queue_position": 71,
-      "execution_order": 63,
-      "article_id": "NK-HEALTH-C12",
-      "code": "NK-HEALTH-C12",
-      "scientific_version": "v01-r01",
-      "target_version": "v01-r01",
-      "title": "Health and Human Wholeness",
-      "title_tr": "Sağlık ve İnsan Bütünlüğü",
-      "title_kmr": "Tenduristî û Yekbûna Mirov",
-      "current_showcase_version": null,
-      "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
-      "zenodo_doi": "10.5281/zenodo.25522001",
-      "zenodo_url": "https://zenodo.org/records/25522001",
-      "concept_doi": "10.5281/zenodo.25522000",
-      "previous_version_doi": null,
-      "license": "CC-BY-4.0",
-      "publication_date": "2026-12-22",
-      "existing_article_route": "makaleler/NK-HEALTH-C12.html",
-      "current_reading_route": null,
-      "target_reading_route": "publications/NK-HEALTH-C12/v01-r01/index.html",
-      "required_languages": [
-        "en",
-        "kmr"
-      ],
-      "english_publication_files": [
-        {
-          "filename": "NK-HEALTH-C12-EN-v01-r01.md",
-          "language": "en",
-          "format": "md",
-          "bytes": 17973,
-          "sha256": "8f1a47abbc65ffe22ae3a4fe24f1876b1864e8aef66f424170e7aa47609428d2",
-          "zenodo_md5": "01a557735f2df9d67e4a4bb7f1a816ce",
-          "download_url": "https://zenodo.org/records/25522001/files/NK-HEALTH-C12-EN-v01-r01.md?download=1"
-        },
-        {
-          "filename": "NK-HEALTH-C12-EN-v01-r01.docx",
-          "language": "en",
-          "format": "docx",
-          "bytes": 18256,
-          "sha256": "ea5004ca30885c07718e094868e110852b39cfee0a241f09621295f252f25f4f",
-          "zenodo_md5": "becc40e7c693d8a2f57b969afee33aad",
-          "download_url": "https://zenodo.org/records/25522001/files/NK-HEALTH-C12-EN-v01-r01.docx?download=1"
-        },
-        {
-          "filename": "NK-HEALTH-C12-EN-v01-r01.pdf",
-          "language": "en",
-          "format": "pdf",
-          "bytes": 132074,
-          "sha256": "af4b297a45dd2e6acb5e78eb27951fcea585e0d76f9068cca1c524070fb6791c",
-          "zenodo_md5": "cd114cb3f4c95f8a20141448d5d33f30",
-          "download_url": "https://zenodo.org/records/25522001/files/NK-HEALTH-C12-EN-v01-r01.pdf?download=1"
-        }
-      ],
-      "upstream_completion_evidence": {
-        "version_doi": "10.5281/zenodo.25522001",
-        "record_url": "https://zenodo.org/records/25522001",
-        "verified_file_count": 3,
-        "all_live_md5_match": true,
-        "all_live_download_sha256_match": true
-      },
-      "showcase_start_requires_its_own_user_command": true,
-      "claim": null,
-      "completion_evidence": null,
-      "handoff_state": "ENQUEUED",
-      "upstream_checked": true
-    }
-  ],
+  "pending_items": [],
   "completed_items": [
     {
       "queue_position": 1,
@@ -2486,17 +2416,34 @@
         "target_queue_write_performed_by_this_task": true,
         "showcase_publication_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d"
       }
+    },
+    {
+      "queue_position": 71,
+      "article_id": "NK-HEALTH-C12",
+      "scientific_version": "v01-r01",
+      "queue_key": "NK-HEALTH-C12@v01-r01",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "article_route": "makaleler/NK-HEALTH-C12.html",
+      "handoff_state": "HANDOFF_PENDING",
+      "version": "v01-r01",
+      "doi": "10.5281/zenodo.25522001",
+      "completion_evidence_reference": {
+        "commit": "7be9bb2e3c243870f42b4a82aa505dc1e9bf0ce5",
+        "queue_key": "NK-HEALTH-C12@v01-r01",
+        "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html"
+      }
     }
   ],
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 1,
-    "completed": 62,
+    "pending": 0,
+    "completed": 63,
     "total": 73,
     "ZS": 36,
     "NK": 37,
-    "unchecked": 11
+    "unchecked": 10
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -21314,22 +21261,220 @@
       "title": "Sağlık ve İnsan Bütünlüğü",
       "scientific_version": "v01-r01",
       "queue_key": "NK-HEALTH-C12@v01-r01",
-      "checked": false,
-      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "checked": true,
+      "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
-      "completion_evidence": null,
+      "completion_evidence": {
+        "repository": "veysieken000-ctrl/hebun-zanabun",
+        "commit": "7be9bb2e3c243870f42b4a82aa505dc1e9bf0ce5",
+        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html",
+        "published_version_doi": "10.5281/zenodo.25522001",
+        "zenodo_record_url": "https://zenodo.org/records/25522001",
+        "zenodo_version_doi_verified": true,
+        "doi_registry_verified": true,
+        "commit_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/commit/7be9bb2e3c243870f42b4a82aa505dc1e9bf0ce5",
+        "verification_scope": "Live full texts, downloads, stable entry and catalogue compared to pinned GitHub bytes.",
+        "checked_at": "2026-12-22T16:19:33+03:00",
+        "languages": [
+          "en",
+          "kmr"
+        ],
+        "live_byte_equal_files": 16,
+        "remote_readback_exact_files": 16,
+        "files": [
+          {
+            "path": "publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.docx",
+            "bytes": 18256,
+            "sha256": "ea5004ca30885c07718e094868e110852b39cfee0a241f09621295f252f25f4f",
+            "git_blob": "832cae2cce4b5a389ffc8882fbc92bd0dbf036b6",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.docx",
+            "language": "en",
+            "format": "DOCX"
+          },
+          {
+            "path": "publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.md",
+            "bytes": 17973,
+            "sha256": "8f1a47abbc65ffe22ae3a4fe24f1876b1864e8aef66f424170e7aa47609428d2",
+            "git_blob": "50d8b72f35d19f07eb7f58030361dcc8168ce8dd",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.md",
+            "language": "en",
+            "format": "MD"
+          },
+          {
+            "path": "publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.pdf",
+            "bytes": 132074,
+            "sha256": "af4b297a45dd2e6acb5e78eb27951fcea585e0d76f9068cca1c524070fb6791c",
+            "git_blob": "b65daaa5b69d500434d8f8905627cf8208f7460f",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.pdf",
+            "language": "en",
+            "format": "PDF"
+          },
+          {
+            "path": "publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-KU-v01-r01.md",
+            "bytes": 19741,
+            "sha256": "310ed2679e1af2ec9072880457278bf6f8020f41a08261b2405f5bf7f768c406",
+            "git_blob": "b5d19b3958e8108eab2321b0a7011de87b7609e1",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-KU-v01-r01.md",
+            "language": "kmr",
+            "format": "MD"
+          },
+          {
+            "path": "publications/NK-HEALTH-C12/v01-r01/en.html",
+            "bytes": 23602,
+            "sha256": "7ca23c3028784d1396eb5f12116122bb5c0bd75ebca14bf4e98b375aecd36119",
+            "git_blob": "047dd0b507502cb75a375f1ef655ece1131e674e",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/en.html",
+            "language": "en",
+            "format": "HTML"
+          },
+          {
+            "path": "publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.fulltext.json",
+            "bytes": 19682,
+            "sha256": "92a0dc17b64957b8d3e78b28878af9d94956ec20dd8774c509a437090986e3f9",
+            "git_blob": "dab547f634d82f541222144aafc583393e193885",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-EN-v01-r01.fulltext.json",
+            "language": "en",
+            "format": "JSON"
+          },
+          {
+            "path": "publications/NK-HEALTH-C12/v01-r01/ku.html",
+            "bytes": 25489,
+            "sha256": "c995e57516a88a1a22dc169d4cffa9d80a5e77ffd22f90335f40a8fd4260ee1f",
+            "git_blob": "416f4809102285560827eed4853b4b32a08a8dbc",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/ku.html",
+            "language": "kmr",
+            "format": "HTML"
+          },
+          {
+            "path": "publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-KU-v01-r01.fulltext.json",
+            "bytes": 21662,
+            "sha256": "0285c0a6481f41a7645fce46a486f64b32dd445b170ea1e08ef3b2f1f72a8959",
+            "git_blob": "aa34b7014cd94b7f646fc3c6e966f8027e6f00ad",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/article/NK-HEALTH-C12-KU-v01-r01.fulltext.json",
+            "language": "kmr",
+            "format": "JSON"
+          },
+          {
+            "path": "publications/NK-HEALTH-C12/v01-r01/CITATION.bib",
+            "bytes": 206,
+            "sha256": "754c1a21961c356479804fc84899599823738559cd4521977ead0c27814dbb1f",
+            "git_blob": "c0f0a5e4a6524c911bac2a7c9ed48c0c7c7b9ee8",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/CITATION.bib",
+            "language": "und",
+            "format": "BIB"
+          },
+          {
+            "path": "publications/NK-HEALTH-C12/v01-r01/index.html",
+            "bytes": 5061,
+            "sha256": "e111141974e165c94f040e544460d1e2e0522a6898ff853330f5f526921c5b50",
+            "git_blob": "022b2abd9fda76eb582e83728e18e2fabf1a6693",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html",
+            "language": "und",
+            "format": "HTML"
+          },
+          {
+            "path": "publications/NK-HEALTH-C12/v01-r01/MACHINE-READABLE.json",
+            "bytes": 6420,
+            "sha256": "bf958c7fb6125566653e7d1b6d829b83ffa0858c01b0f2a485e897dbe6d981ff",
+            "git_blob": "2bb0f832596e7dce5dcba045588c9706b2080257",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/MACHINE-READABLE.json",
+            "language": "mul",
+            "format": "JSON"
+          },
+          {
+            "path": "publications/NK-HEALTH-C12/v01-r01/PUBLICATION.json",
+            "bytes": 9899,
+            "sha256": "3b79b5b76d1c0614d3842d640036508bd336216f0f9291738301e0330a55203e",
+            "git_blob": "833ae1f3fcbbea1224220b0a363cb5e7621158df",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/PUBLICATION.json",
+            "language": "und",
+            "format": "JSON"
+          },
+          {
+            "path": "makaleler/NK-HEALTH-C12.html",
+            "bytes": 3473,
+            "sha256": "843e5195bc7741fb2bbd3a299003af7c7609e6c31e8df62870633ebb0c40ba0e",
+            "git_blob": "d496675d90e81dbca8aafba41d71bad0f665aa2c",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/NK-HEALTH-C12.html",
+            "language": "und",
+            "format": "HTML"
+          },
+          {
+            "path": "publication-catalog.json",
+            "bytes": 97912,
+            "sha256": "85d7d54ec25700af39d0f7689c44350a075d25ba9c7933c408f063a4b583435b",
+            "git_blob": "4564ea901676e0c5c3d1777b65c9d50362caa2f0",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publication-catalog.json",
+            "language": "und",
+            "format": "JSON"
+          },
+          {
+            "path": "makaleler.html",
+            "bytes": 53457,
+            "sha256": "c8d9b2f8066f13a76ec2e62ac27e4391daaf32c1153cccce9a6155e4419facc6",
+            "git_blob": "fcc27b901c6aec843d97de1d5aef091f6e023a96",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler.html",
+            "language": "und",
+            "format": "HTML"
+          },
+          {
+            "path": "newroza-kawa.html",
+            "bytes": 30222,
+            "sha256": "11db8c0811b31317735ece5d03eac18af2eb254b8ddbc007a4ae48743417ba0c",
+            "git_blob": "9c6c5ee527b9aa65b57f92231b9288c84b0e5ec0",
+            "status": 200,
+            "repository_bytes_equal": true,
+            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/newroza-kawa.html",
+            "language": "und",
+            "format": "HTML"
+          }
+        ],
+        "pages_workflow_url": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/51067504906"
+      },
       "history": [],
-      "handoff_state": "ENQUEUED",
-      "current_public_version": null,
+      "handoff_state": "HANDOFF_PENDING",
+      "current_public_version": "v01-r01",
       "article_route": "makaleler/NK-HEALTH-C12.html",
-      "current_reading_route": null,
+      "current_reading_route": "publications/NK-HEALTH-C12/v01-r01/index.html",
       "published_version_doi": "10.5281/zenodo.25522001",
       "required_languages": [
         "en",
         "kmr"
       ],
       "upstream_checked": true,
-      "target_reading_route": "publications/NK-HEALTH-C12/v01-r01/index.html"
+      "target_reading_route": "publications/NK-HEALTH-C12/v01-r01/index.html",
+      "showcase_publication_commit": "7be9bb2e3c243870f42b4a82aa505dc1e9bf0ce5",
+      "current_showcase_version": "v01-r01"
     },
     {
       "queue_position": 72,
@@ -21607,7 +21752,7 @@
     "scientific_version"
   ],
   "next_queue_key": "Y03-TASIYICI-OZERKLIK-01@v02",
-  "next_ready_queue_key": "NK-HEALTH-C12@v01-r01",
+  "next_ready_queue_key": null,
   "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–72 numaralı satırların konumları korunur. Katalog 44 olan NK-RAB-C14 için sabit kuyruk konumu 73’tür.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
@@ -21645,30 +21790,12 @@
     "pending_handoff": null
   },
   "last_completed_task": {
-    "queue_position": 64,
-    "article_id": "A24",
-    "scientific_version": "v09-r01",
-    "queue_key": "A24@v09-r01",
-    "showcase_publication_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d",
-    "handoff_state": "ENQUEUED",
-    "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/index.html",
-    "downstream_handoff": {
-      "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
-      "branch": "main",
-      "commit": "f009449c4da241f536e642b782fcd55aaed2e433",
-      "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/f009449c4da241f536e642b782fcd55aaed2e433",
-      "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
-      "queue_blob": "415b7e59c2fd3cee7efa4ccedcd5357154680b06",
-      "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
-      "checklist_blob": "e91d9159eb756302757e29466f7fb95c5c43c5bc",
-      "queue_position": 64,
-      "queue_key": "A24@v09-r01",
-      "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
-      "target_readback_exact": true,
-      "target_checked": false,
-      "disposition": "ENQUEUED_READBACK_VERIFIED",
-      "target_queue_write_performed_by_this_task": true,
-      "showcase_publication_commit": "9b7ca20a5c7339d9195630d421d986db26b23f2d"
-    }
+    "queue_position": 71,
+    "article_id": "NK-HEALTH-C12",
+    "scientific_version": "v01-r01",
+    "queue_key": "NK-HEALTH-C12@v01-r01",
+    "showcase_publication_commit": "7be9bb2e3c243870f42b4a82aa505dc1e9bf0ce5",
+    "handoff_state": "HANDOFF_PENDING",
+    "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html"
   }
 }
