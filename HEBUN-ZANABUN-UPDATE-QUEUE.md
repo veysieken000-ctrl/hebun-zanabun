@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**75. Uygarlık Tarihi: Pylos ve Tiryns’te Kurumsal Çözülme ve Yeniden Örgütlenme v01-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522089).
+
 **74. Düzeltilmiş Kanıttan Kurumsal Telafiye: Sürümlü Bir Karar Hesabı v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522128).
 
 **73. Kayıtlı Uyarıdan Uygulanmış Düzeltmeye v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522017).
@@ -230,7 +232,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 69. [x] **NK-SOC-C10 — Aile ve Toplumsal Gelişim** · Katalog 64 · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25522082) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/index.html)
 70. [ ] **NK-ECO-C11 — Ekoloji ve Uygarlık** · Katalog 70 · v01-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25522037)
 71. [x] **NK-HEALTH-C12 — Sağlık ve İnsan Bütünlüğü** · Katalog 63 · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25522001) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html)
-72. [ ] **NK-HIST-C13 — Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
+72. [ ] **NK-HIST-C13 — Uygarlık Tarihi: Pylos ve Tiryns’te Kurumsal Çözülme ve Yeniden Örgütlenme** · Katalog 75 · v01-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25522089)
 73. [x] **NK-RAB-C14 — Barış, Diplomasi ve Ortak Kaynakların Yönetimi** · Katalog 44 · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25455293) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAB-C14/v01-r02/index.html)
 
 ## Katalog numarasıyla yayın devirleri
