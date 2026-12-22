@@ -8,8 +8,129 @@
     "en",
     "kmr"
   ],
-  "next_item": "Y03-TASIYICI-OZERKLIK-01@v03-r01",
+  "next_item": "ANA-SENTEZ-01@v08-r01",
   "pending_items": [
+    {
+      "queue_key": "ANA-SENTEZ-01@v08-r01",
+      "queue_position": 1,
+      "execution_order": 1,
+      "article_id": "ANA-SENTEZ-01",
+      "code": "ZS-04",
+      "scientific_version": "v08-r01",
+      "target_version": "v08-r01",
+      "title": "The Zanistarast Synthesis",
+      "title_tr": "Zanistarast Sentezi",
+      "title_kmr": "Senteza Zanistarastê",
+      "current_showcase_version": "v07-r01",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25538703",
+      "zenodo_url": "https://zenodo.org/records/25538703",
+      "concept_doi": "10.5281/zenodo.24696846",
+      "previous_version_doi": "10.5281/zenodo.25201252",
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-22",
+      "existing_article_route": "makaleler/ANA-SENTEZ-01.html",
+      "current_reading_route": "publications/ANA-SENTEZ-01/v07-r01/index.html",
+      "target_reading_route": "publications/ANA-SENTEZ-01/v08-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "ANA-SENTEZ-01-EN-v08-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 76720,
+          "sha256": "886ba139cbaf5f457a400d349b82da929eb52ce7aa18465cea528e670c606ff5",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "2d4892b22465556b8bc97436913fbbb4",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25538703/files/ANA-SENTEZ-01-EN-v08-r01.md?download=1"
+        },
+        {
+          "filename": "ANA-SENTEZ-01-EN-v08-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 274089,
+          "sha256": "0a25d40061d32933031aac9d24f4841db9c41c21b69e212fc50c9c1bd24c6b6f",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "a2dde1d1b69efb949bd9437b3c4b03c1",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25538703/files/ANA-SENTEZ-01-EN-v08-r01.docx?download=1"
+        },
+        {
+          "filename": "ANA-SENTEZ-01-EN-v08-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 641770,
+          "sha256": "d10f27f18632dc36d25b584ec2ee4be5676e4656a593b42f660a293e93601ea0",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "62ed8f4d74c2347d1e7ddd8fee4277d9",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25538703/files/ANA-SENTEZ-01-EN-v08-r01.pdf?download=1"
+        },
+        {
+          "filename": "ANA-SENTEZ-01-EN-v08-r01.html",
+          "language": "en",
+          "format": "html",
+          "bytes": 460586,
+          "sha256": "99fa37587b6ee4711f8b6d10392723b6f12dc89fc4f1380d927906486ee770b1",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "58975760717613cd6367cea74f9cff4f",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25538703/files/ANA-SENTEZ-01-EN-v08-r01.html?download=1"
+        },
+        {
+          "filename": "ANA-SENTEZ-01-EN-v08-r01.fulltext.json",
+          "language": "en",
+          "format": "fulltext.json",
+          "bytes": 434797,
+          "sha256": "35f4bfcad1e7107936f776cbf7ec4325e4429f19c3ded3d296096ca6c6de3fe9",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "4df1ca174ac52d9ba5b0fe88a424eddc",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25538703/files/ANA-SENTEZ-01-EN-v08-r01.fulltext.json?download=1"
+        },
+        {
+          "filename": "ANA-SENTEZ-01-EN-v08-r01.metadata.json",
+          "language": "en",
+          "format": "metadata.json",
+          "bytes": 2403,
+          "sha256": "49095ece395fdfa00f5fbd93eb511a056a83c5cec5e3b47a16958660bc497e04",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "210c082c7f69e8b2b62466c91001ee60",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25538703/files/ANA-SENTEZ-01-EN-v08-r01.metadata.json?download=1"
+        },
+        {
+          "filename": "ANA-SENTEZ-01-EN-v08-r01-source.zip",
+          "language": "en",
+          "format": "zip",
+          "bytes": 255423,
+          "sha256": "fa6f0cd3bb07879a519f01d71941c0f2de8daaf852e490a0a24369ec9663054c",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "d367ea8583ca44455f2aed6d5c74becf",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25538703/files/ANA-SENTEZ-01-EN-v08-r01-source.zip?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25538703",
+        "record_url": "https://zenodo.org/records/25538703",
+        "verified_file_count": 7,
+        "verification_level": "PUBLIC_RECORD_AND_APPROVED_MD5",
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": false,
+        "download_sha256_verified": false
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
     {
       "queue_key": "Y03-TASIYICI-OZERKLIK-01@v03-r01",
       "queue_position": 55,
@@ -3142,12 +3263,12 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 8,
-    "completed": 65,
+    "pending": 9,
+    "completed": 64,
     "total": 73,
     "ZS": 36,
     "NK": 37,
-    "unchecked": 8
+    "unchecked": 9
   },
   "stage": "showcase",
   "timezone": "Europe/Istanbul",
@@ -3166,109 +3287,136 @@
       "legacy_number": 4,
       "phase": "ZS",
       "title": "Zanistarast Sentezi",
-      "scientific_version": "v07-r01",
-      "queue_key": "ANA-SENTEZ-01@v07-r01",
-      "checked": true,
-      "status": "LIVE_PUBLICATION_VERIFIED",
+      "scientific_version": "v08-r01",
+      "queue_key": "ANA-SENTEZ-01@v08-r01",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
-      "completion_evidence": {
-        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
-        "repository": "veysieken000-ctrl/hebun-zanabun",
-        "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
-        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/index.html",
-        "files": [
-          {
-            "path": "makaleler/ANA-SENTEZ-01.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/ANA-SENTEZ-01.html",
-            "status": 200,
-            "sha256": "d353fe1412a35f31e1629eded94732562613e91396807125591a8a8b843a75ad",
-            "repository_bytes_equal": true
+      "completion_evidence": null,
+      "history": [
+        {
+          "queue_position": 1,
+          "execution_order": 1,
+          "article_id": "ANA-SENTEZ-01",
+          "code": "ZS-04",
+          "legacy_number": 4,
+          "phase": "ZS",
+          "title": "Zanistarast Sentezi",
+          "scientific_version": "v07-r01",
+          "queue_key": "ANA-SENTEZ-01@v07-r01",
+          "checked": true,
+          "status": "LIVE_PUBLICATION_VERIFIED",
+          "claim": null,
+          "completion_evidence": {
+            "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+            "repository": "veysieken000-ctrl/hebun-zanabun",
+            "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
+            "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/index.html",
+            "files": [
+              {
+                "path": "makaleler/ANA-SENTEZ-01.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/ANA-SENTEZ-01.html",
+                "status": 200,
+                "sha256": "d353fe1412a35f31e1629eded94732562613e91396807125591a8a8b843a75ad",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/ANA-SENTEZ-01/v07-r01/index.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/index.html",
+                "status": 200,
+                "sha256": "aa69f4e0d17c638015d00744a541a35513c6379b4ca10a59a18836b9b3dcfd76",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+                "status": 200,
+                "sha256": "c996e26f5ea13fbc1320d4f396f03154c4e76ae14842ea3ad7996de456d9b072",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/ANA-SENTEZ-01/v07-r01/en.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/en.html",
+                "status": 200,
+                "sha256": "06ed5f88fefe60c5244df3f4918122403874d86e5c2419f677224c944bd499a1",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/ANA-SENTEZ-01/v07-r01/ku.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/ku.html",
+                "status": 200,
+                "sha256": "3356f8c83583cece9b9d6af03a054d79d76e2913ae4e2f3a832201dd3c63b4ca",
+                "repository_bytes_equal": true
+              }
+            ],
+            "downloads": [
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/PUBLICATION.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.docx",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.fulltext.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.md",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.pdf",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.docx",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.fulltext.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.md",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.pdf",
+                "status": 200
+              }
+            ],
+            "published_version_doi": "10.5281/zenodo.25201252",
+            "checked_at": "2026-12-14T23:17:18.764740+00:00"
           },
-          {
-            "path": "publications/ANA-SENTEZ-01/v07-r01/index.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/index.html",
-            "status": 200,
-            "sha256": "aa69f4e0d17c638015d00744a541a35513c6379b4ca10a59a18836b9b3dcfd76",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
-            "status": 200,
-            "sha256": "c996e26f5ea13fbc1320d4f396f03154c4e76ae14842ea3ad7996de456d9b072",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/ANA-SENTEZ-01/v07-r01/en.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/en.html",
-            "status": 200,
-            "sha256": "06ed5f88fefe60c5244df3f4918122403874d86e5c2419f677224c944bd499a1",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/ANA-SENTEZ-01/v07-r01/ku.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/ku.html",
-            "status": 200,
-            "sha256": "3356f8c83583cece9b9d6af03a054d79d76e2913ae4e2f3a832201dd3c63b4ca",
-            "repository_bytes_equal": true
-          }
-        ],
-        "downloads": [
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/MACHINE-READABLE.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/PUBLICATION.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.docx",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.fulltext.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-EN-v07-r01-p01.pdf",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.docx",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.fulltext.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v07-r01/files/ANA-SENTEZ-01-KU-v07-r01-p01.pdf",
-            "status": 200
-          }
-        ],
-        "published_version_doi": "10.5281/zenodo.25201252",
-        "checked_at": "2026-12-14T23:17:18.764740+00:00"
-      },
-      "history": [],
+          "handoff_state": "ENQUEUED",
+          "current_public_version": "v07-r01",
+          "article_route": "makaleler/ANA-SENTEZ-01.html",
+          "current_reading_route": "publications/ANA-SENTEZ-01/v07-r01/index.html",
+          "published_version_doi": "10.5281/zenodo.25201252",
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": true
+        }
+      ],
       "handoff_state": "ENQUEUED",
       "current_public_version": "v07-r01",
       "article_route": "makaleler/ANA-SENTEZ-01.html",
       "current_reading_route": "publications/ANA-SENTEZ-01/v07-r01/index.html",
-      "published_version_doi": "10.5281/zenodo.25201252",
+      "published_version_doi": "10.5281/zenodo.25538703",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": true
+      "upstream_checked": true,
+      "target_reading_route": "publications/ANA-SENTEZ-01/v08-r01/index.html"
     },
     {
       "queue_position": 2,
@@ -23149,8 +23297,8 @@
     "article_id",
     "scientific_version"
   ],
-  "next_queue_key": "Y03-TASIYICI-OZERKLIK-01@v03-r01",
-  "next_ready_queue_key": "Y03-TASIYICI-OZERKLIK-01@v03-r01",
+  "next_queue_key": "ANA-SENTEZ-01@v08-r01",
+  "next_ready_queue_key": "ANA-SENTEZ-01@v08-r01",
   "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–72 numaralı satırların konumları korunur. Katalog 44 olan NK-RAB-C14 için sabit kuyruk konumu 73’tür.",
   "downstream_queue": {
     "repository": "veysieken000-ctrl/zanistarast-ai-native-model",

@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**1. Zanistarast Sentezi v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25538703).
+
 **75. Uygarlık Tarihi: Pylos ve Tiryns’te Kurumsal Çözülme ve Yeniden Örgütlenme v01-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522089).
 
 **74. Düzeltilmiş Kanıttan Kurumsal Telafiye: Sürümlü Bir Karar Hesabı v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522128).
@@ -81,13 +83,13 @@
 
 **33. Y03-FORMAL-01 v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424330).
 
-Güncelleme: 2026-12-22 · Europe/Istanbul. Tamamlanan: **65/73**.
+Güncelleme: 2026-12-22 · Europe/Istanbul. Tamamlanan: **64/73**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
 **Komutlar:** “sıradaki işe başla”, “geç”, “sıradaki makaleye geç”. Makale adı verilmezse ilk tamamlanmamış satır ele alınır. Eksik girdi veya claim sessizce atlanmaz.
 
-**Sıradaki açık kayıt:** Y03-TASIYICI-OZERKLIK-01@v03-r01.
+**Sıradaki açık kayıt:** ANA-SENTEZ-01@v08-r01.
 
 5. VAROLMA-DUZEN-SISTEM-01 v02-r01: İngilizce/Kurmancî tam metinler, okuma ve indirme dosyaları, dört şekil, DOI ve katalog bağlantıları vitrinde tamamlandı. 32 dosya sabit depo kaydından ve canlı yayından birebir doğrulandı. Aynı sürüm araştırma sitesi listesine devredilip iki liste dosyası geri okundu. Önceki onay engeli yazarın açık onayıyla kapandı. Site satırı yeni sürüm için işaretsizdir; Türkçe kaynak doğrulaması ve site yayını site sohbetinin görevidir. Sıradaki vitrin işi 8. Y03-GECIS-01 v03-r01.
 
@@ -161,7 +163,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 
 36. Y03-KANIT-KABUL-01 v04-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KANIT-KABUL-01/v04-r01/index.html). 22 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/0f98379f8274191690ee2e62d3995dfedb035980/RESEARCH-SITE-UPDATE-QUEUE.md).
 
-1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v07-r01 · [DOI](https://doi.org/10.5281/zenodo.25201252) · `LIVE_PUBLICATION_VERIFIED`
+1. [ ] **ANA-SENTEZ-01 — Zanistarast Sentezi** · v08-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25538703) · [Vitrindeki önceki sürüm v07-r01](publications/ANA-SENTEZ-01/v07-r01/index.html)
 2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
 4. [x] **H03 — Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25215323) · `LIVE_PUBLICATION_VERIFIED`
