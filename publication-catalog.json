@@ -2736,18 +2736,28 @@
       "related_topics": [],
       "science_order": null,
       "science_section": null,
-      "title": "İkinci estetik değerlendirme ne ekler?",
+      "title": "İkinci Estetik Değerlendirme Ne Ekler?",
       "title_en": "What a Second Aesthetic Assessment Adds",
       "question": "İkinci değerlendirme estetik yargıya ne ekler?",
       "route": "makaleler/A17.html",
-      "reading_status": "not_yet_published",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v09-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/A17/v09-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/A17/v09-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/A17/v09-r01/index.html",
+      "machine_path": "publications/A17/v09-r01/MACHINE-READABLE.json",
       "related_articles": [
         "NEWROZA-KAWA-01"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25522010"
     },
     {
       "key": "A16",
@@ -2809,16 +2819,26 @@
       "title_en": "Family and Social Development",
       "question": "Bakım yükünün kuşaklar arasında paylaşımı özerkliği nasıl etkiler?",
       "route": "makaleler/NK-SOC-C10.html",
-      "reading_status": "candidate",
-      "public_version": null,
-      "full_text": [],
-      "files_path": null,
-      "machine_path": null,
+      "reading_status": "public_full_text",
+      "public_version": "v01-r01",
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/NK-SOC-C10/v01-r01/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/NK-SOC-C10/v01-r01/ku.html"
+        }
+      ],
+      "files_path": "publications/NK-SOC-C10/v01-r01/index.html",
+      "machine_path": "publications/NK-SOC-C10/v01-r01/MACHINE-READABLE.json",
       "related_articles": [
         "Y03-TASIYICI-OZERKLIK-01",
         "A21",
         "A23"
-      ]
+      ],
+      "doi": "10.5281/zenodo.25522082"
     },
     {
       "key": "NK-ECO-C11",

@@ -1,0 +1,167 @@
+{
+  "schema": "zanistarast.publication.v2",
+  "article_id": "NK-SOC-C10",
+  "code": "NK-SOC-C10",
+  "execution_order": 64,
+  "queue_position": 69,
+  "version": "v01-r01",
+  "scientific_version": "v01-r01",
+  "title": "Family and Social Development",
+  "titles": {
+    "en": "Family and Social Development",
+    "tr": "Aile ve Toplumsal Gelişim",
+    "kmr": "Malbat û Pêşketina Civakî"
+  },
+  "author": {
+    "name": "Veysi yê MALA SAF",
+    "orcid": "https://orcid.org/0009-0000-8560-6826"
+  },
+  "date": "2026-12-22",
+  "status": "AUTHOR_PREPRINT",
+  "doi": "10.5281/zenodo.25522082",
+  "doi_url": "https://doi.org/10.5281/zenodo.25522082",
+  "zenodo_record_url": "https://zenodo.org/records/25522082",
+  "concept_doi": "10.5281/zenodo.25522081",
+  "zenodo_state": "PUBLISHED_AND_VERIFIED",
+  "scientific_original_language": "en",
+  "zenodo_publication_language": "en",
+  "languages": [
+    "en",
+    "kmr"
+  ],
+  "license": "CC-BY-4.0",
+  "reading_page": "publications/NK-SOC-C10/v01-r01/index.html",
+  "english": "publications/NK-SOC-C10/v01-r01/en.html",
+  "kurmanci": "publications/NK-SOC-C10/v01-r01/ku.html",
+  "machine_readable": "publications/NK-SOC-C10/v01-r01/MACHINE-READABLE.json",
+  "translation_status": {
+    "kmr": {
+      "source_scientific_version": "v01-r01",
+      "source_doi": "10.5281/zenodo.25522082",
+      "separate_doi": null,
+      "independent_language_review_complete": false
+    }
+  },
+  "abstracts": {
+    "en": "Families can share the same number of care hours equally while giving their members different opportunities to learn, work or rest. This study asks how the timing of care across generations shapes these opportunities and when support outside the household can preserve them. Within Zanistarast’s account of development, the method records a family relationship, a required care window, a legitimate assignment and each person’s chosen activity separately. A finite model compares two adult relatives, a third person who receives care, and a possible outside provider. Of six schedules that divide four hours equally between the relatives, one preserves both specified development activities. In a second case, one hour of accepted outside support makes joint participation feasible when it covers the conflicting window. An hour at a different time leaves a gap. A criterion identifies when two relatives can cover the remaining care within their accepted limits. The examples show why measuring care and judging whether its distribution preserves people’s opportunities require different evidence.",
+    "kmr": "Malbat dikarin heman hejmara saetên lênêrînê bi awayekî wekhev parve bikin û dîsa derfetên cuda yên fêrbûn, xebat an bêhnvedanê ji endamên xwe re bihêlin. Ev lêkolîn dipirse demkirina lênêrîna di navbera nifşan de van derfetan çawa ava dike û piştgiriya ji derveyî malê kengî dikare wan biparêze. Di raveya Zanistarastê ya pêşketinê de rêbaz têkiliya malbatî, navbera demî ya lênêrîna hewce, erkdayîneke destûrdar û çalakiya ku her kesî hilbijartiye cuda tomar dike. Modeleke sînordar du xizmên mezin, kesekî sêyem ku lênêrînê werdigire û kesekî mimkun ku ji derveyî malê lênêrîn pêşkêş dike berawird dike. Ji şeş bernameyên ku çar saetan bi awayekî wekhev di navbera her du xizman de parve dikin, yek her du çalakiyên diyarkirî yên pêşketinê diparêze. Di bûyera duyem de saetek piştgiriya pejirandî ya ji derveyî malê, dema ku navbera demî ya bi nakokî digire, beşdariya her du kesan mimkun dike. Saetek di demeke din de kêmasiyê dihêle. Pîvanek diyar dike kengî du xizm dikarin di nav sînorên ku pejirandine de lênêrîna mayî pêk bînin. Mînak nîşan didin çima pîvandina lênêrînê û nirxandina ku parvekirina wê derfetên kesan diparêze an na, delîlên cuda dixwazin."
+  },
+  "files": [
+    {
+      "file": "article/NK-SOC-C10-EN-v01-r01.docx",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.docx",
+      "bytes": 17719,
+      "sha256": "2ff511cf95781b899d1c8f75b829e8ceb00e4ae466c1d71984cb0b2cf6b399c7",
+      "git_blob": "1a8494d2e4fdd5773c5df3d6b1a0a82dfdc8477a",
+      "language": "en",
+      "format": "docx",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.docx",
+      "zenodo_url": "https://zenodo.org/records/25522082/files/NK-SOC-C10-EN-v01-r01.docx?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-SOC-C10-EN-v01-r01.md",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.md",
+      "bytes": 16053,
+      "sha256": "d23777e54445595e8b9889cf7092f3329bb59616782cd3ed87cf386731cac5fa",
+      "git_blob": "8e93e0e8f382849b24b49a24d956cf62debf4f26",
+      "language": "en",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.md",
+      "zenodo_url": "https://zenodo.org/records/25522082/files/NK-SOC-C10-EN-v01-r01.md?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-SOC-C10-EN-v01-r01.pdf",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.pdf",
+      "bytes": 130907,
+      "sha256": "e22646878a315c3997dff0ef756dcf1e5d9a0d0b2b16ff40deaef002589cf556",
+      "git_blob": "0323d278a80753c1c1bc45a08113780deadb4cd0",
+      "language": "en",
+      "format": "pdf",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.pdf",
+      "zenodo_url": "https://zenodo.org/records/25522082/files/NK-SOC-C10-EN-v01-r01.pdf?download=1",
+      "zenodo_bytes_match": true
+    },
+    {
+      "file": "article/NK-SOC-C10-KU-v01-r01.md",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.md",
+      "bytes": 18120,
+      "sha256": "4a4b60c45209d2f7f9d359ab2db8d21e91de2ba3b433dd824da0373e76d01338",
+      "git_blob": "cf81bb9806e72a78be7a2b186cb31d186605b540",
+      "language": "kmr",
+      "format": "md",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.md"
+    },
+    {
+      "file": "en.html",
+      "path": "publications/NK-SOC-C10/v01-r01/en.html",
+      "bytes": 21565,
+      "sha256": "6e30bf8ebb51d6e131336505afb52cc74d97465870df61f1fd2280bb0dd57bf7",
+      "git_blob": "0208b2535ddbe325619c86b8931e9e640e443d24",
+      "language": "en",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/en.html"
+    },
+    {
+      "file": "article/NK-SOC-C10-EN-v01-r01.fulltext.json",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.fulltext.json",
+      "bytes": 17629,
+      "sha256": "dd808794590f4eb0f7b2ad89b8696690d4673c5b36e1aabbecb478a8980ebabb",
+      "git_blob": "7bf619cd5aadacad2aef99b579c69838fd22db23",
+      "language": "en",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-EN-v01-r01.fulltext.json"
+    },
+    {
+      "file": "ku.html",
+      "path": "publications/NK-SOC-C10/v01-r01/ku.html",
+      "bytes": 23746,
+      "sha256": "b9da43a2119b86e18fc03dbb40b35e8daf25c602d7a1254fa0ba5df3be3c0689",
+      "git_blob": "bddb48b84ab8f58091f71c6a2a0503249b860be8",
+      "language": "kmr",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/ku.html"
+    },
+    {
+      "file": "article/NK-SOC-C10-KU-v01-r01.fulltext.json",
+      "path": "publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.fulltext.json",
+      "bytes": 19869,
+      "sha256": "5b28a6c377864afa2eaf254241932eab8aaec8ead076fa561e609c4b9a253136",
+      "git_blob": "fcf15ee1b05e0b2f4db132514064f286c29ba9ca",
+      "language": "kmr",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/article/NK-SOC-C10-KU-v01-r01.fulltext.json"
+    },
+    {
+      "file": "CITATION.bib",
+      "path": "publications/NK-SOC-C10/v01-r01/CITATION.bib",
+      "bytes": 206,
+      "sha256": "7730dd0b2ccbc6a94aa06192d474ef79184e232b595b4fa69b24ce8a6a348382",
+      "git_blob": "e8494e4a5425f47878fab10c38832634160e6b48",
+      "language": "und",
+      "format": "bib",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/CITATION.bib"
+    },
+    {
+      "file": "index.html",
+      "path": "publications/NK-SOC-C10/v01-r01/index.html",
+      "bytes": 4886,
+      "sha256": "dbd671e68b6378fd76d4691e039a1da7dc29437119cc74239697013dcd6f08f8",
+      "git_blob": "552ac51612954b1723c5b00b2866f9f88a20eeb7",
+      "language": "und",
+      "format": "html",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/index.html"
+    },
+    {
+      "file": "MACHINE-READABLE.json",
+      "path": "publications/NK-SOC-C10/v01-r01/MACHINE-READABLE.json",
+      "bytes": 6282,
+      "sha256": "d2cda962f1dd47f3ace2698a704a782185cb936c34560ab82b61908fada29731",
+      "git_blob": "95925ffb57ce98f1bfc8e5436a2aafd028cce63f",
+      "language": "mul",
+      "format": "json",
+      "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/MACHINE-READABLE.json"
+    }
+  ]
+}
