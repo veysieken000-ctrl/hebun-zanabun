@@ -85,6 +85,83 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "A16@v08-r01",
+      "queue_position": 67,
+      "execution_order": 66,
+      "article_id": "A16",
+      "code": "NK-ART-41",
+      "scientific_version": "v08-r01",
+      "target_version": "v08-r01",
+      "title": "Aesthetic Experience, Artistic Production, and Beauty in Zanistarast",
+      "title_tr": "Zanistarast’ta Estetik Deneyim, Sanatsal Üretim ve Güzellik",
+      "title_kmr": "Di Zanistarastê de Ezmûna Estetîk, Hilberîna Hunerî û Bedewî",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25522147",
+      "zenodo_url": "https://zenodo.org/records/25522147",
+      "concept_doi": "10.5281/zenodo.25522146",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-22",
+      "existing_article_route": "makaleler/A16.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/A16/v08-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "A16-EN-v08-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 41792,
+          "sha256": "0027cc29b39acafb6f41ffcb6a9da31ba708b8ae3af44fbfdd8557ed15d87293",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "d0239c41788028530abfdca45cb42c5a",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25522147/files/A16-EN-v08-r01.md?download=1"
+        },
+        {
+          "filename": "A16-EN-v08-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 29602,
+          "sha256": "73c2371bbc3db1b23402538353797887a60e6934963bf49634f3d9d2b0e5eb1e",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "893a24af08079291a0c9d186a2b0de91",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25522147/files/A16-EN-v08-r01.docx?download=1"
+        },
+        {
+          "filename": "A16-EN-v08-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 246515,
+          "sha256": "7e82e7ef808ac0154d1e8a43f3fae8b7760d7c65eafd6ef087be76f9779585a0",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "5cfdb771e245a0543c16add1c9359ef4",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25522147/files/A16-EN-v08-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25522147",
+        "record_url": "https://zenodo.org/records/25522147",
+        "verified_file_count": 3,
+        "verification_level": "PUBLIC_RECORD_AND_APPROVED_MD5",
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": false,
+        "download_sha256_verified": false
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -2603,7 +2680,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 1,
+    "pending": 2,
     "completed": 65,
     "total": 73,
     "ZS": 36,
@@ -21584,29 +21661,56 @@
     },
     {
       "queue_position": 67,
-      "execution_order": null,
+      "execution_order": 66,
       "article_id": "A16",
       "code": "NK-ART-41",
       "legacy_number": 41,
       "phase": "NK",
       "title": "Estetik deneyim, sanatsal üretim ve güzellik",
-      "scientific_version": "v07",
-      "queue_key": "A16@v07",
+      "scientific_version": "v08-r01",
+      "queue_key": "A16@v08-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 67,
+          "execution_order": null,
+          "article_id": "A16",
+          "code": "NK-ART-41",
+          "legacy_number": 41,
+          "phase": "NK",
+          "title": "Estetik deneyim, sanatsal üretim ve güzellik",
+          "scientific_version": "v07",
+          "queue_key": "A16@v07",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/A16.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/A16.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25522147",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/A16/v08-r01/index.html"
     },
     {
       "queue_position": 68,

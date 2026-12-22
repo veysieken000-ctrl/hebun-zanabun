@@ -1,5 +1,7 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
+**66. Zanistarast’ta Estetik Deneyim, Sanatsal Üretim ve Güzellik v08-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522147).
+
 **65. Taşıyıcı Düzen ve Bağımlılık: Destek, Seçenekler ve Özerkliğin Sürekliliği v03-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522145).
 
 **64. Aile ve Toplumsal Gelişim v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/c97159bd4bd65c1f1a98bfb56230944c0dfa8396/RESEARCH-SITE-UPDATE-QUEUE.md).
@@ -213,7 +215,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 64. [x] **A24 — Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı** · Katalog 62 · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25498140) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/index.html)
 65. [x] **A23 — Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı** · Katalog 61 · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25498203) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/index.html)
 66. [x] **A17 — İkinci Estetik Değerlendirme Ne Ekler?** · Katalog 67 · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25522010) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A17/v09-r01/index.html)
-67. [ ] **A16 — Estetik deneyim, sanatsal üretim ve güzellik** · v07 · `AWAITING_ZENODO_HANDOFF`
+67. [ ] **A16 — Zanistarast’ta Estetik Deneyim, Sanatsal Üretim ve Güzellik** · Katalog 66 · v08-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25522147)
 68. [ ] **ANADOLU-MILLET-01 — Anadolu Milleti: tarihsel çoğulluk, dil hakları ve kurumsal meşruiyet** · v03 · `AWAITING_ZENODO_HANDOFF`
 69. [x] **NK-SOC-C10 — Aile ve Toplumsal Gelişim** · Katalog 64 · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25522082) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/index.html)
 70. [ ] **NK-ECO-C11 — Ekoloji ve Uygarlık** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
