@@ -87,6 +87,80 @@
       "upstream_checked": true
     },
     {
+      "queue_key": "NK-RAS-C09@v01-r01",
+      "queue_position": 60,
+      "execution_order": 72,
+      "article_id": "NK-RAS-C09",
+      "code": "NK-RAS-C09",
+      "scientific_version": "v01-r01",
+      "target_version": "v01-r01",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25522076",
+      "zenodo_url": "https://zenodo.org/records/25522076",
+      "concept_doi": "10.5281/zenodo.25522075",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-22",
+      "existing_article_route": "makaleler/NK-RAS-C09.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/NK-RAS-C09/v01-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "NK-RAS-C09-EN-v01-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 16773,
+          "sha256": "2fee0bca1ceaae263e78bda6d47e0feadfab65ac79339c26216663a55333ae2a",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "c7c0283e63e6d27d2cc6c9ccf9e49186",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25522076/files/NK-RAS-C09-EN-v01-r01.md?download=1"
+        },
+        {
+          "filename": "NK-RAS-C09-EN-v01-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 17933,
+          "sha256": "b568c58c7239744620de6a025f434d2352642451a284b7c471067e7ddea3e79e",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "2f7e66da25efbdd504ea6437f1b84fc0",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25522076/files/NK-RAS-C09-EN-v01-r01.docx?download=1"
+        },
+        {
+          "filename": "NK-RAS-C09-EN-v01-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 124473,
+          "sha256": "61a3d2b388efa5163aa0b2246c6272d2e0117bdafb544e808db8969a93a30d5d",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "989e21829592de4ec479bb4124135e6c",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25522076/files/NK-RAS-C09-EN-v01-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25522076",
+        "record_url": "https://zenodo.org/records/25522076",
+        "verified_file_count": 3,
+        "verification_level": "PUBLIC_RECORD_AND_APPROVED_MD5",
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": false,
+        "download_sha256_verified": false
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
+    },
+    {
       "queue_key": "A16@v08-r01",
       "queue_position": 67,
       "execution_order": 66,
@@ -2834,7 +2908,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 4,
+    "pending": 5,
     "completed": 65,
     "total": 73,
     "ZS": 36,
@@ -20175,29 +20249,56 @@
     },
     {
       "queue_position": 60,
-      "execution_order": null,
+      "execution_order": 72,
       "article_id": "NK-RAS-C09",
       "code": "NK-RAS-C09",
       "legacy_number": null,
       "phase": "NK",
       "title": "Rasterast Toplumsal Yaklaşımı",
-      "scientific_version": null,
-      "queue_key": "NK-RAS-C09@UNVERSIONED",
+      "scientific_version": "v01-r01",
+      "queue_key": "NK-RAS-C09@v01-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 60,
+          "execution_order": null,
+          "article_id": "NK-RAS-C09",
+          "code": "NK-RAS-C09",
+          "legacy_number": null,
+          "phase": "NK",
+          "title": "Rasterast Toplumsal Yaklaşımı",
+          "scientific_version": null,
+          "queue_key": "NK-RAS-C09@UNVERSIONED",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/NK-RAS-C09.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/NK-RAS-C09.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25522076",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/NK-RAS-C09/v01-r01/index.html"
     },
     {
       "queue_position": 61,
