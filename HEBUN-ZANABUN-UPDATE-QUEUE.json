@@ -158,7 +158,10 @@
       "claim": null,
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
-      "upstream_checked": true
+      "upstream_checked": true,
+      "title": "From a Recorded Warning to an Implemented Correction",
+      "title_tr": "Kayıtlı Uyarıdan Uygulanmış Düzeltmeye",
+      "title_kmr": "Ji Hişyariyeke Tomarkirî ber bi Rastkirineke Cîbicîkirî ve"
     },
     {
       "queue_key": "L3-01@v09-r01",
@@ -232,7 +235,10 @@
       "claim": null,
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
-      "upstream_checked": true
+      "upstream_checked": true,
+      "title": "From Revised Evidence to Institutional Remedy: A Versioned Decision Account",
+      "title_tr": "Düzeltilmiş Kanıttan Kurumsal Telafiye: Sürümlü Bir Karar Hesabı",
+      "title_kmr": "Ji Delîla Sererastkirî ber bi Telafiya Sazî ve: Daxuyaniya Biryarê bi Guhertoyan"
     },
     {
       "queue_key": "NK-RAS-C09@v01-r01",
@@ -306,7 +312,10 @@
       "claim": null,
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
-      "upstream_checked": true
+      "upstream_checked": true,
+      "title": "The Rasterast Social Approach",
+      "title_tr": "Rasterast Toplumsal Yaklaşımı",
+      "title_kmr": "Nêzîkatiya Civakî ya Rasterastê"
     },
     {
       "queue_key": "A16@v08-r01",
