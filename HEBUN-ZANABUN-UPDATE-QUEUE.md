@@ -1,8 +1,8 @@
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
-**64. Aile ve Toplumsal Gelişim v01-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522082).
+**64. Aile ve Toplumsal Gelişim v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/index.html).
 
-**67. İkinci Estetik Değerlendirme Ne Ekler? v09-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25522010).
+**67. İkinci Estetik Değerlendirme Ne Ekler? v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A17/v09-r01/index.html).
 
 **63. Sağlık ve İnsan Bütünlüğü v01-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/9689f9c6c61d3761de96f0138fe63ac873599208/RESEARCH-SITE-UPDATE-QUEUE.md).
 
@@ -65,7 +65,7 @@
 
 **33. Y03-FORMAL-01 v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424330).
 
-Güncelleme: 2026-12-22 · Europe/Istanbul. Tamamlanan: **63/73**.
+Güncelleme: 2026-12-22 · Europe/Istanbul. Tamamlanan: **65/73**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -210,10 +210,10 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 63. [x] **A19 — Zanistarast’ta sorumluluk sonrasında orantılılık** · Katalog 43 · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25455081) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A19/v09-r01/index.html)
 64. [x] **A24 — Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı** · Katalog 62 · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25498140) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/index.html)
 65. [x] **A23 — Bütünleşik eğitim: etik amaçlar, erişilebilir etkinlikler ve öğrenme kanıtı** · Katalog 61 · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25498203) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A23/v08-r01/index.html)
-66. [ ] **A17 — İkinci Estetik Değerlendirme Ne Ekler?** · Katalog 67 · v09-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25522010)
+66. [x] **A17 — İkinci Estetik Değerlendirme Ne Ekler?** · Katalog 67 · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25522010) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A17/v09-r01/index.html)
 67. [ ] **A16 — Estetik deneyim, sanatsal üretim ve güzellik** · v07 · `AWAITING_ZENODO_HANDOFF`
 68. [ ] **ANADOLU-MILLET-01 — Anadolu Milleti: tarihsel çoğulluk, dil hakları ve kurumsal meşruiyet** · v03 · `AWAITING_ZENODO_HANDOFF`
-69. [ ] **NK-SOC-C10 — Aile ve Toplumsal Gelişim** · Katalog 64 · v01-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25522082)
+69. [x] **NK-SOC-C10 — Aile ve Toplumsal Gelişim** · Katalog 64 · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25522082) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-SOC-C10/v01-r01/index.html)
 70. [ ] **NK-ECO-C11 — Ekoloji ve Uygarlık** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 71. [x] **NK-HEALTH-C12 — Sağlık ve İnsan Bütünlüğü** · Katalog 63 · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25522001) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html)
 72. [ ] **NK-HIST-C13 — Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
