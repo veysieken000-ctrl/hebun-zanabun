@@ -1,4 +1,4 @@
-# Hebûn–Zanabûn güncelleme listesi · 75 makale
+# Hebûn–Zanabûn güncelleme listesi · 73 makale
 
 **62. Cevaptan sonra: yardım geçmişi ve sonraki öğretim kararı v09-r01 vitrinde yayımlandı.** [Okuma ve indirmeler](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/A24/v09-r01/index.html). [Araştırma sitesi listesine devredildi](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/f009449c4da241f536e642b782fcd55aaed2e433/RESEARCH-SITE-UPDATE-QUEUE.md).
 
@@ -59,7 +59,7 @@
 
 **33. Y03-FORMAL-01 v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424330).
 
-Güncelleme: 2026-12-22 · Europe/Istanbul. Tamamlanan: **62/75**.
+Güncelleme: 2026-12-21 · Europe/Istanbul. Tamamlanan: **62/73**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -212,5 +212,3 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 71. [ ] **NK-HEALTH-C12 — Sağlık ve İnsan Bütünlüğü** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 72. [ ] **NK-HIST-C13 — Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 73. [x] **NK-RAB-C14 — Barış, Diplomasi ve Ortak Kaynakların Yönetimi** · Katalog 44 · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25455293) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAB-C14/v01-r02/index.html)
-74. [ ] **NK-ART-C15 — Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim** · Katalog 68 · v01-r01 · `AWAITING_ZENODO_HANDOFF`
-75. [ ] **NK-ECO-C16 — Temel Altyapı ve Afet Dayanıklılığı** · Katalog 71 · v01-r01 · `AWAITING_ZENODO_HANDOFF`

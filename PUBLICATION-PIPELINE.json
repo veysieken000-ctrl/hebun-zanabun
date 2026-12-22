@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.publication-pipeline.v1",
-  "updated_on": "2026-12-22",
+  "updated_on": "2026-12-20",
   "timezone": "Europe/Istanbul",
   "stages": [
     "corpus",
@@ -13,12 +13,12 @@
     "geç",
     "sıradaki makaleye geç"
   ],
-  "queue_size": 75,
+  "queue_size": 73,
   "phase_counts": {
     "ZS": 36,
-    "NK": 39
+    "NK": 37
   },
-  "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. Katalog sırası execution_order alanında izlenir. Sabit 1–73. konumlar ve kimlikler korunur. Katalog 44 (NK-RAB-C14) 73., katalog 68 (NK-ART-C15) 74. ve katalog 71 (NK-ECO-C16) 75. sabit konumdadır.",
+  "position_rule": "Devirler sabit kuyruk konumu, makale kimliği ve tam sürüm üzerinden eşleştirilir. 1–72 numaralı satırların konumları korunur. Katalog 44 olan NK-RAB-C14 için sabit kuyruk konumu 73’tür.",
   "queues": {
     "corpus": {
       "repository": "veysieken000-ctrl/zanistarast-academic-corpus",
@@ -93,7 +93,7 @@
   ],
   "handoff_rules": [
     "İşi bitiren sohbet kendi sonucunu işaretler ve yalnız bir sonraki aşamanın aynı numaralı satırını günceller. Sonraki aşamanın işaretini onun yerine koymaz.",
-    "Sonraki aşama, aynı makalenin sabit satırına kesin sürüm ve devir bilgisi ekler. Yeni sabit konum, açık kullanıcı kararıyla dört listeye birlikte eklenir.",
+    "Mevcut 1–72 konumları korunur. Katalog 44 olan NK-RAB-C14, 73. konumda izlenir. Tamamlanan devri aynı makalenin sabit satırına sürüm ve yayın bilgisiyle işle.",
     "Bir sonraki hedefe kuyruk kaydı yazma bu zincirin parçasıdır; o hedefin makale metinlerini, sitesini veya DOI kaydını değiştirme yetkisi vermez.",
     "Hedef kuyruğu kaydedip geri okumadan handoff_state=ENQUEUED yapma. Aktarım başarısızsa kendi gerçek tamamlanma işaretini koru, HANDOFF_PENDING kaydet ve yeni işe geçmeden aktarımı tamamla.",
     "Dallar arası tek atomik işlem yoktur. Kendi commitini, ardından sonraki hedefin commitini ve aynı article_id@version kimliğini kullan; tekrar denemede aynı kaydı çoğaltma.",
