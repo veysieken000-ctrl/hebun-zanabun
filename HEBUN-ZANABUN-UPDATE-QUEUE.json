@@ -23374,7 +23374,7 @@
       "title": "Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim",
       "checked": true,
       "status": "LIVE_PUBLICATION_VERIFIED",
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "upstream_checked": true,
       "published_version_doi": "10.5281/zenodo.25531905",
       "zenodo_record_url": "https://zenodo.org/records/25531905",
@@ -23584,7 +23584,28 @@
       "current_public_version": "v01-r01",
       "current_reading_route": "publications/NK-ART-C15/v01-r01/index.html",
       "showcase_publication_commit": "0806d40f0285d5dadc05fe4f79e7f7b50e7714f1",
-      "current_showcase_version": "v01-r01"
+      "current_showcase_version": "v01-r01",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "b13ed5cff282d5a3619956adf68365bba6ec1063",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/b13ed5cff282d5a3619956adf68365bba6ec1063",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "33b6811c423a5e6c400d672823b0e8cc228e4e4c",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "672032f8e4e94cba3d2193caa212b3f8a8225f46",
+        "execution_order": 68,
+        "queue_position": null,
+        "article_id": "NK-ART-C15",
+        "scientific_version": "v01-r01",
+        "queue_key": "NK-ART-C15@v01-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "ENQUEUED_READBACK_VERIFIED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "0806d40f0285d5dadc05fe4f79e7f7b50e7714f1"
+      }
     },
     {
       "execution_order": 71,
@@ -23597,7 +23618,7 @@
       "title": "Temel Altyapı ve Afet Dayanıklılığı",
       "checked": true,
       "status": "LIVE_PUBLICATION_VERIFIED",
-      "handoff_state": "HANDOFF_PENDING",
+      "handoff_state": "ENQUEUED",
       "upstream_checked": true,
       "published_version_doi": "10.5281/zenodo.25531890",
       "zenodo_record_url": "https://zenodo.org/records/25531890",
@@ -23807,7 +23828,28 @@
       "current_public_version": "v01-r01",
       "current_reading_route": "publications/NK-ECO-C16/v01-r01/index.html",
       "showcase_publication_commit": "0806d40f0285d5dadc05fe4f79e7f7b50e7714f1",
-      "current_showcase_version": "v01-r01"
+      "current_showcase_version": "v01-r01",
+      "downstream_handoff": {
+        "repository": "veysieken000-ctrl/zanistarast-ai-native-model",
+        "branch": "main",
+        "commit": "b13ed5cff282d5a3619956adf68365bba6ec1063",
+        "commit_url": "https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/commit/b13ed5cff282d5a3619956adf68365bba6ec1063",
+        "queue_path": "RESEARCH-SITE-UPDATE-QUEUE.json",
+        "queue_blob": "33b6811c423a5e6c400d672823b0e8cc228e4e4c",
+        "checklist_path": "RESEARCH-SITE-UPDATE-QUEUE.md",
+        "checklist_blob": "672032f8e4e94cba3d2193caa212b3f8a8225f46",
+        "execution_order": 71,
+        "queue_position": null,
+        "article_id": "NK-ECO-C16",
+        "scientific_version": "v01-r01",
+        "queue_key": "NK-ECO-C16@v01-r01",
+        "target_status": "AWAITING_TURKISH_SOURCE_VERIFICATION",
+        "target_readback_exact": true,
+        "target_checked": false,
+        "disposition": "ENQUEUED_READBACK_VERIFIED",
+        "target_queue_write_performed_by_this_task": true,
+        "showcase_publication_commit": "0806d40f0285d5dadc05fe4f79e7f7b50e7714f1"
+      }
     }
   ]
 }

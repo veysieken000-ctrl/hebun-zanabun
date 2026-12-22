@@ -239,5 +239,5 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 
 ## Katalog numarasıyla yayın devirleri
 
-- [x] Katalog 68 · **NK-ART-C15 — Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim** · v01-r01 · `LIVE_PUBLICATION_VERIFIED` · [DOI](https://doi.org/10.5281/zenodo.25531905) · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ART-C15/v01-r01/index.html)
-- [x] Katalog 71 · **NK-ECO-C16 — Temel Altyapı ve Afet Dayanıklılığı** · v01-r01 · `LIVE_PUBLICATION_VERIFIED` · [DOI](https://doi.org/10.5281/zenodo.25531890) · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/index.html)
+- [x] Katalog 68 · **NK-ART-C15 — Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim** · v01-r01 · `LIVE_PUBLICATION_VERIFIED` · [DOI](https://doi.org/10.5281/zenodo.25531905) · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ART-C15/v01-r01/index.html) · [Site devir kaydı](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/b13ed5cff282d5a3619956adf68365bba6ec1063/RESEARCH-SITE-UPDATE-QUEUE.md)
+- [x] Katalog 71 · **NK-ECO-C16 — Temel Altyapı ve Afet Dayanıklılığı** · v01-r01 · `LIVE_PUBLICATION_VERIFIED` · [DOI](https://doi.org/10.5281/zenodo.25531890) · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-ECO-C16/v01-r01/index.html) · [Site devir kaydı](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/b13ed5cff282d5a3619956adf68365bba6ec1063/RESEARCH-SITE-UPDATE-QUEUE.md)
