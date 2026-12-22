@@ -222,3 +222,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 71. [x] **NK-HEALTH-C12 — Sağlık ve İnsan Bütünlüğü** · Katalog 63 · v01-r01 · [DOI](https://doi.org/10.5281/zenodo.25522001) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-HEALTH-C12/v01-r01/index.html)
 72. [ ] **NK-HIST-C13 — Uygarlık Tarihi: Kuruluş, Gelişim ve Çöküş** · Sürüm devri bekleniyor · `AWAITING_ZENODO_HANDOFF`
 73. [x] **NK-RAB-C14 — Barış, Diplomasi ve Ortak Kaynakların Yönetimi** · Katalog 44 · v01-r02 · [DOI](https://doi.org/10.5281/zenodo.25455293) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/NK-RAB-C14/v01-r02/index.html)
+
+## Katalog numarasıyla yayın devirleri
+
+- [ ] Katalog 68 · **NK-ART-C15 — Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim** · v01-r01 · `READY_FOR_SHOWCASE_UPDATE` · [DOI](https://doi.org/10.5281/zenodo.25531905)

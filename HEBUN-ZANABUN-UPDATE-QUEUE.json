@@ -22589,5 +22589,29 @@
       "target_queue_write_performed_by_this_task": true,
       "showcase_publication_commit": "30d907b8b72c0230a0b4aabfb7881f938f16e5a9"
     }
-  }
+  },
+  "catalogue_handoffs": [
+    {
+      "execution_order": 68,
+      "queue_position": null,
+      "article_id": "NK-ART-C15",
+      "scientific_version": "v01-r01",
+      "queue_key": "NK-ART-C15@v01-r01",
+      "code": "NK-ART-C15",
+      "phase": "NK",
+      "title": "Sanat Özgürlüğü, Kültürel Üretim ve Kamusal Erişim",
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true,
+      "published_version_doi": "10.5281/zenodo.25531905",
+      "zenodo_record_url": "https://zenodo.org/records/25531905",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "article_route": "makaleler/NK-ART-C15.html",
+      "target_reading_route": "publications/NK-ART-C15/v01-r01/index.html"
+    }
+  ]
 }
