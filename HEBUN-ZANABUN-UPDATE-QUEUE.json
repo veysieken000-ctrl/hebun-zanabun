@@ -239,6 +239,83 @@
       "completion_evidence": null,
       "handoff_state": "ENQUEUED",
       "upstream_checked": true
+    },
+    {
+      "queue_key": "NK-ECO-C11@v01-r01",
+      "queue_position": 70,
+      "execution_order": 70,
+      "article_id": "NK-ECO-C11",
+      "code": "NK-ECO-C11",
+      "scientific_version": "v01-r01",
+      "target_version": "v01-r01",
+      "title": "Ecology and Civilization",
+      "title_tr": "Ekoloji ve Uygarlık",
+      "title_kmr": "Ekolojî û Şaristanî",
+      "current_showcase_version": null,
+      "checked": false,
+      "status": "READY_FOR_SHOWCASE_UPDATE",
+      "zenodo_doi": "10.5281/zenodo.25522037",
+      "zenodo_url": "https://zenodo.org/records/25522037",
+      "concept_doi": "10.5281/zenodo.25522036",
+      "previous_version_doi": null,
+      "license": "CC-BY-4.0",
+      "publication_date": "2026-12-22",
+      "existing_article_route": "makaleler/NK-ECO-C11.html",
+      "current_reading_route": null,
+      "target_reading_route": "publications/NK-ECO-C11/v01-r01/index.html",
+      "required_languages": [
+        "en",
+        "kmr"
+      ],
+      "english_publication_files": [
+        {
+          "filename": "NK-ECO-C11-EN-v01-r01.md",
+          "language": "en",
+          "format": "md",
+          "bytes": 20213,
+          "sha256": "ed0befb7f8542a7dfc31f313f722d33de24d8c4643fbceca15cbf4fdef920934",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "0a63264bd18f71fac86ea1808aabe232",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25522037/files/NK-ECO-C11-EN-v01-r01.md?download=1"
+        },
+        {
+          "filename": "NK-ECO-C11-EN-v01-r01.docx",
+          "language": "en",
+          "format": "docx",
+          "bytes": 19947,
+          "sha256": "120d8332a684116f56b6933395220eff079024fff87acadfca7c19e3605e2091",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "b109edb2caa4576eefde18f2788cdd96",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25522037/files/NK-ECO-C11-EN-v01-r01.docx?download=1"
+        },
+        {
+          "filename": "NK-ECO-C11-EN-v01-r01.pdf",
+          "language": "en",
+          "format": "pdf",
+          "bytes": 159008,
+          "sha256": "e410a9191dd6428c92ac6c84845253e8e3a69246948bb87368123bf32cb7a46a",
+          "sha256_basis": "EXACT_APPROVED_SOURCE",
+          "zenodo_md5": "0a6c4bde447da1a8083eff445df27742",
+          "download_sha256_verified": false,
+          "download_url": "https://zenodo.org/records/25522037/files/NK-ECO-C11-EN-v01-r01.pdf?download=1"
+        }
+      ],
+      "upstream_completion_evidence": {
+        "version_doi": "10.5281/zenodo.25522037",
+        "record_url": "https://zenodo.org/records/25522037",
+        "verified_file_count": 3,
+        "verification_level": "PUBLIC_RECORD_AND_APPROVED_MD5",
+        "all_live_md5_match": true,
+        "all_live_download_sha256_match": false,
+        "download_sha256_verified": false
+      },
+      "showcase_start_requires_its_own_user_command": true,
+      "claim": null,
+      "completion_evidence": null,
+      "handoff_state": "ENQUEUED",
+      "upstream_checked": true
     }
   ],
   "completed_items": [
@@ -2757,7 +2834,7 @@
   "completion_rule": "İşaret, belirtilen aşamanın belirtilen sürüm için gerçek tamamlanma alındısına bağlıdır. Commit tek başına canlı site yayını kanıtı değildir. Eski kayıtlar içe aktarılırken dayanak ve doğrulama kapsamı açıkça yazılır.",
   "scope": "73-row publication queue and immediate downstream site handoff. Only its role conversation changes showcase article files.",
   "counts": {
-    "pending": 3,
+    "pending": 4,
     "completed": 65,
     "total": 73,
     "ZS": 36,
@@ -22087,29 +22164,56 @@
     },
     {
       "queue_position": 70,
-      "execution_order": null,
+      "execution_order": 70,
       "article_id": "NK-ECO-C11",
       "code": "NK-ECO-C11",
       "legacy_number": null,
       "phase": "NK",
       "title": "Ekoloji ve Uygarlık",
-      "scientific_version": null,
-      "queue_key": "NK-ECO-C11@UNVERSIONED",
+      "scientific_version": "v01-r01",
+      "queue_key": "NK-ECO-C11@v01-r01",
       "checked": false,
-      "status": "AWAITING_ZENODO_HANDOFF",
+      "status": "READY_FOR_SHOWCASE_UPDATE",
       "claim": null,
       "completion_evidence": null,
-      "history": [],
-      "handoff_state": "AWAITING_COMPLETION",
+      "history": [
+        {
+          "queue_position": 70,
+          "execution_order": null,
+          "article_id": "NK-ECO-C11",
+          "code": "NK-ECO-C11",
+          "legacy_number": null,
+          "phase": "NK",
+          "title": "Ekoloji ve Uygarlık",
+          "scientific_version": null,
+          "queue_key": "NK-ECO-C11@UNVERSIONED",
+          "checked": false,
+          "status": "AWAITING_ZENODO_HANDOFF",
+          "claim": null,
+          "completion_evidence": null,
+          "handoff_state": "AWAITING_COMPLETION",
+          "current_public_version": null,
+          "article_route": "makaleler/NK-ECO-C11.html",
+          "current_reading_route": null,
+          "published_version_doi": null,
+          "required_languages": [
+            "en",
+            "kmr"
+          ],
+          "upstream_checked": false
+        }
+      ],
+      "handoff_state": "ENQUEUED",
       "current_public_version": null,
       "article_route": "makaleler/NK-ECO-C11.html",
       "current_reading_route": null,
-      "published_version_doi": null,
+      "published_version_doi": "10.5281/zenodo.25522037",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "upstream_checked": false
+      "upstream_checked": true,
+      "target_reading_route": "publications/NK-ECO-C11/v01-r01/index.html"
     },
     {
       "queue_position": 71,
