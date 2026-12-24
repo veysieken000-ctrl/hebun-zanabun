@@ -26,12 +26,12 @@
     {
       "path": "MACHINE-READABLE.json",
       "bytes": 21572,
-      "sha256": "09f7192aa543af39fb3b94234a770a268c5edefa77eb184021760e2f23689196"
+      "sha256": "e61bda71fbd40e397f8d50f6076df402a2dba56a309a74591492f79469dbc921"
     },
     {
       "path": "PUBLICATION.json",
       "bytes": 22327,
-      "sha256": "4d2790a708bcb369c794242a88e0e4088e0a06c7a29bc0219bd9e2adc90ff3fc"
+      "sha256": "fb8f6fe9651c92ea5ee0380e08a56f1d32d925232ca0b7603f03adf1900736f7"
     },
     {
       "path": "README-SOURCES.md",
@@ -45,8 +45,8 @@
     },
     {
       "path": "ZS-PHY-C01-EN-v04-r01.docx",
-      "bytes": 394304,
-      "sha256": "50d0bfe10e1be5f1b34915eff16974d64e8f6431578946951fff2abd4ef6077b"
+      "bytes": 393996,
+      "sha256": "9611c8dc2640b5555b0de396c1441d6a925194145874b4f541cadb83d8bda3a9"
     },
     {
       "path": "ZS-PHY-C01-EN-v04-r01.fulltext.json",
@@ -70,8 +70,8 @@
     },
     {
       "path": "ZS-PHY-C01-KU-v04-r01.docx",
-      "bytes": 409292,
-      "sha256": "96bcb19ff3592e2699e8f005817f6c6ffce6c1c36f17acb2fdf0b8ba12b1c0d0"
+      "bytes": 408964,
+      "sha256": "c23dd2e45e171eda5b3b85d4e3fb0e294e2cefdfcc24a5b78c98f22b93f2f30a"
     },
     {
       "path": "ZS-PHY-C01-KU-v04-r01.fulltext.json",

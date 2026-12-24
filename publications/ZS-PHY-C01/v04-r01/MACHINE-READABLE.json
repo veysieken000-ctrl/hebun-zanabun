@@ -28,8 +28,8 @@
         {
           "path": "ZS-PHY-C01-EN-v04-r01.docx",
           "format": "docx",
-          "bytes": 394304,
-          "sha256": "50d0bfe10e1be5f1b34915eff16974d64e8f6431578946951fff2abd4ef6077b",
+          "bytes": 393996,
+          "sha256": "9611c8dc2640b5555b0de396c1441d6a925194145874b4f541cadb83d8bda3a9",
           "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v04-r01/ZS-PHY-C01-EN-v04-r01.docx"
         },
         {
@@ -70,8 +70,8 @@
         {
           "path": "ZS-PHY-C01-KU-v04-r01.docx",
           "format": "docx",
-          "bytes": 409292,
-          "sha256": "96bcb19ff3592e2699e8f005817f6c6ffce6c1c36f17acb2fdf0b8ba12b1c0d0",
+          "bytes": 408964,
+          "sha256": "c23dd2e45e171eda5b3b85d4e3fb0e294e2cefdfcc24a5b78c98f22b93f2f30a",
           "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v04-r01/ZS-PHY-C01-KU-v04-r01.docx"
         },
         {
@@ -141,10 +141,10 @@
       "file": "ZS-PHY-C01-EN-v04-r01.docx",
       "language": "en",
       "format": "DOCX",
-      "bytes": 394304,
-      "sha256": "50d0bfe10e1be5f1b34915eff16974d64e8f6431578946951fff2abd4ef6077b",
-      "md5": "738b3ddd7f0e5f39f48da4ac9a647b90",
-      "git_blob": "129c24b8f70055ea7567f493070a611e27acda39",
+      "bytes": 393996,
+      "sha256": "9611c8dc2640b5555b0de396c1441d6a925194145874b4f541cadb83d8bda3a9",
+      "md5": "61e3ee5a823a1ec00dbceb787055b8ed",
+      "git_blob": "c405b25e8f4fa72dfc62febfa10898fde5978165",
       "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v04-r01/ZS-PHY-C01-EN-v04-r01.docx",
       "zenodo_url": "https://zenodo.org/records/25613945/files/ZS-PHY-C01-EN-v04-r01.docx?download=1"
     },
@@ -194,10 +194,10 @@
       "file": "ZS-PHY-C01-KU-v04-r01.docx",
       "language": "kmr",
       "format": "DOCX",
-      "bytes": 409292,
-      "sha256": "96bcb19ff3592e2699e8f005817f6c6ffce6c1c36f17acb2fdf0b8ba12b1c0d0",
-      "md5": "02bde3c2a3a42d89f511870375f46b37",
-      "git_blob": "e955a702c4eb4d0d1e4f925af39b627ce7a8932e",
+      "bytes": 408964,
+      "sha256": "c23dd2e45e171eda5b3b85d4e3fb0e294e2cefdfcc24a5b78c98f22b93f2f30a",
+      "md5": "35d7c910a6e46051a90d13000fccf8e8",
+      "git_blob": "aa586639cc878e0f1546dc60f69cb616e1771ef8",
       "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v04-r01/ZS-PHY-C01-KU-v04-r01.docx"
     },
     {
