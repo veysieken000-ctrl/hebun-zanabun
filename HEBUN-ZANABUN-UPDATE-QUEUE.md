@@ -1,6 +1,6 @@
 ## ZS-PHY-C01 v04-r01 · 24 Aralık 2026
 
-Zenodo [25613945](https://zenodo.org/records/25613945) ve EN/Kurmancî [v04-r01 vitrini](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v04-r01/index.html) doğrulandı. Eşleşen Pages dağıtımı 51665345951 başarıyla tamamlandı; 51 canlı dosyanın baytları ve SHA-256 değerleri yayın paketiyle eşleşti. 12. satır tamamlandı; önceki v02-r01 ve v01-r03 alındıları tarihçede korunur. Araştırma sitesi devri ayrıca izlenir.
+Zenodo [25613945](https://zenodo.org/records/25613945) ve EN/Kurmancî [v04-r01 vitrini](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v04-r01/index.html) doğrulandı. Eşleşen Pages dağıtımı 51665345951 başarıyla tamamlandı; 51 canlı dosyanın baytları ve SHA-256 değerleri yayın paketiyle eşleşti. 12. satır tamamlandı; önceki v02-r01 ve v01-r03 alındıları tarihçede korunur. Aynı v04-r01 sürümü [araştırma sitesinde](https://veysieken000-ctrl.github.io/zanistarast-ai-native-model/publications/ZS-PHY-C01/v04-r01/index.html) EN/TR/Kurmancî olarak yayımlandı; 71 canlı dosya doğrulandı. [Site listesinin 12. satırı](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/230ae039343d2b5954adc11a86cef9adf961ccf9/RESEARCH-SITE-UPDATE-QUEUE.md) aynı sürüm anahtarıyla tamamlandı; iki canlı liste dosyası ve eşleşen Pages dağıtımı 51666403290 doğrulandı. Devir durumu: `ENQUEUED`; hedef durumu: `LIVE_PUBLICATION_VERIFIED`.
 
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
