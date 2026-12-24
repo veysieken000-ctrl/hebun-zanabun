@@ -1,0 +1,9 @@
+# Quantum Physics and the Physical Foundations of Being
+Version: v04-r01
+Author: Veysi yê MALA SAF
+License: CC BY 4.0
+English DOI: https://doi.org/10.5281/zenodo.25613945
+English: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v04-r01/en.html
+Kurmanji: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v04-r01/ku.html
+Complete full-text index: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v04-r01/MACHINE-READABLE.json
+Model code and results: https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v04-r01/reproducibility/README.md

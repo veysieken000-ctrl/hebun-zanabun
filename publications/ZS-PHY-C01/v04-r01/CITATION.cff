@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the English author preprint."
+type: article
+title: "Quantum Physics and the Physical Foundations of Being"
+authors:
+  - name: "Veysi yê MALA SAF"
+    orcid: "https://orcid.org/0009-0000-8560-6826"
+version: "v04-r01"
+date-released: "2026-12-24"
+doi: "10.5281/zenodo.25613945"
+license: CC-BY-4.0
