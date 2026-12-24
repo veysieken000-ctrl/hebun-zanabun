@@ -1,6 +1,6 @@
 ## ZS-PHY-C01 v04-r01 · 24 Aralık 2026
 
-Zenodo sürüm kaydı [25613945](https://zenodo.org/records/25613945) yayımlandı; yedi İngilizce dosyanın geri indirilen baytları doğrulandı. EN/Kurmancî vitrin paketi hazır; canlı dağıtım, dosya ve DOI denetimi tamamlandığında yalnız 12. satır işaretlenecek. Önceki v02-r01 ve v01-r03 alındıları tarihçede korunur.
+Zenodo [25613945](https://zenodo.org/records/25613945) ve EN/Kurmancî [v04-r01 vitrini](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ZS-PHY-C01/v04-r01/index.html) doğrulandı. Eşleşen Pages dağıtımı 51665345951 başarıyla tamamlandı; 51 canlı dosyanın baytları ve SHA-256 değerleri yayın paketiyle eşleşti. 12. satır tamamlandı; önceki v02-r01 ve v01-r03 alındıları tarihçede korunur. Araştırma sitesi devri ayrıca izlenir.
 
 # Hebûn–Zanabûn güncelleme listesi · 73 makale
 
@@ -87,7 +87,7 @@ Zenodo sürüm kaydı [25613945](https://zenodo.org/records/25613945) yayımland
 
 **33. Y03-FORMAL-01 v04-r01 vitrin sırasına devredildi.** [DOI](https://doi.org/10.5281/zenodo.25424330).
 
-Güncelleme: 2026-12-24 · Europe/Istanbul. Tamamlanan: **72/73**.
+Güncelleme: 2026-12-24 · Europe/Istanbul. Tamamlanan: **73/73**.
 
 İşaret yalnız bu aşamadaki belirtilen sürümün gerçek tamamlanmasını gösterir. Yeni sürüm gelirse eski alındı korunur ve satır yeniden açılır.
 
@@ -178,7 +178,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 9. [x] **A15 — Varlık, yeni üretim ve yaratıcı hakkında araştırma** · v10-r02 · [DOI](https://doi.org/10.5281/zenodo.25270061) · `LIVE_PUBLICATION_VERIFIED`
 10. [x] **L2-VARLIK — Varlıkta Gelişim ve Olgunlaşma: Zelal–Delal, Engellenme ve Onarım** · v09-r01 · [DOI](https://doi.org/10.5281/zenodo.25281449) · `LIVE_PUBLICATION_VERIFIED`
 11. [x] **ZS-HEB-C06 — Öz, Tek ve Yek: Kimlik ve Bütünlük** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25283230) · `LIVE_PUBLICATION_VERIFIED`
-12. [ ] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25613945) · `PUBLICATION_PREPARED_AWAITING_LIVE_VERIFICATION`
+12. [x] **ZS-PHY-C01 — Kuantum Fiziği ve Varlığın Fiziksel Temelleri** · v04-r01 · [DOI](https://doi.org/10.5281/zenodo.25613945) · `LIVE_PUBLICATION_VERIFIED`
 13. [x] **ZS-COS-C02 — Kozmoloji: Evrenin Oluşumu ve Fiziksel Gelişimi** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25293286) · `LIVE_PUBLICATION_VERIFIED`
 14. [x] **ZS-CHEM-C03 — Kimya ve Moleküler Varlık Sistemleri** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25301143) · `LIVE_PUBLICATION_VERIFIED`
 15. [x] **ZS-BIO-C04 — Biyoloji: Canlılığın Kuruluşu ve Gelişimi** · v02-r02 · [DOI](https://doi.org/10.5281/zenodo.25304806) · `LIVE_PUBLICATION_VERIFIED`
