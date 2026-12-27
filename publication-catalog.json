@@ -1,14 +1,14 @@
 {
   "schema": "zanistarast.publication-navigation.v1",
-  "version": "publication-navigation-2026-12-13-v2",
-  "updated_on": "2026-12-24",
+  "version": "publication-navigation-2026-12-13-v2-kurdistan-prep",
+  "updated_on": "2026-12-27",
   "author": "Veysi yê MALA SAF",
   "counts": {
-    "total": 75,
+    "total": 76,
     "ZS": 36,
-    "NK": 39
+    "NK": 40
   },
-  "ordering_note": "Founder-authorized insertion of Universe Expansion at ZS order 16 on 13 December 2026. ZS orders 16–35 shift to 17–36; permanent IDs, legacy numbers and NK records are preserved.",
+  "ordering_note": "Founder-authorized insertion of Universe Expansion at ZS order 16 on 13 December 2026. ZS orders 16–35 shift to 17–36; permanent IDs, legacy numbers and NK records are preserved. Yeni hazırlık: mevcut 75 kimlik ve sıra korunur; KURDISTAN-01 Corpus 77 olarak eklenir. Corpus 76 Fıtrat ve Ahlak Çağı bu güncellemede yayımlanmaz; katalog toplamı Corpus sıra numarasından farklıdır.",
   "homepage_topics": [
     "hebun",
     "zanabun",
@@ -3138,6 +3138,52 @@
         "VARLIK-TARIHI-01"
       ],
       "doi": "10.5281/zenodo.25522089"
+    },
+    {
+      "key": "KURDISTAN-01",
+      "code": "KURDISTAN-01",
+      "legacy_number": null,
+      "execution_order": 77,
+      "phase": "NK",
+      "component": "NK-SOC",
+      "primary_topic": "toplum",
+      "related_topics": [
+        "ahlak",
+        "uygarlik-temeli"
+      ],
+      "science_order": null,
+      "science_section": null,
+      "title": "Kürdistan: Fıtrat, Dil ve Birlik",
+      "title_en": "Kurdistan: Fitrah, Language and Unity",
+      "question": "Dağ–ova yaşamı ve özgürlük hafızası, dilde devamlılık, gerekçeli katılım ve sürdürülebilir ortak hizmete hangi koşullarda dönüşebilir?",
+      "route": "makaleler/KURDISTAN-01.html",
+      "reading_status": "public_full_text",
+      "public_version": "v01-r02",
+      "prepared_version": null,
+      "full_text": [
+        {
+          "language": "en",
+          "path": "publications/KURDISTAN-01/v01-r02/en.html"
+        },
+        {
+          "language": "ku",
+          "path": "publications/KURDISTAN-01/v01-r02/ku.html"
+        }
+      ],
+      "files_path": "publications/KURDISTAN-01/v01-r02/index.html",
+      "machine_path": "publications/KURDISTAN-01/v01-r02/MACHINE-READABLE.json",
+      "related_articles": [
+        "NEWROZA-KAWA-01",
+        "H01",
+        "H02",
+        "H03",
+        "A10",
+        "A25"
+      ],
+      "doi": "10.5281/zenodo.25690580",
+      "reserved_doi": null,
+      "publication_state": "AUTHOR_PREPRINT_PUBLISHED_AND_VERIFIED",
+      "title_ku": "Kurdistan: Fîtret, Ziman û Yekîtî"
     }
   ]
 }
