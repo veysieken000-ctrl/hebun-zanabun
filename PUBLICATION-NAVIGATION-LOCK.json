@@ -1,7 +1,7 @@
 {
   "schema": "zanistarast.publication-navigation-lock.v1",
-  "version": "publication-navigation-2026-12-27-kurdistan-prep",
-  "founder_instruction_date": "2026-12-13",
+  "version": "publication-navigation-2026-12-27-kurdistan-v01-r02",
+  "founder_instruction_date": "2026-12-27",
   "counts": {
     "total": 76,
     "ZS": 36,
@@ -23,25 +23,22 @@
     "cross_references_allowed": true
   },
   "verification_repository": "veysieken000-ctrl/zanistarast-ai-native-model",
-  "scientific_submission_order_changed": true,
+  "scientific_submission_order_changed": false,
   "original_article_ids_and_numbers_preserved": true,
   "unpublished_full_text_implied": false,
   "build_command": "python3 scripts/build-publication-navigation.py",
   "check_command": "python3 scripts/build-publication-navigation.py --check",
-  "order_note": "Founder-directed 13 December insertion: EVREN-GENISLEME-01 at science order 16; former orders 16–35 shift to 17–36. Stable article codes, legacy numbers and historical releases are preserved.",
-  "order_change_scope": "New topic at 16; later ZS execution orders shift by one. No journal action authorized.",
+  "order_note": "The existing 1–75 source order identities are preserved. KURDISTAN-01 retains source order 77; the public catalogue contains 76 entries. Source order is not catalogue cardinality.",
+  "order_change_scope": "Add KURDISTAN-01 and public article navigation; preserve earlier identifiers, scientific versions and journal records.",
   "research_resource_policy": "RESEARCH-RESOURCES-12-15-AND-ORDER16.json",
   "catalogue_extension": {
     "article_id": "KURDISTAN-01",
-    "prepared_version": "v01-r02",
+    "version": "v01-r02",
     "corpus_order": 77,
     "existing_1_to_75_preserved": true,
     "public_catalogue_cardinality": 76,
-    "excluded_from_this_update": {
-      "corpus_order": 76,
-      "article_id": "FITRAT-AHLAK-CAGI-01",
-      "state": "NOT_PUBLISHED_IN_THIS_UPDATE"
-    },
-    "preparation_state": "WAITING_ZENODO_PUBLICATION"
+    "doi": "10.5281/zenodo.25690580",
+    "zenodo_state": "PUBLISHED_AND_VERIFIED",
+    "role_state": "LIVE_PUBLICATION_VERIFIED"
   }
 }

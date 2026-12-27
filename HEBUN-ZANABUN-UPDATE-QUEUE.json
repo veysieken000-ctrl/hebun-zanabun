@@ -27441,15 +27441,15 @@
       "title": "Kürdistan: Fıtrat, Dil ve Birlik",
       "scientific_version": "v01-r02",
       "queue_key": "KURDISTAN-01@v01-r02",
-      "checked": false,
+      "checked": true,
       "claim": null,
       "article_route": "makaleler/KURDISTAN-01.html",
       "required_languages": [
         "en",
         "kmr"
       ],
-      "status": "FILES_PREPARED_WAITING_LIVE_VERIFICATION",
-      "handoff_state": "UPSTREAM_ZENODO_VERIFIED",
+      "status": "LIVE_PUBLICATION_VERIFIED",
+      "handoff_state": "COMPLETED_LIVE_VERIFIED",
       "published_version_doi": "10.5281/zenodo.25690580",
       "reserved_doi": null,
       "zenodo_record_url": "https://zenodo.org/records/25690580",
@@ -27459,6 +27459,15 @@
       "independent_language_review_complete": false,
       "independent_peer_review_complete": false,
       "full_text_languages_present": [
+        "en",
+        "kmr"
+      ],
+      "reading_route": "publications/KURDISTAN-01/v01-r02/index.html",
+      "verified_on": "2026-12-27",
+      "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/KURDISTAN-01/v01-r02/index.html",
+      "publication_commit": "ee2560f299300feb24450da7570fbd4bce2e224d",
+      "pages_workflow_run": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/52130840884",
+      "verified_languages": [
         "en",
         "kmr"
       ]

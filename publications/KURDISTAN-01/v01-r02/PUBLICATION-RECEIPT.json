@@ -1,0 +1,27 @@
+{
+  "schema": "zanistarast.publication-receipt.v1",
+  "article_id": "KURDISTAN-01",
+  "version": "v01-r02",
+  "repository": "veysieken000-ctrl/hebun-zanabun",
+  "publication_commit": "ee2560f299300feb24450da7570fbd4bce2e224d",
+  "pages_workflow_run": "https://github.com/veysieken000-ctrl/hebun-zanabun/actions/runs/52130840884",
+  "workflow_conclusion": "success",
+  "verified_on": "2026-12-27",
+  "timezone": "Europe/Istanbul",
+  "doi": "10.5281/zenodo.25690580",
+  "zenodo_record_url": "https://zenodo.org/records/25690580",
+  "zenodo_six_files_md5_verified": true,
+  "stable_article_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/KURDISTAN-01.html",
+  "live_reading_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/KURDISTAN-01/v01-r02/index.html",
+  "verified_languages": [
+    "en",
+    "kmr"
+  ],
+  "numbered_sections_per_language": 16,
+  "footnotes_per_language": 32,
+  "all_changed_git_blob_ids_verified": true,
+  "unrelated_git_files_preserved": true,
+  "scientific_final_author_review_complete": false,
+  "independent_language_review_complete": false,
+  "independent_peer_review_complete": false
+}
