@@ -168,7 +168,7 @@ ZS-COS-C02 v02-r01, [DOI25293286](https://doi.org/10.5281/zenodo.25293286) ile m
 36. Y03-KANIT-KABUL-01 v04-r01 [Hebûn–Zanabûn vitrininde doğrulandı](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/Y03-KANIT-KABUL-01/v04-r01/index.html). 22 dosya canlıdan birebir doğrulandı. [Araştırma sitesi devri](https://github.com/veysieken000-ctrl/zanistarast-ai-native-model/blob/0f98379f8274191690ee2e62d3995dfedb035980/RESEARCH-SITE-UPDATE-QUEUE.md).
 
 1. [x] **ANA-SENTEZ-01 — Zanistarast Sentezi** · Katalog 1 · v08-r01 · [DOI](https://doi.org/10.5281/zenodo.25538703) · `LIVE_PUBLICATION_VERIFIED` · [Vitrin yayını](https://veysieken000-ctrl.github.io/hebun-zanabun/publications/ANA-SENTEZ-01/v08-r01/index.html)
-2. [x] **H01 — Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük** · v15-r01 · [DOI](https://doi.org/10.5281/zenodo.25207847) · `LIVE_PUBLICATION_VERIFIED`
+2. [x] **H01 — Hebûn Ontolojisi · Bilen özne, bilinen nesne ve ortaya çıkan varlık** · v16-r01 · [DOI](https://doi.org/10.5281/zenodo.25770116) · `LIVE_PUBLICATION_VERIFIED`
 3. [x] **H02 — Zanabûn Epistemolojisi: Varlık, Bilme, Doğruluk Karşılığı ve Sorumlu Bilgi** · v13-r01 · [DOI](https://doi.org/10.5281/zenodo.25213436) · `LIVE_PUBLICATION_VERIFIED`
 4. [x] **H03 — Bilim ve Toplumda Rasterast: Doğrulama, Hakikat ve Sorumlu Düzeltme** · v14-r01 · [DOI](https://doi.org/10.5281/zenodo.25215323) · `LIVE_PUBLICATION_VERIFIED`
 5. [x] **VAROLMA-DUZEN-SISTEM-01 — Varolmanın Düzeni ve Sistem Haritası** · v02-r01 · [DOI](https://doi.org/10.5281/zenodo.25268674) · `LIVE_PUBLICATION_VERIFIED`

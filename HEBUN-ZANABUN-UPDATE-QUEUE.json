@@ -1,6 +1,6 @@
 {
   "schema": "zanistarast.showcase-update-queue.v1",
-  "updated_on": "2026-12-27",
+  "updated_on": "2026-12-30",
   "repository": "veysieken000-ctrl/hebun-zanabun",
   "owner_role": "HEBUN_ZANABUN_CONVERSATION",
   "default_start_command": "sıradaki işe başla",
@@ -28,8 +28,8 @@
     {
       "queue_position": 2,
       "article_id": "H01",
-      "version": "v15-r01",
-      "doi": "10.5281/zenodo.25207847",
+      "version": "v16-r01",
+      "doi": "10.5281/zenodo.25770116",
       "checked": true,
       "status": "LIVE_PUBLICATION_VERIFIED",
       "article_route": "makaleler/H01.html",
@@ -3408,105 +3408,126 @@
       "code": "ZS-HEB-01",
       "legacy_number": 1,
       "phase": "ZS",
-      "title": "Hebûn Ontolojisi: Kurucu Kaynak, Tekillik ve Katmanlı Bütünlük",
-      "scientific_version": "v15-r01",
-      "queue_key": "H01@v15-r01",
+      "title": "Hebûn Ontolojisi · Bilen özne, bilinen nesne ve ortaya çıkan varlık",
+      "scientific_version": "v16-r01",
+      "queue_key": "H01@v16-r01",
       "checked": true,
       "status": "LIVE_PUBLICATION_VERIFIED",
       "claim": null,
       "completion_evidence": {
-        "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
         "repository": "veysieken000-ctrl/hebun-zanabun",
-        "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
-        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/index.html",
-        "files": [
-          {
-            "path": "makaleler/H01.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/H01.html",
-            "status": 200,
-            "sha256": "c46c0ecad3068d2e3cf4f22b2078daff13f32848c8b995f090fde2f254212145",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/H01/v15-r01/index.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/index.html",
-            "status": 200,
-            "sha256": "8e77abcded10c3a94cfc5ce1d534330e38079750404fed0a66e7206e5919af48",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/H01/v15-r01/MACHINE-READABLE.json",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/MACHINE-READABLE.json",
-            "status": 200,
-            "sha256": "38b786b6dadfd52444b8cd6819b65f857ff5dd61074e6f646d8ea07fd406bb42",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/H01/v15-r01/en.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/en.html",
-            "status": 200,
-            "sha256": "68ab285142711b72d91ad6f5240a52b2682ea19e514ac9129ce00debaa9bb188",
-            "repository_bytes_equal": true
-          },
-          {
-            "path": "publications/H01/v15-r01/ku.html",
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/ku.html",
-            "status": 200,
-            "sha256": "e12146698e5c1eac955e37b02fe58275aa78064dc05dcb8d1d168cc73a109e71",
-            "repository_bytes_equal": true
-          }
+        "commit": "3676f29f79449b8f84be7b21658d04f62c56abc3",
+        "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v16-r01/index.html",
+        "article_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/H01.html",
+        "published_version_doi": "10.5281/zenodo.25770116",
+        "checked_at": "2026-12-30T00:51:56+03:00",
+        "verification_scope": "GitHub Pages deployment, live article and language pages, repository file identities and catalogue readback.",
+        "languages": [
+          "en",
+          "kmr"
         ],
-        "downloads": [
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-EN-v15-r01.docx",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-EN-v15-r01.fulltext.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-EN-v15-r01.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-EN-v15-r01.pdf",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-KU-v15-r01.docx",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-KU-v15-r01.fulltext.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-KU-v15-r01.md",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-KU-v15-r01.pdf",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/MACHINE-READABLE.json",
-            "status": 200
-          },
-          {
-            "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/PUBLICATION.json",
-            "status": 200
-          }
-        ],
-        "published_version_doi": "10.5281/zenodo.25207847",
-        "checked_at": "2026-12-14T23:17:18.765515+00:00"
+        "publication_manifest": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v16-r01/PUBLICATION.json"
       },
-      "history": [],
+      "history": [
+        {
+          "scientific_version": "v15-r01",
+          "queue_key": "H01@v15-r01",
+          "completion_evidence": {
+            "verification_scope": "Current live reading, stable route, index, machine record and download checks; files compared to pinned public repository bytes. This imports an existing release, not a new manuscript review.",
+            "repository": "veysieken000-ctrl/hebun-zanabun",
+            "commit": "399b1c881ccd79412354391750606c3b12fdf4ab",
+            "live_url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/index.html",
+            "files": [
+              {
+                "path": "makaleler/H01.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/makaleler/H01.html",
+                "status": 200,
+                "sha256": "c46c0ecad3068d2e3cf4f22b2078daff13f32848c8b995f090fde2f254212145",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/H01/v15-r01/index.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/index.html",
+                "status": 200,
+                "sha256": "8e77abcded10c3a94cfc5ce1d534330e38079750404fed0a66e7206e5919af48",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/H01/v15-r01/MACHINE-READABLE.json",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/MACHINE-READABLE.json",
+                "status": 200,
+                "sha256": "38b786b6dadfd52444b8cd6819b65f857ff5dd61074e6f646d8ea07fd406bb42",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/H01/v15-r01/en.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/en.html",
+                "status": 200,
+                "sha256": "68ab285142711b72d91ad6f5240a52b2682ea19e514ac9129ce00debaa9bb188",
+                "repository_bytes_equal": true
+              },
+              {
+                "path": "publications/H01/v15-r01/ku.html",
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/ku.html",
+                "status": 200,
+                "sha256": "e12146698e5c1eac955e37b02fe58275aa78064dc05dcb8d1d168cc73a109e71",
+                "repository_bytes_equal": true
+              }
+            ],
+            "downloads": [
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-EN-v15-r01.docx",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-EN-v15-r01.fulltext.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-EN-v15-r01.md",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-EN-v15-r01.pdf",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-KU-v15-r01.docx",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-KU-v15-r01.fulltext.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-KU-v15-r01.md",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/H01-KU-v15-r01.pdf",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/MACHINE-READABLE.json",
+                "status": 200
+              },
+              {
+                "url": "https://veysieken000-ctrl.github.io/hebun-zanabun/publications/H01/v15-r01/PUBLICATION.json",
+                "status": 200
+              }
+            ],
+            "published_version_doi": "10.5281/zenodo.25207847",
+            "checked_at": "2026-12-14T23:17:18.765515+00:00"
+          },
+          "status": "LIVE_PUBLICATION_VERIFIED",
+          "checked": true
+        }
+      ],
       "handoff_state": "ENQUEUED",
-      "current_public_version": "v15-r01",
+      "current_public_version": "v16-r01",
       "article_route": "makaleler/H01.html",
-      "current_reading_route": "publications/H01/v15-r01/index.html",
-      "published_version_doi": "10.5281/zenodo.25207847",
+      "current_reading_route": "publications/H01/v16-r01/index.html",
+      "published_version_doi": "10.5281/zenodo.25770116",
       "required_languages": [
         "en",
         "kmr"
